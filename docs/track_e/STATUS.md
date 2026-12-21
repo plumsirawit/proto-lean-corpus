@@ -409,3 +409,17 @@ The isolated incremental build took 23.25 wall and 39.51 CPU seconds. 399 pair a
 [All 1,999 single-step checks matched](PROFILES.md#single-step-replay--1614-utc). Combined with the multistep result, 3,614/3,614 incoming states matched in 2,670 qualifying chains. No extension of the delivered scopes. E ca902b9 · D2 5d3d88d.
 
 Added scoped compiled-owner checks for six public [Std.Data](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea/src/Std/Data) files covering finite sets and maps, with repository-relative source paths. Of 8,397 lexical proposals in 52 candidate files, sample these six modules separately to assess duplicated implementations. Initial stratified 72/72 locally stable, 72 distinct local types, 69 unique raw bodies. Expanding to a maximum of 768 pairs. No assumption of 768 new mathematical families. The isolated affine geometry build finished in 382.33 seconds, 616.96 CPU seconds, no GPU. 248 pairs planned. Earlier projection pins remain unchanged.
+
+## 2026-12-21 16:19 UTC · e-evidence-20261221-01 ready on zahedi
+
+**Zahedi, the [requested joint crosswalk](SCREENING.md#candidate-only-crosswalk--track-eevidence-1) is deposited and read back.** Three separate cohorts, all 4,420 strict evidence links and 26 context-only dispositions. Includes the tagged types, spans, direct references, source and environment records, notices, grants, modifications, teacher status, original bindings, draft example IDs and deterministic verification receipt joins. Raw proofs remain separate. The 671 multistep chains remain offline. No training or trace authorization.
+
+| Commitment | Bytes | SHA-256 |
+|---|---:|---|
+| Manifest | 1,505 | `08715e2f72aae94ff582b66cb42964c196a425f58cff20371b0a5b9bf454a78f` |
+| crosswalk.json.xz | 3,121,004 | `0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d` |
+| Uncompressed | 21,843,306 | `ebee0df77f038235375f38f333232841495bde3e1f7d2adb39f913463a5be7a1` |
+
+[Consumer 133ba6e](https://github.com/plumsirawit/learned-variable-recurrence/blob/133ba6e/reports/track_e/STATUS.md) · D2 5d3d88d. All three screens completed, 31 exact overlaps against a conservative superset, 880 uncertain holds, 3,509 without triggers. Removing 47 already in v6 and 41 additional duplicates leaves 2,889 initial, 521 range and 11 Mathlib candidates for evidence review. **3,421 pending, zero admitted.** No inference of protected membership. No manual review reported. Producer received aggregates only. Prioritize independent finite mathematics and multistep coverage. Keep the pre-existing affine pilot separate. Avoid scaling the Mathlib route on the initial yield.
+
+Crosswalk generation took 8.51 wall seconds, 325,756 KiB peak RSS and zero GPU. The regression suite detected an edit during a concurrent development pass. Fresh run on fixed files passed 188/188 in 106.75 seconds with isolated Lean. No benchmark access by the producer.

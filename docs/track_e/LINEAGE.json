@@ -649,6 +649,23 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:19:00Z",
+      "decision": "screened candidate evidence only, pending independent consumer checks",
+      "integration": "133ba6ef4e819a1259817f1bbc749b44ed4ef1b15a6d57e4ba9f59f0f074d582",
+      "batch": "e-evidence-20261221-01",
+      "manifest": "08715e2f72aae94ff582b66cb42964c196a425f58cff20371b0a5b9bf454a78f",
+      "compressed": "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d",
+      "pending_by_screening_batch": {
+        "e-screen-init-20261221-01": 2889,
+        "e-screen-range-20261221-01": 521,
+        "e-screen-fields-20261221-01": 11
+      },
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }
