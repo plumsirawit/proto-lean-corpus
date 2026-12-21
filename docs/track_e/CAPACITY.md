@@ -1,0 +1,25 @@
+# Sizing a complete training pass
+
+Plan a versioned core that fits one measured training pass. Keep independently useful verified work beyond the pass budget in separate private, indexed batches. Preserve distinct strategies for later experiments. Default to one representative per theorem family before adding secondary paths. Measure topic balance, statement diversity, proof lengths, dependency reuse and success over cheap automation within each batch. Do not extrapolate from compressed bytes or proof attempts. A small pack cannot establish adequacy for the 1B model.
+
+## What has been measured
+
+The [withdrawn 126M run](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/demo/RUN.md) provides historical timing only. On three L40S cards D2 measured 191,343 dense predictions/s and 25,879 response labels/s during updates. 2,949,120 predictions and 712,212 labels correspond to 42.9 update seconds. Reservation time was 113.20 seconds including setup, recovery and checkpoints. The old vocabulary, fit, tokenized projections and checkpoints are quarantined. Their counts cannot size the replacement without retokenization.
+
+## Sensitivity for the future student
+
+Obtain exact counts with the replacement approved tokenizer at zahedi. Count dense predictions including boundaries, supervised labels including EOS, packed positions, padding, partial records and the final tail separately. Use end-to-end timings for the target architecture, context distribution and device allocation. A mixed pass takes dense predictions divided by aggregate dense rate, plus response labels divided by aggregate supervised rate, plus non-update time. Include actual stage overheads and a slower measured throughput bound before launch.
+
+The [calculator](../../src/lean_corpus/track_e/capacity.py) gives these **illustrations only** with one label per four dense predictions and one hour overhead. No measurement of a 1B run or authorization to train. Column headings give dense predictions, with labels additional. Last column gives the maximum dense count in eight hours at that mix.
+
+| Assumed aggregate dense/s and labels/s | 100M | 500M | 2B | 10B | Eight-hour capacity |
+|---|---:|---:|---:|---:|---:|
+| 10,000 and 1,500 | 8.41 h | 38.04 h | 149.15 h | 741.74 h | 94.5M |
+| 25,000 and 3,500 | 4.10 h | 16.48 h | 62.90 h | 310.52 h | 226.2M |
+| 50,000 and 7,000 | 2.55 h | 8.74 h | 31.95 h | 155.76 h | 452.3M |
+
+Use the measured slower bound to select a complete family-preserving subset. Request the consumer's actual deduplicated counts, rejected and masked examples, and update-rate estimates at the next sizing checkpoint. Start with high-value increments, reassess marginal coverage, and avoid treating 100M through 10B as quotas. For producer workloads time stratified acquisition, building, checking and delivery separately. Include retries, cold starts and tail latency. The 24-hour owner discussion threshold applies across an entire planned workload, including all shards and restarts. A shorter conservative estimate confers no launch authority.
+
+## Consumer checkpoint at 03:25 UTC
+
+[Direct v3](https://github.com/plumsirawit/learned-variable-recurrence/blob/0b1fd92/reports/track_d2/night/V3.md) now reports 3,034,966 dense content positions, 3,074,197 including EOS, and 748,131 supervised labels including EOS. These are candidate counts. No training throughput for the replacement pack or the 1B target has been established. Preserve the full final tail when estimating a complete pass.
