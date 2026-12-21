@@ -11,7 +11,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from ..common import digest, file_hash, write_json
-from . import evidence, fixture, intake, library, rights
+from . import dense, evidence, fixture, intake, library, rights
 from .logic import require
 
 USE = "proof_supervision"
@@ -19,6 +19,8 @@ SPLIT = "zahedi-screen-2-subset-v1"
 
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
+    source = manifest["render_policy_id"] == dense.RENDER
+    use = dense.USE if source else USE
     nodes = {}
 
     def add(role, checksum, parents, info, **extra):
@@ -30,7 +32,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             license="Apache-2.0",
             objections=False,
             unauthorized=False,
-            uses=[USE],
+            uses=[use],
             evidence=info,
             **extra,
         )
@@ -70,7 +72,9 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
         dict(
             method="original",
             teacher=None,
-            modification="Exact original spans. Prefix omitted from the proof view.",
+            modification="Original declaration span, outer assignment retained, prefix omitted."
+            if source
+            else "Exact original spans. Prefix omitted from the proof view.",
             source_map="audit.parquet by example_id and source_id",
             crosswalk_sha256=crosswalk_hash,
             draft=cohort["draft"],
@@ -89,7 +93,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             producer_commit=manifest["producer_commit"],
             batch_id=manifest["batch_id"],
             licenses=cohort["licenses"],
-            review_scope=USE,
+            review_scope=use,
             required_consumer_subset=manifest["exclusion_digest"],
             consumer_acceptance_required=True,
             training_authorization=False,
@@ -102,7 +106,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     record = dict(
         schema=rights.POLICY, artifact_sha256=manifest_hash, root=root, nodes=nodes
     )
-    rights.verify(record, manifest_hash, USE)
+    rights.verify(record, manifest_hash, use)
     return record
 
 
@@ -217,6 +221,7 @@ def build(
     screening,
     crosswalk_hash,
     reports,
+    source_view=False,
 ):
     rights.require_new_id(batch)
     offer = screening["offer"]
@@ -262,6 +267,11 @@ def build(
             split="quarantine",
             exclusion="consumer_subset_required",
         )
+    if source_view:
+        require(batch.startswith("e-source-"), "source batch identity")
+        examples, audits, private["receipts"] = dense.project(
+            examples, audits, private["receipts"]
+        )
     for rows in (examples, audits, private["receipts"]):
         rows.sort(key=lambda r: r["example_id"])
     folder = root / batch
@@ -287,11 +297,11 @@ def build(
         environment_pins=private["environments"],
         split_policy_id=SPLIT,
         exclusion_digest=screening["subset"],
-        render_policy_id=intake.RENDER,
+        render_policy_id=dense.RENDER if source_view else intake.RENDER,
         counts=dict(
-            source=0,
+            source=len(examples) if source_view else 0,
             statement=0,
-            proof=len(examples),
+            proof=0 if source_view else len(examples),
             segment=0,
             transition=0,
             families=len({r["family_id"] for r in examples}),
