@@ -47,7 +47,65 @@ STD_LONG = frozenset(
         "Std.Data.DTreeMap.Internal.Zipper",
     }
 )
-COMPILED_MODULES = MATHLIB_SAMPLE | STD_SAMPLE | STD_LONG
+# Lean distribution source modules passing both first-round local probes.
+DISTRIBUTION_SAMPLE = frozenset(
+    {
+        "Init.Data.Array.Bootstrap",
+        "Init.Data.Array.Monadic",
+        "Init.Data.BitVec.Bootstrap",
+        "Init.Data.Dyadic.Inv",
+        "Init.Data.Erased",
+        "Init.Data.Int.Kernel",
+        "Init.Data.List.Lex",
+        "Init.Data.Nat.Power2.Lemmas",
+        "Init.Data.Nat.Simproc",
+        "Init.Data.Option.Array",
+        "Init.Data.Order.MinMaxOn",
+        "Init.Data.Range.Lemmas",
+        "Init.Data.Range.Polymorphic.NatLemmas",
+        "Init.Data.Range.Polymorphic.UInt",
+        "Init.Data.Rat.Lemmas",
+        "Init.Data.Slice.List.Lemmas",
+        "Init.Data.String.Lemmas.FindPos",
+        "Init.Data.String.Lemmas.Intercalate",
+        "Init.Data.String.Lemmas.IsEmpty",
+        "Init.Data.String.Lemmas.Iterate",
+        "Init.Data.String.Lemmas.Pattern.Find.String",
+        "Init.Data.String.Lemmas.Pattern.Memcmp",
+        "Init.Data.String.Lemmas.Slice",
+        "Init.Data.String.Lemmas.SliceOrder",
+        "Init.Data.UInt.Lemmas",
+        "Init.Data.Vector.MapIdx",
+        "Init.Data.Vector.Monadic",
+        "Init.Grind.Ring.CommSemiringAdapter",
+        "Init.Grind.Ring.Envelope",
+        "Init.Grind.Ring.Field",
+        "Init.Grind.Ring.Kronecker",
+        "Init.Grind.Ring.Packed",
+        "Std.Data.DHashMap.Internal.AssocList.Lemmas",
+        "Std.Data.DHashMap.Internal.Raw",
+        "Std.Data.DHashMap.Internal.RawLemmas",
+        "Std.Data.DHashMap.Internal.WF",
+        "Std.Data.DHashMap.IteratorLemmas",
+        "Std.Data.DHashMap.Lemmas",
+        "Std.Data.DTreeMap.Internal.Model",
+        "Std.Data.DTreeMap.Internal.Zipper",
+        "Std.Data.DTreeMap.Raw.Iterator",
+        "Std.Data.ExtDHashMap.Basic",
+        "Std.Data.ExtDTreeMap.Basic",
+        "Std.Data.ExtHashMap.Lemmas",
+        "Std.Data.ExtHashSet.Lemmas",
+        "Std.Data.ExtTreeMap.Lemmas",
+        "Std.Data.ExtTreeSet.Lemmas",
+        "Std.Data.HashMap.RawLemmas",
+        "Std.Data.HashSet.Lemmas",
+        "Std.Data.HashSet.RawLemmas",
+        "Std.Data.Iterators.Lemmas.Producers.Slice",
+        "Std.Data.String.ToInt",
+        "Std.Data.TreeSet.Raw.Lemmas",
+    }
+)
+COMPILED_MODULES = MATHLIB_SAMPLE | STD_SAMPLE | STD_LONG | DISTRIBUTION_SAMPLE
 
 
 def pins():
@@ -142,7 +200,7 @@ def corroborate(module, rows, output):
     """Compare local pairs with their compiled owners, retaining disagreements."""
     require(module in COMPILED_MODULES and rows, "outside sample")
     path = module.replace(".", "/") + ".lean"
-    if module in STD_SAMPLE or module in STD_LONG:
+    if module in STD_SAMPLE or module in STD_LONG or module in DISTRIBUTION_SAMPLE:
         path = "src/" + path
     request = query(module, [x["name"] for x in rows])
     results = []

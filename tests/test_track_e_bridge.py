@@ -139,3 +139,20 @@ def test_long_proof_modules_are_explicit():
     assert f"import all {module}\n" in bridge.query(module, ["exampleThm"])
     with pytest.raises(ValueError):
         bridge.query(module + ".Other", ["exampleThm"])
+
+
+def test_distribution_scope_binds_original_path():
+    name = "Init.Grind.Ring.Field"
+    line = "DUAL " + json.dumps(dict(OBSERVED, owner=name)) + "\n"
+    row = dict(
+        ROW,
+        compiled=False,
+        paired=True,
+        path="src/Init/Grind/Ring/Field.lean",
+        evidence="sample",
+    )
+    assert bridge.corroborate(name, [row], line)[0]["status"] == "matched"
+    with pytest.raises(ValueError):
+        bridge.corroborate(name, [dict(row, path="other.lean")], line)
+    with pytest.raises(ValueError):
+        bridge.query(name + "Extra", ["sample"])
