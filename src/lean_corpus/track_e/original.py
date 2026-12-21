@@ -130,6 +130,54 @@ def parser_map(rows, sources, reports):
     return result
 
 
+# Pin consumer receipts individually. No producer-chosen subset or count fallback.
+_FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
+_SCOPES = {
+    "e-screen-init-20261221-01": (
+        "4711f26d274a646b75a38a94d0633af9d9794da2c41fda4bc6d41033d0fa6630",
+        _FIRST,
+        3420,
+        3374,
+        11,
+        2889,
+    ),
+    "e-screen-range-20261221-01": (
+        "5dd017ac0d89852e927ff085f0aa4a8b212c73e614b12c17a9e09c7b44972470",
+        _FIRST,
+        823,
+        817,
+        15,
+        521,
+    ),
+    "e-screen-stdmap-20261221-01": (
+        "b57940dae84a5bc2717d7ba68408d87bd738d61c8e7a8576d4eb48d44b5b83dc",
+        "1a967b7ff446e62f84c00e428def833bd9e79ed3d66a84463ddd4fa0591342b1",
+        703,
+        703,
+        0,
+        700,
+    ),
+}
+
+
+def scope(screening, crosswalk_hash):
+    batch = screening["offer"]["batch_id"]
+    require(batch in _SCOPES, "unknown screening batch")
+    receipt, crosswalk, strict, types, context, retained = _SCOPES[batch]
+    roles = dict(proof_supervision=strict)
+    if context:
+        roles["context_only"] = context
+    require(
+        digest(screening) == receipt
+        and crosswalk_hash == crosswalk
+        and screening["retained"] == retained
+        and screening["uses"] == []
+        and screening["offer"]["roles"] == roles,
+        "unbound screening receipt",
+    )
+    return dict(strict=strict, types=types, context_only=context, uses=[])
+
+
 def build(
     root: Path,
     commit,
@@ -154,17 +202,10 @@ def build(
             re.fullmatch("[0-9a-f]{64}", v)
             for v in [crosswalk_hash, screening["subset"]]
         )
-        and digest(screening)
-        == "4711f26d274a646b75a38a94d0633af9d9794da2c41fda4bc6d41033d0fa6630"
-        and crosswalk_hash
-        == "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
-        and screening["retained"] == 2889
-        and screening["uses"] == []
-        and offer["batch_id"] == "e-screen-init-20261221-01"
-        and offer["roles"] == dict(proof_supervision=3420, context_only=11)
         and stage["source_reviews"] == cohort["source_reviews"],
         "offer scope",
     )
+    expected = scope(screening, crosswalk_hash)
     totals = evidence.reconcile(
         cohort,
         records,
@@ -172,9 +213,7 @@ def build(
         staging=offer["staging_sha256"],
         commitment=offer["projection_sha256"],
     )
-    require(
-        totals == dict(strict=3420, types=3374, context_only=11, uses=[]), "scope drift"
-    )
+    require(totals == expected, "scope drift")
     _, examples, audits, private = intake.prepare(stage, lookup, sources, acquired)
     require(
         private["staging"] == cohort["staging"]
