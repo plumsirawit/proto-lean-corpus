@@ -1,5 +1,7 @@
 # Revised decisions · 21 December 2026, 05:38 UTC
 
+**Current supply** is the [syntax-corrected v6 inventory](#d2-db032c4--syntax-corrected-v6). The following earlier checkpoints remain for reconciliation.
+
 **Updated 05:42 UTC.** [Zahedi 0480465](https://github.com/plumsirawit/learned-variable-recurrence/blob/0480465/reports/track_e/STATUS.md) confirmed v5 with the restored v3 tokenizer, 3,039,748 dense content tokens, 14,831 portable whole proofs and 720,660 supervised labels including segments and EOS. Both restored pilot decisions represent three alternatives once, outside v5. No training or release approval.
 
 [Producer decision graph](LINEAGE.json) · [Current policy](RIGHTS.md) · [Consumer coordination](STATUS.md)
@@ -42,3 +44,18 @@ The [combined pilot](https://github.com/plumsirawit/learned-variable-recurrence/
 [Original project checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/27795cb/reports/track_d2/night/PROJECT_ROLE.md) separate 553 project-only demonstrations from 56 changed types and three errors among the 612 v3 portability exceptions. The equivalent seed-29 counts are 538, 56 and three among 597. Preserve the original checkpoint exposures. These findings leave the revised origin decisions in force. No conversion of a project-only result into a portable proof.
 
 Treat the 731,243 labels and earlier label totals as historical accounting. The consumer found that a textual assignment inside a theorem type can move formal statement tokens into proof labels. Hold the old layouts until the corrected syntax projection is independently measured. No evidence of prose follows from this error. The separate [producer check](PROFILES.md#syntax-confirmed-profile--0628-utc) confirms the current candidate spans only.
+
+## D2 db032c4 · syntax-corrected v6
+
+[Current aggregate evidence](https://github.com/plumsirawit/learned-variable-recurrence/blob/db032c4/reports/track_d2/night/SYNTAX.md) · [Consumer role confirmation](https://github.com/plumsirawit/learned-variable-recurrence/blob/2c2edc1/reports/track_e/STATUS.md). This replaces earlier training-supply estimates. Previous layouts remain historical only. The producer reconciled published parent manifests, v3 vocabulary digest, proof gate, channel totals, recovery manifest and the private unchanged-identity scope. Independent reconstruction of the consumer's private pack remains on zahedi.
+
+| Untrained v6 objective | Rows | Content or proof tokens | Response labels including EOS |
+|---|---:|---:|---:|
+| Dense theorems | 32,249 | 2,575,080 | — |
+| Dense definitions | 7,354 | 485,839 | — |
+| Portable whole proofs | 15,074 | 521,471 | 536,545 |
+| Suffixes of the same proofs | 2,936 | 190,377 | 193,313 |
+
+This yields **3,060,919 dense content tokens**, **47,323 distinct theorem types** and **729,858 response labels** including overlapping segments. Preserve 54,677 parents. With dense EOS markers the stream has 3,100,522 positions and 3,100,521 next-token predictions. No new tokenizer fit. Outside the pack retain 553 project-only proofs, 59 unresolved proof checks and all Track E alternatives. The three eligible symbolic alternatives still match. Of the earlier 58 assigned additional identities, only 57 retain the same split. Retire the changed binding. All four YELLOW metadata proposals are among the 57. No replacement generation or payload requested.
+
+The producer cross-check matched 32 corrected proofs, 65 revised source keys, three omitted dense declarations, and 1,385 previously mislabeled formal statement positions on each historical vocabulary. For seed 29 the 508,206 whole-answer positions contained 506,821 actual proof positions. Preserve all original masks and recovery images. There is no evidence from this split error of prose, invalid mathematics or a rights defect. The size of any effect on learned behavior is unknown. No authorization for model use or release follows.

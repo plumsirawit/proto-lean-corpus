@@ -457,6 +457,62 @@
       "protected_access": false,
       "training_authorization": false,
       "release_approved": false
+    },
+    {
+      "d2": "db032c4cbf949673007a58adc13a4bb94c96e0881aaec15073c29c16eeafaf63",
+      "integration": "2c2edc10bddf30a53ca089e55ba6933a5824245771006b47b255170359c8b5ec",
+      "decision": "Use syntax-corrected v6 for supply accounting only. Supersede previous layouts. Preserve rights findings and checkpoint history.",
+      "candidate6": {
+        "manifest": "1c2507f42ad3182eb32c2c90bc6fb1e08cc8c59c8c033301597838309423f13e",
+        "code": "72ff6f9d1ee21b9a08b4e6d458b99523cdc6c940c8987f86341ead67011e6bc8",
+        "parents": [
+          "547522a180d8bc3ce8c2217e46ff30d2684aed85c29fbc6db629e7289999f79e",
+          "d86ab03d6881f5862d66b4723d8373469cbf002ea4f8dd038df3bed7b943b8e1"
+        ],
+        "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "rights": "818d722b9a5ad314231dc6cb67562281a72d298a16d7637333fb1cbe5f44e00d",
+        "direct": "c984a376d6e18b9e5c95f62fa720499770c00e49490d944a02ea17c9c6f1a278",
+        "records": "56fc4756bd9e50ee0bc157fe434679b89f5c12e0ba8af7ac11efa2dcc3d1b8a6",
+        "proof_gate": "6a69a59fd8c9920ee7a450960cb9fcd4afe7e1fb1cf9f534416fc50d6d293c5b",
+        "parent_count": 54677,
+        "shifts": {
+          "moved_whole": 32,
+          "rekeyed_source": 65
+        },
+        "omitted": {
+          "unresolved": 3
+        },
+        "dense": 3060919,
+        "track_e_included": false,
+        "training_authorization": false,
+        "release_approved": false
+      },
+      "verified": {
+        "recurring": 140068,
+        "source": 32249,
+        "whole": 15074,
+        "definition": 7354,
+        "segment": 2936,
+        "labels": 729858
+      },
+      "structural_keys": 47323,
+      "whole_labels": 536545,
+      "overlapping_labels": 193313,
+      "seed29": {
+        "actual_proof_positions": 506821,
+        "original_answer_positions": 508206,
+        "misassigned_statement_positions": 1385,
+        "original_exposure_preserved": true
+      },
+      "positive_scope": {
+        "unchanged": 57,
+        "withdrawn_identity": 1,
+        "existing_symbolic_alternatives": 3,
+        "direct_generation_metadata_only": 4,
+        "direct_generation_review": "YELLOW"
+      },
+      "staged_declarations": 3431,
+      "protected_access": false
     }
   ]
 }

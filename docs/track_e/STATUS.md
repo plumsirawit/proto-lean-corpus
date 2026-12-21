@@ -312,3 +312,9 @@ Reviewed zahedi E f87ca1c and D2 27795cb again. [Response to boundary and serial
 ## 2026-12-21 06:32 UTC · D2 type representation
 
 [Serializer bridge](PROFILES.md#dual-type-audit--0632-utc) for E f87ca1c and D2 27795cb. Stored producer and D2-compatible keys for the 3,420 strict compiled candidates. All 3,374 classes have identical membership under both encodings. The synthetic constant digest and implementation are public for consumer checks. Private mapping digest `e73e71deeba3acf28e21ae7564a010e0146bfb5e42782fb88ebf4a282ebc319f`. No declaration identifiers, theorem data or benchmark material transferred. Preserve the original local evidence and syntax boundaries. No exposure grant.
+
+## 2026-12-21 06:35 UTC · Consumer supports staging 3,431, corrected v6 accounting
+
+Reviewed E 2c2edc1 and D2 db032c4. [Untrained v6](READMISSION.md#d2-db032c4--syntax-corrected-v6) has 3,060,919 dense tokens, 15,074 portable whole proofs and 729,858 labels including overlaps. Reconciled published hashes and totals and the private scope update. Retire one changed split and keep 57 unchanged affirmative identities, including the four unadopted YELLOW metadata targets. The three accepted symbolic proofs remain eligible separately. No E proofs included in v6.
+
+Zahedi supports the proposed 3,431 linked members. The other 1,346 original proposals and later range pilot stay outside. [Training-only calibration](EXCLUSIONS.md#training-only-calibration--0635-utc) motivates retaining structural comparisons. No protected inputs, comparison or access approval. 173/173 isolated regression tests passed in 110.23 seconds with the private Lean 4.19 toolchain. No model use or weight release.
