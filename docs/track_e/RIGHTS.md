@@ -1,4 +1,4 @@
-# Release lineage · policy 1
+# Release lineage · policy 2
 
 The goal is commercially usable open weights, preferably Apache-2.0, subject to final review. These are internal engineering decisions. They confer no legal clearance, publication authority or automatic license on derived work.
 
@@ -12,6 +12,14 @@ The goal is commercially usable open weights, preferably Apache-2.0, subject to 
 Apply the strictest applicable restriction. Review original authorship and rights for every work inside mirrors, mixed corpora, files and generated material. A license field is a lead. Keep exact texts and hashes for grants, author notices, modifications and obligations. Record explicit AI permission independently. Honor objections even where a license appears permissive. Separate software licenses from data and output terms. Review corpus software, training software, data, teachers and resulting weights independently. The legacy compilation proposal does not govern Track E.
 
 Keep a private machine-readable rights manifest bound to each batch or checkpoint digest. Link source spans, proof identities, trace inputs, generated supervision, teacher revision and decoding terms, tokenizer fitting data, training or retrieval inputs, and parent checkpoints by content hash. Resolve the entire graph before use. Missing edges, cycles, revoked parents, changed bytes and unreviewed uses block adoption. Stop descendants of affected parents, preserve evidence and issue replacement IDs. A historical or synthetic asset can carry a blocked record without being approved. No student training, fitting, retrieval, distillation or generated supervision outside reviewed GREEN ancestry. F2, split, replay, fidelity and sealed-set protections remain independent gates.
+
+## Current owner policy · effective 05:31 UTC
+
+**AI assistance is allowed.** Assistance credits, publication dates and model names are provenance. Do not test for exclusive human authorship. The same GREEN grant and source-specific restrictions apply to human, AI-assisted, autoformalized and generated work. Distinguish explicit no-AI terms from a positive assistance credit. For upstream licensed work, respect the grant and actual applicable restrictions. Record known credits without demanding a teacher contract solely because of a name. For teacher use, check applicable input, output, commercial-use and distillation terms and preserve the exact lineage. A real unresolved rights condition remains a separate gate.
+
+F2 applies to the student surface. Keep all prose, free-text instructions, natural-language comments, explanations and informal traces offline, including when masked. Only eligible formal Lean, formal mathematical notation, structured controls and numerical feedback may reach the student at inference or training. The same boundary applies to fitting and retrieval. Verification, independent fidelity, provenance, split eligibility and benchmark exclusion remain distinct. A valid earlier withdrawal remains an audit event. Its effect can be superseded by a dated, artifact-specific decision from the responsible owner. No automatic publication, scoring or training permission.
+
+**Historical evidence below.** Earlier references to teacher-free ancestry or origin-only quarantine describe the former policy. The amendment supersedes these as admission criteria.
 
 ## Existing F2 evidence reviewed at D2 f533217
 

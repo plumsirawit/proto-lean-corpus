@@ -6,6 +6,13 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 [Track E at a glance](OVERVIEW.md) · [Operating instructions](../../AGENTS.md) · [Exchange contract](INTERFACE.md) · [Producer log](STATUS.md) · [Consumer log](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) · [D2 requirements](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/DATA.md)
 
+## Active roadmap · 21 December 05:31 UTC
+
+1. Reassess the v2 and v3 inputs, seed 29 and the historical raw proof offer with zahedi under the amended [rights policy](RIGHTS.md). Reuse verified evidence. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
+2. Prioritize useful formal mathematical coverage. Screen upstream grants, explicit objections and applicable model terms. AI credits are allowed metadata. Resume compatible library and generated-proof pilots, preserving original environments. Stop authorship-only research.
+3. Prepare a synthetic rehearsal of normalized, structural and family screening under the [proposed audit boundary](EXCLUSIONS.md). Approval is still required for any protected comparison. Prepare reviewed private family manifests in parallel.
+4. Continue independently measured formalization, symbolic generation and acquisition. Enforce F2 for every student-visible training and inference field. No new student training, agent, scoring or release.
+
 ## Work split
 
 | Participant | Owns | Boundary |
