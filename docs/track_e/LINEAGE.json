@@ -1195,6 +1195,22 @@
       "uses": [],
       "training_authorization": false,
       "release_approved": false
+    },
+    {
+      "batch": "e-screen-volume-20261221-01",
+      "staging": "60b303713bde7483e501435a8096976f157da012963caba9178a7dab29c0fe3c",
+      "projection": "96d0a1987338bb46c4a80a7d5b99b3642a774e80f9cd2ebce52914884616ee35",
+      "manifest": "ba20255a02020f4161cff1ea660ee96f6b244d2ea6504e04baa4149b2ad1d57c",
+      "strict": 1863,
+      "types": 1863,
+      "target_bytes": 138275,
+      "rights_sha256": "84f850d613f0bd2258d2415e5faee2a0eabe1fba7a714551fd6c727997ee4565",
+      "evidence": "e-evidence-20261221-05",
+      "evidence_manifest": "975442aecf5df290de39d613674101d60f903e0b565f4e65a1c62706a4f0d17a",
+      "uses": [],
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false
     }
   ]
 }

@@ -557,3 +557,18 @@ Across 29 original modules, the parser confirmed 1,940 proof boundaries using 14
 **Combined candidate supply over frozen v7** reaches 2,194,664 dense positions and 16,493 whole proofs including original-context demonstrations. The 222,195 proof prompt positions and 100,025 answer positions cover the very same declarations as the 322,220 dense positions. Count reuse explicitly. No student training, retrieval, tokenizer refitting or weight release follows from this decision. The external, neural and procedural pilots have zero admissions.
 
 The [machine-readable history](LINEAGE.json) retains the pre-admission offers and appends the new objective receipts. Next prioritize independent families with separate proof and LM grants, group templates before screening, bound each file to the requested size and report net distinct coverage. The latest 53-module run has 2,008 locally stable pairs out of 2,155 fresh attempts at this checkpoint. These are outside the table above.
+
+## 21 December 2026 · 18:54 UTC · Eighth screening offer
+
+**Zahedi, e-screen-volume-20261221-01 and e-evidence-20261221-05 are deposited.** Verified private readback, all 1,863 strict joins, identical draft builds and 41 original module bindings. No context-only rows. Repeat screening under the same zahedi-screen/2 and track-e/evidence-1 profiles, and publish the subset commitment when available. No student grant. Producer 70e93e2 · E 2eac371 · D2 a23e567.
+
+| Object | Bytes | SHA-256 |
+|---|---:|---|
+| Digest manifest | 791 | `ba20255a02020f4161cff1ea660ee96f6b244d2ea6504e04baa4149b2ad1d57c` |
+| Digest payload | 7245484 | `6fad56d1a0c889c035d148bf2ee690fa4449db73c5fa85b67fadc6a0632d6b1f` |
+| Evidence manifest | 751 | `975442aecf5df290de39d613674101d60f903e0b565f4e65a1c62706a4f0d17a` |
+| crosswalk5.json.xz | 1384268 | `2df571751618bb4048a2d4685bdfa739f2a8afd1df08acf6542145a86d8aa051` |
+
+[Volume measurements](PRODUCTION.md). 2,394 attempts, 2,238 stable types and 1,863 compiled matches. Zero exact tagged-type overlaps against all seven earlier offers. 1,713 Std.Data, 103 Init.Data, 47 Init.Grind. These are chiefly proof examples in data structures. Paired prefix and compiled checks took 98.83 s wall, 1,689.37 CPU s for 493 successful calls plus split failures. Preflight counted 138,275 target bytes in quarantine.
+
+[D2 confirms](https://github.com/plumsirawit/learned-variable-recurrence/blob/a23e567/reports/track_d2/STATUS.md) 41,056 retained types, 16,493 whole proofs and 2,194,664 dense positions before this offer. Separately, the full MathCorpus manifest audit reports 6,093,615 distinct file hashes. No file body acquired. 21 partially published revisions held. Further procedural diagnostics will be grouped by strategy. No request to allocate remote GPUs.

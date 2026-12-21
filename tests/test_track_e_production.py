@@ -95,3 +95,51 @@ def test_diagnostics_and_unsafe_holds():
     assert len(f.getvalue()) == 130
     with pytest.raises(ValueError, match="bad target"):
         production.candidate(None, None, (), "", s, "local1", "by sorry")
+
+
+def test_manifest_inventory_retains_conflicting_hints(tmp_path):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    from lean_corpus.track_e.manifest_inventory import census
+
+    entries = [
+        dict(repo=r, commit="rev", license=grant, manifest="m", n_published=1)
+        for r, grant in [("a", "MIT"), ("b", "GPL-3.0")]
+    ]
+    f = tmp_path / "input"
+    rows = [dict(repo=r, commit="rev", hash="f" * 64, size=23) for r in ("a", "b")]
+    pq.write_table(pa.Table.from_pylist(rows), f)
+    summary = census(entries, [("m", f)])
+    assert summary["distinct"] == {3: 1}
+    assert summary["bytes"] == {3: 23} and summary["uses"] == []
+    rows[0]["size"] = 30
+    pq.write_table(pa.Table.from_pylist(rows), f)
+    with pytest.raises(ValueError, match="size disagreement"):
+        census(entries, [("m", f)])
+
+
+def test_partial_manifest_does_not_promote_shared_content(tmp_path):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    from lean_corpus.track_e.manifest_inventory import census
+
+    f = tmp_path / "mixed"
+    entries = [
+        dict(
+            repo=r, commit="rev", license="MIT", manifest="m", n_files=1, n_published=i
+        )
+        for i, r in enumerate(("held", "other"))
+    ]
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                dict(repo=x["repo"], commit="rev", hash="a" * 64, size=23)
+                for x in entries
+            ]
+        ),
+        f,
+    )
+    result = census(entries, [("m", f)])
+    assert result["partial_revisions"] == 1 and result["distinct"] == {9: 1}
+    with pytest.raises(ValueError, match="missing"):
+        census(entries, [])

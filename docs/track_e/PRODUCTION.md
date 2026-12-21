@@ -73,3 +73,24 @@ Two completed math windows for 3–5 and 6–9 February 2025 yielded 1,135 ident
 Private review inventory index SHA-256 `3eaa8354d7e99ef93a0b0ffabb3172ff88eeea7d2560b05aefb68b49083732a2`. Sixteen linked records cover model and tokenizer terms, parent model cards, text sources and modifications, raw inference attempts, failed and repaired checks, constructor trials, source probes and bibliography. All student uses empty. These review records cannot substitute for an objective-specific GREEN graph.
 
 The first production window consumed about 41 GiB local scratch including pinned teacher files, indexes and duplicate-check workspaces. Private timestamps, receipts, limits and logs are retained separately. No protected scores, remote inference, paid API, weight release or student run.
+
+### Additional acquisition evidence · 18:52 UTC
+
+The [OProver construction description, section 2.2](https://arxiv.org/html/2605.17283v1) names Numina, Workbook and Goedel among the inputs. The [model card](https://huggingface.co/m-a-p/OProver-8B) also identifies autoformalized web and repository sources. The observed intersections are consistent with those reports. They cannot identify each record's upstream lineage, whether a theorem was re-proved or which teacher produced a proof. Prioritize checked direct upstream grants and treat these data as separate from approved training material.
+
+The 53-module follow-up reached its per-module ceilings or exhausted proposals after 2,394 additional attempts. Paired Lean and syntax checks retained 2,238 distinct types and 2,126 distinct proof bodies. Paired checks consumed 15,080.06 CPU seconds. Wall time through the parser was 1,001.66 seconds. Separate compiled inspection used 172 groups with recursive splitting. Quarantine 371 support disagreements and four unresolved declarations. 1,863 declarations matched. Preserve structural duplicates against previous batches for custodian reconciliation.
+
+### MathCorpus index-wide reconciliation · 18:53 UTC
+
+Pinned [lean-source](https://huggingface.co/datasets/MathCorpus/lean-source/tree/d59c6aa1bd923f1c7479c1bba09058f3f1cfefb6) manifests only. Verified all 149 file digests, 406,458,934 bytes including two cached manifests, in 16.73 seconds. Decode repository, commit, hash and size columns. No source blobs, paths, contents or benchmark queries. Two initial count checks failed because manifests enumerate all files. Reconcile against each revision's file count and separately retain its publication count.
+
+The [census](../../src/lean_corpus/track_e/manifest_inventory.py) reconciled 9,108,143 path records across 11,365 revisions to 6,093,615 distinct file hashes. The publisher lists 9,108,105 published path records. The 38-record difference spans 21 revisions. Hold all 186,434 path records of those revisions, including any shared content hash until per-source review. The local aggregate replay took 45.52 s, 46.62 CPU s and 1,291,004 KiB peak RSS.
+
+| Disjoint hash inventory | Files |
+|---|---:|
+| Only candidate GREEN hints at complete revisions | 5,781,844 |
+| Only YELLOW hints at complete revisions | 124,596 |
+| Both GREEN and YELLOW hints, complete revisions | 2,274 |
+| At least one partially published revision | 184,901 |
+
+These are file hashes. They cannot estimate proof counts, clean tokens or redistribution permissions. The first group represents 120,361,842,510 bytes before compression. Check upstream repository, exact file, nested provenance, objections and environment before use. No approval by majority license. Private census digest `77bf5d64bce2518c12013c1a9b3412b30368c563d37d4823e799409d3aa4fad9`.
