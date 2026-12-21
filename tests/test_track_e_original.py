@@ -102,3 +102,16 @@ def test_long_distribution_scopes_exclude_timed_out_group():
     assert pilot[2:] == (12, 12, 0, 10)
     assert final[2:] == (49, 49, 0, 43)
     assert "e-screen-distlonga-20261221-01" not in original._SCOPES
+
+
+def test_middle_mathlib_grants_match_only_nonempty_selections():
+    scopes = [
+        original._SCOPES[f"e-screen-mid{lane}-20261221-01"] for lane in ("a", "b")
+    ]
+    assert scopes[0][0] != scopes[1][0] and scopes[0][1] == scopes[1][1]
+    assert [s[2:] for s in scopes] == [(62, 62, 0, 4), (63, 63, 0, 2)]
+    for registry in (original._MATHLIB_BATCHES, original._SCOPES):
+        assert {b for b in registry if b.startswith("e-screen-mid")} == {
+            "e-screen-mida-20261221-01",
+            "e-screen-midb-20261221-01",
+        }
