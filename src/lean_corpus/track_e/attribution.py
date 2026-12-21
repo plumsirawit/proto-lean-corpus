@@ -1,8 +1,4 @@
-"""Hold possible machine contributions for upstream and teacher review.
-
-A match may be an ordinary name or mathematical term. Absence of a match
-cannot establish authorship. This check only adds holds.
-"""
+"""Record possible credits privately. Markers neither establish origin nor decide admission."""
 
 from collections import Counter
 import re
@@ -29,6 +25,6 @@ def assess(text):
         source_sha256=sha(text),
         signals=hits,
         counts=dict(Counter(item["marker"] for item in hits)),
-        disposition="teacher_review" if hits else "no_marker_found",
+        disposition="attribution_recorded" if hits else "no_marker_found",
         uses=[],
     )

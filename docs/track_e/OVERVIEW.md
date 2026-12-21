@@ -1,10 +1,10 @@
 # Track E at a glance
 
-**Current hold, 21 December 04:18 UTC.** [Direct v3 and all E uses withdrawn](RIGHTS.md#0418-utc--direct-v3-and-e-suspension). No v3 weights. All earlier approvals, pack sizes and timings are historical. Zero currently usable E records.
+**21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
 
 Ribeiro produces private formal mathematics for the from-scratch Lean prover. Zahedi owns D2 training and decides which offers to accept. Euler's earlier extraction work is independent. The current student programme is F2 only.
 
-**Consumer correction at 03:16 UTC.** [Seed 29 and its tokenizer are withdrawn](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/night/ORIGIN.md). This includes the first tokenized projection of the raw pilot. [Direct v3](https://github.com/plumsirawit/learned-variable-recurrence/blob/0b1fd92/reports/track_d2/night/V3.md) uses a fresh vocabulary and includes 2,004 reassessed historical parents, with no new training run. Clearance for new families remains unresolved.
+**Historical consumer correction at 03:16 UTC.** [Seed 29 and its tokenizer are withdrawn](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/night/ORIGIN.md). This includes the first tokenized projection of the raw pilot. [Direct v3](https://github.com/plumsirawit/learned-variable-recurrence/blob/0b1fd92/reports/track_d2/night/V3.md) uses a fresh vocabulary and includes 2,004 reassessed historical parents, with no new training run. Clearance for new families remains unresolved.
 
 **First handoff, 21 December 2026.** The consumer accepted the synthetic fixture and independently replayed three alternative proofs on one known Mathlib family. All E uses were later suspended. They contributed zero new statements, zero tokenizer inputs and zero training examples to the completed D2 demonstration. New library families still require an approved blind exclusion decision. See the [producer log](STATUS.md) and [consumer decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) for subsequent changes.
 

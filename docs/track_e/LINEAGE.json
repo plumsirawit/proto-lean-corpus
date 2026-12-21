@@ -1,0 +1,205 @@
+{
+  "schema": "track-e/reassessment-2",
+  "date": "2026-12-21T05:37:43+00:00",
+  "authority": "ribeiro-producer",
+  "consumer_snapshot": {
+    "d2": "64bc801",
+    "integration": "0a4bba8"
+  },
+  "training_run_authorized": false,
+  "weight_release_authorized": false,
+  "protected_access": false,
+  "consumer_activation": false,
+  "rule": "Assistance is metadata. Check applied terms, F2, verification and split separately.",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "source_grant": "Apache-2.0",
+  "prior_events": {
+    "v2": {
+      "policy": "green-v1",
+      "decision": "QUARANTINE",
+      "effective_utc": "2026-12-21T03:16:14Z",
+      "uses": [],
+      "reason": "model credit in approved dense source, teacher ancestry unresolved",
+      "withdrawn": {
+        "direct_source_map": "be7b07d16de527043e6392b1fcc5cbd94605cfd6edfa38fdfef4f1a848c90b50",
+        "direct_records": "a3682b8ada564f1d06693863e9c71a6413b6b77eb6edf165fc2dd18fa350c3b4",
+        "vocabulary_fit": "7ebc823efc4c024e34eecd347617f6b858c66f8d302398d98bed3a4b47ac55c0",
+        "tokenizer_node": "97dcd5ce6d265a68f504d5bbe4f2d08ad903f462be77d17016779840fc04267d",
+        "tokenizer_sha256": "fa13d75adb2d746440ee826c9286764e9b2859aec16a58a2aec0ee1b22f4a8b3",
+        "manifest": "fe6a7b2c68cd6b88f8881a202a69dbe529c44c5174d9901dbb9a6629fb9d0641",
+        "supplement_manifest": "eb22899462b22a658c83e8e2da177cf45fe8acb54c710b953ca92b39be8c78ee",
+        "staged_pilot_projection": "7cd2bf13949d04171388d246d1a7c6aaccdf014015eccde9184655416587f2b8"
+      },
+      "images": [
+        "d01d0172b985e813a6a7eb0dcf1935f675a551563f87d702e93a634510e3314b",
+        "7e99f0a4a6fc5d82359d53152c32e5f666dbd184aefcc35ce2a30ffade108b4f",
+        "3ca36396917e864de1cda8ce65e8b6cacb115eca9ec233aae9743e999d42b761",
+        "e4ad0961024a6677702463be5b0b7f9ae004a1629c44de539bee7d9cf7a51c18",
+        "100e3b4078009ce96cf7bcf785898b2b6c8c87e53b1a6b8689bf00a831a037a0",
+        "2b8b1df9676148a7b413256323441a44fe8a72dbdae8cd36c80c92722b858899",
+        "40a3a3a66c58f3d1837e72b3cbcbc07ade73f08a000bc3591bed5460be572eb6"
+      ],
+      "release_approved": false
+    },
+    "v3": {
+      "date": "2026-12-21T04:18:02Z",
+      "status": "QUARANTINE",
+      "reason": "unresolved upstream assistance credits in first-parent history",
+      "uses": [],
+      "withdrawn": {
+        "direct": "53226cef83b5fc97a65fbc7dd96301ea49c669339d9a25071096b1b2387356d3",
+        "fit": "2ff3bb1e5a0d01bf1e959f6e7863826bd0f6f9063d6a994bfb14b21cd97e28aa",
+        "tokenizer": "243795e91180fcefa382da91968bedd2018998efecdcb29faa9ae515a72568dd",
+        "manifest": "4ee45a30553171191db8581dbf3237359f64bb9babd8b50cd33c3ed402992261",
+        "vocabulary": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "fit_bytes": "05ce03a43f2abed3a6bd6b3fb0c8e712bcea0b0c171a41baade5f11b1d65dccc",
+        "projection": "abd0e6c1db4e9dfdfff2a7f374a1279caae5f6c77994334cedcce0f393984b52",
+        "review": "37d10eb11b2344bd40a7fff6a712dd449ea0ad9959f20e92af01e1ef6ef8a26c",
+        "source_bytes": "26ae098fdc39459754ca71829177ba5755db6fd3021c0a6c792e8b2c42b66e32"
+      },
+      "evidence": "dadf47d31e464eabad555a6030767666a42e3f864c20949dd578b6aa3f5c6724",
+      "trained": false,
+      "release_approved": false
+    },
+    "pilot": "d2d38c2"
+  },
+  "producer_review": {
+    "v2": {
+      "origin_hold": false,
+      "role": "direct inputs and fit eligible on provenance, consumer controls reuse",
+      "inventory": {
+        "records_sha256": "f4652ad5e8d872f47e9eaf702ef4ab62b8bbae13c9113d7c5f6e883cdb37ab5c",
+        "rights": "4160d5cef181ed89a2b716665b24d59f24ade2f8d19d5bccc72606aa699cfee7",
+        "tokenizer": "fa13d75adb2d746440ee826c9286764e9b2859aec16a58a2aec0ee1b22f4a8b3",
+        "fit_ids": "9a5b89033e95088c39e0cb8c91be7fc6a9a8717ba539ad638012ebb13a017beb",
+        "fit_strings": 36914,
+        "dense_content": 2932479,
+        "dense_positions": 2970381,
+        "whole": 14791,
+        "segments": 2881,
+        "labels_including_eos": 712212
+      },
+      "verification": "module replay only, no blanket portable proof decision"
+    },
+    "seed29": {
+      "origin_hold": false,
+      "data_parent": "fe6a7b2c68cd6b88f8881a202a69dbe529c44c5174d9901dbb9a6629fb9d0641",
+      "tokenizer_parent": "97dcd5ce6d265a68f504d5bbe4f2d08ad903f462be77d17016779840fc04267d",
+      "fit_parent": "7ebc823efc4c024e34eecd347617f6b858c66f8d302398d98bed3a4b47ac55c0",
+      "training_software": "e5c033cba374844d9601275617f26d421f68ef2be84ae57cf975fd6b062aeb21",
+      "processing": "a98141ea6206b1665a2e292db779a9e8089cb7c13e6b7742320ae2464b8c6119",
+      "images": [
+        {
+          "step": 16,
+          "sha256": "d01d0172b985e813a6a7eb0dcf1935f675a551563f87d702e93a634510e3314b",
+          "parent_sha256": null,
+          "lineage": "2a95ecaa36353a6ff79aae9abda685352e1504acc5990ea6384a52da02436c14",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 8,
+          "sha256": "7e99f0a4a6fc5d82359d53152c32e5f666dbd184aefcc35ce2a30ffade108b4f",
+          "parent_sha256": null,
+          "lineage": "6465b5834669e5526b700090bf60be49c0f2a497bcaeae5a4fbcecc839ac29ad",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 16,
+          "sha256": "3ca36396917e864de1cda8ce65e8b6cacb115eca9ec233aae9743e999d42b761",
+          "parent_sha256": "7e99f0a4a6fc5d82359d53152c32e5f666dbd184aefcc35ce2a30ffade108b4f",
+          "lineage": "b2c884da7ed9e3412cd231a4206531f70e24b4a687f90107b5b394e87b277611",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 30,
+          "sha256": "e4ad0961024a6677702463be5b0b7f9ae004a1629c44de539bee7d9cf7a51c18",
+          "parent_sha256": "3ca36396917e864de1cda8ce65e8b6cacb115eca9ec233aae9743e999d42b761",
+          "lineage": "fff5c954722162dfbd36efc746bd927ee30f40c130170fb55b2149154ececa50",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 130,
+          "sha256": "100e3b4078009ce96cf7bcf785898b2b6c8c87e53b1a6b8689bf00a831a037a0",
+          "parent_sha256": "e4ad0961024a6677702463be5b0b7f9ae004a1629c44de539bee7d9cf7a51c18",
+          "lineage": "3b9b2d818768bf4abe291783b3d146568519cc24e4ef24505c1f5e80b37809b4",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 154,
+          "sha256": "2b8b1df9676148a7b413256323441a44fe8a72dbdae8cd36c80c92722b858899",
+          "parent_sha256": "100e3b4078009ce96cf7bcf785898b2b6c8c87e53b1a6b8689bf00a831a037a0",
+          "lineage": "fd743df305c99bb74f0f7be73e282e3bb787dcbc545de752333f30affe43852d",
+          "weight_rights": "PENDING"
+        },
+        {
+          "step": 215,
+          "sha256": "40a3a3a66c58f3d1837e72b3cbcbc07ade73f08a000bc3591bed5460be572eb6",
+          "parent_sha256": "2b8b1df9676148a7b413256323441a44fe8a72dbdae8cd36c80c92722b858899",
+          "lineage": "292085bdacf2cd56cc01230cbebf5f6102bf384433342507f8e438d369d820bd",
+          "weight_rights": "PENDING"
+        }
+      ],
+      "role": "historical recovery evidence, no weight grant",
+      "track_e_training_examples": 0
+    },
+    "v3": {
+      "origin_hold": false,
+      "role": "direct inputs and fit eligible on provenance, require filtered rebuild for proof use",
+      "inventory": {
+        "records_sha256": "26ae098fdc39459754ca71829177ba5755db6fd3021c0a6c792e8b2c42b66e32",
+        "rights": "e145296c1c8d5d79c9a54f4d6b4ef38c07d12f2b039e86cce4d4631de025c11a",
+        "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "fit_ids": "038239bede48e834743789be591bbd60809758b0bc1e9b599b84b00d280ca3ba",
+        "fit_strings": 38209,
+        "dense_content": 3034966,
+        "dense_positions": 3074197,
+        "whole": 15448,
+        "segments": 3001,
+        "labels_including_eos": 748131
+      },
+      "verification": {
+        "ok": 14836,
+        "no_portable_original": 553,
+        "fresh_changed_target": 56,
+        "fresh_error": 3
+      },
+      "verification_sha256": "74d1f2c751e6ff1629c027ff9952234be10f40c95387b4fde1b8b8d6c2394043",
+      "trained": false
+    },
+    "v4": {
+      "role": "overlapping comparator only",
+      "inventory": {
+        "records_sha256": "205d5494ff93f5d300abab61fe3f4d7590f6e066ff21734ed0d72b2f9b2f6df9",
+        "rights": "babaa071142848b9857b9e7b5394527d0b5c4932188c998895eac27919f99fb9",
+        "tokenizer": "83c29894d3ec547a743db12dedaadee4d977c56f697b4231173cf362fdb20947",
+        "fit_ids": "adf77dec39a3fe6191668431f7a3e2efd09ee626dfcde5ca7c9bfeb1c19995a7",
+        "fit_strings": 19008,
+        "dense_content": 1380517,
+        "dense_positions": 1400052,
+        "whole": 7755,
+        "segments": 1332,
+        "labels_including_eos": 323244
+      }
+    },
+    "fixture": {
+      "role": "transport only",
+      "uses": []
+    },
+    "raw_pilot": {
+      "batch": "e-logic-20261221-01",
+      "artifact_sha256": "d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56",
+      "rights_sha256": "e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952",
+      "review": "GREEN",
+      "uses": [
+        "proof_supervision"
+      ],
+      "family_count": 1,
+      "proofs": 3,
+      "new_statements": 0,
+      "rechecked": 18,
+      "teacher": "symbolic",
+      "F2": "exact propositional headers and tactic only",
+      "projection": "separate consumer decision"
+    }
+  }
+}

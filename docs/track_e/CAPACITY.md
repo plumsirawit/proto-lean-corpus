@@ -1,12 +1,12 @@
 # Sizing a complete training pass
 
-**Current hold, 21 December 04:18 UTC.** [Direct v3 and all E uses withdrawn](RIGHTS.md#0418-utc--direct-v3-and-e-suspension). No v3 weights. All earlier approvals, pack sizes and timings are historical. Zero currently usable E records.
+**21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
 
 Plan a versioned core that fits one measured training pass. Keep independently useful verified work beyond the pass budget in separate private, indexed batches. Preserve distinct strategies for later experiments. Default to one representative per theorem family before adding secondary paths. Measure topic balance, statement diversity, proof lengths, dependency reuse and success over cheap automation within each batch. Do not extrapolate from compressed bytes or proof attempts. A small pack cannot establish adequacy for the 1B model.
 
 ## What has been measured
 
-The [withdrawn 126M run](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/demo/RUN.md) provides historical timing only. On three L40S cards D2 measured 191,343 dense predictions/s and 25,879 response labels/s during updates. 2,949,120 predictions and 712,212 labels correspond to 42.9 update seconds. Reservation time was 113.20 seconds including setup, recovery and checkpoints. The old vocabulary, fit, tokenized projections and checkpoints are quarantined. Their counts cannot size the replacement without retokenization.
+The [withdrawn 126M run](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/demo/RUN.md) provides historical timing only. On three L40S cards D2 measured 191,343 dense predictions/s and 25,879 response labels/s during updates. 2,949,120 predictions and 712,212 labels correspond to 42.9 update seconds. Reservation time was 113.20 seconds including setup, recovery and checkpoints. The historical withdrawal is retained in the decision graph. Their counts cannot size the replacement without retokenization.
 
 ## Sensitivity for the future student
 

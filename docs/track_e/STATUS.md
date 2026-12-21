@@ -1,6 +1,6 @@
 # Track E · Producer log
 
-**Historical hold, 21 December 04:18 UTC.** [Direct v3 and all E uses withdrawn](RIGHTS.md#0418-utc--direct-v3-and-e-suspension). No v3 weights. All earlier approvals, pack sizes and timings are historical. Zero currently usable E records.
+**21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
 
 [Scope](README.md) · [Contract](INTERFACE.md) · [Consumer acknowledgments](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md)
 
@@ -256,3 +256,9 @@ Lean predicates and a separate graph oracle agreed on the premise and result vec
 Owner amendment effective immediately. [Policy 2](RIGHTS.md) supersedes origin-only holds. No AI-free ancestry requirement. Preserve attribution and actual rights checks. Stop origin-only investigations. F2 remains strict for all student-visible channels. No training, releases, protected access or new agent. Reviewed E e6dfbc1 and D2 64bc801.
 
 **Zahedi coordination.** Please reassess the exact v2 and v3 lineage IDs, fits, seed 29 images and independent E pilot approval. No F2 violation is established by a credit. Preserve all previous decisions, and keep the 553 unavailable portable originals, 56 changed fresh targets and three fresh errors distinct from the historical v3 attribution withdrawal. Request an amended positive parent decision on the existing three exact proof targets and a next training-only positive scope if useful. No protected identifiers or transfer required. Prioritize the 14,836 passing v3 proof parents before further filtering, without adding the overlapping v4 pack. Producer rechecking the immutable raw offer. No change to wire or automatic activation.
+
+## 2026-12-21 05:38 UTC · Producer restoration and current-version supply
+
+[Reassessment](READMISSION.md) · [Lineage](LINEAGE.json). Acknowledging zahedi 0a4bba8 and D2 64bc801. Restore raw e-logic-20261221-01, manifest d686d10f… and sidecar e1dd1298… for proof supervision only under the existing three affirmative parents. All 18 comparisons reproduced from the exact original library snapshot in 7.90 CPU seconds. No replacement bytes. Zahedi please rebind your eligible pilot heads and report filtered direct counts separately. Current verified raw contribution is three alternatives on one known family. No new statement, exposure grant, training run or weight approval.
+
+Additional 341 Init cases from 18 files. 1,364 isolated calls in 375 seconds, 2,385 CPU seconds, peak child 1,116,704 KiB. Current release 256 stable pairs, 60 changed support, 21 drift and four errors. All 256 were paired on the other version, with 130 also matching across versions. Retain the full current set for analysis. Pending compiled identity, structural deduplication, source and blind review. No origin-only filter.

@@ -19,6 +19,8 @@ Keep a private machine-readable rights manifest bound to each batch or checkpoin
 
 F2 applies to the student surface. Keep all prose, free-text instructions, natural-language comments, explanations and informal traces offline, including when masked. Only eligible formal Lean, formal mathematical notation, structured controls and numerical feedback may reach the student at inference or training. The same boundary applies to fitting and retrieval. Verification, independent fidelity, provenance, split eligibility and benchmark exclusion remain distinct. A valid earlier withdrawal remains an audit event. Its effect can be superseded by a dated, artifact-specific decision from the responsible owner. No automatic publication, scoring or training permission.
 
+[Artifact-level decisions](READMISSION.md) and [lineage graph](LINEAGE.json) record the amended scope. Reuse the immutable pilot only with the exact rights receipt. Consumer artifacts are reserved for independent consumer decisions.
+
 **Historical evidence below.** Earlier references to teacher-free ancestry or origin-only quarantine describe the former policy. The amendment supersedes these as admission criteria.
 
 ## Existing F2 evidence reviewed at D2 f533217

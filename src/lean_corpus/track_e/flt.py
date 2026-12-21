@@ -36,8 +36,7 @@ def selection(project: Path):
         require(file.resolve() == file.absolute(), "unsafe file")
         text = file.read_bytes().decode()
         require(
-            library.screen(text) == "permissive_candidate"
-            and not attribution.assess(text)["signals"],
+            library.screen(text) == "permissive_candidate",
             "origin hold",
         )
         require(
@@ -54,6 +53,7 @@ def selection(project: Path):
         imports.update(deps)
         files[path] = dict(
             sha256=library.sha(text),
+            attribution=attribution.assess(text),
             notice=text.partition("-/")[0] + "-/",
             imports=deps,
             license="Apache-2.0",

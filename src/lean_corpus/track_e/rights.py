@@ -1,7 +1,8 @@
 """Internal release policy. A compatible label alone never grants permission."""
 
+import hashlib
 import re
-from ..common import digest
+from ..common import canonical, digest
 
 POLICY = "track-e/rights-v1"
 # Consumer 85dc505, reports/track_d2/night/withdrawal.json, effective
@@ -26,7 +27,7 @@ SEED29 = frozenset(
     ]
 )
 # Consumer 15b185e, reports/track_d2/night/history_hold.json, effective
-# 2026-12-21T04:18:02Z. No new use of any descendants.
+# 2026-12-21T04:18:02Z. Historical disposition.
 V3 = frozenset(
     [
         "53226cef83b5fc97a65fbc7dd96301ea49c669339d9a25071096b1b2387356d3",
@@ -41,20 +42,34 @@ V3 = frozenset(
     ]
 )
 # Producer hold on the original manifest and detached rights receipt per
-# integration d2d38c2. Preserve bytes for private audit only.
+# integration d2d38c2. Preserve both original receipts.
 PILOT = frozenset(
     [
         "d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56",
         "e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952",
     ]
 )
-WITHDRAWN = SEED29 | V3 | PILOT
-HELD_BATCHES = frozenset({"e-logic-20261221-01"})
+PILOT_MANIFEST = "d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56"
+PILOT_SIDECAR = "e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952"
+HISTORICAL_WITHDRAWALS = SEED29 | V3 | PILOT
+# No implicit repurposing of old artifacts. Consumer decisions remain separate.
+RESERVED_BATCHES = frozenset({"e-logic-20261221-01"})
 
 
-def require_active(batch):
-    if batch in HELD_BATCHES:
-        raise ValueError("withdrawn batch")
+def require_new_id(batch):
+    if batch in RESERVED_BATCHES:
+        raise ValueError("immutable batch identifier")
+
+
+def restored(record, artifact, use):
+    # One raw offer, exact canonical graph including the final newline on disk.
+    # No tokenizer projections, descendant uses or override of a later veto.
+    return (
+        artifact == PILOT_MANIFEST
+        and use == "proof_supervision"
+        and hashlib.sha256((canonical(record) + "\n").encode()).hexdigest()
+        == PILOT_SIDECAR
+    )
 
 
 GREEN = {
@@ -103,7 +118,11 @@ def verify(record, expected_artifact, use, *, additional_holds=()):
         or record.get("artifact_sha256") != expected_artifact
     ):
         raise ValueError("wrong rights binding")
-    blocked = WITHDRAWN.union(additional_holds)
+    holds = frozenset(additional_holds)
+    blocked = HISTORICAL_WITHDRAWALS
+    if restored(record, expected_artifact, use) and not holds.intersection(PILOT):
+        blocked = blocked - PILOT
+    blocked = blocked.union(holds)
     if expected_artifact in blocked:
         raise ValueError("withdrawn artifact")
     nodes = record["nodes"]
@@ -135,6 +154,11 @@ def verify(record, expected_artifact, use, *, additional_holds=()):
             or not node["evidence"]
         ):
             raise ValueError("unapproved ancestry")
+        if role == "teacher" and not all(
+            node["evidence"].get(key)
+            for key in ("identity", "revision", "terms_sha256", "output_review")
+        ):
+            raise ValueError("teacher evidence required")
         parents = node["parents"]
         for parent in parents:
             visit(parent)
