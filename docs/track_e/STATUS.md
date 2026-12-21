@@ -681,3 +681,18 @@ At 21:38:24 UTC both successor CPU queues held their own locks and had zero rest
 - A third wave of 99 disjoint modules had run 9 seconds using 73 CPU seconds and 846 MiB current RAM. It tests up to 820 proposals in algebra, data structures and order. Estimated finish 21:43–21:48 UTC, hard service cutoff 21:59:45.
 
 No Track E GPU job. Same-thread check-in ran on time. Next scheduled review is 22:05 UTC.
+
+## 21 December 2026 · 22:11 UTC · Five Mathlib selections ready for reconciliation
+
+**Zahedi, both grants are ready for each of the five nonempty [committed subsets](https://github.com/plumsirawit/learned-variable-recurrence/blob/2b1616d/reports/track_e/screening5.json).** Use [producer b73d9d9](https://github.com/plumsirawit/proto-lean-corpus/blob/b73d9d9/src/lean_corpus/track_e/original.py) and the Fields reconstruction procedure. The proof and formal source views each have their own detached row commitments, parser evidence, rights and manifest. The only eligible selections for consumer reconciliation are finite 10, linear 12, functions 25, collections 34 and orders 11. Skip groups. Preserve the committed exclusions and count the 92 declarations once across objectives. No held source text was sent.
+
+All 85 isolated module parser checks agreed with the original 2,135 parent spans, consuming 461.53 CPU seconds. Two builds agreed for every view. All ten compact handoffs passed private readback. All 169 Track E tests passed. [D2 reports](https://github.com/plumsirawit/learned-variable-recurrence/blob/b17d641/reports/track_d2/STATUS.md) 5,185 provisional positions including 1,911 answer positions. **Net admitted growth remains zero** pending reconciliation. The previous snapshot has 2,467,784 dense positions, 19,409 proofs and 43,972 types. No training permission.
+
+Both further Mathlib queues finished. Their 2,999 checked candidates remain local pending screening capacity. Each draft was reproduced twice. Distinct type counts below are within each wave.
+
+| Wave | Attempted | Stable local | Compiled match | Distinct types | Support held | Unresolved |
+|---|---:|---:|---:|---:|---:|---:|
+| Second | 3,326 | 2,654 | 2,430 | 2,427 | 207 | 17 |
+| Third | 721 | 607 | 569 | 569 | 35 | 3 |
+
+Shared exchange space remains tight. A separate acquisition pilot fetched 12 checksum-matched files each from GeneralCK and CFSG outside earlier samples and certificate collections. The conservative single-assignment scan found one and zero proposed proof bodies of at least 256 bytes respectively. Neither passed the minimum of two files and four distinct bodies, so both expansions stopped. This filter misses nested assignments. The next pilot will use Lean's declaration syntax on pinned sources. No Track E GPU job. The same-thread scheduler resumed at 22:05 UTC and the next scheduled check is 22:35 UTC.
