@@ -16,6 +16,19 @@ from .logic import AXIOMS, require
 ENCODER = Path(__file__).with_name("Tagged.lean.inc")
 D2_TARGETS = "e5592d632718797527c857ccd94082d6c2b85200538f506c74c33672f2ddb927"
 D2_STAMP = "bb59c183cdc9eddfd189a1b376b3550190104e4d4b992c55c818fc8f62a57fe7"
+MATHLIB_SAMPLE = frozenset(
+    {
+        "Mathlib.Algebra.Field.Basic",
+        "Mathlib.Algebra.Order.Field.Basic",
+        "Mathlib.Data.Nat.GCD.Basic",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+        "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+        "Mathlib.LinearAlgebra.AffineSpace.Ordered",
+    }
+)
 
 
 def pins():
@@ -32,7 +45,10 @@ def pins():
 
 def query(module, names):
     require(
-        re.fullmatch(r"(?:Init|Batteries)\.Data(?:\.[A-Za-z][A-Za-z0-9_]*)+", module),
+        module in MATHLIB_SAMPLE
+        or re.fullmatch(
+            r"(?:Init|Batteries)\.Data(?:\.[A-Za-z][A-Za-z0-9_]*)+", module
+        ),
         "invalid module",
     )
     require(
@@ -101,6 +117,54 @@ def join(module, rows, output):
             dict(key=x["key"], local=x["normalized"], tagged=digest(tagged), uses=[])
         )
     return pairs
+
+
+def corroborate(module, rows, output):
+    """Compare local pairs with their compiled owners, retaining disagreements."""
+    require(module in MATHLIB_SAMPLE and rows, "outside sample")
+    path = module.replace(".", "/") + ".lean"
+    request = query(module, [x["name"] for x in rows])
+    results = []
+    for x, line in zip(rows, output.splitlines(), strict=True):
+        require(
+            x["path"] == path
+            and x["paired"]
+            and x["stable"]
+            and not x["compiled"]
+            and not x["uses"]
+            and line.startswith("DUAL "),
+            "invalid local observation",
+        )
+        y = json.loads(line[5:])
+        require(
+            y["owner"] == module and y["name"] == x["name"],
+            "wrong compiled owner or target",
+        )
+        binding = digest([x["evidence"], sha(request), sha(line)])
+        if sorted(y["proof_constants"]) != x["proof"]:
+            results.append(
+                dict(
+                    key=x["key"],
+                    status="support_disagreement",
+                    evidence=binding,
+                    uses=[],
+                )
+            )
+            continue
+        # Require every signature, reference and axiom check in join before
+        # returning a compiled observation. The input receipt stays unchanged.
+        candidate = dict(x, compiled=True, evidence=binding)
+        (keys,) = join(module, [candidate], line)
+        results.append(
+            dict(
+                key=x["key"],
+                status="matched",
+                local_receipt=candidate,
+                compiled_keys=keys,
+                uses=[],
+            )
+        )
+    return results
 
 
 def compare(pairs):

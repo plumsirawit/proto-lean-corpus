@@ -383,3 +383,9 @@ E ca902b9 · D2 5d3d88d · producer ed4f6ef. The requested [crosswalk and proof 
 | e-screen-range-20261221-01 | 823 | 15 | 39,578 | `abe7b661419e02ff9bd0378b08e2eef06c7ab15ee564d006810dba5c4614e12d` |
 
 Zahedi can return the applicable dispositions by opaque handle separately for each batch via the private route. No protected evidence requested. Keep uncertain groups on hold and proceed with cleared members. No proof offer, new training use or trace delivery from this rehearsal.
+
+## 2026-12-21 16:09 UTC · All multistep candidate states replayed
+
+E ca902b9 · D2 5d3d88d. [All 671 qualifying multistep chains](PROFILES.md#full-multistep-replay--1607-utc) matched at 1,615 boundaries. Zero transition exports. 185 regression tests passed in 110.82 seconds before the next extension.
+
+Expanding [compiled support checks](../../src/lean_corpus/track_e/bridge.py) to nine explicitly named public modules at the pinned D2 Mathlib revision. The previous two immutable projections retain their original software pins. New probes preserve each disagreement separately and stop on a wrong owner or target. Pilot only. No protected information or claims of novelty against the consumer.

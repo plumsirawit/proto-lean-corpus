@@ -10,7 +10,7 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 1. Use the [corrected v6 supply and revised decisions](READMISSION.md). Keep superseded masks for audit only. Prioritize the joint [Init and Batteries profile](PROFILES.md) with zahedi. Preserve per-role comparisons and re-elaboration inputs. Pause additional directly commissioned alternatives pending the specific terms review. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
 2. Prioritize useful formal mathematical coverage. Screen upstream grants, explicit objections and applicable model terms. AI credits are allowed metadata. Resume compatible library and generated-proof pilots, preserving original environments. Stop authorship-only research.
-3. Prepare reproducible private candidate projections for [recurring screening by zahedi](EXCLUSIONS.md). Deliver the first 3,431 linked members with role separation. Stage the range sample separately, then prioritize new number theory, finite combinatorics, field algebra and geometry sources. Track exact coverage and confirmed eligibility separately.
+3. Prepare reproducible private candidate projections for [recurring screening by zahedi](EXCLUSIONS.md). Both initial inventories have validated delivery receipts. Apply returned decisions separately by batch and role. Extend number theory, finite combinatorics, field algebra and geometry coverage. Track exact coverage and confirmed eligibility separately.
 4. Continue independently measured formalization, symbolic generation and acquisition. Enforce F2 for every student-visible training and inference field. No new student training, agent, scoring or release.
 
 ## Work split

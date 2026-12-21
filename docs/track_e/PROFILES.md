@@ -109,3 +109,14 @@ Two isolated passes over seven prefixes produced identical event records in 8.13
 The new number theory sample cycles through four source files in path order, taking one distinct locally stable type per file per round in byte order until 100. The sample includes 40 integer GCD, 40 natural LCM, 14 coprimality and six divisibility records. Forty repeat the earlier path-ordered sample. Of 100, 95 also match compiled support. The strict subset has 76 distinct proof bodies, median length 46 bytes, 5,955 total body bytes, 47 term proofs and 48 observed chains with 59 steps. Two initial trace passes matched in 2.96 seconds total, 9.87 CPU seconds. This sample replaces the single-file estimate for planning. Keep rational arithmetic separate from abstract fields.
 
 The 120 probes used no GPU. Largest child RSS was 997,944 KiB. Controls observed goal counts of one, two and one. All observations stay private. No proof traces, protected queries, exposure decisions or changes to the primary inventory.
+
+## Full multistep replay · 16:07 UTC
+
+Two isolated observations agreed across 248 prefix groups of at most 16 targets each. Of 4,243 strict candidates, 2,892 open with `by`. Of these, 2,670 had complete action chains and 222 failed the additional action filters. Unchanged or inconsistent goal displays and excluded surface syntax are insufficient transition evidence. Keep these failures separate from whole-proof decisions. Repeated pilot cases count once.
+
+| Screening batch | Tactic openings | Complete chains | Multistep chains checked | Matched incoming states |
+|---|---:|---:|---:|---:|
+| Init and Batteries | 2,209 | 1,997 | 595/595 | 1,445/1,445 |
+| Range | 683 | 673 | 76/76 | 170/170 |
+
+The paired observations and multistep prefix replays took 2,111 isolated calls, 551.18 wall seconds, 5,919.86 CPU seconds and peak child RSS 1,803,120 KiB. Zero GPU. Result SHA-256 `0e18bf8cc38df07dd7622e8ccd325ff14a70afd282e2dafb76c3de4583780105`. Agreement means the before-action goal count and display matched the earlier trace. This does not authorize transition use or expose states to a model. Single-step outcomes are accounted for separately.

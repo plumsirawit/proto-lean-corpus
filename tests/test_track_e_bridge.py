@@ -81,3 +81,35 @@ def test_equivalence_classes_must_match_in_both_directions():
     for changed in [dict(y, tagged="different"), dict(y, local="other"), x]:
         with pytest.raises(ValueError):
             bridge.compare([x, changed, z])
+
+
+def test_mathlib_compiled_support_is_separate_from_local_pair():
+    m = "Mathlib.Algebra.Field.Basic"
+    x = dict(
+        ROW,
+        path=m.replace(".", "/") + ".lean",
+        evidence="a",
+        paired=True,
+        compiled=False,
+    )
+    y = dict(OBSERVED, owner=m)
+    second = dict(x, key="b", name="sample2")
+    lines = [y, dict(y, name="sample2", proof_constants=["different"])]
+
+    def compare(items):
+        return bridge.corroborate(
+            m, [x, second], "".join("DUAL " + json.dumps(item) + "\n" for item in items)
+        )
+
+    a, b = compare(lines)
+    assert a["local_receipt"]["compiled"] and not x["compiled"]
+    assert a["compiled_keys"]["local"] == x["normalized"]
+    assert a["local_receipt"]["evidence"] != x["evidence"]
+    assert b["status"] == "support_disagreement" and "local_receipt" not in b
+    for bad in [lines[::-1], lines[:1], [dict(y, repr="different"), lines[1]]]:
+        with pytest.raises(ValueError):
+            compare(bad)
+    with pytest.raises(ValueError):
+        bridge.query(m + ".Unreviewed", ["sample"])
+    with pytest.raises(ValueError):
+        bridge.corroborate(m, [dict(x, path="other")], "DUAL " + json.dumps(y))
