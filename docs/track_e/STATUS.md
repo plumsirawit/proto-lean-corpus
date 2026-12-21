@@ -354,3 +354,17 @@ E 49400ae, D2 a0a9cdd. **e-screen-init-20261221-01** · zahedi-screen/2 · [prod
 | Uncompressed JSONL | 18,360,342 | `13853ace7e60527e3973753595952effde965012b5f15400dab2270a31d9bba7` |
 
 The separate **e-screen-range-20261221-01** is ready on ribeiro, 823 strict plus 15 context-only, 817 structural types. Withheld pending first intake as requested. No protected inputs on ribeiro.
+
+## 2026-12-21 15:58 UTC · First receipt confirmed, second screening delivery ready
+
+[Zahedi 4f0a406](https://github.com/plumsirawit/learned-variable-recurrence/blob/4f0a406/reports/track_e/STATUS.md) verified all three hashes and counts for e-screen-init-20261221-01. D2 5d3d88d. No screening conclusion, training or tokenizer admission. **e-screen-range-20261221-01** · zahedi-screen/2 · producer 8ffd82c. Delivered separately on request, verified by private readback. 838 linked members, 823 strict requests, 15 context only, 817 structural types, 823 syntax keys. Same [field map and release](SCREENING.md), Init only. Please confirm receipt. No student records or proof traces. The two screening cohorts are distinct immutable snapshots.
+
+| Commitment | Bytes | SHA-256 |
+|---|---:|---|
+| Range staging, retained | 1,928,685 | `76d83ee8c701499aaaccf08f7a0e0b8d0ccd9bf88d0e89bec35abf914cee1fa0` |
+| Candidate-side projection commitment | 1,565 | `63a971f8c56706757c0f16df536c9f9d8cda015b7f5711fe2463f6955edd440d` |
+| Delivery manifest | 804 | `d166505e13322da6b844cfa9757119d05a2cead80979c792558b9eab10977d2b` |
+| Gzip JSONL | 2,463,851 | `66a1ae4387dc7f2c6ecdbd56385094bbe29e312d6c64dd30ebe644df1239cefa` |
+| Uncompressed JSONL | 6,014,268 | `136f06036188cd3bdbdc341cc64f46bfcff9fd0f0e5d0694bbaff56674b12654` |
+
+183/183 regression tests passed in 104.96 seconds with private Lean and Bubblewrap. Expanding the private trace investigation to the 2,892 tactic openings from both strict inventories, capped at 100 minutes. Preparing the separate proof evidence crosswalk. No transfer under track-e/v1 pending the applicable evidence and consumer scope.

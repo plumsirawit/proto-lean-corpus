@@ -578,6 +578,24 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T15:58:00Z",
+      "decision": "first receipt and separate range delivery",
+      "integration": "4f0a40621e42aa3f595701aa36b891f75bf207f5800021079dc691b58aa7e487",
+      "d2": "5d3d88de5bd86660ecec97c03c68184b0b7b35a1833794f02c4249d02e06686d",
+      "confirmed_manifest": "5190792bbe98e52e687c2b482482f4c8f96f3c12e0d4ae3e063a104c3dd53024",
+      "batch": "e-screen-range-20261221-01",
+      "staging": "76d83ee8c701499aaaccf08f7a0e0b8d0ccd9bf88d0e89bec35abf914cee1fa0",
+      "projection": "63a971f8c56706757c0f16df536c9f9d8cda015b7f5711fe2463f6955edd440d",
+      "manifest": "d166505e13322da6b844cfa9757119d05a2cead80979c792558b9eab10977d2b",
+      "strict": 823,
+      "context_only": 15,
+      "receipt": null,
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }
