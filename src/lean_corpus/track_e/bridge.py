@@ -876,6 +876,67 @@ MATHLIB_HORIZONTAL = frozenset(
         "Mathlib.Topology.UniformSpace.UniformEmbedding",
     }
 )
+MATHLIB_PARALLEL_BUILD = frozenset(
+    {
+        "Mathlib.Algebra.Algebra.NonUnitalSubalgebra",
+        "Mathlib.Algebra.Group.Action.Pointwise.Finset",
+        "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+        "Mathlib.Algebra.Group.Pointwise.Set.BigOperators",
+        "Mathlib.Algebra.Group.Subgroup.Finite",
+        "Mathlib.Algebra.Group.Submonoid.Saturation",
+        "Mathlib.Algebra.Module.LocalizedModule.Basic",
+        "Mathlib.Algebra.Module.Rat",
+        "Mathlib.Algebra.Module.Submodule.Bilinear",
+        "Mathlib.Algebra.Ring.BooleanRing",
+        "Mathlib.Algebra.Ring.Ext",
+        "Mathlib.Algebra.Ring.Subring.MulOpposite",
+        "Mathlib.Algebra.Ring.Subring.Pointwise",
+        "Mathlib.Algebra.Ring.Subsemiring.MulOpposite",
+        "Mathlib.Algebra.Ring.Subsemiring.Pointwise",
+        "Mathlib.Data.Int.Lemmas",
+        "Mathlib.Data.Int.ModEq",
+        "Mathlib.Data.Int.Order.Units",
+        "Mathlib.Data.Int.WithZero",
+        "Mathlib.Data.Nat.BitIndices",
+        "Mathlib.Data.Nat.Bitwise",
+        "Mathlib.Data.Nat.Cast.Order.Field",
+        "Mathlib.Data.Nat.Choose.Central",
+        "Mathlib.Data.Nat.Digits.Lemmas",
+        "Mathlib.Data.Nat.Factorization.Basic",
+        "Mathlib.Data.Nat.Factorization.PrimePow",
+        "Mathlib.Data.Nat.Factors",
+        "Mathlib.Data.Nat.Fib.Basic",
+        "Mathlib.Data.Nat.PadicValNat",
+        "Mathlib.Data.Nat.Prime.Basic",
+        "Mathlib.Data.Nat.Size",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+        "Mathlib.LinearAlgebra.Dual.Defs",
+        "Mathlib.LinearAlgebra.Isomorphisms",
+        "Mathlib.LinearAlgebra.LinearPMap",
+        "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+        "Mathlib.LinearAlgebra.Projection",
+        "Mathlib.LinearAlgebra.Quotient.Basic",
+        "Mathlib.LinearAlgebra.Quotient.Defs",
+        "Mathlib.LinearAlgebra.TensorProduct.Associator",
+        "Mathlib.LinearAlgebra.TensorProduct.Basic",
+        "Mathlib.LinearAlgebra.TensorProduct.Map",
+        "Mathlib.LinearAlgebra.TensorProduct.Tower",
+        "Mathlib.NumberTheory.Divisors",
+        "Mathlib.RingTheory.Coprime.Basic",
+        "Mathlib.RingTheory.Coprime.Lemmas",
+        "Mathlib.RingTheory.Ideal.Defs",
+        "Mathlib.RingTheory.Ideal.Maximal",
+        "Mathlib.RingTheory.Ideal.Nonunits",
+        "Mathlib.RingTheory.Ideal.Span",
+        "Mathlib.RingTheory.LocalRing.Basic",
+        "Mathlib.RingTheory.Localization.Defs",
+        "Mathlib.RingTheory.Multiplicity",
+        "Mathlib.RingTheory.UniqueFactorizationDomain.Basic",
+        "Mathlib.RingTheory.UniqueFactorizationDomain.Defs",
+        "Mathlib.RingTheory.UniqueFactorizationDomain.FactorSet",
+        "Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -887,6 +948,7 @@ COMPILED_MODULES = (
     | DISTRIBUTION_EXPANSION
     | MATHLIB_FRONTIER
     | MATHLIB_HORIZONTAL
+    | MATHLIB_PARALLEL_BUILD
 )
 
 

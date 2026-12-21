@@ -238,3 +238,19 @@ def test_horizontal_modules_are_disjoint_from_prior_production():
         | bridge.MATHLIB_FRONTIER
     )
     assert modules <= bridge.COMPILED_MODULES
+
+
+
+def test_parallel_build_modules_are_disjoint_from_prior_production():
+    modules = bridge.MATHLIB_PARALLEL_BUILD
+    assert len(modules) == 57
+    assert digest(sorted(modules)) == "bbae501d987e7657957866843ab3211d5480c3b8620e40f82f5fc7e44d5d6d31"
+    assert modules.isdisjoint(
+        bridge.MATHLIB_SAMPLE
+        | bridge.MATHLIB_DOMAINS
+        | bridge.MATHLIB_BREADTH
+        | bridge.MATHLIB_EXTENSION
+        | bridge.MATHLIB_FRONTIER
+        | bridge.MATHLIB_HORIZONTAL
+    )
+    assert modules <= bridge.COMPILED_MODULES
