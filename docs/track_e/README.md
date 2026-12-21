@@ -8,7 +8,7 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 ## Production roadmap · 21 December 18:21 UTC
 
-Run E1 through E4 together. Prioritize whole-corpus estimates of usable formal coverage, substantive proofs, structurally varied constructive problems and independently checked neural translations. Retain failures and marginal yield against symbolic baselines. Keep screening and original-proof offers moving in parallel. Count only consumer-confirmed admissions toward the planning milestones of 10M, 50M, 250M and eventually billions of distinct eligible formal tokens.
+See [production measurements](PRODUCTION.md) for the first parallel batches. Run E1 through E4 together. Prioritize whole-corpus estimates of usable formal coverage, substantive proofs, structurally varied constructive problems and independently checked neural translations. Retain failures and marginal yield against symbolic baselines. Keep screening and original-proof offers moving in parallel. Count only consumer-confirmed admissions toward the planning milestones of 10M, 50M, 250M and eventually billions of distinct eligible formal tokens.
 
 ## Continuing obligations · 21 December 15:46 UTC
 
