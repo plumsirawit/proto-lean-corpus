@@ -18,7 +18,7 @@ USE = "proof_supervision"
 SPLIT = "zahedi-screen-2-subset-v1"
 
 
-# Only the five nonempty consumer selections and the original Fields pilot.
+# Only nonempty consumer selections with a pinned scope and release grant.
 _MATHLIB_BATCHES = frozenset(
     f"e-screen-{tag}-20261221-01"
     for tag in (
@@ -28,6 +28,19 @@ _MATHLIB_BATCHES = frozenset(
         "domainfunctions",
         "domaincollections",
         "domainorders",
+        "widetopology",
+        "widecardinality",
+        "wideproducts",
+        "wideordered",
+        "widerings",
+        "wideorder0",
+        "wideorder1",
+        "wideorder2",
+        "extscalars",
+        "extstructures",
+        "extlattice",
+        "nestpilot",
+        "nestb",
     )
 )
 
@@ -160,6 +173,110 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-widetopology-20261221-01": (
+        "d28f0d16146b6c9b3ff48307983875aeb464ede4da631fb206ff08e2febfc6af",
+        "adc8e2135f44e40fe4e7b38667aa38170eed01112db3bcc1be3c698c28a91530",
+        422,
+        422,
+        0,
+        27,
+    ),
+    "e-screen-widecardinality-20261221-01": (
+        "328cab583bf7b69c4544146f240bf64387f7ee1378f28b548cad47cc03707ba8",
+        "adc8e2135f44e40fe4e7b38667aa38170eed01112db3bcc1be3c698c28a91530",
+        337,
+        335,
+        0,
+        14,
+    ),
+    "e-screen-wideproducts-20261221-01": (
+        "25b22c1beb7ef5c9214435f58a90721c679f646bd069b6a5b737e8bf9dec0c3a",
+        "adc8e2135f44e40fe4e7b38667aa38170eed01112db3bcc1be3c698c28a91530",
+        369,
+        369,
+        0,
+        14,
+    ),
+    "e-screen-wideordered-20261221-01": (
+        "d8a3c5da3969a148a6ea18b679fc6990dbf4ae105ce83288ec210d38ed73086a",
+        "adc8e2135f44e40fe4e7b38667aa38170eed01112db3bcc1be3c698c28a91530",
+        314,
+        313,
+        0,
+        11,
+    ),
+    "e-screen-widerings-20261221-01": (
+        "b1cd67343848bc494203dd0cc920f336443331c34d4e4fa3f5ed516ebc067bdd",
+        "549a71c00683445b767da5e0f1daebabc9f73acce25b197258674fe7f104d8d1",
+        205,
+        205,
+        0,
+        9,
+    ),
+    "e-screen-wideorder0-20261221-01": (
+        "ae1451ea3eedda21ac3c14d72fc39419246a3d7d08fc63128982dbe8e06d62b1",
+        "549a71c00683445b767da5e0f1daebabc9f73acce25b197258674fe7f104d8d1",
+        289,
+        289,
+        0,
+        24,
+    ),
+    "e-screen-wideorder1-20261221-01": (
+        "a330da05d0c594a5c96f93d4c87d46f74f982f8efb6b6e3fd5ea7a5e94d73bf2",
+        "549a71c00683445b767da5e0f1daebabc9f73acce25b197258674fe7f104d8d1",
+        280,
+        280,
+        0,
+        16,
+    ),
+    "e-screen-wideorder2-20261221-01": (
+        "53f45776782b95213c8a6a9fcb75870ddd27c18f0fc2af49e3110fae1984f1e0",
+        "549a71c00683445b767da5e0f1daebabc9f73acce25b197258674fe7f104d8d1",
+        214,
+        214,
+        0,
+        3,
+    ),
+    "e-screen-extscalars-20261221-01": (
+        "6c68558e9d64eb553e32b0c34344a9eedbf8f44dea284ac2cf2a3f797868d504",
+        "cab8434404892846b03b2a26bf98f5c28bfaad5400ceec8a3cd583f2adb98f25",
+        260,
+        260,
+        0,
+        4,
+    ),
+    "e-screen-extstructures-20261221-01": (
+        "eb144f21ad633f96af5caabc97c60b12d8c00419c1e812bc17f2650d252e1288",
+        "cab8434404892846b03b2a26bf98f5c28bfaad5400ceec8a3cd583f2adb98f25",
+        246,
+        246,
+        0,
+        13,
+    ),
+    "e-screen-extlattice-20261221-01": (
+        "b6522d51b5ca009ec3c75a667d1571843407d351d7c7385b5c3f5810f03b0956",
+        "cab8434404892846b03b2a26bf98f5c28bfaad5400ceec8a3cd583f2adb98f25",
+        63,
+        63,
+        0,
+        7,
+    ),
+    "e-screen-nestpilot-20261221-01": (
+        "27dde9da8e2a0895f674053552b6d28ca14460b305a61ee90086876446c7a2b2",
+        "ea36545f6e9bcda2890af3f8210b25c7dcfd615e4848e221207376937df35158",
+        46,
+        46,
+        0,
+        1,
+    ),
+    "e-screen-nestb-20261221-01": (
+        "3122f056cc658353968450e26c6ec165ca1173d1f053e968559c4663f65d80cb",
+        "ea36545f6e9bcda2890af3f8210b25c7dcfd615e4848e221207376937df35158",
+        63,
+        63,
+        0,
+        1,
+    ),
     "e-screen-domainfinite-20261221-01": (
         "9aba1d499c14a072f2808f8a825a14fa83fb8eb07f00412ebd13bd311fcc9390",
         "ff92c951c64bf00024aac89e04157da976a37383068d0204f5c9b9c164ad9a4f",

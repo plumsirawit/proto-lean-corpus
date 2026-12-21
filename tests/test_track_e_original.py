@@ -64,7 +64,7 @@ def test_domain_receipts_limit_mathlib_grants_to_selected_subsets():
     domain = {
         batch: original._SCOPES[batch]
         for batch in original._MATHLIB_BATCHES
-        if batch != "e-screen-fields-20261221-01"
+        if batch.startswith("e-screen-domain")
     }
     assert len(domain) == 5
     assert sum(scope[2] for scope in domain.values()) == 2135
@@ -77,3 +77,19 @@ def test_domain_receipts_limit_mathlib_grants_to_selected_subsets():
         original.scope(
             {"offer": {"batch_id": "e-screen-domaingroups-20261221-01"}}, "0" * 64
         )
+
+
+def test_followup_mathlib_grants_exclude_empty_nested_selection():
+    scopes = [
+        original._SCOPES[name]
+        for name in original._MATHLIB_BATCHES
+        if name.startswith(("e-screen-wide", "e-screen-ext", "e-screen-nest"))
+    ]
+    assert len(scopes) == 13
+    assert len({s[0] for s in scopes}) == 13
+    assert len({s[1] for s in scopes}) == 4
+    assert sum(s[2] for s in scopes) == 3108
+    assert sum(s[5] for s in scopes) == 144
+    assert all(s[4] == 0 and 0 < s[5] < s[2] for s in scopes)
+    assert "e-screen-nesta-20261221-01" not in original._MATHLIB_BATCHES
+    assert "e-screen-nesta-20261221-01" not in original._SCOPES
