@@ -534,6 +534,33 @@
       "protected_access": false,
       "training_authorization": false,
       "release_approved": false
+    },
+    {
+      "date": "2026-12-21T15:46:00Z",
+      "decision": "recurring isolated screening",
+      "custodian": "existing zahedi Codex session",
+      "producer": "ribeiro",
+      "initial_staging_sha256": "607d8dc6b84e95541786b7d614f9d6bb93fb678369711cbf7d16ab9230f5a410",
+      "authorized": [
+        "answer-free preparation",
+        "automated comparison",
+        "necessary logged answer-free pair review",
+        "recurring batches",
+        "verified GREEN candidate admission"
+      ],
+      "superseded": [
+        "custodian independence",
+        "separate machine",
+        "one run",
+        "record limit",
+        "seven days",
+        "individual approval"
+      ],
+      "producer_protected_access": false,
+      "scoring_sealed": true,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

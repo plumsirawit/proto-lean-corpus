@@ -24,10 +24,12 @@ F2 governs student-visible representations during fitting, training, retrieval a
 
 Preserve attribution, tool and teacher provenance. A credit, co-author or recent date is never by itself a hold. Stop searches for exclusive human authorship. Check actual grants, objections, source-specific restrictions, applicable teacher and output terms, F2 surfaces, verification and exposure by role. Keep withdrawals immutable as events and append revised dispositions, with exact hashes. Restore eligible items when the only objection was origin. Respect independently active consumer decisions. No new training, weight release or agent.
 
-Prioritize mathematical coverage and a useful handoff. Apply the [contamination proposal](docs/track_e/EXCLUSIONS.md) to synthetic fixtures only pending owner approval of limited audit authority. No protected inputs or queries on ribeiro or zahedi. Follow the [current roadmap](docs/track_e/README.md).
+Prioritize mathematical coverage and a useful handoff. Follow the [screening protocol](docs/track_e/EXCLUSIONS.md). No protected inputs or queries on ribeiro. Follow the [current roadmap](docs/track_e/README.md).
 
 For future proof projections bind UTF-8 statement, assignment and proof ranges to the outer Lean declaration value node. Never infer a proof start from a textual assignment. Keep project-only, local and compiled results distinct. Pin serializer, toolchain and semantic environment, retain re-elaboration inputs and preserve role disagreements. See [current candidate evidence](docs/track_e/PROFILES.md).
 
-## Pilot decision · 21 December 2026 15:40 UTC
+## Owner screening amendment · 21 December 2026 15:46 UTC
 
-The owner approved the [joint screening scope](docs/track_e/EXCLUSIONS.md) for the exact 3,431 staged members and will designate an independent evaluator later. Keep all protected sets closed. Producer work can prepare candidate data and synthetic exercises. No submission, execution or protected comparison before independent custody and owner approval of the final code and snapshot digests. No new agents or expansion of this scope. Review the seven-day window before any handoff.
+The existing zahedi Codex session is the named custodian and technical administrator. It owns automated answer-free benchmark preparation, recurring isolated deterministic comparison, necessary limited human-readable pair review with exposure logs, and admission to the D2 candidate corpus. Ribeiro owns candidate acquisition, generation, verification and private checksum-bound handoff. Coordinate on GitHub with aggregate statistics and digests. No independent personnel, separate host, per-batch approval, run limit, record cap or expiry is required. Preserve prior snapshots. Quarantine affected cases and continue eligible work.
+
+Keep protected material out of training and data generation, and all screening representations outside model-visible channels. Never use protected results to guide development, optimization or checkpoint selection. Keep scoring sealed. Preserve F2, GREEN ancestry, source notices and private receipts. No additional agents, new training campaign, model release or public payload.

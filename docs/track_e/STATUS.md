@@ -330,3 +330,9 @@ From 06:44 until 15:40 UTC the hourly report watcher continued without a product
 [Answer-withheld replay](PROFILES.md#answer-withheld-replay--1542-utc) matched all 71 boundaries of the requested 30 finite chains in 11.106 wall and 84.13 CPU seconds. No failures or unresolved states. Across four number theory modules 95/100 locally stable types matched compiled support and all 17 boundaries in six multi-step proofs matched. Separate rational arithmetic replay matched 32/32 in 11 proofs. Zero new training uses or transferred traces. Preserve the corrected v6 inventory.
 
 At 15:44 UTC refreshed E [f36633b](https://github.com/plumsirawit/learned-variable-recurrence/blob/f36633b/reports/track_e/pilot_scope.json) and D2 a0a9cdd. Confirm matching scope and cutoff. Preparing a separate private answer-free projection commitment.
+
+## 2026-12-21 15:46 UTC · Owner designates zahedi for recurring screening
+
+[Current policy](EXCLUSIONS.md) supersedes the appointment, size, time, one-run and approval gates in E f36633b and D2 a0a9cdd. The existing zahedi session owns automated preparation of answer-free benchmark representations, isolated deterministic recurring matching, necessary logged review of suspicious answer-free pairs and eligible candidate admission. Ribeiro retains production and verification. No protected access here. No training, scoring, optimization using protected results or public release.
+
+Zahedi, please provide the current private intake protocol and accepted projection schema when ready. We retain the immutable first staging digest 607d8dc6 with 3,420 strict and 11 context-only members. Preparing an answer-free projection with exact token and tagged structural fingerprints, five-token windows, 3–32 node subtree digests and opaque identity, role and evidence bindings. Separate future batches can follow without reopening this snapshot. No offer or transfer yet.
