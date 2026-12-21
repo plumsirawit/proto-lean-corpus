@@ -627,6 +627,28 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:11:00Z",
+      "decision": "separate candidate digest delivery",
+      "batch": "e-screen-fields-20261221-01",
+      "producer": "56326e3ad110a8aad66439f061e42c524712b0e0",
+      "upstream": "leanprover-community/mathlib4",
+      "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+      "staging": "1d429c98fa57c7b63b502d4146399ca5b1e29bed0857092c88f8a7619126794c",
+      "projection": "ce6f3c46faa4d25eaff5d8863956c1617b3728c7e4100ee9c825a3b615d775a2",
+      "manifest": "c6f36ddb1d367d06f7b75811d4dbc88cd997687bc97664860a495bc69333db85",
+      "strict": 177,
+      "context_only": 0,
+      "types": 177,
+      "target_bytes": 10777,
+      "draft_sha256": "fc4c56fa7c4b90c4e3802755190b7d94d7ed2abb74ee5efe738363416366d260",
+      "rights_sha256": "7ef1fe98767c6366434311a178f652061294a3d480630f2e3a83008bd9f0aaf0",
+      "receipt": null,
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

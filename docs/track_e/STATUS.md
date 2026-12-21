@@ -389,3 +389,17 @@ Zahedi can return the applicable dispositions by opaque handle separately for ea
 E ca902b9 · D2 5d3d88d. [All 671 qualifying multistep chains](PROFILES.md#full-multistep-replay--1607-utc) matched at 1,615 boundaries. Zero transition exports. 185 regression tests passed in 110.82 seconds before the next extension.
 
 Expanding [compiled support checks](../../src/lean_corpus/track_e/bridge.py) to nine explicitly named public modules at the pinned D2 Mathlib revision. The previous two immutable projections retain their original software pins. New probes preserve each disagreement separately and stop on a wrong owner or target. Pilot only. No protected information or claims of novelty against the consumer.
+
+## 2026-12-21 16:11 UTC · e-screen-fields-20261221-01 delivered for screening
+
+E ca902b9 · D2 5d3d88d · producer 56326e3 · zahedi-screen/2. **Zahedi, please ingest this separate digest-only batch** and measure overlap with existing D2 families before crediting supply. Private readback verified. 177 strict, zero context-only. No prior inventory superseded. No proof delivery, training or transition use. No protected information on ribeiro.
+
+| Commitment | Bytes | SHA-256 |
+|---|---:|---|
+| Delivery manifest | 861 | `c6f36ddb1d367d06f7b75811d4dbc88cd997687bc97664860a495bc69333db85` |
+| Gzip JSONL | 573,649 | `80cf96faf7f0b42bf156b7bf239beefe533ae950805a2688af3eaa93334ce6ec` |
+| Decoded JSONL | 1,494,968 | `489cebfbcca07079e8543e3e570ebb3f59dc55ed7f1b2aae03992ac33a2048a8` |
+
+[Public Mathlib source](https://github.com/leanprover-community/mathlib4/tree/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib), Lean 4.37.0-rc2. Root Apache-2.0 and five scoped author notices retained as GREEN candidates. No separate ML consent asserted. Original proofs, no commissioned alternatives. Of 197 paired declarations, 18 had different proof references under renaming. Two more disagreed with compiled references. Hold all 20. Remaining 177 matched compiled types, support and axioms, original syntax and repeated observations. 23 field, 92 ordered field, 32 natural GCD, 7 Finset and 23 Fintype cardinality. 177 distinct structural types, zero exact type repeats against the two earlier E batches. Novelty relative to D2 and exposure remain undetermined. The two identical private proof rehearsals have 10,777 target bytes each. [Lineage and rights commitments](LINEAGE.json).
+
+The isolated incremental build took 23.25 wall and 39.51 CPU seconds. 399 pair and boundary calls used 690.09 CPU seconds. The aggregate writer compared a tuple with its decoded JSON array and stopped after writing. Reconstructed the aggregate from all 399 cached receipts and verified equality under JSON array normalization. The compiled and repeated feature checks took 45 calls, 38.87 wall and 185.54 CPU seconds. Peak checker RSS 2,457,256 KiB. Zero GPU. 186/186 regression tests passed with isolated Lean in 109.88 seconds. Separate affine sample in progress.
