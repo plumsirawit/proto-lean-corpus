@@ -643,3 +643,11 @@ The new worker is checking up to 4,228 proposals in 102 modules across 14 subjec
 Start with linear algebra, modules and rings. Finite sets and elementary arithmetic follow, then groups, functions and sets, lists and multisets, and order theory. Each module starts with three attempts and can advance to twelve, then at most ninety, subject to at least half stable. Each stratum needs at least 50% distinct stable types and 35% distinct proof bodies per attempt to expand. Reparse stable boundaries and retain unresolved cases. Estimated finish 21:00–21:35 UTC with a hard service cutoff by 22:46 UTC. Compiled agreement, rights review, screening and admission remain separate.
 
 No local blocker. Same-thread checks remain scheduled every half hour. Both replay grants await consumer reconciliation. Confirmed growth since the previous snapshot is zero. D2 remains at 2,379,777 dense positions and 18,324 proofs.
+
+## 21 December 2026 · 20:40 UTC · Grants verified and linear replay resumed
+
+[Zahedi verified both grants](https://github.com/plumsirawit/learned-variable-recurrence/blob/0626722/reports/track_e/STATUS.md) and needs no further input for these offers. Within-offer decisions left 665 and 425 declarations after 32 screening holds, seven lexical holds and six duplicates. Five visible declarations repeat across offers. Report final net growth only after D2 packing. Confirmed totals remain 2,379,777 dense positions and 18,324 proofs.
+
+An incomplete checker response held the first linear algebra pass. The main queue advanced to finite sets and arithmetic. The recovery worker verified the previous receipts, kept responses without complete resource evidence out of the candidate set and continued under the same checker limits. It passed the previous interruption point with 92 stable of 105 attempts by 20:40:30 UTC. Count each replay only once.
+
+At 20:40:18 UTC the main worker had run 106 seconds, using 1,072 CPU seconds and 1.02 GiB current RAM. Finite sets and arithmetic had 224 stable of 271, with groups, functions, collections and order next. The recovery worker had run 19 seconds using 111 CPU seconds and 1.55 GiB current RAM. It exits on completion or by 20:57 UTC. Main estimate remains 21:00–21:35 UTC. No GPU allocation or owner blocker. Next same-thread check-in at 21:05 UTC.
