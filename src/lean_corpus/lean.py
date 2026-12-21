@@ -27,6 +27,83 @@ def implementation_hash():
     return file_hash(HELPER)
 
 
+def sandbox_backend():
+    backend = os.environ.get("LEAN_CORPUS_SANDBOX", "unshare")
+    if backend not in ("unshare", "bwrap"):
+        raise LeanFailure("invalid_resource_configuration", "unknown sandbox")
+    return backend
+
+
+def sandbox_command(spec):
+    """Select an explicit isolation provider. Never retry without isolation."""
+    if sandbox_backend() == "unshare":
+        return [
+            "unshare",
+            "--user",
+            "--map-root-user",
+            "--net",
+            "--mount",
+            "--pid",
+            "--fork",
+            sys.executable,
+            "-I",
+            str(Path(__file__).with_name("isolation.py")),
+            json.dumps(spec),
+        ]
+    command = spec["command"][:]
+    tools = Path(spec["env"]["LEAN_SYSROOT"])
+    project = Path(spec["cwd"])
+    args = [
+        "/usr/bin/bwrap",
+        "--unshare-user",
+        "--unshare-pid",
+        "--unshare-net",
+        "--unshare-ipc",
+        "--unshare-uts",
+        "--disable-userns",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr/lib",
+        "/usr/lib",
+        "--ro-bind",
+        "/usr/lib64",
+        "/usr/lib64",
+        "--symlink",
+        "usr/lib",
+        "/lib",
+        "--symlink",
+        "usr/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--size",
+        "268435456",
+        "--tmpfs",
+        "/tmp",
+    ]
+    # Supply Lean's startup entropy without exposing host devices or
+    # consuming the worker protocol on stdin. The caller owns the tempdir.
+    entropy = Path(spec["write"]) / "entropy"
+    with entropy.open("xb") as stream:
+        stream.write(os.urandom(65536))
+    args.extend(["--ro-bind", str(entropy), "/dev/urandom"])
+    for key, value in spec["env"].items():
+        args.extend(["--setenv", key, value])
+    # Place mounts beneath /tmp after the private tmpfs has been installed.
+    for path in (tools, project, HELPER):
+        if not path.is_absolute() or path == Path("/") or path == Path("/tmp"):
+            raise LeanFailure("isolation_unavailable", "invalid read-only mount")
+        if path == HELPER and HELPER.is_relative_to(project):
+            continue
+        args.extend(["--ro-bind", str(path.resolve()), str(path)])
+    if not spec.get("worker"):
+        args.extend(["--ro-bind", command[-3], "/tmp/Task.lean"])
+        command[-3] = "/tmp/Task.lean"
+    return [*args, "--chdir", str(project), "--remount-ro", "/", "--", *command]
+
+
 def execution_config(environment, runtime):
     toolchain = environment.get("toolchain") or "leanprover/lean4:v4.19.0"
     # Resolve only installed toolchains. Never invoke elan's implicit downloader.
@@ -154,19 +231,7 @@ def inspect(
             ],
             "env": env,
         }
-        command = [
-            "unshare",
-            "--user",
-            "--map-root-user",
-            "--net",
-            "--mount",
-            "--pid",
-            "--fork",
-            sys.executable,
-            "-I",
-            str(Path(__file__).with_name("isolation.py")),
-            json.dumps(spec),
-        ]
+        command = sandbox_command(spec)
 
         def limits():
             os.setsid()
@@ -197,7 +262,7 @@ def inspect(
                 log = out.read(1024**2) + err.read(1024**2)
         except OSError as e:
             raise LeanFailure("infrastructure_failure", str(e)) from e
-        if "CORPUS_SANDBOX_ERROR" in log or "unshare:" in log:
+        if "CORPUS_SANDBOX_ERROR" in log or "unshare:" in log or "bwrap:" in log:
             raise LeanFailure("isolation_unavailable", log)
         if process.returncode != 0:
             reason = (

@@ -13,7 +13,6 @@ import selectors
 import select
 import signal
 import subprocess
-import sys
 import tempfile
 import time
 from .common import digest
@@ -23,6 +22,8 @@ from .lean import (
     decode_result,
     execution_config,
     implementation_hash,
+    sandbox_command,
+    sandbox_backend,
 )
 
 MAX_OUTPUT = 16 * 1024**2
@@ -76,19 +77,7 @@ class Worker:
             "env": env,
             "worker": True,
         }
-        command = [
-            "unshare",
-            "--user",
-            "--map-root-user",
-            "--net",
-            "--mount",
-            "--pid",
-            "--fork",
-            sys.executable,
-            "-I",
-            str(Path(__file__).with_name("isolation.py")),
-            json.dumps(spec),
-        ]
+        command = sandbox_command(spec)
 
         def limits():
             os.setsid()
@@ -160,7 +149,11 @@ class Worker:
                     if self.process.returncode < 0
                     else "checker_startup_or_process_failure"
                 )
-                if "CORPUS_SANDBOX_ERROR" in log or "unshare:" in log:
+                if (
+                    "CORPUS_SANDBOX_ERROR" in log
+                    or "unshare:" in log
+                    or "bwrap:" in log
+                ):
                     reason = "isolation_unavailable"
                 raise LeanFailure(reason, log)
             self.buffer += chunk
@@ -268,6 +261,7 @@ def inspect_with_worker(source, environment, runtime, mode, target, timeout, mem
             "memory_mb": memory_mb,
             "max_cases": runtime.get("worker_max_cases", 512),
             "helper": implementation_hash(),
+            "sandbox": sandbox_backend(),
         }
     )
     for attempt in range(2):

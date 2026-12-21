@@ -182,3 +182,17 @@ A transient quota RPC failure rejected one periodic checkpoint; the previous
 archives stayed intact, and the final checkpoint and independent audit succeeded.
 The quota helper now queries only its destination filesystem and still refuses
 writes when that quota cannot be checked.
+
+## Track E on ribeiro · 21 December 2026
+
+The default isolation command remains `unshare`. On this host its UID mapping was denied. To select the independent Bubblewrap provider explicitly with an installed private Lean toolchain, use the following command in the project environment.
+
+```sh
+LEAN_CORPUS_SANDBOX=bwrap LEAN_CORPUS_REQUIRE_LEAN=1 pytest -q
+```
+
+Both per-process and sequential worker checks honor `ELAN_HOME`. The optional Linux provider requires `/usr/bin/bwrap`, support for disabling nested user namespaces, a merged /usr layout, and read-only project and toolchain trees. It uses private PID, network, user, IPC and UTS namespaces, a private 256 MiB tmpfs, read-only source bindings and fresh startup entropy. The worker input stream stays dedicated to its protocol. Process resource ceilings remain in effect. Unsupported provider settings fail closed. There is no automatic fallback to a weaker runner. Cache identities include the isolation provider.
+
+The official Lean 4.19.0 archive reported commit `6caaee842e94`. Its public metadata supplied the size without a digest. The measured acquisition SHA-256 was `6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe`. Record this distinction for reproduction. The direct device mount attempt failed. The working configuration provides a fresh read-only entropy file to each process. A syntax test timed out during the first run and passed unchanged in isolation. One test assumed an installation under the home directory. The corrected fixture uses the project toolchain resolver.
+
+The final run partitioned the 159 collected test IDs into six disjoint groups by collection index modulo six. All 159 passed with real Lean required, no skips, in 107.14 wall seconds. Ruff checks and formatting passed. This verifies the repository fixtures. Each actual source still requires its own toolchain and checks.

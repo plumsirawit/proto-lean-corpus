@@ -142,7 +142,7 @@ def test_full_response_context_shape(real_lean):
 
 def test_imported_tactic_initialization(real_lean, tmp_path):
     import subprocess
-    from lean_corpus.lean import inspect
+    from lean_corpus.lean import execution_config, inspect
 
     module = tmp_path / "InitProbe.lean"
     module.write_text(
@@ -152,11 +152,7 @@ def test_imported_tactic_initialization(real_lean, tmp_path):
         '  unless (← ready.get) do throwError "initializer did not run"\n'
         "  evalTactic (← `(tactic| trivial))\n"
     )
-    tools = (
-        Path.home()
-        / ".elan/toolchains"
-        / real_lean["toolchain"].replace("/", "--").replace(":", "---")
-    )
+    tools, _, _ = execution_config(real_lean, {})
     subprocess.run(
         [str(tools / "bin/lean"), "-o", "InitProbe.olean", module.name],
         cwd=tmp_path,
