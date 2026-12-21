@@ -35,6 +35,21 @@ STD_SAMPLE = frozenset(
 )
 
 
+STD_LONG = frozenset(
+    {
+        "Std.Data.Internal.List.Associative",
+        "Std.Data.DHashMap.RawLemmas",
+        "Std.Data.DTreeMap.Raw.Lemmas",
+        "Std.Data.DTreeMap.Internal.WF.Lemmas",
+        "Std.Data.DHashMap.Internal.RawLemmas",
+        "Std.Data.DHashMap.Internal.WF",
+        "Std.Data.DTreeMap.Internal.Model",
+        "Std.Data.DTreeMap.Internal.Zipper",
+    }
+)
+COMPILED_MODULES = MATHLIB_SAMPLE | STD_SAMPLE | STD_LONG
+
+
 def pins():
     return dict(
         tools=PINS,
@@ -49,8 +64,7 @@ def pins():
 
 def query(module, names):
     require(
-        module in MATHLIB_SAMPLE
-        or module in STD_SAMPLE
+        module in COMPILED_MODULES
         or re.fullmatch(
             r"(?:Init|Batteries)\.Data(?:\.[A-Za-z][A-Za-z0-9_]*)+", module
         ),
@@ -126,11 +140,9 @@ def join(module, rows, output):
 
 def corroborate(module, rows, output):
     """Compare local pairs with their compiled owners, retaining disagreements."""
-    require(
-        (module in MATHLIB_SAMPLE or module in STD_SAMPLE) and rows, "outside sample"
-    )
+    require(module in COMPILED_MODULES and rows, "outside sample")
     path = module.replace(".", "/") + ".lean"
-    if module in STD_SAMPLE:
+    if module in STD_SAMPLE or module in STD_LONG:
         path = "src/" + path
     request = query(module, [x["name"] for x in rows])
     results = []

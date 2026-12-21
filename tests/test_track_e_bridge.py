@@ -131,3 +131,11 @@ def test_std_uses_repository_paths_and_scoped_modules():
         bridge.corroborate(m, [dict(x, path=x["path"][4:])], line)
     with pytest.raises(ValueError):
         bridge.query("Std.Data.Other.Lemmas", ["sample"])
+
+
+def test_long_proof_modules_are_explicit():
+    module = "Std.Data.Internal.List.Associative"
+    assert module in bridge.STD_LONG
+    assert f"import all {module}\n" in bridge.query(module, ["exampleThm"])
+    with pytest.raises(ValueError):
+        bridge.query(module + ".Other", ["exampleThm"])
