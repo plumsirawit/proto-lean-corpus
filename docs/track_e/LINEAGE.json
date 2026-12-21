@@ -364,6 +364,60 @@
         "release_approved": false,
         "track_e_included": false
       }
+    },
+    {
+      "d2": "397d6404ad8968b2b6c66e9bd0d5d7d78e094a32b6aab40bcaef00a25b770476",
+      "integration": "186d12d2800d55dc1210d64cbf37c9cc1f1e4d45208d0605a8794f00cd8539cf",
+      "supplement": {
+        "manifest": "d86ab03d6881f5862d66b4723d8373469cbf002ea4f8dd038df3bed7b943b8e1",
+        "rights": "1aa081f8eb535d928f1737bc4b334e7b5ce0ec6cd00ae4d2695d7c4a176b7ec3",
+        "profile": "add6cbc143b3ba8503dd6cef8073a5fe40c7d554945df48ae82bd78d6ef78796",
+        "parent": "547522a180d8bc3ce8c2217e46ff30d2684aed85c29fbc6db629e7289999f79e",
+        "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "files": 18,
+        "parents": 562,
+        "training_authorization": false,
+        "release_approved": false
+      },
+      "joint": {
+        "base": "547522a180d8bc3ce8c2217e46ff30d2684aed85c29fbc6db629e7289999f79e",
+        "extension": "d86ab03d6881f5862d66b4723d8373469cbf002ea4f8dd038df3bed7b943b8e1",
+        "base_tree": "4f583fb755690658ca60f7425f9269093b64b32fcaf691883c94bc3e32f88256",
+        "extension_tree": "0b2f3c32d5e3ba21d59b399f5f2b8caedd17429c0252332f8696cfbe89b6ac20",
+        "extension_revocations": 35,
+        "inventory": {
+          "source": 32252,
+          "content": 3061108,
+          "recurring": 140202,
+          "definition": 7354,
+          "whole": 15074,
+          "whole_answer": 522856,
+          "labels": 731243,
+          "segment": 2936,
+          "segment_answer": 190377,
+          "theorem_types": 47326,
+          "parents": 54680,
+          "distinct_whole_answers": 12042,
+          "new_distinct_whole_answers": 194,
+          "extra_recurring_with_base": 349,
+          "positions": 3100714
+        },
+        "hypothetical_full_steps": 31,
+        "hypothetical_tail": 53289,
+        "code": "2aadcc9118211c838747cbc81f62dcd80d7aac0dd5603d30a57c8b4d9b60ccdc",
+        "track_e_included": false,
+        "merged": false,
+        "training_authorization": false,
+        "release_approved": false
+      },
+      "direct_generation": {
+        "count": 4,
+        "body_bytes": 394,
+        "review": "YELLOW",
+        "reason": "actual session terms and output-use applicability unresolved",
+        "role": "proposal only",
+        "uses": []
+      }
     }
   ]
 }

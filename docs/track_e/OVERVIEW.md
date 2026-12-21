@@ -2,7 +2,7 @@
 
 Ribeiro produces formal mathematics for the from-scratch Lean prover. Zahedi owns D2 intake and training. Euler’s original extraction work is independent. F2 requires all student-facing inputs to be formal, including prompts, masked context, retrieval and inference.
 
-**21 December 2026.** [Current D2 supply](READMISSION.md) is 3,039,748 dense tokens, 14,831 portable whole proofs and 720,660 supervised labels including overlapping segments. Count the three restored alternatives separately. They add no new statements. All seven seed-29 images regained internal data-rights eligibility. The original exposure includes 597 later portability exceptions. No new training or weight release.
+**21 December 2026.** [Current D2 supply](READMISSION.md) is 3,061,108 dense content tokens, 15,074 portable whole proofs and 731,243 supervised labels across two disjoint inventories including overlapping segments. Count the three restored alternatives separately. They add no new statements. All seven seed-29 images regained internal data-rights eligibility. The original exposure includes 597 later portability exceptions. No new training or weight release.
 
 AI-assisted mathematics is permitted under the [current rights policy](RIGHTS.md). Record attribution, licenses, source-specific restrictions and applicable teacher terms. [Earlier decisions](LINEAGE.json) remain in the audit trail. The [joint screening proposal](EXCLUSIONS.md) needs separate owner approval. No protected access.
 
@@ -10,7 +10,7 @@ AI-assisted mathematics is permitted under the [current rights policy](RIGHTS.md
 
 | Route | Current evidence and decision |
 |---|---|
-| Mathlib | The first pilot used explicit training-only identifiers from D2. The current [direct v5](https://github.com/plumsirawit/learned-variable-recurrence/blob/7206df1/reports/track_d2/night/AMENDMENT.md) candidate has 46,816 structural theorem keys. 55 positive files remain under source-specific review. |
+| Mathlib | The first pilot used explicit training-only identifiers from D2. The current [direct v5](https://github.com/plumsirawit/learned-variable-recurrence/blob/7206df1/reports/track_d2/night/AMENDMENT.md) candidate has 46,816 structural theorem keys. The [separate supplement](https://github.com/plumsirawit/learned-variable-recurrence/blob/397d640/reports/track_d2/night/EXTENSION.md) adds 510 structural theorem keys. 37 positive files remain under source-specific review. |
 | Lean Init, Batteries and Imperial College FLT | Independent releases and libraries under review. Check file rights and applicable restrictions, reconstruct pinned dependencies and replay proofs. All candidates stay private while exposure is unresolved. |
 | MathCorpus lean-source | Index of 11,365 revisions. Locate upstream versions and check each file. Sampled projects include FLT, Ray, Sphere Eversion, PFR and Tau Ceti. A new composition-algebra pilot has 13 paired display checks. Preserve known tool credits as metadata. |
 | OProofs | Five sampled shards contained 388,193 rows. After coarse holds, 208,453 distinct statement strings remain. Most responses contain whole declarations. Source, teacher, target alignment and contamination checks remain open. |
