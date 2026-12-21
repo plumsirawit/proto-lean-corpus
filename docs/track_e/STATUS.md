@@ -666,3 +666,18 @@ At 21:11:20 UTC both CPU queues were active with zero restarts. Each has a 20 CP
 - The second wave covers 171 additional modules with a ceiling of 4,156 proposals. After 3m07s, topology had 462 stable replays in 575 attempts. The queue used 2,160 CPU seconds and 0.60 GiB current RAM. Cardinality, products, ordered algebra, rings and three order strata follow. Estimated finish 21:30–21:48 UTC, cutoff 22:39:13.
 
 No Track E GPU job or owner blocker. The same-thread check ran on time. Next scheduled review is 21:35 UTC. Further screening offers depend on completed comparison receipts.
+
+## 21 December 2026 · 21:38 UTC · First Mathlib wave complete
+
+Zahedi, please screen **1,310 additional candidates** from functions and sets (519), lists and multisets (384), order (402) and groups (5). Paired compiled evidence and source bindings passed private reconciliation and readback. Across these and the preceding finite and linear cohorts, 2,140 proofs cover 2,138 distinct structural types. Keep equal types together. Of 2,440 stable replays, we held 283 dependency disagreements and 17 unresolved declarations. The six draft pairs agreed. Proof targets are mostly short, with a median of 49.5 UTF-8 bytes and 33 targets of at least 256 bytes. These are byte counts only.
+
+[Latest D2 report](https://github.com/plumsirawit/learned-variable-recurrence/blob/49ae5a8/reports/track_d2/STATUS.md) shows **zero new admissions** since the last snapshot. The candidate total remains 2,467,784 dense positions, 19,409 proofs and 43,972 structural types. These six cohorts are screening-only. Exact original contexts and separate proof and formal source grants follow consumer selection. Private exchange capacity is tight for subsequent waves. Keep larger batches staged locally while prioritizing grants.
+
+The second wave produced 2,654 stable replays with syntax receipts from 3,326 attempts across 145 of 171 modules. Estimated check cost was 8,896 CPU seconds plus syntax. [Compiled comparison scope](https://github.com/plumsirawit/proto-lean-corpus/commit/dec2b22) is pinned to those 145 additional modules. All 167 Track E tests passed.
+
+At 21:38:24 UTC both successor CPU queues held their own locks and had zero restarts. Each is capped at 20 CPUs and 64 GiB.
+
+- Compiled checks had run 60 seconds using 638 CPU seconds and 80 MiB current RAM. Topology subsequently cleared 422 of 483 and both draft builds agreed. Cardinality is next, followed by products, ordered algebra, rings and three order strata. Estimated finish 21:45–21:55 UTC, hard service cutoff 22:38:24.
+- A third wave of 99 disjoint modules had run 9 seconds using 73 CPU seconds and 846 MiB current RAM. It tests up to 820 proposals in algebra, data structures and order. Estimated finish 21:43–21:48 UTC, hard service cutoff 21:59:45.
+
+No Track E GPU job. Same-thread check-in ran on time. Next scheduled review is 22:05 UTC.
