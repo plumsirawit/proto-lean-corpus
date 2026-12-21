@@ -741,6 +741,30 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:38:00Z",
+      "decision": "longer original proofs for isolated screening",
+      "batch": "e-screen-longstd-20261221-01",
+      "producer": "677a06be79c0bb8a0bf80a73dd06187faeaad2a0",
+      "upstream": "leanprover/lean4",
+      "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+      "staging": "f7c1b691af9661741939f1d09f4b94ca270a62ef805158bf0953703f3b65edd1",
+      "projection": "22c6811957f7da16ba042f168021e61fb1ac3b115720117ede5fe868d5de5825",
+      "manifest": "c49c3a0b756b295073a35f41cfbe805ca9d652420410e6641307b65754ca05c8",
+      "strict": 237,
+      "context_only": 0,
+      "types": 237,
+      "target_bytes": 47316,
+      "draft_sha256": "a87d19b0ea1081dfe911f2e77f7db8b0f19d33afe76de93fe5b983311d2430b1",
+      "rights_sha256": "9bd8012d707246cad8e58a68628fc922f47acc8a41c113d750db030908d48d82",
+      "evidence": "e-evidence-20261221-03",
+      "evidence_manifest": "1ab22c0fd777d167efcdaa884a7ad65e540e096e82b30043ae1d91cfa5efdd46",
+      "receipt": null,
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

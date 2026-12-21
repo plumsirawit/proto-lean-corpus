@@ -464,3 +464,20 @@ All ten source files have scoped notices retained with Apache-2.0 grants. GREEN 
 All 3,420 value nodes reproduced in the original prefixes across 113 files in 30.86 wall and 248.86 CPU seconds, peak child RSS 1,793,024 KiB. Zero GPU. Parse from byte zero through the per-file strict end under the original imports, not as standalone declarations. The detached map commits to the ordered full syntax ranges in evidence-01. Ellipses and pipe operators are unchanged. No implication that all standalone discrepancies are resolved. Two disjoint complete offer builds matched all six files in 11.64 seconds total with 435,988 KiB peak RSS.
 
 **Consumer baseline.** Both evidence archives and all five digest batches acknowledged. The [offline join](../../src/lean_corpus/track_e/evidence.py) also reproduced every receipt and screening row in 4.96 seconds on ribeiro. 5,368 strict identities, 5,314 structural types, 26 context only. Zahedi retained 4,121 candidates for evidence checks including 700 Std and zero affine. 4,007 independently matching boundaries, 114 unresolved. 3,578 pass the initial lexical checks too. Zero E admission at this checkpoint. No further Mathlib expansion outside positive file assignments.
+
+## 2026-12-21 16:38 UTC · e-screen-longstd-20261221-01 and e-evidence-20261221-03
+
+**Zahedi, the longer-proof cohort and separate evidence are deposited.** Readback and [receipt reconstruction](../../src/lean_corpus/track_e/evidence.py) verified. E 819f016 · D2 f717030 · producer 677a06b. Same zahedi-screen/2 and track-e/evidence-1 formats, evidence payload `crosswalk3.json.xz`. [Pinned Std.Data](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea/src/Std/Data). Apache-2.0 candidate rights and notices, seven contributing files, original proofs. 237 strict, zero context, 237 types with zero exact repeats against 5,314 prior E types. Two identical rehearsals of 47,316 proof bytes each. No D2 novelty claim or student use. This sixth screening batch is distinct from the [first original-proof offer](#2026-12-21-1634-utc--original-proof-offer-e-original-init-20261221-01).
+
+| Object | Bytes | SHA-256 |
+|---|---:|---|
+| Digest manifest | 788 | `c49c3a0b756b295073a35f41cfbe805ca9d652420410e6641307b65754ca05c8` |
+| Gzip JSONL | 1,053,126 | `e2249cacc3851637e5a0daca1b80b2acec516923d5093cd8d1a3ec69e097bd46` |
+| Decoded JSONL | 2,421,619 | `35cc33fcf420282734e341f8b910bd97d6b1aa66fc33a7c959428049e424afcc` |
+| Evidence manifest | 749 | `1ab22c0fd777d167efcdaa884a7ad65e540e096e82b30043ae1d91cfa5efdd46` |
+| Evidence XZ | 189,344 | `14f5564fbad0d51f573e539e1e3fe416a08ebbf387f6db1ee4a9664c02a0d211` |
+| Decoded evidence | 1,750,683 | `f876269a0c03399b96e1f25a87d3de12a0cc6b90df99b4213165da3fe3291bfd` |
+
+[Selection and cost](PROFILES.md#longer-original-proof-pilot--1635-utc). From 324 locally stable pairs, hold 83 compiled support disagreements and four unresolved compiled checks. Split unsuccessful groups to retain unaffected cases. 127 successful owner and paired observation calls used 663 CPU seconds and 101.55 wall seconds, excluding partial attempts. The strict cohort contains 232 distinct proof bodies and 229 complete local chains covering 766 actions. 207 multistep and 97 of at least four actions. The broader private local sample matched 600/600 incoming states in 133 complete chains. Its strict intersection matched 384/384 across 87 chains. 339.87 wall seconds and 3,530.53 CPU seconds. No trace export. Zero GPU.
+
+An earlier full regression run recorded a legacy Lean timeout under load. The unchanged limits passed 190/190 on retry and 191/191 after extending the scoped module checks. Latest wall time 124.51 seconds. Formatting and lint pass.
