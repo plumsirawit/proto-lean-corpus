@@ -23,6 +23,7 @@ def run(
     *,
     compact_stack: bool = False,
     structural: bool = False,
+    native_binary: Path | None = None,
 ) -> tuple[str, dict]:
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
@@ -33,7 +34,33 @@ def run(
             mount = f"/lib{i}_lean"
             bindings.extend(["--ro-bind", str(library.resolve(strict=True)), mount])
             paths.append(mount)
-        if structural:
+        if native_binary is not None:
+            from .native import BINARY, DRIVER, PINS
+            from ..common import file_hash
+
+            if (
+                not structural
+                or compact_stack
+                or file_hash(toolchain / "bin/lean") != PINS["lean_sha256"]
+                or native_binary.is_symlink()
+                or file_hash(native_binary) != BINARY
+                or file_hash(Path(__file__).with_name("Inspect.lean")) != DRIVER
+            ):
+                raise ValueError("native inspector drift")
+            bindings.extend(
+                [
+                    "--setenv",
+                    "LEAN_SYSROOT",
+                    "/lean",
+                    "--setenv",
+                    "LEAN_NUM_THREADS",
+                    "1",
+                    "--ro-bind",
+                    str(native_binary.resolve(strict=True)),
+                    "/Inspect",
+                ]
+            )
+        elif structural:
             driver = Path(__file__).with_name("Inspect.lean").resolve(strict=True)
             bindings.extend(["--ro-bind", str(driver), "/Inspect.lean"])
         if paths:
@@ -103,6 +130,8 @@ def run(
             *(["-s65536"] if compact_stack else []),
             *(["--run", "/Inspect.lean"] if structural else ["/Task.lean"]),
         ]
+        if native_binary is not None:
+            command = command[: command.index("/lean/bin/lean")] + ["/Inspect"]
         start = time.monotonic()
         result = subprocess.run(
             command, env={}, input=os.urandom(65536), stdout=log, stderr=log, timeout=60

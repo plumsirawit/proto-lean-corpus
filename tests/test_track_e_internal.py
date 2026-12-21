@@ -1,6 +1,7 @@
 import json
 import pytest
-from lean_corpus.track_e import internal
+from lean_corpus.track_e import cold, internal, native
+from lean_corpus.common import file_hash
 
 
 def test_internal_binding(monkeypatch):
@@ -15,7 +16,11 @@ def test_internal_binding(monkeypatch):
     )
 
     def run(*args, **kwargs):
-        assert kwargs == {"structural": True, "compact_stack": True}
+        assert kwargs == {
+            "structural": True,
+            "compact_stack": True,
+            "native_binary": None,
+        }
         return "TRACK_E " + json.dumps(data) + "\n", {}
 
     monkeypatch.setattr(internal.cold, "run", run)
@@ -31,3 +36,31 @@ def test_internal_binding(monkeypatch):
     data.update(axioms=["sorryAx"])
     with pytest.raises(ValueError):
         internal.inspect(None, "β", "b")
+
+
+def test_native_pin_fails_before_execution(tmp_path, monkeypatch):
+    def forbidden(*args, **kwargs):
+        pytest.fail("unexpected subprocess")
+
+    monkeypatch.setattr(cold.subprocess, "run", forbidden)
+    (tmp_path / "bin").mkdir()
+    lean = tmp_path / "bin/lean"
+    lean.write_bytes(b"fake")
+    binary = tmp_path / "Inspect"
+    binary.write_bytes(b"invalid")
+    with pytest.raises(ValueError, match="native inspector drift"):
+        internal.inspect(tmp_path, "test", "a", native_binary=binary)
+    monkeypatch.setitem(native.PINS, "lean_sha256", file_hash(lean))
+    with pytest.raises(ValueError, match="native inspector drift"):
+        internal.inspect(tmp_path, "test", "a", native_binary=binary)
+    monkeypatch.setattr(native, "BINARY", file_hash(binary))
+    link = tmp_path / "link"
+    link.symlink_to(binary)
+    with pytest.raises(ValueError, match="native inspector drift"):
+        internal.inspect(tmp_path, "test", "a", native_binary=link)
+    with pytest.raises(ValueError, match="native inspector drift"):
+        cold.run(tmp_path, "test", native_binary=binary)
+    with pytest.raises(ValueError, match="native inspector drift"):
+        cold.run(
+            tmp_path, "test", native_binary=binary, structural=True, compact_stack=True
+        )

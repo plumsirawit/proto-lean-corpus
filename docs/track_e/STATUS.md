@@ -158,3 +158,27 @@ Following E 6ea0675 and D2 d02a9b7, tested a separate [Lean frontend](../../src/
 Synthetic controls distinguished alpha-renaming, binder visibility, target changes, a missing declaration, a reused name, a placeholder and an undeclared foundation. All four prior paired controls passed. Two of the 28 unresolved cases matched internally. Of the 26 mismatches, 24 had generated proof references in the original type. No assumption of harmless renaming. 64 isolated calls and 260.42 CPU seconds including positive controls. This yields 476 paired by display plus two supported structurally. Keep the 334-component analysis scoped to the earlier 476. All 504 still have zero release and training eligibility.
 
 The static link initially lacked dynamically resolved Lean initializers. A shared link failed. Linking the producer-owned inspector with exported runtime symbols passed the synthetic tests. The eight prior positive calls had identical source and output hashes under native and interpreted execution. Summed call wall time 33.15 to 15.86 seconds, CPU 25.35 to 11.37 seconds, peak single-process RSS 1,767,080 to 430,680 KiB. This is a small pilot with cache and load effects. Keep the same isolation and compare actual throughput at increasing concurrency before selecting a larger operating point.
+
+## 2026-12-21 04:00 UTC · Native inspector and FLT pilot
+
+Reviewed E fbddbc4 and D2 80f09be. No wire change. D2 reports six project path successes after stdin failures. Next compare both input modes with explicit module and direct premise checks on the fixed 14 assignments and the FLT sample. Keep project-only evidence separate.
+
+Two builds of the [isolated inspector](../../src/lean_corpus/track_e/native.py) yielded the same binary. The runner checks the source, compiler and binary digests. All 80 calls on the same 16 originals reproduced the earlier interpreted evidence. Cases sampled at alternating ranks by prior wall time from the 32 structural checks. Each call uses a fresh offline process.
+
+| Workers | Elapsed seconds | Checks per second | Lean CPU seconds |
+|---:|---:|---:|---:|
+| 1 | 37.29 | 0.429 | 33.37 |
+| 2 | 19.12 | 0.837 | 33.88 |
+| 4 | 10.07 | 1.589 | 35.55 |
+| 8 | 8.47 | 1.890 | 36.41 |
+| 16 | 8.32 | 1.922 | 36.03 |
+
+Choose eight for similar workloads. Doubling to sixteen improved throughput by only 1.7% here. Maximum observed individual RSS 444,180 KiB. Small mixed-prefix batches have a long final task. Repeat at larger batch sizes before projecting production rates.
+
+[FLT](../../src/lean_corpus/track_e/flt.py) offline Lean 4.35 dependency build completed 1,957 jobs. The final attempt used 1,024.57 CPU seconds, after two partial attempts of 978.71 and 2,088.34. First 32 eligible-for-checking proposals from 12 screened files gave 25 paired distinct display signatures, three fresh-name failures and four unexpected outputs, 64 calls and 100.60 CPU seconds. This clears the predeclared 16-pair gate for checking the final 15. Private only, no new family admissions or GPU usage.
+
+## 2026-12-21 04:03 UTC · FLT restart and full sample
+
+On restart the lock stored as JSON arrays did not compare equal to Python tuples. Stopped before another Lean invocation. Corrected lock representation, recompute the expansion gate from bound records, and added a mutation test. A clean run reproduced all 32 prior results including output hashes and failure diagnostics, excluding cost. Resumed that checkpoint for the 15 remaining proposals.
+
+**37 of 47** passed the paired display check across eight files, 37 distinct displayed signatures, 29 distinct proof bodies, 2,256 proof bytes. Seven anomalous fresh outputs and three fresh-name failures in additive translation. All ten originals passed the initial display check. The new run used 94 calls and 151.52 CPU seconds inclusive of the repeated pilot. Peak individual RSS 974,156 KiB. No permission change, novelty claim or new transfer. Zero GPU. Reviewed E fbddbc4 and D2 80f09be.

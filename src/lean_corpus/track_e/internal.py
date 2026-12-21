@@ -18,13 +18,18 @@ def pins():
     )
 
 
-def inspect(tools, source, name, libs=()):
+def inspect(tools, source, name, libs=(), *, native_binary=None):
     require(
         re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name) and "\0" not in source,
         "invalid request",
     )
     output, cost = cold.run(
-        tools, name + "\n" + source, libs, compact_stack=True, structural=True
+        tools,
+        name + "\n" + source,
+        libs,
+        compact_stack=native_binary is None,
+        structural=True,
+        native_binary=native_binary,
     )
     require(
         output.startswith("TRACK_E ")

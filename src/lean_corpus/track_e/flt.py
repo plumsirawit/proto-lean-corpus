@@ -84,10 +84,10 @@ def environment(project, tools, lock, license_file, shadow):
         "grant or tool drift",
     )
     require(file_hash(project / "lake-manifest.json") == MATHLIB_LOCK, "mathlib lock")
-    expected = {x["name"]: (x["url"], x["rev"]) for x in read_json(lock)["packages"]}
+    expected = {x["name"]: [x["url"], x["rev"]] for x in read_json(lock)["packages"]}
     paths = [(project, MATHLIB)]
     for x in read_json(project / "lake-manifest.json")["packages"]:
-        require(expected[x["name"]] == (x["url"], x["rev"]), "different pin")
+        require(expected[x["name"]] == [x["url"], x["rev"]], "different pin")
         paths.append((project / ".lake/packages" / x["name"], x["rev"]))
     libs = []
     hashes = {}
@@ -196,15 +196,15 @@ def process(root: Path, limit: int, deadline: int):
         freeze(path, dict(key=key, checksum=digest([key, result]), result=result))
         return result
 
-    if limit > 32:
-        prior = read_json(folder / "summary-32.json")
-        require(
-            prior["checked"] == 32 and prior["distinct_types"] >= 16,
-            "insufficient yield",
-        )
     results = []
     with ThreadPoolExecutor(2) as pool:
         for i in range(0, limit, 2):
+            if i == 32:
+                prior = read_json(folder / "summary-32.json")
+                require(
+                    prior == summary(results) and prior["distinct_types"] >= 16,
+                    "inconsistent or insufficient yield",
+                )
             results.extend(pool.map(check, rows[i : min(i + 2, limit)]))
     require(
         identify()[0] == pins and selection(project) == (files, rows), "input drift"
