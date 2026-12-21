@@ -8,3 +8,14 @@
 * Audit in order, **all nonnullable UTF-8**, `example_id source_id source_revision location rights permitted_use split exclusion teacher semantic_review original_sha256 rendered_sha256 context_sha256 checker_environment result axioms receipt_sha256`. Fixture constants in order for rights through semantic_review are `synthetic`, `fixture_only`, `fixture`, `synthetic_only`, `none`, `formal_origin`. checker_environment equals environment_id. Result is `valid`, `elaborated` or `checked_step`. Axioms is canonical JSON array text, empty for these cases. Receipt hash is H(evidence object), covering check inputs and exact outputs. Original hash covers full original declaration bytes, including the proof if present, no terminal LF. Context hash covers the pre-declaration prefix (empty here). Rendered hash is H([input_lean,target_lean]).
 * Example ID is `example-v1-` + H(object with all seven other example columns **and** context_sha256 and render_policy_id). Original problem and proof identities follow the corpus contract using a private ` := by sorry` suffix on the theorem header for problem identity only. No placeholders on the wire.
 * Policy IDs are `fixture-only-v1` (split), `lean-core-prefix-v1` (render). exclusion_digest = H(["synthetic_only"]). This conveys no blind clearance. Evidence includes parent linkage, original and fresh-name checks for the proof, the statement type check, and traced before/after states with a half-open UTF-8 byte span in the parent proof **body** for the transition. Verification logs are audit-only.
+
+## Synthetic reconstruction
+
+Use locked PyArrow 20.0.0 on Linux x86_64. Prepare a private copy of the [Lean v4.37.0-rc2 Linux release](https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2), archive SHA-256 `21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6`. Review and pin the producer code from the offer before running. With an existing private output directory, run
+
+```sh
+umask 077
+uv run --locked python -m lean_corpus.track_e.fixture "$OUTPUT" "$PRODUCER_COMMIT" "$LEAN_ROOT"
+```
+
+The checker requires Linux bubblewrap with explicit user, PID, network, IPC and UTS namespaces. It mounts the toolchain, runtime libraries, timer and task read-only, uses fresh entropy and a bounded temporary filesystem, and limits each invocation. No fallback on failure. The builder compares the complete output of each fixed query, including both traced states. It stages and checks an exact synthetic allowlist under the pinned commit. This deliberately rejects **all** deviations, including well-formed but changed inputs. It is not a general F2 classifier. The three internal tables with original identities stay outside the transferred directory. Only the fixture is reconstructible from this code.

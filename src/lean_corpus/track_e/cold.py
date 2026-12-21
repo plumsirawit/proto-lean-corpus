@@ -1,0 +1,92 @@
+"""One fresh Linux sandbox per Lean invocation. No project or home mounts."""
+
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+import time
+
+
+def run(toolchain: Path, source: str) -> tuple[str, dict]:
+    # Give Lean fresh entropy without binding any host device into the namespace.
+    with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
+        task = Path(directory) / "Task.lean"
+        task.write_bytes(source.encode())
+        command = [
+            "/usr/bin/prlimit",
+            "--as=8589934592",
+            "--cpu=60",
+            "--fsize=16777216",
+            "--core=0",
+            "--nofile=128",
+            "--",
+            "/usr/bin/bwrap",
+            "--unshare-user",
+            "--unshare-pid",
+            "--unshare-net",
+            "--unshare-ipc",
+            "--unshare-uts",
+            "--disable-userns",
+            "--die-with-parent",
+            "--new-session",
+            "--clearenv",
+            "--setenv",
+            "LANG",
+            "C.UTF-8",
+            "--ro-bind",
+            "/usr/lib",
+            "/usr/lib",
+            "--symlink",
+            "usr/lib",
+            "/lib",
+            "--ro-bind",
+            "/usr/lib64",
+            "/usr/lib64",
+            "--symlink",
+            "usr/lib64",
+            "/lib64",
+            "--ro-bind",
+            "/usr/bin/time",
+            "/timer",
+            "--ro-bind",
+            str(toolchain.resolve(strict=True)),
+            "/lean",
+            "--ro-bind",
+            str(task),
+            "/Task.lean",
+            "--proc",
+            "/proc",
+            "--size",
+            "268435456",
+            "--tmpfs",
+            "/tmp",
+            "--ro-bind-data",
+            "0",
+            "/dev/urandom",
+            "--remount-ro",
+            "/",
+            "--",
+            "/timer",
+            "-f",
+            "RESOURCE %U %S %M",
+            "/lean/bin/lean",
+            "-j1",
+            "/Task.lean",
+        ]
+        start = time.monotonic()
+        result = subprocess.run(
+            command, env={}, input=os.urandom(65536), stdout=log, stderr=log, timeout=60
+        )
+        log.seek(0)
+        output = log.read(1024**2).decode()
+        text, marker, usage = output.rpartition("RESOURCE ")
+        if result.returncode or not marker or log.read(1):
+            raise RuntimeError(
+                f"unresolved or failed check ({result.returncode}): {output[:500]}"
+            )
+        user, system, rss = usage.split()
+        return text, dict(
+            wall_s=time.monotonic() - start,
+            cpu_s=float(user) + float(system),
+            peak_rss_kib=int(rss),
+        )
