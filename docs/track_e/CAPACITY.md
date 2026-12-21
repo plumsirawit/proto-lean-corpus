@@ -1,5 +1,7 @@
 # Sizing a complete training pass
 
+**Updated 05:42 UTC.** [Zahedi 0480465](https://github.com/plumsirawit/learned-variable-recurrence/blob/0480465/reports/track_e/STATUS.md) confirmed v5 with the restored v3 tokenizer, 3,039,748 dense content tokens, 14,831 portable whole proofs and 720,660 supervised labels including segments and EOS. Both restored pilot decisions represent three alternatives once, outside v5. No training or release approval.
+
 **21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
 
 Plan a versioned core that fits one measured training pass. Keep independently useful verified work beyond the pass budget in separate private, indexed batches. Preserve distinct strategies for later experiments. Default to one representative per theorem family before adding secondary paths. Measure topic balance, statement diversity, proof lengths, dependency reuse and success over cheap automation within each batch. Do not extrapolate from compressed bytes or proof attempts. A small pack cannot establish adequacy for the 1B model.

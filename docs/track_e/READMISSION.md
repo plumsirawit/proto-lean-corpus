@@ -1,5 +1,7 @@
 # Revised decisions · 21 December 2026, 05:38 UTC
 
+**Updated 05:42 UTC.** [Zahedi 0480465](https://github.com/plumsirawit/learned-variable-recurrence/blob/0480465/reports/track_e/STATUS.md) confirmed v5 with the restored v3 tokenizer, 3,039,748 dense content tokens, 14,831 portable whole proofs and 720,660 supervised labels including segments and EOS. Both restored pilot decisions represent three alternatives once, outside v5. No training or release approval.
+
 [Producer decision graph](LINEAGE.json) · [Current policy](RIGHTS.md) · [Consumer coordination](STATUS.md)
 
 This supersedes the **origin** rationale in the [03:16 withdrawal](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/night/withdrawal.json) and [04:18 hold](https://github.com/plumsirawit/learned-variable-recurrence/blob/15b185e/reports/track_d2/night/history_hold.json). Preserve both events and the earlier grants and notices. This is a producer decision based on consumer aggregates at D2 64bc801 and integration 0a4bba8. Zahedi owns private D2 row joins, active approvals and projections. Only that consumer can activate its copies.

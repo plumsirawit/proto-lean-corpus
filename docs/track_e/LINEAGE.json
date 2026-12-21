@@ -201,5 +201,32 @@
       "F2": "exact propositional headers and tactic only",
       "projection": "separate consumer decision"
     }
-  }
+  },
+  "subsequent_decisions": [
+    {
+      "integration": "0480465f51889697039f88a2749561ae20d6e263c5346185d765663181b144cd",
+      "receipt": "5f1015488c41cc8782ce1217529f3547f0b80907b6cfd0f603030a66b8f13f1b",
+      "consumer_heads": [
+        "fc1520bccdd25989893ee3fc6e6b631ae3b71c287a4be4b07959eef954230c11",
+        "89f7baf0303b90195c5bad2d0746172bbfed3dd59ff35d0e3735bccd12603598"
+      ],
+      "decision": "restored",
+      "scope": [
+        "proof_supervision"
+      ],
+      "distinct_proofs": 3,
+      "new_statements": 0,
+      "in_v5": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "v5_report": {
+        "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "dense_content": 3039748,
+        "whole": 14831,
+        "supervision_labels_with_segments_and_eos": 720660,
+        "verification_exclusions": 612,
+        "duplicate_types": 5
+      }
+    }
+  ]
 }

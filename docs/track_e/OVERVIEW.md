@@ -1,5 +1,7 @@
 # Track E at a glance
 
+**Updated 05:42 UTC.** [Zahedi 0480465](https://github.com/plumsirawit/learned-variable-recurrence/blob/0480465/reports/track_e/STATUS.md) confirmed v5 with the restored v3 tokenizer, 3,039,748 dense content tokens, 14,831 portable whole proofs and 720,660 supervised labels including segments and EOS. Both restored pilot decisions represent three alternatives once, outside v5. No training or release approval.
+
 **21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
 
 Ribeiro produces private formal mathematics for the from-scratch Lean prover. Zahedi owns D2 training and decides which offers to accept. Euler's earlier extraction work is independent. The current student programme is F2 only.
