@@ -1,0 +1,44 @@
+# E0 and E1 · 21 December 2026
+
+## Historical inputs and recovery
+
+Drive metadata confirms 7,310,530,560 bytes for Numina, 15,587,430,400 for Workbook and 82,752,276,480 for Goedel Pset. The three sizes match the [retired acquisition report](https://github.com/plumsirawit/learned-variable-recurrence/blob/c580c75/reports/track_d2/ACQUISITION.md). An inventory and two recovery metadata objects are also visible. No archive restore, full hash assertion, Euler operation or access to protected contents. Prefer the upstream Pset training shards totaling 827,462,610 bytes over the archive for statement work. Pset's placeholders confer zero proof credit.
+
+The historic Numina and Workbook results cover 36,148 and 219,940 valid attempts under older Lean versions. Their screened combined one-per-key baseline was 40,372. Those are historical counts. Private reuse needs immutable checksums, the original three-table joins, exact environment and proof provenance, training exclusions, teacher and underlying problem rights, and fresh cold replay for current supervision. Keep the incomplete SFT and Nemotron checkpoints out.
+
+The original adapters preserve attempts and complete prefixes. They cannot establish exact eligibility via fallback parsing, guessed imports or upstream success flags. Exact content IDs include the environment and full context. They neither collapse changed names nor separate related families across splits. The original verification cache lacks Track E's independent fresh-name and F2 gates. Keep working sets bounded because deduplication is in memory. Snapshot hashes, incomplete-stage markers, original row selections and integrity-checked caches support recovery. Do not depend on mutable project builds or reuse valid flags across code, policy or environment changes. Use fresh private directories for intake, quarantine, compiler builds, receipts and immutable offers. Rebuild from a pin and compare checksums before restoring interrupted work. Local scratch is not durable backup.
+
+## New source measurements
+
+Reproduce using the [range lock](../../configs/track_e_survey.json) and [survey](../../src/lean_corpus/track_e/survey.py). From the repository root use `python -m lean_corpus.track_e.survey "$QUARANTINE" --fetch` with an existing private directory and the locked environment. Omit `--fetch` for offline recomputation. Budget 256 MiB network, 8 GiB address space, two CPU hours and zero GPU. Verify every range and full index. Keep all rows outside training. Exact compressed ranges and 128 KiB tails total 242,152,240 bytes across both collections. Footer padding may include trailing non-formal bytes. Only two OProofs formal columns were decoded. Never treat lexical filters as F2 validation or blind exclusion.
+
+[OProofs](https://huggingface.co/datasets/OProver/OProofs/tree/3bae0c06157639c0a673679635c669d19c99e906) has 73 training shards. Sample every 18th shard from 0 to 72. This covers different positions and sizes, with no assumption of random order. Of 388,193 records, 78 triggered coarse benchmark-label quarantine before counting pairs. Among the remaining 388,115 there were 208,453 exact statement strings and 387,764 distinct statement-response pairs. 387,414 responses contained declaration markers, 1,323 had possible admission markers and 203,032 were at least 2,048 UTF-8 bytes. Only 207 were shorter than 128 bytes. No raw response began with the characters `by` after leading whitespace removal. A body-only adapter would be unsafe. Parse complete declarations, align the unchanged target, audit supporting commands and compare teacher terms before considering any promotion. The Apache-2.0 card supplies insufficient per-row origin, version, teacher and exposure evidence. Zero approved.
+
+[MathCorpus lean-source](https://huggingface.co/datasets/MathCorpus/lean-source/tree/d59c6aa1bd923f1c7479c1bba09058f3f1cfefb6) contains 11,365 repository revisions across 11,363 repository URLs in the index. License hints place 10,821 revisions in candidate GREEN categories and 544 in review. No automatic approval. Joined five fixed revisions to complete manifest path and hash inventories. 48,191 paths represent 48,190 distinct file hashes across these projects. This measures content equality only. No history expansion or blob corpus download.
+
+| Project and revision | Paths | Lean pin |
+|---|---:|---|
+| [Ray](https://github.com/girving/ray/tree/53f17081c44a88a16e0d2e1876451beb38653bed) | 114 | 4.35.0 |
+| [FLT](https://github.com/imperialcollegelondon/flt/tree/019805815d7da565ed1e9f427b6fbd0cbc9d00d3) | 277 | 4.35.0 |
+| [Sphere eversion](https://github.com/leanprover-community/sphere-eversion/tree/33ab3d626854a0f0f04ed5772e3102d652e96475) | 68 | 4.35.0 |
+| [PFR](https://github.com/teorth/pfr/tree/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4) | 77 | 4.37.0-rc1 |
+| [Tau Ceti](https://github.com/taucetiproject/tauceti/tree/dde09e0dcec0e44e75739723bb2ba5baae6ae417) | 47,655 | 4.37.0-rc1 |
+
+Retrieved each project license, README, Lean pin and Lake lock directly at the given revision. All five roots carry Apache-2.0. Per-file rights, dependency review, overlap, AI provenance where applicable and authorized exclusions remain open. No D2-compatible replay asserted. Prioritize the small PFR dependency graph over a bulk Tau Ceti port pending clearance. Independently review [Formal Papers](https://github.com/google-deepmind/formal-papers) for reusable library contributions, subject to paper-level terms, fidelity and exposure.
+
+Other pins inspected via public metadata and cards
+
+| Dataset | Revision | Disposition |
+|---|---|---|
+| project-numina/NuminaMath-LEAN | `51fa67f1f647ae1ecd81eef9f19306aa8a7b3a94` | Historical revision confirmed. Separate human and generated attempts, competition ancestry unresolved |
+| internlm/Lean-Workbook | `2e066e310b2c6d2c27616927ae131f82901c8f1c` | Historical revision confirmed. Heavy multiplicity and legacy environment |
+| Goedel-LM/Goedel-Pset-v1 | `79fc4fbe87b4c694a941bc63ad92dc38d39d41db` | Historical revision, statement route only |
+| Goedel-LM/SFT_dataset_v2 | `da71b450f771880ea314a8860532ee26bf494753` | Historical revision. Keep prompts private, proof origin review outstanding |
+| nvidia/Nemotron-Math-Proofs-v1 | `3b328da00f8d4884d350fb13ef55750426e990d1` | CC BY-SA, YELLOW |
+| m-a-p/FineLeanCorpus | `e32e721f08698ffc2821af8b8248000b0464318e` | Card reports Apache-2.0 and expressly requires attention to underlying terms. Mixed origins unresolved |
+
+## Offline formalization decision
+
+[Paper2Lean](https://arxiv.org/abs/2611.26272) motivates a dependency graph, independent semantic checks and frozen statement interfaces. [AutoformBot](https://arxiv.org/abs/2605.29955) motivates dependency scheduling for textbooks. Use a single offline pipeline. Do not launch agents. Keep the original LaTeX, version, authors, rights record, definitions, notation and assumptions private. Resolve prerequisites before translation. Measure meaning against the source before freezing each statement, then attempt proofs and cold checks. Never use kernel success as a fidelity label.
+
+[Kimina](https://huggingface.co/project-numina/Kimina-Autoformalizer-7B), [Goedel](https://huggingface.co/Goedel-LM/Goedel-Formalizer-V2-8B) and [StepFun](https://huggingface.co/stepfun-ai/StepFun-Formalizer-7B) show Apache-2.0 card labels. No teacher approved. Check pinned weights, base model, output terms and training provenance separately. For [arXiv](https://info.arxiv.org/help/bulk_data/index.html) start with official metadata, explicit versions and source-specific consent or grants. Standard distribution permissions stay YELLOW. No paper bulk acquisition or model execution in this stage.
