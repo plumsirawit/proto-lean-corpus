@@ -513,6 +513,27 @@
       },
       "staged_declarations": 3431,
       "protected_access": false
+    },
+    {
+      "d2": "bf907ea99c4099f56595c0b5322154c34a0b4d1ac616107e98da82ddf084fee1",
+      "integration": "2fefc79499968816a10e03f53d5ff94ae95f1eadada58700fc1da6207e88b2f3",
+      "staging": {
+        "sha256": "607d8dc6b84e95541786b7d614f9d6bb93fb678369711cbf7d16ab9230f5a410",
+        "strict": 3420,
+        "context": 11,
+        "submitted": false,
+        "uses": []
+      },
+      "separate": {
+        "receipt": "c550e2193ddf337acb1665cfb46e33fb4c78e2c0f1b13c8fc2918762a3a4bf00",
+        "strict": 823,
+        "additional_type_keys": 817,
+        "in_staging": false,
+        "uses": []
+      },
+      "protected_access": false,
+      "training_authorization": false,
+      "release_approved": false
     }
   ]
 }
