@@ -4,7 +4,7 @@ Ribeiro produces formal mathematics for the from-scratch Lean prover. Zahedi own
 
 **21 December 2026.** [Current D2 supply](READMISSION.md) in untrained v6 covers 3,060,919 dense content tokens, 47,323 distinct theorem types, 15,074 portable whole proofs and 729,858 response labels including overlapping suffixes. Replaced the previous layouts after correcting 32 proof masks. Count the three restored alternatives separately. They add no new statements. All seven seed-29 images regained internal data-rights eligibility. The original exposure includes 538 project-only proofs and 59 remaining discrepancies among 597 portability exceptions. No new training or weight release.
 
-AI-assisted mathematics is permitted under the [current rights policy](RIGHTS.md). Record attribution, licenses, source-specific restrictions and applicable teacher terms. [Earlier decisions](LINEAGE.json) remain in the audit trail. The [joint screening proposal](EXCLUSIONS.md) needs separate owner approval. No protected access.
+AI-assisted mathematics is permitted under the [current rights policy](RIGHTS.md). Record attribution, licenses, source-specific restrictions and applicable teacher terms. [Earlier decisions](LINEAGE.json) remain in the audit trail. The owner approved the [joint screening scope](EXCLUSIONS.md) and will name the independent evaluator later. Final code and snapshot digests still require approval. No protected access.
 
 ## Where the mathematics comes from
 

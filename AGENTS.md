@@ -27,3 +27,7 @@ Preserve attribution, tool and teacher provenance. A credit, co-author or recent
 Prioritize mathematical coverage and a useful handoff. Apply the [contamination proposal](docs/track_e/EXCLUSIONS.md) to synthetic fixtures only pending owner approval of limited audit authority. No protected inputs or queries on ribeiro or zahedi. Follow the [current roadmap](docs/track_e/README.md).
 
 For future proof projections bind UTF-8 statement, assignment and proof ranges to the outer Lean declaration value node. Never infer a proof start from a textual assignment. Keep project-only, local and compiled results distinct. Pin serializer, toolchain and semantic environment, retain re-elaboration inputs and preserve role disagreements. See [current candidate evidence](docs/track_e/PROFILES.md).
+
+## Pilot decision · 21 December 2026 15:40 UTC
+
+The owner approved the [joint screening scope](docs/track_e/EXCLUSIONS.md) for the exact 3,431 staged members and will designate an independent evaluator later. Keep all protected sets closed. Producer work can prepare candidate data and synthetic exercises. No submission, execution or protected comparison before independent custody and owner approval of the final code and snapshot digests. No new agents or expansion of this scope. Review the seven-day window before any handoff.

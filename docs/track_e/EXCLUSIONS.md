@@ -1,8 +1,14 @@
-# Independent contamination audit · proposed, access closed
+# Independent contamination audit · scope approved, execution pending
 
 No protected set has been opened or compared by this project. Acquisition, source review, isolated verification, deduplication and private packaging can proceed while exclusion is pending. The existing affirmative D2 route stays available for exact authorized training parents only. A new proof of an old theorem receives proof credit only. A positive parent grants no access to neighboring declarations.
 
-## Exact owner decision requested
+## Decision recorded 21 December 2026 · 15:40 UTC
+
+The owner approved the planned pilot and will name the independent evaluator later. The [joint request](https://github.com/plumsirawit/learned-variable-recurrence/blob/a0a9cdd/reports/track_d2/night/MORNING.md) narrows the earlier ceiling to exactly **3,431** linked Init and Batteries entries, 3,420 strict and 11 for context only. Pin the private staging manifest SHA-256 `607d8dc6b84e95541786b7d614f9d6bb93fb678369711cbf7d16ab9230f5a410`. No range extension. No submission or run has occurred.
+
+The one-run window ends conservatively at 15:40 UTC on 28 December. If the custodian, approved code and final snapshot digests are unavailable in that window, keep access closed and request a new window. No automatic extension. The evaluator must operate independently of both production sessions. Keep any missing-register preparation and manual review with separately designated and authorized personnel inside the evaluation boundary. The owner has not designated those personnel. No protected data, keys or membership queries on either production host.
+
+## Original request and limits
 
 Authorize **one nonadaptive pilot**, one owner-designated independent custodian in an isolated account, one frozen candidate manifest of up to 5,000 current Init and Batteries declarations, one run within seven days of approval. No extra agent launch. The owner must identify the custodian and approve the comparison code and snapshot digests before execution. Neither ribeiro nor zahedi production, training, inference or evaluation sessions receive benchmark access.
 

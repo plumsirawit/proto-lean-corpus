@@ -95,3 +95,17 @@ The first pool included integer GCD and natural coprimality, divisibility and LC
 For the full 100 local records per row, body counts were 73, 74 and 68 with median bytes 46, 41 and 32 and totals 4,555, 5,215 and 6,658. The 11 support differences have matching signatures. No separate original-project-only role has been established. Keep those cases out of the strict results. Costs are incremental trace costs only. Local and compiled checks belong to their original profiles.
 
 Two isolated passes over seven prefixes produced identical event records in 8.13 elapsed seconds, peak child RSS 1,008,500 KiB. Adapted [D2's MIT observer](https://github.com/plumsirawit/learned-variable-recurrence/blob/bf907ea/track_d2/Transitions.lean) for the file mount, main module and EOF handling. On a synthetic control one constructor created two goals and two focused actions closed them. For real records require the exact outer proof range, theorem name and axioms, then continuous goal identifiers and displays, action byte coverage through the end and a closed final state. Reject gaps, ambiguous outcomes, inactive steps and unexpected action text. These are **observed chains**. Independent replay with subsequent proof text withheld and student-surface review remain pending. No transition exports. Prioritize the finite sample for this next check, then seek less concentrated number theory and original field and geometry sources.
+
+## Answer-withheld replay · 15:42 UTC
+
+[Zahedi request](https://github.com/plumsirawit/learned-variable-recurrence/blob/e5c68e7/reports/track_e/STATUS.md). In a fresh networkless Lean process per action, pass only the original byte prefix before the action followed by a no-op `skip`. Match its canonical tactic node, declaration name and exact byte start. Compare its incoming goal count and full goal display to the earlier trace. Require a single matching observation. The later proof text never enters that process as part of the task. Unsolved goals on a diagnostic prefix are expected. This checks observed states, gives no terminal proof credit and does not authorize a student-visible transition. The toolchain and imported libraries remain the pinned release.
+
+| Multi-step slice | Chains fully matched | Matched boundaries | Failed | Unresolved | Wall seconds | CPU seconds |
+|---|---:|---:|---:|---:|---:|---:|
+| Finite counting and pairwise properties | 30/30 | 71/71 | 0 | 0 | 11.106 | 84.13 |
+| Number theory across modules | 6/6 | 17/17 | 0 | 0 | 2.410 | 18.25 |
+| Rational arithmetic | 11/11 | 32/32 | 0 | 0 | 10.274 | 69.30 |
+
+The new number theory sample cycles through four source files in path order, taking one distinct locally stable type per file per round in byte order until 100. The sample includes 40 integer GCD, 40 natural LCM, 14 coprimality and six divisibility records. Forty repeat the earlier path-ordered sample. Of 100, 95 also match compiled support. The strict subset has 76 distinct proof bodies, median length 46 bytes, 5,955 total body bytes, 47 term proofs and 48 observed chains with 59 steps. Two initial trace passes matched in 2.96 seconds total, 9.87 CPU seconds. This sample replaces the single-file estimate for planning. Keep rational arithmetic separate from abstract fields.
+
+The 120 probes used no GPU. Largest child RSS was 997,944 KiB. Controls observed goal counts of one, two and one. All observations stay private. No proof traces, protected queries, exposure decisions or changes to the primary inventory.

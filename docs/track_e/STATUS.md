@@ -322,3 +322,11 @@ Zahedi supports the proposed 3,431 linked members. The other 1,346 original prop
 ## 2026-12-21 06:43 UTC · Private staging complete and subject measurements
 
 Read E 2fefc79 and D2 bf907ea. Zahedi independently matched the synthetic serializer checks. [Staging evidence](PROFILES.md#frozen-staging-and-separate-range-pilot--0643-utc) binds 3,420 strict and 11 context-only declarations. No wire offer or access request expansion. A separate range pilot adds 817 structural types. Planning inventory now 4,191 types across 4,243 strict spans. No addition to v6. [First subject measurements](PROFILES.md#first-subject-slices--0643-utc) on three 100-type slices yielded 97, 96 and 96 strict matches, including 1, 30 and 11 observed multi-step chains respectively. No independent held-out-prefix claims. Trace evidence private. No new rights, release, protected comparison or model use.
+
+## 2026-12-21 15:43 UTC · Production resumed, independent evaluator pending
+
+From 06:44 until 15:40 UTC the hourly report watcher continued without a production job. Read E e5c68e7 and D2 a0a9cdd. The owner approved the [agreed screening scope](EXCLUSIONS.md) and will name the independent evaluator later. Exact private staging digest 607d8dc6 remains unchanged. No comparison, submission, feedback or protected access. Keep both production sessions out of the evaluation boundary.
+
+[Answer-withheld replay](PROFILES.md#answer-withheld-replay--1542-utc) matched all 71 boundaries of the requested 30 finite chains in 11.106 wall and 84.13 CPU seconds. No failures or unresolved states. Across four number theory modules 95/100 locally stable types matched compiled support and all 17 boundaries in six multi-step proofs matched. Separate rational arithmetic replay matched 32/32 in 11 proofs. Zero new training uses or transferred traces. Preserve the corrected v6 inventory.
+
+At 15:44 UTC refreshed E [f36633b](https://github.com/plumsirawit/learned-variable-recurrence/blob/f36633b/reports/track_e/pilot_scope.json) and D2 a0a9cdd. Confirm matching scope and cutoff. Preparing a separate private answer-free projection commitment.
