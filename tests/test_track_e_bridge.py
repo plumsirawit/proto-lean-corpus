@@ -196,3 +196,30 @@ def test_mathlib_extension_is_disjoint_and_exact():
         assert f"import all {module}\n" in bridge.query(module, ["probe"])
         with pytest.raises(ValueError):
             bridge.query(module + ".Unreviewed", ["probe"])
+
+
+def test_new_owner_probes_require_explicit_intake_modules():
+    dist = bridge.DISTRIBUTION_EXPANSION
+    math = bridge.MATHLIB_FRONTIER
+    assert len(dist) == 108 and len(math) == 242
+    assert dist.isdisjoint(
+        bridge.STD_LONG | bridge.STD_SAMPLE | bridge.DISTRIBUTION_SAMPLE
+    )
+    assert math.isdisjoint(
+        bridge.MATHLIB_SAMPLE
+        | bridge.MATHLIB_DOMAINS
+        | bridge.MATHLIB_BREADTH
+        | bridge.MATHLIB_EXTENSION
+    )
+    assert (
+        digest(sorted(dist))
+        == "e2bc715027d2e2ec3396ee1ba79cee6c59297f677c2ac495495731859a31a109"
+    )
+    assert (
+        digest(sorted(math))
+        == "f07fd30c33602e2ec03a54d61562b979508b3f2471b74b60f4f0c9ab5240411a"
+    )
+    for module in dist | math:
+        assert f"import all {module}\n" in bridge.query(module, ["probe"])
+        with pytest.raises(ValueError, match="outside sample"):
+            bridge.corroborate(module + ".Unreviewed", [{}], "")
