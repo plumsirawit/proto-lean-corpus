@@ -1,5 +1,7 @@
 # proto-lean-corpus
 
+**Track E on ribeiro** · [Production scope](docs/track_e/README.md) · [Handoff protocol](docs/track_e/INTERFACE.md) · [Offers](docs/track_e/STATUS.md). This branch is independent of the Euler extraction runs.
+
 A local, reproducible pipeline for assembling a Lean 4 **proof-discovery** corpus. The public data contract has exactly three typed Parquet tables: `problems`, `proofs`, and `provenance`. Multiple attempts, including invalid and incomplete proofs, stay associated with a fixed formal task. Original contributions to the processing code use the repository's Apache 2.0 license.
 
 ## Setup and fixture run
