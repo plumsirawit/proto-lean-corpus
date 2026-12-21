@@ -93,3 +93,12 @@ def test_followup_mathlib_grants_exclude_empty_nested_selection():
     assert all(s[4] == 0 and 0 < s[5] < s[2] for s in scopes)
     assert "e-screen-nesta-20261221-01" not in original._MATHLIB_BATCHES
     assert "e-screen-nesta-20261221-01" not in original._SCOPES
+
+
+def test_long_distribution_scopes_exclude_timed_out_group():
+    pilot = original._SCOPES["e-screen-distlongpilot-20261221-01"]
+    final = original._SCOPES["e-screen-distlongb-20261221-01"]
+    assert pilot[0] != final[0] and pilot[1] == final[1]
+    assert pilot[2:] == (12, 12, 0, 10)
+    assert final[2:] == (49, 49, 0, 43)
+    assert "e-screen-distlonga-20261221-01" not in original._SCOPES

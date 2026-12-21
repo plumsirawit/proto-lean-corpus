@@ -173,6 +173,22 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-distlongpilot-20261221-01": (
+        "64bf9befc03657d506c119672866360ea07618db16afcab3f532a0611aa30edf",
+        "03c488f0b064a7a69021ffbbc07cc9b9ec6c286048373dc181d7d6a6b97ac4bc",
+        12,
+        12,
+        0,
+        10,
+    ),
+    "e-screen-distlongb-20261221-01": (
+        "4e42be5c36d44492da1b5dfd56fde5a97e6dc78a68fd5d998dd7e7588284afe3",
+        "03c488f0b064a7a69021ffbbc07cc9b9ec6c286048373dc181d7d6a6b97ac4bc",
+        49,
+        49,
+        0,
+        43,
+    ),
     "e-screen-widetopology-20261221-01": (
         "d28f0d16146b6c9b3ff48307983875aeb464ede4da631fb206ff08e2febfc6af",
         "adc8e2135f44e40fe4e7b38667aa38170eed01112db3bcc1be3c698c28a91530",
