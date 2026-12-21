@@ -87,3 +87,54 @@ def test_implementation_patterns_preserve_map_and_set_roles():
         patterns.implementation_patterns(rows + rows)
     with pytest.raises(ValueError):
         patterns.implementation_patterns([("a", "Other", ["token"])])
+
+
+def test_nested_declaration_uses_outer_byte_offsets():
+    import json
+
+    from lean_corpus.track_e import boundary
+
+    raw = "section\ntheorem ex : (let α := True; α) := by\n  have h := True.intro\n  exact h".encode()
+    start = raw.index(b"theorem")
+    assign = raw.index(b":= by")
+    node = [start, assign, assign + 2, assign + 3, len(raw)]
+    output = "BOUNDARIES " + json.dumps([node]) + "\n"
+    (row,) = boundary.nested_proposals(raw, "file", output)
+    assert not list(library.proposals(raw.decode(), "file"))
+    assert row["body"] == library.sha(" by\n  have h := True.intro\n  exact h")
+    calls = []
+    for fresh in (False, True):
+        text, name = inventory.source(raw, row, fresh)
+        calls.append(
+            dict(
+                qualified=name,
+                source=library.sha(text),
+                uses=[],
+                axioms=[],
+                type_sha256="signature",
+                type_refs=[],
+                proof_refs=["True.intro"],
+            )
+        )
+
+    def join(proposal):
+        return inventory.observation(
+            raw, proposal, calls, None, revision="rev", path="file", environment="env"
+        )
+
+    item = join(row)
+    assert item["stable"] and not item["uses"]
+    assert (
+        boundary.reconcile(raw, item, boundary.parse(raw, output))["assignment"]
+        == node[1:3]
+    )
+    inner = raw.index(b":=")
+    with pytest.raises(ValueError):
+        join(dict(row, outer=[start, inner, inner + 2, inner + 3, len(raw)]))
+    with pytest.raises(ValueError):
+        join(dict(row, outer=[start, assign, assign + 1, assign + 3, len(raw)]))
+    with pytest.raises(ValueError):
+        join(dict(row, outer=None))
+    assert not list(
+        boundary.nested_proposals(raw.replace(b"exact h", b"-- text"), "file", output)
+    )

@@ -6,6 +6,7 @@ neither changes historical splits nor approves labels or exposure.
 
 import json
 from pathlib import Path
+import re
 
 from ..common import digest, file_hash
 from . import cold, library
@@ -50,6 +51,42 @@ def parse(raw: bytes, output: str):
         by_end[end] = span
         prior = end
     return by_end
+
+
+def nested_proposals(raw: bytes, module: str, output: str):
+    """Use the Lean driver's outer node for targets missed by the single-assignment scan."""
+    for span in parse(raw, output).values():
+        if len(span) != 5:
+            continue
+        start, assign, after, term, stop = span
+        decl = raw[start:stop].decode()
+        match = library.START.match(decl)
+        if (
+            not match
+            or decl.count(":=") < 2
+            or stop - start > 4096
+            or library.UNSAFE.search(decl)
+            or raw[after:term].strip()
+            or re.search(
+                r"(?<!\w)" + re.escape(match["name"]) + r"(?!\w)",
+                decl[match.end("name") :],
+            )
+        ):
+            continue
+        yield dict(
+            module=module,
+            name=match["name"],
+            start=start,
+            stop=stop,
+            declaration=sha(decl),
+            prefix=sha(raw[:start].decode()),
+            name_offset=match.start("name"),
+            header=sha(raw[start:assign].decode()),
+            body=sha(raw[after:stop].decode()),
+            body_bytes=stop - after,
+            source_bytes=stop - start,
+            outer=span,
+        )
 
 
 def reconcile(raw: bytes, row, by_end):

@@ -7,7 +7,7 @@ inferred from a theorem key or a successful compiler check.
 from collections import Counter
 
 from ..common import digest
-from . import internal, library, structure
+from . import boundary, internal, library, structure
 from .init_audit import source
 from .logic import AXIOMS, require
 
@@ -32,7 +32,31 @@ def observation(raw, row, calls, compiled, *, revision, path, environment):
         "scope changed",
     )
     span = raw[row["start"] : row["stop"]].decode()
-    header, body = span.split(":=")
+    if "outer" in row:
+        # The caller still replays boundary.inspect independently before staging.
+        node = row["outer"]
+        require(
+            isinstance(node, list)
+            and len(node) == 5
+            and all(type(x) is int for x in node),
+            "invalid outer node",
+        )
+        start, assign, after, term, end = node
+        require(
+            (start, end) == (row["start"], row["stop"])
+            and 0 <= start < assign < after <= term < end <= len(raw)
+            and raw[assign:after] == b":=",
+            "outer node drift",
+        )
+        boundary.reconcile(
+            raw,
+            dict(row, offsets=[start, end], key=row["declaration"]),
+            {end: node},
+        )
+        header = raw[start:assign].decode()
+        body = raw[after:end].decode()
+    else:
+        header, body = span.split(":=")
     require(
         library.sha(header) == row["header"]
         and library.sha(body) == row["body"]
