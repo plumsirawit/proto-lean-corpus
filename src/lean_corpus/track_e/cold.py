@@ -27,7 +27,10 @@ def run(
     native_binary: Path | None = None,
     project_module: str | None = None,
     stdin: bool = False,
+    legacy_module: str | None = None,
 ) -> tuple[str, dict]:
+    if legacy_module is not None and (not structural or native_binary is not None):
+        raise ValueError("legacy mode requires the interpreted inspector")
     if project_module is not None:
         if (
             structural
@@ -88,6 +91,11 @@ def run(
             )
         elif structural:
             driver = Path(__file__).with_name("Inspect.lean").resolve(strict=True)
+            if legacy_module is not None:
+                from .legacy import driver as expand
+
+                driver = Path(directory) / "Inspect.lean"
+                driver.write_text(expand(toolchain, legacy_module))
             bindings.extend(["--ro-bind", str(driver), "/Inspect.lean"])
         if paths:
             bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])

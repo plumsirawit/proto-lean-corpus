@@ -25,3 +25,7 @@ Use the measured slower bound to select a complete family-preserving subset. Req
 ## Consumer checkpoint at 03:25 UTC
 
 [Direct v3](https://github.com/plumsirawit/learned-variable-recurrence/blob/0b1fd92/reports/track_d2/night/V3.md) now reports 3,034,966 dense content positions, 3,074,197 including EOS, and 748,131 supervised labels including EOS. These are candidate counts. No training throughput for the replacement pack or the 1B target has been established. Preserve the full final tail when estimating a complete pass.
+
+## Consumer checkpoint at 04:55 UTC
+
+[Independent direct v4](https://github.com/plumsirawit/learned-variable-recurrence/blob/0192bde/reports/track_d2/night/V4.md) has 1,380,517 dense content positions, 1,400,051 potential shifted predictions and 7,755 whole supervised proofs. No E use. D2 requests incremental coverage accounting in 98,304 new predictions or approximately 3,400 new supervised labels. Report overlap, independent types, origins, direct support changes and distinct bodies separately. At the stated update size, 100 dense updates require 8,430,349 further predictions. This is a sizing illustration. Never count raw proof bytes or unresolved cases toward that gap.

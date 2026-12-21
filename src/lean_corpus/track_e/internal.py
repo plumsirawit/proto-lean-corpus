@@ -18,7 +18,7 @@ def pins():
     )
 
 
-def inspect(tools, source, name, libs=(), *, native_binary=None):
+def inspect(tools, source, name, libs=(), *, native_binary=None, legacy_module=None):
     require(
         re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name) and "\0" not in source,
         "invalid request",
@@ -30,6 +30,7 @@ def inspect(tools, source, name, libs=(), *, native_binary=None):
         compact_stack=native_binary is None,
         structural=True,
         native_binary=native_binary,
+        legacy_module=legacy_module,
     )
     require(
         output.startswith("TRACK_E ")
@@ -51,7 +52,14 @@ def inspect(tools, source, name, libs=(), *, native_binary=None):
         and "…" not in result["signature"],
         "invalid type",
     )
+    if legacy_module:
+        require("interface_axioms" in result, "missing import audit")
     return dict(
+        **(
+            dict(interface_axioms=sorted(result["interface_axioms"]))
+            if legacy_module
+            else {}
+        ),
         source=sha(source),
         output=sha(output),
         cost=cost,
