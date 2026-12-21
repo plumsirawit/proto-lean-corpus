@@ -1,4 +1,4 @@
-"""One fresh Linux sandbox per Lean invocation. No project or home mounts."""
+"""One fresh Linux sandbox per Lean invocation. Only named compiler library mounts, never home."""
 
 import os
 from pathlib import Path
@@ -7,11 +7,20 @@ import tempfile
 import time
 
 
-def run(toolchain: Path, source: str) -> tuple[str, dict]:
+def run(
+    toolchain: Path, source: str, libraries: tuple[Path, ...] = ()
+) -> tuple[str, dict]:
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
         task = Path(directory) / "Task.lean"
         task.write_bytes(source.encode())
+        bindings, paths = [], []
+        for i, library in enumerate(libraries):
+            mount = f"/lib{i}_lean"
+            bindings.extend(["--ro-bind", str(library.resolve(strict=True)), mount])
+            paths.append(mount)
+        if paths:
+            bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])
         command = [
             "/usr/bin/prlimit",
             "--as=8589934592",
@@ -54,6 +63,7 @@ def run(toolchain: Path, source: str) -> tuple[str, dict]:
             "--ro-bind",
             str(task),
             "/Task.lean",
+            *bindings,
             "--proc",
             "/proc",
             "--size",
