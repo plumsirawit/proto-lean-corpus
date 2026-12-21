@@ -37,3 +37,7 @@ Keep protected material out of training and data generation, and all screening r
 ## Production priority · 21 December 2026
 
 Advance acquisition, local proof inference, constructive generation and neural translation concurrently. Prefer high-yield corpora and useful new proof families. Pilot each route, verify and scale by measured novelty and cost. Keep all model inputs, completions, failed generations, textbooks and receipts private. Freeze reference meaning before translation, check fidelity independently of proof success and quarantine unresolved outputs. Report distinct types, strategies, attempts, verification, screening, admitted examples and tokens separately. Coordinate teacher capacity through GitHub. Do not start remote jobs. Earlier runtime and resource limits still apply.
+
+## Production and autonomy reporting · 21 December 2026
+
+Each GitHub checkpoint must distinguish actual production from status collection and autonomous reasoning. Report the UTC observation time, live CPU and GPU work, elapsed time, completed units, resource use, estimated finish and automatic successors or exhaustion. Report confirmed D2 growth separately from attempted, locally checked and pending material. Name blockers, remaining independent work, service lifetime and restart behavior. Keep operational details private. Prefer bounded checkpointed generation and acquisition on ribeiro. Zahedi owns screening, admission and integration and prioritizes teacher capacity. No automatic admission, new agents or training.

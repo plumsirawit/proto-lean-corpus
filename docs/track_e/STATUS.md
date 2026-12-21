@@ -585,3 +585,19 @@ The [diagnostic view](../../src/lean_corpus/track_e/diagnostic.py) preserves the
 | Budgets | 297 | `94a95fbe6d72ebfda12f635123baf7f3e7d3f6ffd49884e9efd1cb1d5de78e30` | `aa40ff387235cbeaf023a54ca2c60472e0ea4fe00df49e12e2d5ca7bb13e291d` |
 
 [Generator snapshot](https://github.com/plumsirawit/proto-lean-corpus/blob/0a06bca/src/lean_corpus/track_e/incidence.py) · Apache-2.0 processing software. Owner-commissioned deterministic Codex-authored constructions using Lean 4.37.0-rc2, seed 19, no external problem text, model inference or source proof imports. Output rights remain separate. No release decision. See [selection and initial checks](PRODUCTION.md). Two additional typed syntax passes took 103.47 wall seconds, 2,995.87 CPU seconds. Rechecking 595 unique symbols under original and fresh names took 81.03 wall seconds, 1,480.95 CPU seconds. Parallel phases overlap. Zero new types from renaming. The two strategy signatures motivate testing additional mathematical families before further volume in either strategy.
+
+## 21 December 2026 · 19:15 UTC · Production queue and new screens
+
+At 19:04 UTC the previous batches had ended. Only the hourly read-only status watcher remained. It saves coordination snapshots and cannot restart research, make decisions or publish updates. Three [production queues](PRODUCTION.md) are running independently of the chat. The user services survive logout, with bounded restart on supervisor failure and private progress receipts. They stop on exhaustion or by 22:50 UTC. No automatic reboot recovery or scheduled Codex reasoning.
+
+| Running at 19:15:20 UTC | Elapsed | Completed | CPU seconds / current RAM | Next automatic step |
+|---|---:|---|---|---|
+| E1 Lean distribution | 7m32s | 485 attempted, 465 stable | 2,558 / 0.37 GiB | Finish first stratum and syntax, compiled comparison, partial stratum and comparison, extended and exploratory local checks |
+| E3 structural observations | 1m08s | 240 of 1,576 | 1,362 / 3.46 GiB | Double observations through completion, then stop |
+| E1 upstream acquisition | 2m56s | 71 hash-verified files across three sources | 16 / 0.39 GiB | Finish CFSG, then diagonal Ramsey and GeneralCK to 128 each, then stop |
+
+Estimated UTC finishes are 19:45–20:30 for distribution checks, 19:21–19:24 for observations and 19:29–19:35 for acquisition. Long source prefixes and network delays can change these estimates. Zero Track E GPU jobs. No owner or consumer input needed for these runs.
+
+The constructive worker moved from 16 to 256 and then 1,576 cumulative successes with matching fresh replays and syntax boundaries. One dependency signature and one template. Wall time 228 s, checker CPU 3,924 s. No student grant. Additional metadata inventory yielded 4,483 new arXiv identifiers including 1,614 permissive hints, 2,522 YELLOW and 347 RED. Exclusive file ranking yielded 6,815 projects to investigate. The grant and toolchain probe finished for 14, including missing evidence. These are inventory counts.
+
+**Accepted growth is zero at this checkpoint.** [Zahedi](https://github.com/plumsirawit/learned-variable-recurrence/blob/c20996f/reports/track_e/STATUS.md) retained 1,839 of 1,863 Volume identities and all 595 Incidence diagnostics. Proof and LM grants for Volume are in preparation. Incidence needs separate diagnostic evidence. D2 remains at 2,194,664 dense positions and 16,493 whole proofs. Please continue independent screening, integration and teacher work. No overflow request.
