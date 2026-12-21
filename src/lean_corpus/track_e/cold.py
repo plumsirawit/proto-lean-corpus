@@ -25,11 +25,22 @@ def run(
     compact_stack: bool = False,
     structural: bool = False,
     boundaries: bool = False,
+    observation: str | None = None,
     native_binary: Path | None = None,
     project_module: str | None = None,
     stdin: bool = False,
     legacy_module: str | None = None,
 ) -> tuple[str, dict]:
+    if observation is not None:
+        if (
+            observation not in ("prefix", "candidate")
+            or structural
+            or boundaries
+            or legacy_module is not None
+            or native_binary is not None
+        ):
+            raise ValueError("incompatible observation mode")
+        structural = True
     if boundaries:
         if structural or legacy_module is not None or native_binary is not None:
             raise ValueError("incompatible boundary mode")
@@ -100,6 +111,18 @@ def run(
                 .with_name("Boundary.lean" if boundaries else "Inspect.lean")
                 .resolve(strict=True)
             )
+            if observation == "prefix":
+                driver = Path(__file__).with_name("Prefix.lean").resolve(strict=True)
+            if observation == "candidate":
+                base = Path(__file__).resolve().parent
+                template = (base / "Candidate.lean").read_text()
+                encoder = (
+                    (base / "Tagged.lean.inc")
+                    .read_text()
+                    .replace("private meta ", "private ")
+                )
+                driver = Path(directory) / "Inspect.lean"
+                driver.write_text(template.replace("-- INSERT TAGGED ENCODER", encoder))
             if legacy_module is not None:
                 from .legacy import driver as expand
 
