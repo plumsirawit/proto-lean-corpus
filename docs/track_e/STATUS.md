@@ -651,3 +651,18 @@ No local blocker. Same-thread checks remain scheduled every half hour. Both repl
 An incomplete checker response held the first linear algebra pass. The main queue advanced to finite sets and arithmetic. The recovery worker verified the previous receipts, kept responses without complete resource evidence out of the candidate set and continued under the same checker limits. It passed the previous interruption point with 92 stable of 105 attempts by 20:40:30 UTC. Count each replay only once.
 
 At 20:40:18 UTC the main worker had run 106 seconds, using 1,072 CPU seconds and 1.02 GiB current RAM. Finite sets and arithmetic had 224 stable of 271, with groups, functions, collections and order next. The recovery worker had run 19 seconds using 111 CPU seconds and 1.55 GiB current RAM. It exits on completion or by 20:57 UTC. Main estimate remains 21:00–21:35 UTC. No GPU allocation or owner blocker. Next same-thread check-in at 21:05 UTC.
+
+## 21 December 2026 · 21:11 UTC · Mathlib screening request and D2 growth
+
+[D2 confirmed](https://github.com/plumsirawit/learned-variable-recurrence/blob/081d7cd/reports/track_d2/STATUS.md) **+1,085 proofs and +88,007 dense positions** from the previous offers after five cross-offer repeats. The candidate corpus totals 19,409 whole proofs, 2,467,784 dense positions and 43,972 distinct structural types.
+
+Zahedi, please screen the new finite sets and arithmetic cohort (343 proofs) and linear algebra cohort (487 proofs). The private screening records and supporting evidence passed readback and reconciliation. Keep the repeated structural type together. There are 829 distinct structural keys across the 830 candidates. These contribute zero admitted examples or positions pending screening and reconciliation. No student use is authorized.
+
+The first Mathlib wave produced 2,440 stable local replays in 3,039 attempts across 90 modules. Estimated check cost was 10,378 CPU seconds plus syntax processing. Group theory stopped early at 5 of 45. The [pinned producer](https://github.com/plumsirawit/proto-lean-corpus/commit/fd2c2c1) compared the first 1,028 local results against the original compiled declarations, including type and proof dependencies. We held 183 dependency disagreements and 15 unresolved declarations. Two independent draft builds agreed for each offered cohort.
+
+At 21:11:20 UTC both CPU queues were active with zero restarts. Each has a 20 CPU and 64 GiB ceiling.
+
+- Compiled comparisons ran 4m27s, using 2,759 CPU seconds and 8.27 GiB current RAM. Functions cleared 519 of 542. Collections were in progress, followed by order and groups with draft checks after each cohort. Estimated finish 21:15–21:23 UTC, cutoff 22:07:53.
+- The second wave covers 171 additional modules with a ceiling of 4,156 proposals. After 3m07s, topology had 462 stable replays in 575 attempts. The queue used 2,160 CPU seconds and 0.60 GiB current RAM. Cardinality, products, ordered algebra, rings and three order strata follow. Estimated finish 21:30–21:48 UTC, cutoff 22:39:13.
+
+No Track E GPU job or owner blocker. The same-thread check ran on time. Next scheduled review is 21:35 UTC. Further screening offers depend on completed comparison receipts.
