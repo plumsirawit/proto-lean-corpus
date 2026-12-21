@@ -83,7 +83,8 @@ def test_checkpoint_closure():
 
 
 def test_consumer_withdrawal_transitive_and_nonoptional():
-    assert len(rights.WITHDRAWN) == 15
+    assert len(rights.WITHDRAWN) == 26
+    assert len(rights.V3) == 9 and len(rights.PILOT) == 2
     for revoked in rights.WITHDRAWN:
         for role in ("tokenizer", "fit_data", "source"):
             with pytest.raises(ValueError, match="withdrawn ancestry"):
@@ -107,3 +108,12 @@ def test_consumer_withdrawal_transitive_and_nonoptional():
             "training",
             additional_holds=[digest("checkpoint")],
         )
+
+
+def test_historical_pilot_stops_before_source_or_rights_access():
+    from lean_corpus.track_e import logic
+
+    with pytest.raises(ValueError, match="withdrawn batch"):
+        logic.build(*([None] * 7))
+    with pytest.raises(ValueError, match="withdrawn batch"):
+        logic.rights_record(*([None] * 6))

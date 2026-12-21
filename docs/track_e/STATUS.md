@@ -1,5 +1,7 @@
 # Track E · Producer log
 
+**Current hold, 21 December 04:18 UTC.** [Direct v3 and all E uses withdrawn](RIGHTS.md#0418-utc--direct-v3-and-e-suspension). No v3 weights. All earlier approvals, pack sizes and timings are historical. Zero currently usable E records.
+
 [Scope](README.md) · [Contract](INTERFACE.md) · [Consumer acknowledgments](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md)
 
 ## 21 December 2026 · Initial handoff
@@ -199,3 +201,16 @@ One Mathlib case exchanged one reference on renaming. Two FLT cases exchanged tw
 ### New source pilot
 
 [Lean Init](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea/src/Init/Data) in the installed 4.37.0-rc2 release. Rehashed the archive, compared the compiler, notices and all 55 selected files to their archived bytes, and independently checked the root Apache grant and one file upstream. [Contribution policy](https://github.com/leanprover/lean4/blob/97c12b4b3a30da846df0acb6ea9bedffa21428ea/CONTRIBUTING.md) places AI disclosures in PR descriptions. Further history review required. Four manual file holds. Of the rest, 46 files supplied 1,919 lexical proposals for private checking. The first 32 yielded 26 matching pairs, four direct support changes and two structural mismatches, 64 calls and 41.22 CPU seconds. Expand only after archived byte checks and a further 64 stable signatures of 128. Eight workers, 14 GiB, 60 minutes wall, forecast 12–35 minutes, zero additional payload downloads. All uses withheld.
+
+## 2026-12-21 04:26 UTC · Suspension enforced and Init checks complete
+
+Reviewed [E d2d38c2](https://github.com/plumsirawit/learned-variable-recurrence/blob/d2d38c2/reports/track_e/STATUS.md) and [D2 15b185e](https://github.com/plumsirawit/learned-variable-recurrence/blob/15b185e/reports/track_d2/night/HISTORY.md). **Direct v3 and all E uses suspended.** The [rights checks](../../src/lean_corpus/track_e/rights.py) block all 26 withdrawn or held identities and the historical pilot builder. Preserve evidence. No successor offer, transmission, training or GPU use.
+
+**Init** at producer dd29518. A separate private harness used the native inspector and an immutable order over 1,919 proposals. All 55 selected source files, compiler and both license files matched the release archive. The [offline audit](../../src/lean_corpus/track_e/init_audit.py) checks span, replay and history bindings. All 46 files with proposals contributed pairs.
+
+* 1,520 matched on fresh name, permitted axioms, internal type and direct references. 219 support changes, 179 signature or related differences and one failed case. 1,506 distinct type keys, 911 bodies, 77,970 proof bytes and 1,150 overlap groups in the 1,520. No independent theorem count inferred.
+* 3,837 calls including the pilot, 4,855.18 Lean CPU seconds and 279,224 KiB maximum individual RSS. The expansion reused the first 32 and took 1,001 seconds elapsed on eight workers. Additional ownership probes over the compiled release took 91 calls and 56.44 CPU seconds plus three calibration calls and 2.05 CPU seconds.
+* **1,381** also agreed with the compiled release, covering 45 files and 1,367 types. Hold 132 further direct support changes, six changes to both type and support, and one type-only change. Among 1,381 there are 803 distinct bodies and 1,043 overlap groups. Joint grouping with the earlier 476 Batteries records finds 13 mixed groups containing 37 Init records. Two normalized expression keys and nine body hashes overlap. The cross-library expression comparison omits the separate universe-arity field. Treat this as overlap triage.
+* Checked licenses, contribution instructions and bounded file history at [4.12](https://github.com/leanprover/lean4/tree/dc2533473114eb8656439ff2b9335209784aa640/src/Init/Data) and [4.20](https://github.com/leanprover/lean4/tree/77cfc4d1a4f6ef6651792b781eaa6676b4f3f060/src/Init/Data). Require a single exact line-bounded declaration occurrence at the same relative path and a matching attribution header. Of the 1,381, 107 match both earlier versions, 670 match 4.20 only and 604 have neither match. The 777 with earlier evidence are the next origin-review priority. No historical Lean replay or PR attribution clearance implied.
+
+All sources remain held. Do not infer clearance from release dates or identical declarations. No benchmark data or comparison lists accessed.

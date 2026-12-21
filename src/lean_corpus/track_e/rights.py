@@ -5,8 +5,8 @@ from ..common import digest
 
 POLICY = "track-e/rights-v1"
 # Consumer 85dc505, reports/track_d2/night/withdrawal.json, effective
-# 2026-12-21T03:16:14Z. The raw Track E offer is outside this withdrawal.
-WITHDRAWN = frozenset(
+# 2026-12-21T03:16:14Z. First withdrawal. Further holds below.
+SEED29 = frozenset(
     [
         "be7b07d16de527043e6392b1fcc5cbd94605cfd6edfa38fdfef4f1a848c90b50",
         "a3682b8ada564f1d06693863e9c71a6413b6b77eb6edf165fc2dd18fa350c3b4",
@@ -25,6 +25,38 @@ WITHDRAWN = frozenset(
         "40a3a3a66c58f3d1837e72b3cbcbc07ade73f08a000bc3591bed5460be572eb6",
     ]
 )
+# Consumer 15b185e, reports/track_d2/night/history_hold.json, effective
+# 2026-12-21T04:18:02Z. No new use of any descendants.
+V3 = frozenset(
+    [
+        "53226cef83b5fc97a65fbc7dd96301ea49c669339d9a25071096b1b2387356d3",
+        "2ff3bb1e5a0d01bf1e959f6e7863826bd0f6f9063d6a994bfb14b21cd97e28aa",
+        "243795e91180fcefa382da91968bedd2018998efecdcb29faa9ae515a72568dd",
+        "4ee45a30553171191db8581dbf3237359f64bb9babd8b50cd33c3ed402992261",
+        "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "05ce03a43f2abed3a6bd6b3fb0c8e712bcea0b0c171a41baade5f11b1d65dccc",
+        "abd0e6c1db4e9dfdfff2a7f374a1279caae5f6c77994334cedcce0f393984b52",
+        "37d10eb11b2344bd40a7fff6a712dd449ea0ad9959f20e92af01e1ef6ef8a26c",
+        "26ae098fdc39459754ca71829177ba5755db6fd3021c0a6c792e8b2c42b66e32",
+    ]
+)
+# Producer hold on the original manifest and detached rights receipt per
+# integration d2d38c2. Preserve bytes for private audit only.
+PILOT = frozenset(
+    [
+        "d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56",
+        "e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952",
+    ]
+)
+WITHDRAWN = SEED29 | V3 | PILOT
+HELD_BATCHES = frozenset({"e-logic-20261221-01"})
+
+
+def require_active(batch):
+    if batch in HELD_BATCHES:
+        raise ValueError("withdrawn batch")
+
+
 GREEN = {
     "MIT",
     "Apache-2.0",

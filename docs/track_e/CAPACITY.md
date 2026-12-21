@@ -1,5 +1,7 @@
 # Sizing a complete training pass
 
+**Current hold, 21 December 04:18 UTC.** [Direct v3 and all E uses withdrawn](RIGHTS.md#0418-utc--direct-v3-and-e-suspension). No v3 weights. All earlier approvals, pack sizes and timings are historical. Zero currently usable E records.
+
 Plan a versioned core that fits one measured training pass. Keep independently useful verified work beyond the pass budget in separate private, indexed batches. Preserve distinct strategies for later experiments. Default to one representative per theorem family before adding secondary paths. Measure topic balance, statement diversity, proof lengths, dependency reuse and success over cheap automation within each batch. Do not extrapolate from compressed bytes or proof attempts. A small pack cannot establish adequacy for the 1B model.
 
 ## What has been measured

@@ -163,6 +163,7 @@ def check_target(tools, libs, prefix, header, name):
 
 
 def rights_record(checksum, review, license_text, source, receipts, commit):
+    rights.require_active(BATCH)
     require(wire.sha(license_text) == LICENSE, "license text")
     nodes = {}
 
@@ -236,6 +237,7 @@ def rights_record(checksum, review, license_text, source, receipts, commit):
 
 
 def build(root, commit, tools, project, note, review, approved):
+    rights.require_active(BATCH)
     require(re.fullmatch("[a-f0-9]{40}", commit), "commit")
     decision, targets = inputs(project, note, review, approved)
     pins, libs = environment(project, tools)
