@@ -226,3 +226,27 @@ The [4.24 release](https://github.com/leanprover/lean4/tree/797c613eb9b6d4ec95db
 The first 32 diagnostics failed because Lean 4.24 disallows the printed axiom command under a module header. 32.59 CPU seconds. A second diagnostic stopped when the module interface represented imported proofs as axioms. The [version-specific inspector](../../src/lean_corpus/track_e/legacy.py) now elaborates the original source first, then opens the complete compiled imports in a separate environment to [audit the underlying axioms](../../src/lean_corpus/track_e/ImportAudit.lean.inc). Require matching imported owner, level parameters and type. Retain the interface names and the actual foundations separately. An isolated synthetic module with a correct imported theorem passed, a second theorem hiding an unsupported axiom failed. Additional controls checked fresh naming, binder visibility, invalid proofs and placeholders.
 
 The corrected 32-case pilot across 32 files passed all 64 calls, 164.50 CPU seconds. Reuse only matching receipts. At least 80 matching pairs of the first 128 required to expand. Eight workers, 16 GiB, 50 minutes maximum and 3 CPU hours. Zero GPU. No claim of cross-version equivalence from matching printed text.
+
+## 2026-12-21 05:26 UTC · Historical agreement and relation translation
+
+Reviewed E e6dfbc1 and D2 64bc801. V4 is an untrained consumer candidate. No active E lineage, new offer or student use. The 4.37 consumer verified eight imported-axiom controls twice. Reuse of frontend state improved trusted trace timing. Retain independent cold checks for final verification.
+
+### Historical Lean 4.24 at producer f7472d2
+
+All 128 pilot pairs passed, then 1,189 of the full 1,190. One fresh proof had changed support. 2,380 calls, 9,156.48 CPU seconds including the first pilot, 1,490.93 elapsed seconds for the expansion and 1,060,516 KiB maximum individual RSS. All historical results are private. Cross-version agreement requires an identical internal type key, type references, direct proof references and transitive axiom list, in addition to the prior exact declaration, name and current compiled checks. This is a conservative screening metric, not proof of independence.
+
+| Comparison among 1,189 | Count |
+|---|---:|
+| All four fields match | 516 |
+| Only direct proof references differ | 370 |
+| Direct references and axioms differ | 207 |
+| Only axioms differ | 92 |
+| Type key differs, with or without reference changes | 4 |
+
+Independent non-module queries of installed 4.24 artifacts confirmed 1,186, including all 516 cross-version matches. Two further direct reference differences and one combined difference. 75 calls, 98.52 CPU seconds including 4.16 seconds for 53 pilot declarations. An earlier three-query attempt stopped at an incompatible string operation. No protected data inspected. Of 516, 125 have missing historical PR bindings on their paths. Other credits, missing PRs, dependencies, portability and exposure still require review. The 516 span 33 files, 515 type keys, 317 bodies, 17,868 proof bytes and 402 overlap groups. Zero granted uses. Preserve the project prefix. No imports-only interchangeability claim.
+
+### Textbook relations
+
+[The Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb/content/sets-functions-relations/relations) by [The Open Logic Project](https://openlogicproject.org/people/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Adapted four propositions and underlying relation definitions for a private [edition-specific translator](../../src/lean_corpus/track_e/relations.py). The two order transformations retain their additional total-order clauses. One exercise referring to the same proposition adds zero credit. Interpret class equality extensionally. Keep generated proofs separate from the informal source proofs. No explicit AI consent established. No neural teacher inference. Codex-assisted software and repair remain review-only.
+
+Lean predicates and a separate graph oracle agreed on the premise and result vectors for each of 531 directed relations on labeled domains of size zero through three, 2,124 cases across four statements. Three paired proofs with grind. Five tactics failed on the fourth until the quantified hypothesis was instantiated at both endpoints. Fixed target hashes. Clean repeat matched all finite outputs and all eight proof output hashes in 13 calls using 3.85 CPU seconds. Initial finite checks 1.86 CPU seconds, initial 11 proof attempts 2.27 CPU seconds, paired repair 0.40 CPU seconds, plus one diagnostic. All four proofs reference generated helpers whose direct names differ on renaming. Keep these as translation diagnostics, with no support-invariance, proof-diversity or general semantic fidelity claim. Twelve paired textbook statements to date. Zero human fidelity signoffs, approved uses or GPU seconds.

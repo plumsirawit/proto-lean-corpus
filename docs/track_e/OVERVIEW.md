@@ -6,18 +6,18 @@ Ribeiro produces private formal mathematics for the from-scratch Lean prover. Za
 
 **Consumer correction at 03:16 UTC.** [Seed 29 and its tokenizer are withdrawn](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/night/ORIGIN.md). This includes the first tokenized projection of the raw pilot. [Direct v3](https://github.com/plumsirawit/learned-variable-recurrence/blob/0b1fd92/reports/track_d2/night/V3.md) uses a fresh vocabulary and includes 2,004 reassessed historical parents, with no new training run. Clearance for new families remains unresolved.
 
-**First handoff, 21 December 2026.** The consumer accepted the synthetic fixture and independently replayed three alternative proofs on one known Mathlib family. These remain staged. They contributed zero new statements, zero tokenizer inputs and zero training examples to the completed D2 demonstration. New library families still require an approved blind exclusion decision. See the [producer log](STATUS.md) and [consumer decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) for subsequent changes.
+**First handoff, 21 December 2026.** The consumer accepted the synthetic fixture and independently replayed three alternative proofs on one known Mathlib family. All E uses were later suspended. They contributed zero new statements, zero tokenizer inputs and zero training examples to the completed D2 demonstration. New library families still require an approved blind exclusion decision. See the [producer log](STATUS.md) and [consumer decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) for subsequent changes.
 
 ## Where the mathematics comes from
 
 | Route | Current evidence and decision |
 |---|---|
-| Mathlib | The first pilot used explicit training-only identifiers from D2. The fresh direct v3 candidate covers 15,448 supervised parents. Investigate documented origin holds without weakening the policy. |
-| Batteries and Imperial College FLT | Independent Lean libraries under review. Check file rights and model contributions, reconstruct pinned dependencies and replay proofs. All candidates stay private while exposure is unresolved. |
+| Mathlib | The first pilot used explicit training-only identifiers from D2. The independent [direct v4](https://github.com/plumsirawit/learned-variable-recurrence/blob/0192bde/reports/track_d2/night/V4.md) candidate has 7,755 supervised proofs and no E data. Investigate documented origin holds without weakening the policy. |
+| Lean Init, Batteries and Imperial College FLT | Independent releases and libraries under review. Check file rights and model contributions, reconstruct pinned dependencies and replay proofs. All candidates stay private while exposure is unresolved. |
 | MathCorpus lean-source | Index of 11,365 revisions. Locate upstream versions and check each file. Sampled projects include FLT, Ray, Sphere Eversion, PFR and Tau Ceti. Ray and Sphere Eversion need more attribution evidence. |
 | OProofs | Five sampled shards contained 388,193 rows. After coarse holds, 208,453 distinct statement strings remain. Most responses contain whole declarations. Source, teacher, target alignment and contamination checks remain open. |
 | Goedel Pset and SFT, NuminaMath-LEAN, Lean-Workbook, FineLeanCorpus and Nemotron | Inventory and historical evidence only. Separate goals from proofs, resolve underlying terms and recover exact environments. Keep share-alike material in separate review. |
-| Generated and translated mathematics | First use deterministic Lean methods on approved targets. Explore constructive generators and eligible LaTeX sources separately. Check meaning independently of proof success. Two [textbook pilots](STATUS.md) translated eight elementary set and function statements. No bulk paper or neural teacher run. |
+| Generated and translated mathematics | First use deterministic Lean methods on approved targets. Explore constructive generators and eligible LaTeX sources separately. Check meaning independently of proof success. Three [textbook pilots](STATUS.md) translated twelve statements on sets, functions and relations. No bulk paper or neural teacher run. |
 
 The [survey](SURVEY.md) links source revisions and measurements. Distinct strings, successful replays, independent families, accepted rows and consumed tokens measure different things.
 
