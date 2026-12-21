@@ -29,6 +29,10 @@ MATHLIB_SAMPLE = frozenset(
         "Mathlib.LinearAlgebra.AffineSpace.Ordered",
     }
 )
+STD_SAMPLE = frozenset(
+    f"Std.Data.{name}.Lemmas"
+    for name in ("TreeSet", "HashSet", "ExtTreeSet", "ExtHashSet", "TreeMap", "HashMap")
+)
 
 
 def pins():
@@ -46,6 +50,7 @@ def pins():
 def query(module, names):
     require(
         module in MATHLIB_SAMPLE
+        or module in STD_SAMPLE
         or re.fullmatch(
             r"(?:Init|Batteries)\.Data(?:\.[A-Za-z][A-Za-z0-9_]*)+", module
         ),
@@ -121,8 +126,12 @@ def join(module, rows, output):
 
 def corroborate(module, rows, output):
     """Compare local pairs with their compiled owners, retaining disagreements."""
-    require(module in MATHLIB_SAMPLE and rows, "outside sample")
+    require(
+        (module in MATHLIB_SAMPLE or module in STD_SAMPLE) and rows, "outside sample"
+    )
     path = module.replace(".", "/") + ".lean"
+    if module in STD_SAMPLE:
+        path = "src/" + path
     request = query(module, [x["name"] for x in rows])
     results = []
     for x, line in zip(rows, output.splitlines(), strict=True):

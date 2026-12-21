@@ -113,3 +113,21 @@ def test_mathlib_compiled_support_is_separate_from_local_pair():
         bridge.query(m + ".Unreviewed", ["sample"])
     with pytest.raises(ValueError):
         bridge.corroborate(m, [dict(x, path="other")], "DUAL " + json.dumps(y))
+
+
+def test_std_uses_repository_paths_and_scoped_modules():
+    m = "Std.Data.TreeSet.Lemmas"
+    x = dict(
+        ROW,
+        path="src/Std/Data/TreeSet/Lemmas.lean",
+        evidence="a",
+        paired=True,
+        compiled=False,
+    )
+    line = "DUAL " + json.dumps(dict(OBSERVED, owner=m))
+    assert "import all Std.Data.TreeSet.Lemmas\n" in bridge.query(m, ["sample"])
+    assert bridge.corroborate(m, [x], line)[0]["status"] == "matched"
+    with pytest.raises(ValueError):
+        bridge.corroborate(m, [dict(x, path=x["path"][4:])], line)
+    with pytest.raises(ValueError):
+        bridge.query("Std.Data.Other.Lemmas", ["sample"])

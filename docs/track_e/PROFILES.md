@@ -120,3 +120,9 @@ Two isolated observations agreed across 248 prefix groups of at most 16 targets 
 | Range | 683 | 673 | 76/76 | 170/170 |
 
 The paired observations and multistep prefix replays took 2,111 isolated calls, 551.18 wall seconds, 5,919.86 CPU seconds and peak child RSS 1,803,120 KiB. Zero GPU. Result SHA-256 `0e18bf8cc38df07dd7622e8ccd325ff14a70afd282e2dafb76c3de4583780105`. Agreement means the before-action goal count and display matched the earlier trace. This does not authorize transition use or expose states to a model. Single-step outcomes are accounted for separately.
+
+## Single-step replay · 16:14 UTC
+
+Reused only the frozen paired observations after checking the complete result digest. Performed 1,999 fresh isolated probes on the remaining single-step chains. All 1,402 initial and 597 range incoming states matched. Additional 556.85 wall seconds, 5,500.28 CPU seconds and 1,805,296 KiB peak child RSS. Result SHA-256 `476a2dafbac91d935877b3c69b4f03c11a4da773d51bb3c416c786bcffe2f14c`.
+
+Total coverage in the first two screening inventories is 3,614 incoming states across 2,670 complete chains. The other 222 tactic openings and 1,351 term proofs receive no transition credit. The observations are diagnostics. Candidate actions and proof states would need a separate formal rendering, contamination disposition and consumer admission before any student use.
