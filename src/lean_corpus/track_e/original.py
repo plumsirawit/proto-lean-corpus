@@ -40,7 +40,16 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     parents = []
     for sid, pin in sorted(private["sources"].items()):
         require(
-            pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
+            (
+                pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
+                or (
+                    pin["origin"] == "leanprover-community/mathlib4"
+                    and cohort["batch"] == "e-screen-fields-20261221-01"
+                    and pin["revision"] == "0c200c9b54fe785fbaeea52be8f47c60245788bc"
+                    and pin["grant"]
+                    == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+                )
+            )
             and pin["teacher"] is None
             and pin["review"]["license"] == "Apache-2.0"
             and pin["grant"] in cohort["licenses"],
@@ -133,6 +142,22 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-longstd-20261221-01": (
+        "bd38d02d1d188db7e773a08122ab44e4a13b9d57419b936ebae7befe47c4284a",
+        "14f5564fbad0d51f573e539e1e3fe416a08ebbf387f6db1ee4a9664c02a0d211",
+        237,
+        237,
+        0,
+        226,
+    ),
+    "e-screen-fields-20261221-01": (
+        "095ce263ded484989cbd4ae11f9d7ec370206311e1788d0a9f00ab15e53a4bbd",
+        _FIRST,
+        177,
+        177,
+        0,
+        11,
+    ),
     "e-screen-init-20261221-01": (
         "4711f26d274a646b75a38a94d0633af9d9794da2c41fda4bc6d41033d0fa6630",
         _FIRST,
