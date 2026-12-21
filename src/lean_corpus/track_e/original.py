@@ -1,0 +1,259 @@
+"""Original-proof offer reconstructed from previously committed private inputs.
+
+The producer never learns the selected handles. Every row stays quarantined
+until the consumer applies its pinned subset and independent admission checks.
+"""
+
+from pathlib import Path
+import re
+
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+from ..common import digest, file_hash, write_json
+from . import evidence, fixture, intake, library, rights
+from .logic import require
+
+USE = "proof_supervision"
+SPLIT = "zahedi-screen-2-subset-v1"
+
+
+def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
+    nodes = {}
+
+    def add(role, checksum, parents, info, **extra):
+        node = dict(
+            role=role,
+            sha256=checksum,
+            parents=parents,
+            review="GREEN",
+            license="Apache-2.0",
+            objections=False,
+            unauthorized=False,
+            uses=[USE],
+            evidence=info,
+            **extra,
+        )
+        nodes[digest(node)] = node
+        return digest(node)
+
+    parents = []
+    for sid, pin in sorted(private["sources"].items()):
+        require(
+            pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
+            and pin["teacher"] is None
+            and pin["review"]["license"] == "Apache-2.0"
+            and pin["grant"] in cohort["licenses"],
+            "unreviewed source",
+        )
+        parents.append(
+            add(
+                "source",
+                pin["review"]["sha256"],
+                [],
+                dict(source_id=sid, review=pin, license_key=pin["grant"]),
+            )
+        )
+    supervision = add(
+        "supervision",
+        next(f["sha256"] for f in manifest["files"] if f["path"] == "examples.parquet"),
+        parents,
+        dict(
+            method="original",
+            teacher=None,
+            modification="Exact original spans. Prefix omitted from the proof view.",
+            source_map="audit.parquet by example_id and source_id",
+            crosswalk_sha256=crosswalk_hash,
+            draft=cohort["draft"],
+            prior_rights=cohort["rights"],
+            screening_batch=cohort["batch"],
+            projection=cohort["projection"],
+            staging=cohort["staging"],
+        ),
+        method="original",
+    )
+    root = add(
+        "batch",
+        manifest_hash,
+        [supervision],
+        dict(
+            producer_commit=manifest["producer_commit"],
+            batch_id=manifest["batch_id"],
+            licenses=cohort["licenses"],
+            review_scope=USE,
+            required_consumer_subset=manifest["exclusion_digest"],
+            consumer_acceptance_required=True,
+            training_authorization=False,
+            publication=False,
+            processing_software="separate",
+            training_software=None,
+            model_weights=None,
+        ),
+    )
+    record = dict(
+        schema=rights.POLICY, artifact_sha256=manifest_hash, root=root, nodes=nodes
+    )
+    rights.verify(record, manifest_hash, USE)
+    return record
+
+
+def parser_map(rows, sources, reports):
+    """Check the full outer-node map. Publish only a compact module recipe."""
+    expected = {}
+    for row in rows:
+        x = row["local_receipt"]
+        expected.setdefault(x["path"], []).append(row["syntax"])
+    require(
+        len(reports) == len(expected) and set(expected) == {r["path"] for r in reports},
+        "module scope",
+    )
+    result = {}
+    for r in reports:
+        path = r["path"]
+        spans = sorted(expected[path], key=lambda s: s["proof"][1])
+        end = spans[-1]["proof"][1]
+        require(
+            not r["held"]
+            and spans == r["spans"]
+            and end == r["prefix_end"]
+            and fixture.sha(sources[path][:end].decode()) == r["prefix"],
+            "parser drift",
+        )
+        result[path] = dict(
+            prefix_end=end,
+            prefix_sha256=r["prefix"],
+            spans_sha256=digest(spans),
+            count=len(spans),
+            driver_sha256=r["driver"],
+            output_sha256=r["output"],
+        )
+    return result
+
+
+def build(
+    root: Path,
+    commit,
+    *,
+    batch,
+    stage,
+    lookup,
+    sources,
+    acquired,
+    cohort,
+    records,
+    screening,
+    crosswalk_hash,
+    reports,
+):
+    rights.require_new_id(batch)
+    offer = screening["offer"]
+    require(
+        re.fullmatch("[a-z0-9-]+", batch)
+        and re.fullmatch("[0-9a-f]{40}", commit)
+        and all(
+            re.fullmatch("[0-9a-f]{64}", v)
+            for v in [crosswalk_hash, screening["subset"]]
+        )
+        and digest(screening)
+        == "4711f26d274a646b75a38a94d0633af9d9794da2c41fda4bc6d41033d0fa6630"
+        and crosswalk_hash
+        == "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
+        and screening["retained"] == 2889
+        and screening["uses"] == []
+        and offer["batch_id"] == "e-screen-init-20261221-01"
+        and offer["roles"] == dict(proof_supervision=3420, context_only=11)
+        and stage["source_reviews"] == cohort["source_reviews"],
+        "offer scope",
+    )
+    totals = evidence.reconcile(
+        cohort,
+        records,
+        batch=offer["batch_id"],
+        staging=offer["staging_sha256"],
+        commitment=offer["projection_sha256"],
+    )
+    require(
+        totals == dict(strict=3420, types=3374, context_only=11, uses=[]), "scope drift"
+    )
+    _, examples, audits, private = intake.prepare(stage, lookup, sources, acquired)
+    require(
+        private["staging"] == cohort["staging"]
+        and len(examples) == totals["strict"]
+        and {r["example_id"]: digest(r) for r in private["receipts"]}
+        == {q["example_id"]: q["receipt_sha256"] for q in cohort["strict"]},
+        "identity drift",
+    )
+    for source in private["sources"].values():
+        require(
+            offer["source_revisions"][source["origin"]] == source["revision"]
+            and library.screen(sources[source["module"]].decode())
+            == "permissive_candidate",
+            "source review",
+        )
+    context = parser_map([q["row"] for q in cohort["strict"]], sources, reports)
+    for row in audits:
+        row.update(
+            rights="Apache-2.0",
+            permitted_use=USE,
+            split="quarantine",
+            exclusion="consumer_subset_required",
+        )
+    for rows in (examples, audits, private["receipts"]):
+        rows.sort(key=lambda r: r["example_id"])
+    folder = root / batch
+    folder.mkdir(mode=0o700, exist_ok=False)
+    for fname, rows, cols in [
+        ("examples.parquet", examples, fixture.EXAMPLE),
+        ("audit.parquet", audits, fixture.AUDIT),
+    ]:
+        t = pa.Table.from_pylist(rows, schema=fixture.schema(cols))
+        pq.write_table(t, folder / fname, compression="zstd")
+        require(
+            pq.ParquetFile(folder / fname).read().equals(t, check_metadata=True),
+            "parquet drift",
+        )
+    write_json(folder / "evidence.json", private["receipts"])
+    manifest = dict(
+        schema="track-e/v1",
+        batch_id=batch,
+        kind="pilot",
+        producer_commit=commit,
+        supersedes=None,
+        source_revisions={k: v["revision"] for k, v in private["sources"].items()},
+        environment_pins=private["environments"],
+        split_policy_id=SPLIT,
+        exclusion_digest=screening["subset"],
+        render_policy_id=intake.RENDER,
+        counts=dict(
+            source=0,
+            statement=0,
+            proof=len(examples),
+            segment=0,
+            transition=0,
+            families=len({r["family_id"] for r in examples}),
+        ),
+        files=[
+            dict(
+                path=f,
+                sha256=file_hash(folder / f),
+                bytes=(folder / f).stat().st_size,
+                rows=len(examples),
+            )
+            for f in fixture.FILES
+        ],
+    )
+    write_json(folder / "manifest.json", manifest)
+    h = file_hash(folder / "manifest.json")
+    side = lineage(manifest, h, cohort, private, crosswalk_hash)
+    write_json(root / (batch + ".rights.json"), side)
+    write_json(
+        root / (batch + ".parser.json"),
+        dict(
+            manifest=h,
+            screening=offer["batch_id"],
+            modules=context,
+            profile="strict-prefix-outer-declValSimple-v1",
+            uses=[],
+        ),
+    )
+    return manifest
