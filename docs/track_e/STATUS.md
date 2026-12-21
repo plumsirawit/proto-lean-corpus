@@ -182,3 +182,20 @@ Choose eight for similar workloads. Doubling to sixteen improved throughput by o
 On restart the lock stored as JSON arrays did not compare equal to Python tuples. Stopped before another Lean invocation. Corrected lock representation, recompute the expansion gate from bound records, and added a mutation test. A clean run reproduced all 32 prior results including output hashes and failure diagnostics, excluding cost. Resumed that checkpoint for the 15 remaining proposals.
 
 **37 of 47** passed the paired display check across eight files, 37 distinct displayed signatures, 29 distinct proof bodies, 2,256 proof bytes. Seven anomalous fresh outputs and three fresh-name failures in additive translation. All ten originals passed the initial display check. The new run used 94 calls and 151.52 CPU seconds inclusive of the repeated pilot. Peak individual RSS 974,156 KiB. No permission change, novelty claim or new transfer. Zero GPU. Reviewed E fbddbc4 and D2 80f09be.
+
+## 2026-12-21 04:08 UTC · Project paths and stdin
+
+Reviewed E ebea872 and D2 ad11070, including the trace counts. No change to use or wire approval. Keep the three staged proof rows separate from the 48,159 rebuilt consumer steps and count later derivations as repeated exposure.
+
+The [diagnostic](../../src/lean_corpus/track_e/transport.py) runs the identical prefix ending in the target plus an inspection command in two separate fresh processes, one at the project-relative module path and one through Lean stdin. Repeat with a fresh name. Require the module, exact declaration name position and final position, a local theorem, closed terms and allowed axioms. Compare resolved namespaces, internal type, universe arity, type references and unexpanded direct proof references. Keep generated constants. The initial raw representation differed in both controls. Stopped after eight calls and 11.35 CPU seconds. Repeated with the same binder, metadata and universe normalization as the structural inspector. Synthetic namespace collision tests passed on both pinned compilers.
+
+| Cohort | Both paths matched under both names | Project only | Stdin only | Direct support changed | Fresh command failed | Calls | CPU seconds |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 14 known Mathlib assignments | 13 | 0 | 0 | 1 | 0 | 56 | 72.89 |
+| 47 FLT proposals | 42 | 0 | 0 | 2 | 3 | 188 | 346.65 |
+
+One Mathlib case exchanged one reference on renaming. Two FLT cases exchanged two and three respectively. Their original support also differed between input modes. The 42 stable FLT pairs comprise 35 of 37 earlier successes plus all seven anomalous displays. The other two prior passes stay held. All three additive translation failures persisted in both modes. No evidence to generalize these proportions to other assignments. Peak individual RSS 995,528 KiB. No GPU, training, transfers or new permissions.
+
+### New source pilot
+
+[Lean Init](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea/src/Init/Data) in the installed 4.37.0-rc2 release. Rehashed the archive, compared the compiler, notices and all 55 selected files to their archived bytes, and independently checked the root Apache grant and one file upstream. [Contribution policy](https://github.com/leanprover/lean4/blob/97c12b4b3a30da846df0acb6ea9bedffa21428ea/CONTRIBUTING.md) places AI disclosures in PR descriptions. Further history review required. Four manual file holds. Of the rest, 46 files supplied 1,919 lexical proposals for private checking. The first 32 yielded 26 matching pairs, four direct support changes and two structural mismatches, 64 calls and 41.22 CPU seconds. Expand only after archived byte checks and a further 64 stable signatures of 128. Eight workers, 14 GiB, 60 minutes wall, forecast 12–35 minutes, zero additional payload downloads. All uses withheld.

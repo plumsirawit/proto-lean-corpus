@@ -2,6 +2,7 @@
 
 import os
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import time
@@ -24,11 +25,36 @@ def run(
     compact_stack: bool = False,
     structural: bool = False,
     native_binary: Path | None = None,
+    project_module: str | None = None,
+    stdin: bool = False,
 ) -> tuple[str, dict]:
+    if project_module is not None:
+        if (
+            structural
+            or native_binary is not None
+            or not re.fullmatch(
+                r"[a-zA-Z_][a-zA-Z_0-9]*(?:\.[a-zA-Z_][a-zA-Z_0-9]*)*", project_module
+            )
+        ):
+            raise ValueError("invalid project module")
+    elif stdin:
+        raise ValueError("stdin requires a project comparison")
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
         task = Path(directory) / "Task.lean"
         task.write_bytes(source.encode())
+        target = "/Task.lean"
+        entropy = os.urandom(65536)
+        device = ["--ro-bind-data", "0", "/dev/urandom"]
+        payload = entropy
+        if project_module is not None:
+            target = "/project/" + project_module.replace(".", "/") + ".lean"
+            if stdin:
+                # Keep the entropy input separate from the Lean input channel.
+                random = Path(directory) / "entropy"
+                random.write_bytes(entropy)
+                device = ["--ro-bind", str(random), "/dev/urandom"]
+                payload = source.encode()
         bindings, paths = [], []
         for i, library in enumerate(libraries):
             mount = f"/lib{i}_lean"
@@ -104,9 +130,8 @@ def run(
             "--ro-bind",
             str(toolchain.resolve(strict=True)),
             "/lean",
-            "--ro-bind",
-            str(task),
-            "/Task.lean",
+            *(["--dir", "/project"] if stdin else ["--ro-bind", str(task), target]),
+            *(["--chdir", "/project"] if project_module else []),
             *bindings,
             "--proc",
             "/proc",
@@ -114,9 +139,7 @@ def run(
             "268435456",
             "--tmpfs",
             "/tmp",
-            "--ro-bind-data",
-            "0",
-            "/dev/urandom",
+            *device,
             "--remount-ro",
             "/",
             "--",
@@ -128,13 +151,17 @@ def run(
             # Bound worker stack reservations for large module prefixes.
             # The sandbox and process address-space limits are unchanged.
             *(["-s65536"] if compact_stack else []),
-            *(["--run", "/Inspect.lean"] if structural else ["/Task.lean"]),
+            *(
+                ["--run", "/Inspect.lean"]
+                if structural
+                else ["--stdin" if stdin else target]
+            ),
         ]
         if native_binary is not None:
             command = command[: command.index("/lean/bin/lean")] + ["/Inspect"]
         start = time.monotonic()
         result = subprocess.run(
-            command, env={}, input=os.urandom(65536), stdout=log, stderr=log, timeout=60
+            command, env={}, input=payload, stdout=log, stderr=log, timeout=60
         )
         log.seek(0)
         output = log.read(1024**2).decode()
