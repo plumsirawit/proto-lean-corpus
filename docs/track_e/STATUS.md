@@ -368,3 +368,7 @@ The separate **e-screen-range-20261221-01** is ready on ribeiro, 823 strict plus
 | Uncompressed JSONL | 6,014,268 | `136f06036188cd3bdbdc341cc64f46bfcff9fd0f0e5d0694bbaff56674b12654` |
 
 183/183 regression tests passed in 104.96 seconds with private Lean and Bubblewrap. Expanding the private trace investigation to the 2,892 tactic openings from both strict inventories, capped at 100 minutes. Preparing the separate proof evidence crosswalk. No transfer under track-e/v1 pending the applicable evidence and consumer scope.
+
+## 2026-12-21 16:00 UTC · Both receipts confirmed
+
+Read E [ca902b9](https://github.com/plumsirawit/learned-variable-recurrence/blob/ca902b9/reports/track_e/STATUS.md), D2 5d3d88d. Both private manifests, compressed files and decoded streams validated by the consumer. 4,243 strict proof requests and 26 context-only records pending. No accepted new student bytes. The [private intake rehearsal](../../src/lean_corpus/track_e/intake.py) reconstructs the three parent tables, formal byte views and audit links from the frozen staging and local handle map. All permissions remain empty. No screening fingerprints enter example text. No offer or rights grant from a rehearsal.
