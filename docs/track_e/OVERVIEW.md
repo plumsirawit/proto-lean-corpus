@@ -2,13 +2,15 @@
 
 Ribeiro produces private formal mathematics for the from-scratch Lean prover. Zahedi owns D2 training and decides which offers to accept. Euler's earlier extraction work is independent. The current student programme is F2 only.
 
+**Consumer correction at 03:16 UTC.** [Seed 29 and its tokenizer are withdrawn](https://github.com/plumsirawit/learned-variable-recurrence/blob/85dc505/reports/track_d2/night/ORIGIN.md). This includes the first tokenized projection of the raw pilot. The consumer identified 2,004 historical parent records for possible recovery through individual review. Clearance for new families remains unresolved.
+
 **First handoff, 21 December 2026.** The consumer accepted the synthetic fixture and independently replayed three alternative proofs on one known Mathlib family. These remain staged. They contributed zero new statements, zero tokenizer inputs and zero training examples to the completed D2 demonstration. New library families still require an approved blind exclusion decision. See the [producer log](STATUS.md) and [consumer decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) for subsequent changes.
 
 ## Where the mathematics comes from
 
 | Route | Current evidence and decision |
 |---|---|
-| Mathlib | The first pilot used explicit training-only identifiers from D2. The historical register currently has no additional GREEN parents outside the direct pack. Investigate documented origin holds without weakening the policy. |
+| Mathlib | The first pilot used explicit training-only identifiers from D2. Newly reassessed historical records require a fresh tokenizer and a new rights review. Investigate documented origin holds without weakening the policy. |
 | Batteries and Imperial College FLT | Independent Lean libraries under review. Check file rights and model contributions, reconstruct pinned dependencies and replay proofs. All candidates stay private while exposure is unresolved. |
 | MathCorpus lean-source | Index of 11,365 revisions. Locate upstream versions and check each file. Sampled projects include FLT, Ray, Sphere Eversion, PFR and Tau Ceti. Ray and Sphere Eversion need more attribution evidence. |
 | OProofs | Five sampled shards contained 388,193 rows. After coarse holds, 208,453 distinct statement strings remain. Most responses contain whole declarations. Source, teacher, target alignment and contamination checks remain open. |

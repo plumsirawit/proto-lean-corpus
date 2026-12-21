@@ -118,3 +118,11 @@ The [parser](../../src/lean_corpus/track_e/textbook.py) reads inert LaTeX, match
 All four matched the annotated premise and both sides on the four membership valuations. All eight original and fresh-name isolated replays succeeded. First pass 12 Lean calls, 2.24 CPU seconds. Repeated with locked private annotations and a structural check against collapsing a law to reflexivity, 12 calls, 2.11 CPU seconds. This measures an edition-specific fragment and cannot estimate general textbook yield. No student use, exposure clearance or novelty claim. No new offer.
 
 FLT compiler build stopped at 978.71 CPU seconds on thread allocation and a read-only generated hash path. Resuming only missing dependencies using a private shadow copy of the pinned widget assets. Verify source equality before any use. No network in the build sandbox.
+
+## 2026-12-21 03:23 UTC · Withdrawal and positive-only review
+
+**Supersedes all GREEN descriptions of seed 29 and its tokenizer.** Reviewed E ffc4c2a and D2 85dc505. [Withdrawal](RIGHTS.md) blocks the first tokenized E projection and all affected descendants. The raw three-proof pilot is unchanged. Added a mandatory block for all 15 withdrawn public identities in the producer resolver. No scoring, refitting, retraining or new delivery. Preserve every hold on the earlier identifiers.
+
+Zahedi reassessed 73 of the original 129 held files, covering 1,347 dense and 657 supervised historical parents outside the prior pack. This is potential restored coverage. No family novelty claim and no authority to extend exposure. Reviewed eight additional exact training file identities covering 248 historical parents for provenance only. Returned private evidence without proofs. Introducing commit confirms explicit tool use. Separate corporate attribution has a human author. The missing header traces to earlier work with an Apache grant, but complete attribution is unresolved. Of five other origin references, one is under prospective work and warrants a separate decision for its 36 parents. No automatic promotions.
+
+Owner extended active work through 23:59 Zurich time on 21 December. Preserve earlier stage caps and preregister additional stages. Estimate full workload before launch. Notify and discuss before a run forecast to exceed 24 hours or a substantially longer tail. No distributed agent launch.

@@ -4,6 +4,27 @@ import re
 from ..common import digest
 
 POLICY = "track-e/rights-v1"
+# Consumer 85dc505, reports/track_d2/night/withdrawal.json, effective
+# 2026-12-21T03:16:14Z. The raw Track E offer is outside this withdrawal.
+WITHDRAWN = frozenset(
+    [
+        "be7b07d16de527043e6392b1fcc5cbd94605cfd6edfa38fdfef4f1a848c90b50",
+        "a3682b8ada564f1d06693863e9c71a6413b6b77eb6edf165fc2dd18fa350c3b4",
+        "7ebc823efc4c024e34eecd347617f6b858c66f8d302398d98bed3a4b47ac55c0",
+        "97dcd5ce6d265a68f504d5bbe4f2d08ad903f462be77d17016779840fc04267d",
+        "fa13d75adb2d746440ee826c9286764e9b2859aec16a58a2aec0ee1b22f4a8b3",
+        "fe6a7b2c68cd6b88f8881a202a69dbe529c44c5174d9901dbb9a6629fb9d0641",
+        "eb22899462b22a658c83e8e2da177cf45fe8acb54c710b953ca92b39be8c78ee",
+        "7cd2bf13949d04171388d246d1a7c6aaccdf014015eccde9184655416587f2b8",
+        "d01d0172b985e813a6a7eb0dcf1935f675a551563f87d702e93a634510e3314b",
+        "7e99f0a4a6fc5d82359d53152c32e5f666dbd184aefcc35ce2a30ffade108b4f",
+        "3ca36396917e864de1cda8ce65e8b6cacb115eca9ec233aae9743e999d42b761",
+        "e4ad0961024a6677702463be5b0b7f9ae004a1629c44de539bee7d9cf7a51c18",
+        "100e3b4078009ce96cf7bcf785898b2b6c8c87e53b1a6b8689bf00a831a037a0",
+        "2b8b1df9676148a7b413256323441a44fe8a72dbdae8cd36c80c92722b858899",
+        "40a3a3a66c58f3d1837e72b3cbcbc07ade73f08a000bc3591bed5460be572eb6",
+    ]
+)
 GREEN = {
     "MIT",
     "Apache-2.0",
@@ -39,7 +60,7 @@ def classify(license_id, *, objection=False, unauthorized=False):
     return "GREEN" if license_id in GREEN else "YELLOW"
 
 
-def verify(record, expected_artifact, use):
+def verify(record, expected_artifact, use, *, additional_holds=()):
     """Verify a complete content-addressed graph after authenticating the sidecar.
 
     Upstream decisions and completeness require independent review. This routine
@@ -50,6 +71,9 @@ def verify(record, expected_artifact, use):
         or record.get("artifact_sha256") != expected_artifact
     ):
         raise ValueError("wrong rights binding")
+    blocked = WITHDRAWN.union(additional_holds)
+    if expected_artifact in blocked:
+        raise ValueError("withdrawn artifact")
     nodes = record["nodes"]
     seen = set()
 
@@ -59,6 +83,8 @@ def verify(record, expected_artifact, use):
         node = nodes.get(key)
         if not node or digest(node) != key:
             raise ValueError("unresolved parent")
+        if key in blocked or node.get("sha256") in blocked:
+            raise ValueError("withdrawn ancestry")
         role = node["role"]
         if (
             role not in REQUIRED

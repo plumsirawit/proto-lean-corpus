@@ -21,13 +21,13 @@ def test_red(label):
     assert rights.classify("MIT", unauthorized=True) == "RED"
 
 
-def graph(label="MIT", init="random", method="symbolic"):
+def graph(label="MIT", init="random", method="symbolic", override=None):
     nodes = {}
 
     def add(role, parents, **extra):
         node = dict(
             role=role,
-            sha256=digest(role),
+            sha256=(override or {}).get(role, digest(role)),
             parents=parents,
             review="GREEN",
             license=label if role == "source" else "Apache-2.0",
@@ -80,3 +80,30 @@ def test_checkpoint_closure():
         rights.verify(graph(), digest("checkpoint"), "retrieval")
     with pytest.raises(ValueError):
         rights.verify(graph(), digest("other"), "training")
+
+
+def test_consumer_withdrawal_transitive_and_nonoptional():
+    assert len(rights.WITHDRAWN) == 15
+    for revoked in rights.WITHDRAWN:
+        for role in ("tokenizer", "fit_data", "source"):
+            with pytest.raises(ValueError, match="withdrawn ancestry"):
+                rights.verify(
+                    graph(override={role: revoked}),
+                    digest("checkpoint"),
+                    "training",
+                    additional_holds=[],
+                )
+    with pytest.raises(ValueError, match="withdrawn ancestry"):
+        rights.verify(
+            graph(),
+            digest("checkpoint"),
+            "training",
+            additional_holds=[digest("source")],
+        )
+    with pytest.raises(ValueError, match="withdrawn artifact"):
+        rights.verify(
+            graph(),
+            digest("checkpoint"),
+            "training",
+            additional_holds=[digest("checkpoint")],
+        )
