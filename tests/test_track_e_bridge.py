@@ -168,3 +168,17 @@ def test_mathlib_domain_sample_is_finite_and_explicit():
         assert f"import all {module}\n" in bridge.query(module, ["probe"])
     with pytest.raises(ValueError):
         bridge.query("Mathlib.LinearAlgebra.Span.Basic.Unreviewed", ["probe"])
+
+
+def test_mathlib_breadth_is_disjoint_and_exact():
+    assert len(bridge.MATHLIB_BREADTH) == 145
+    assert bridge.MATHLIB_BREADTH.isdisjoint(
+        bridge.MATHLIB_DOMAINS | bridge.MATHLIB_SAMPLE
+    )
+    assert digest(sorted(bridge.MATHLIB_BREADTH)) == (
+        "0b5fe4e12269f1cc441e2122e711de3bfaae1dc9945be3ce2c1063e35675be1a"
+    )
+    for module in bridge.MATHLIB_BREADTH:
+        assert f"import all {module}\n" in bridge.query(module, ["probe"])
+        with pytest.raises(ValueError):
+            bridge.query(module + ".Unreviewed", ["probe"])
