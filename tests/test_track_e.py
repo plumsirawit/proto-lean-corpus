@@ -72,3 +72,17 @@ def test_bad_paths_and_receipt(tmp_path):
     write_json(tmp_path / "manifest.json", f.manifest(tmp_path, REV))
     with pytest.raises(ValueError, match="receipt"):
         f.validate(tmp_path, REV, file_hash(tmp_path / "manifest.json"))
+
+
+def test_failed_probe_keeps_costs(tmp_path, monkeypatch):
+    from lean_corpus.track_e import cold
+
+    def failure(command, **kwargs):
+        kwargs["stdout"].write(b"failure\nRESOURCE 0.10 0.20 1024\n")
+        return cold.subprocess.CompletedProcess(command, 1)
+
+    monkeypatch.setattr(cold.subprocess, "run", failure)
+    with pytest.raises(cold.CheckFailure) as exc:
+        cold.run(tmp_path, "test")
+    assert exc.value.cost["cpu_s"] == pytest.approx(0.3)
+    assert exc.value.cost["peak_rss_kib"] == 1024

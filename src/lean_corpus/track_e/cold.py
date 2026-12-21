@@ -7,6 +7,15 @@ import tempfile
 import time
 
 
+class CheckFailure(RuntimeError):
+    """An unsuccessful check has costs but never implies a training negative."""
+
+    def __init__(self, status, output, cost):
+        self.cost = cost
+        self.status = status
+        super().__init__(f"unresolved or failed check ({status}): {output[:500]}")
+
+
 def run(
     toolchain: Path, source: str, libraries: tuple[Path, ...] = ()
 ) -> tuple[str, dict]:
@@ -90,13 +99,11 @@ def run(
         log.seek(0)
         output = log.read(1024**2).decode()
         text, marker, usage = output.rpartition("RESOURCE ")
-        if result.returncode or not marker or log.read(1):
-            raise RuntimeError(
-                f"unresolved or failed check ({result.returncode}): {output[:500]}"
-            )
+        cost = dict(wall_s=time.monotonic() - start, cpu_s=None, peak_rss_kib=None)
+        if not marker or log.read(1):
+            raise CheckFailure(result.returncode, output, cost)
         user, system, rss = usage.split()
-        return text, dict(
-            wall_s=time.monotonic() - start,
-            cpu_s=float(user) + float(system),
-            peak_rss_kib=int(rss),
-        )
+        cost.update(cpu_s=float(user) + float(system), peak_rss_kib=int(rss))
+        if result.returncode:
+            raise CheckFailure(result.returncode, text, cost)
+        return text, cost

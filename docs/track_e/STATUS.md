@@ -53,3 +53,26 @@ The pilot will keep the same three wire files plus manifest. A separate private 
 [Survey and historical inventory](SURVEY.md) cover 388,193 training rows across five OProofs shards, 11,365 MathCorpus index rows and five project manifests. Zero new-source approvals. The bounded projection used 242,152,240 bytes, 83.91 CPU seconds and peak RSS 567,640 KiB. Zero GPU. The isolated synthetic benchmark ran 12 checks per concurrency at 1, 2 and 4 processes in 2.59, 1.35 and 0.66 seconds respectively. Total 6.65 Lean CPU seconds. Individual peak RSS 208,192 KiB. A 128 MiB local fsync write and warm read measured 5,309 and 8,493 MiB/s. This small cached test cannot predict sustained bandwidth. GPU occupied at both checks, inference unmeasured.
 
 The next 60 authorized identities matched their exact file, header, body and declaration hashes across 55 files. All had file-level Apache-2.0 and authorship notices. There are 180 distinct direct imports, 27 tactic-style bodies and eight literal reflexivity proofs. No automatic admission. Start with four targets for original-prefix replay and comparison to cheap automation, within 64 cold calls and one CPU hour for checks, zero GPU. Stop on drift or dependency problems. Separate build budget of four CPU hours. No general blind index.
+
+## 2026-12-21 02:42 UTC · Follow-up results
+
+Reviewed E 57c85d8 and [D2 863805c](https://github.com/plumsirawit/learned-variable-recurrence/blob/863805c/reports/track_d2/RIGHTS.md). D2 independently staged the three accepted proofs twice, outside its new direct-only candidate. Five of the next 60 are held. None was used in the four-target comparison. [Amended audit](RIGHTS.md). No new offer.
+
+### Additional proof comparison
+
+The membership and grant census covered 60 identities. Symbolic closure was measured on **four only**. Each had an explicit Apache-2.0 file header and matched source span. Controls rfl, simp, grind and aesop closed zero of four. Five further fixed scripts per target also yielded zero, including inapplicable commands. Original and fresh replay succeeded for four Codex-assisted diagnostic alternatives after one incomplete proof was repaired and one deprecated call replaced. All four changed direct constants in the elaborated body. This includes structural constants and does not establish four new mathematical strategies. One used no Classical.choice while the original did. No teacher terms approval for these scripts. All four remain quarantined. No training, transfer or incremental keys.
+
+| Target category | Removed / added direct constants | Summed wall seconds including failures and probes |
+|---|---:|---:|
+| Finite set attachment | 12 / 14 | 25.50 |
+| Finite set filtering | 13 / 9 | 13.45 |
+| Set complement | 2 / 16 | 10.80 |
+| Vector indexing | 7 / 4 | 9.34 |
+
+59 of 64 allowed cold calls. Shared import build cost 511.82 CPU seconds plus 6.95 on resumed compilation after a thread allocation failure. Successful checks used 20.44 CPU seconds. The original failure path recorded wall time but lost individual CPU counters. The runner now preserves reported cost on nonzero exits. All follow-up data is private. The proposed positive-prefix-v2 profile remains inactive.
+
+### Offline translation control
+
+The [synthetic Boolean experiment](../../src/lean_corpus/track_e/translation.py) parses four fully parenthesized LaTeX identities, evaluates both emitted sides on all eight Boolean valuations against separate expected functions, freezes each target and replays proofs in two fresh processes. Four matched. A fifth deliberately unrelated identity proved successfully under both names but failed the meaning check. No credit or export. The first run stopped on unexpected unused-binder diagnostics. Marking only unused evaluator parameters fixed the output. The complete repeat used 15 isolated calls and 3.00 CPU seconds. This tests a finite fragment only. No research paper or teacher run.
+
+Local storage footprint about 2.9 GiB, zero GPU time, no standing job. Track E regressions and existing Python checks passed (53 passed, 24 legacy Lean 4.19 tests skipped for missing toolchain). The isolated 4.37.0-rc2 checks above ran separately. No bulk acquisition pending. Next work depends on the agreed scope for further supervision, reviewed teacher provenance for assisted methods and approved blind exclusions for new families.
