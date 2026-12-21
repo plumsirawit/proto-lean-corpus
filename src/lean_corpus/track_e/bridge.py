@@ -804,6 +804,78 @@ MATHLIB_FRONTIER = frozenset(
         "Mathlib.Topology.Separation.Basic",
     }
 )
+MATHLIB_HORIZONTAL = frozenset(
+    {
+        "Mathlib.Algebra.FreeMonoid.Basic",
+        "Mathlib.Algebra.Group.Action.Pointwise.Set.Basic",
+        "Mathlib.Algebra.Group.Center",
+        "Mathlib.Algebra.Group.Indicator",
+        "Mathlib.Algebra.Group.ModEq",
+        "Mathlib.Algebra.Group.Opposite",
+        "Mathlib.Algebra.Group.Pi.Basic",
+        "Mathlib.Algebra.Group.Pi.Lemmas",
+        "Mathlib.Algebra.Group.Subgroup.MulOppositeLemmas",
+        "Mathlib.Algebra.Group.Subgroup.Pointwise",
+        "Mathlib.Algebra.Group.Subgroup.ZPowers.Basic",
+        "Mathlib.Algebra.Group.Submonoid.Basic",
+        "Mathlib.Algebra.Group.Submonoid.BigOperators",
+        "Mathlib.Algebra.Group.Submonoid.MulOpposite",
+        "Mathlib.Algebra.Group.Submonoid.Pointwise",
+        "Mathlib.Algebra.Group.Subsemigroup.Basic",
+        "Mathlib.Algebra.Group.Subsemigroup.Membership",
+        "Mathlib.Algebra.Group.Subsemigroup.MulOpposite",
+        "Mathlib.Algebra.Group.Units.Basic",
+        "Mathlib.Algebra.Group.Units.Defs",
+        "Mathlib.Algebra.Group.Units.Hom",
+        "Mathlib.Algebra.Order.Archimedean.Basic",
+        "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+        "Mathlib.Algebra.Order.CauSeq.Basic",
+        "Mathlib.Algebra.Order.Floor.Defs",
+        "Mathlib.Algebra.Order.Floor.Ring",
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Algebra.Order.Hom.Basic",
+        "Mathlib.Algebra.Order.Round",
+        "Mathlib.Algebra.Prime.Lemmas",
+        "Mathlib.Data.EReal.Basic",
+        "Mathlib.Data.PFun",
+        "Mathlib.Data.Rat.Floor",
+        "Mathlib.Data.Tree.Basic",
+        "Mathlib.GroupTheory.GroupAction.ConjAct",
+        "Mathlib.Order.ConditionallyCompleteLattice.WithTop",
+        "Mathlib.Order.LiminfLimsup",
+        "Mathlib.Order.PartialSups",
+        "Mathlib.Order.SetAccumulate",
+        "Mathlib.Order.SuccPred.Relation",
+        "Mathlib.SetTheory.Cardinal.NatCard",
+        "Mathlib.Topology.Baire.Lemmas",
+        "Mathlib.Topology.Bases",
+        "Mathlib.Topology.Bornology.Basic",
+        "Mathlib.Topology.Bornology.Constructions",
+        "Mathlib.Topology.Clopen",
+        "Mathlib.Topology.DenseEmbedding",
+        "Mathlib.Topology.DiscreteSubset",
+        "Mathlib.Topology.EMetricSpace.Basic",
+        "Mathlib.Topology.EMetricSpace.Defs",
+        "Mathlib.Topology.GDelta.Basic",
+        "Mathlib.Topology.Homeomorph.Lemmas",
+        "Mathlib.Topology.Inseparable",
+        "Mathlib.Topology.LocallyFinite",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Topology.Order.DenselyOrdered",
+        "Mathlib.Topology.Order.LeftRight",
+        "Mathlib.Topology.Order.LeftRightNhds",
+        "Mathlib.Topology.Order.MonotoneContinuity",
+        "Mathlib.Topology.Order.MonotoneConvergence",
+        "Mathlib.Topology.Order.OrderClosed",
+        "Mathlib.Topology.Piecewise",
+        "Mathlib.Topology.Ultrafilter",
+        "Mathlib.Topology.UniformSpace.Cauchy",
+        "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+        "Mathlib.Topology.UniformSpace.Separation",
+        "Mathlib.Topology.UniformSpace.UniformConvergence",
+        "Mathlib.Topology.UniformSpace.UniformEmbedding",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -814,6 +886,7 @@ COMPILED_MODULES = (
     | MATHLIB_EXTENSION
     | DISTRIBUTION_EXPANSION
     | MATHLIB_FRONTIER
+    | MATHLIB_HORIZONTAL
 )
 
 

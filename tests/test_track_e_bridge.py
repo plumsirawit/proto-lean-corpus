@@ -223,3 +223,18 @@ def test_new_owner_probes_require_explicit_intake_modules():
         assert f"import all {module}\n" in bridge.query(module, ["probe"])
         with pytest.raises(ValueError, match="outside sample"):
             bridge.corroborate(module + ".Unreviewed", [{}], "")
+
+
+
+def test_horizontal_modules_are_disjoint_from_prior_production():
+    modules = bridge.MATHLIB_HORIZONTAL
+    assert len(modules) == 68
+    assert digest(sorted(modules)) == "6317e6e1da2b0f1f3b243bc0e03c50435c6552310d05371af0557d9deb40d7b0"
+    assert modules.isdisjoint(
+        bridge.MATHLIB_SAMPLE
+        | bridge.MATHLIB_DOMAINS
+        | bridge.MATHLIB_BREADTH
+        | bridge.MATHLIB_EXTENSION
+        | bridge.MATHLIB_FRONTIER
+    )
+    assert modules <= bridge.COMPILED_MODULES
