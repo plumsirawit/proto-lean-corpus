@@ -596,6 +596,37 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:04:00Z",
+      "decision": "both screening deliveries acknowledged, private proof drafts reproduced",
+      "integration": "ca902b90c951059f0ccdf751f979156152bfb75d064885538346e4efcd155bf9",
+      "producer": "ed4f6ef532324dffcddca056e93584e75bed4792",
+      "cohorts": [
+        {
+          "batch": "e-screen-init-20261221-01",
+          "strict": 3420,
+          "context_only": 11,
+          "types": 3374,
+          "target_bytes": 169187,
+          "draft_sha256": "dc06d028542667bc57e1f0564f8d6e760084631d618f15effefa31a51e99cb8c",
+          "rights_sha256": "11617c73ce82899d1650839fe36604d332118a86fb8a2135493ee902f0763877"
+        },
+        {
+          "batch": "e-screen-range-20261221-01",
+          "strict": 823,
+          "context_only": 15,
+          "types": 817,
+          "target_bytes": 39578,
+          "draft_sha256": "abe7b661419e02ff9bd0378b08e2eef06c7ab15ee564d006810dba5c4614e12d",
+          "rights_sha256": "c8b0e8420dfe44ffdfbcd16673c8d8391414ff94c91a33e2c3a7ed551dd405e1"
+        }
+      ],
+      "screening": "pending",
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

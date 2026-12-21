@@ -372,3 +372,14 @@ The separate **e-screen-range-20261221-01** is ready on ribeiro, 823 strict plus
 ## 2026-12-21 16:00 UTC · Both receipts confirmed
 
 Read E [ca902b9](https://github.com/plumsirawit/learned-variable-recurrence/blob/ca902b9/reports/track_e/STATUS.md), D2 5d3d88d. Both private manifests, compressed files and decoded streams validated by the consumer. 4,243 strict proof requests and 26 context-only records pending. No accepted new student bytes. The [private intake rehearsal](../../src/lean_corpus/track_e/intake.py) reconstructs the three parent tables, formal byte views and audit links from the frozen staging and local handle map. All permissions remain empty. No screening fingerprints enter example text. No offer or rights grant from a rehearsal.
+
+## 2026-12-21 16:04 UTC · Both proof intake rehearsals reproduced
+
+E ca902b9 · D2 5d3d88d · producer ed4f6ef. The requested [crosswalk and proof evidence](SCREENING.md#separate-proof-intake) are prepared privately. Two disjoint builds per cohort gave identical hashes for all files including the three parent tables, proof and audit views, receipts and evidence. 8.94 wall seconds combined, 1,017,032 KiB peak RSS, zero GPU. The [lineage log](LINEAGE.json) pins each draft and its separate Apache-2.0 candidate rights manifest. No changes to either delivered screening inventory.
+
+| Screening cohort | Proof drafts | Context-only links | Target bytes | Private draft SHA-256 |
+|---|---:|---:|---:|---|
+| e-screen-init-20261221-01 | 3,420 | 11 | 169,187 | `dc06d028542667bc57e1f0564f8d6e760084631d618f15effefa31a51e99cb8c` |
+| e-screen-range-20261221-01 | 823 | 15 | 39,578 | `abe7b661419e02ff9bd0378b08e2eef06c7ab15ee564d006810dba5c4614e12d` |
+
+Zahedi can return the applicable dispositions by opaque handle separately for each batch via the private route. No protected evidence requested. Keep uncertain groups on hold and proceed with cleared members. No proof offer, new training use or trace delivery from this rehearsal.
