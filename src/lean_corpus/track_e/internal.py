@@ -1,0 +1,67 @@
+"""Exact-prefix structural cross-checks. No authority to grant student use."""
+
+import json
+from pathlib import Path
+import re
+
+from ..common import digest, file_hash
+from . import cold
+from .fixture import sha
+from .logic import AXIOMS, require
+
+
+def pins():
+    return dict(
+        runner=file_hash(Path(cold.__file__)),
+        frontend=file_hash(Path(__file__).with_name("Inspect.lean")),
+        probe=file_hash(Path(__file__)),
+    )
+
+
+def inspect(tools, source, name, libs=()):
+    require(
+        re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name) and "\0" not in source,
+        "invalid request",
+    )
+    output, cost = cold.run(
+        tools, name + "\n" + source, libs, compact_stack=True, structural=True
+    )
+    require(
+        output.startswith("TRACK_E ")
+        and output.count("\n") == 1
+        and output.endswith("\n"),
+        "unexpected diagnostics",
+    )
+    result = json.loads(output[8:])
+    full = result["qualified"]
+    require(
+        (full == name or full.endswith("." + name))
+        and result["end"] == len(source.encode()),
+        "boundary or target",
+    )
+    require(set(result["axioms"]) <= set(AXIOMS), "denied axiom")
+    require(
+        full not in result["proof_refs"] + result["type_refs"]
+        and result["signature"]
+        and "…" not in result["signature"],
+        "invalid type",
+    )
+    return dict(
+        source=sha(source),
+        output=sha(output),
+        cost=cost,
+        qualified=full,
+        axioms=sorted(result["axioms"]),
+        type_sha256=digest([result["universe_count"], result["signature"]]),
+        type_refs=sorted(result["type_refs"]),
+        proof_refs=sorted(result["proof_refs"]),
+        uses=[],
+    )
+
+
+def paired(original, fresh):
+    return (
+        original["source"] != fresh["source"]
+        and original["qualified"] != fresh["qualified"]
+        and all(original[k] == fresh[k] for k in ("axioms", "type_sha256", "type_refs"))
+    )

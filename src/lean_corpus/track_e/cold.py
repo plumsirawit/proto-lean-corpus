@@ -22,6 +22,7 @@ def run(
     libraries: tuple[Path, ...] = (),
     *,
     compact_stack: bool = False,
+    structural: bool = False,
 ) -> tuple[str, dict]:
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
@@ -32,6 +33,9 @@ def run(
             mount = f"/lib{i}_lean"
             bindings.extend(["--ro-bind", str(library.resolve(strict=True)), mount])
             paths.append(mount)
+        if structural:
+            driver = Path(__file__).with_name("Inspect.lean").resolve(strict=True)
+            bindings.extend(["--ro-bind", str(driver), "/Inspect.lean"])
         if paths:
             bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])
         command = [
@@ -97,7 +101,7 @@ def run(
             # Bound worker stack reservations for large module prefixes.
             # The sandbox and process address-space limits are unchanged.
             *(["-s65536"] if compact_stack else []),
-            "/Task.lean",
+            *(["--run", "/Inspect.lean"] if structural else ["/Task.lean"]),
         ]
         start = time.monotonic()
         result = subprocess.run(
