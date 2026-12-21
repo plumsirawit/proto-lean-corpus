@@ -36,3 +36,9 @@ The [combined pilot](https://github.com/plumsirawit/learned-variable-recurrence/
 ## D2 397d640 · separate compatible supplement
 
 [Additional supply](https://github.com/plumsirawit/learned-variable-recurrence/blob/397d640/reports/track_d2/night/EXTENSION.md). Matched the new supplement's parent to the v5 manifest and the vocabulary to the exact v3 fit lineage. Recomputed sums for each channel and supervised labels from the two published manifests. 18 further file reviews cover 267 dense theorems, 52 definitions and 243 portable proofs. The joint inventory has **3,061,108 dense content tokens, 47,326 structural theorem keys, 15,074 portable whole proofs and 731,243 supervised labels**. No merged training snapshot. Keep the earlier three symbolic alternatives outside the joint count. No additional direct-generation supervision approved.
+
+## D2 27795cb · project context and label boundaries
+
+[Original project checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/27795cb/reports/track_d2/night/PROJECT_ROLE.md) separate 553 project-only demonstrations from 56 changed types and three errors among the 612 v3 portability exceptions. The equivalent seed-29 counts are 538, 56 and three among 597. Preserve the original checkpoint exposures. These findings leave the revised origin decisions in force. No conversion of a project-only result into a portable proof.
+
+Treat the 731,243 labels and earlier label totals as historical accounting. The consumer found that a textual assignment inside a theorem type can move formal statement tokens into proof labels. Hold the old layouts until the corrected syntax projection is independently measured. No evidence of prose follows from this error. The separate [producer check](PROFILES.md#syntax-confirmed-profile--0628-utc) confirms the current candidate spans only.

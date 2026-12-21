@@ -6,9 +6,9 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 [Track E at a glance](OVERVIEW.md) · [Operating instructions](../../AGENTS.md) · [Exchange contract](INTERFACE.md) · [Producer log](STATUS.md) · [Consumer log](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) · [D2 requirements](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/DATA.md)
 
-## Active roadmap · 21 December 05:55 UTC
+## Active roadmap · 21 December 06:29 UTC
 
-1. Use the [confirmed v5 supply and revised decisions](READMISSION.md). Coordinate new alternatives on affirmative training assignments and joint Init and Batteries inventory with zahedi. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
+1. Use the [confirmed v5 supply and revised decisions](READMISSION.md). Hold historical supervision layouts pending corrected syntax counts. Prioritize the joint [Init and Batteries profile](PROFILES.md) with zahedi. Preserve per-role comparisons and re-elaboration inputs. Pause additional directly commissioned alternatives pending the specific terms review. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
 2. Prioritize useful formal mathematical coverage. Screen upstream grants, explicit objections and applicable model terms. AI credits are allowed metadata. Resume compatible library and generated-proof pilots, preserving original environments. Stop authorship-only research.
 3. Extend the synthetic tests and prepare one current-version pilot under the [joint audit proposal](EXCLUSIONS.md). Approval is still required for any protected comparison. Prepare reviewed private family manifests in parallel.
 4. Continue independently measured formalization, symbolic generation and acquisition. Enforce F2 for every student-visible training and inference field. No new student training, agent, scoring or release.

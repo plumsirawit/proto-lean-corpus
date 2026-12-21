@@ -24,11 +24,16 @@ def run(
     *,
     compact_stack: bool = False,
     structural: bool = False,
+    boundaries: bool = False,
     native_binary: Path | None = None,
     project_module: str | None = None,
     stdin: bool = False,
     legacy_module: str | None = None,
 ) -> tuple[str, dict]:
+    if boundaries:
+        if structural or legacy_module is not None or native_binary is not None:
+            raise ValueError("incompatible boundary mode")
+        structural = True
     if legacy_module is not None and (not structural or native_binary is not None):
         raise ValueError("legacy mode requires the interpreted inspector")
     if project_module is not None:
@@ -90,7 +95,11 @@ def run(
                 ]
             )
         elif structural:
-            driver = Path(__file__).with_name("Inspect.lean").resolve(strict=True)
+            driver = (
+                Path(__file__)
+                .with_name("Boundary.lean" if boundaries else "Inspect.lean")
+                .resolve(strict=True)
+            )
             if legacy_module is not None:
                 from .legacy import driver as expand
 

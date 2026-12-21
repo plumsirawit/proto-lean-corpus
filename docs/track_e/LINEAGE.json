@@ -418,6 +418,45 @@
         "role": "proposal only",
         "uses": []
       }
+    },
+    {
+      "d2": "27795cb1c6459b32c1e04f4e164639642bc2eb5304db0fe899176284082a2016",
+      "integration": "f87ca1c7853f4c35c499435b73fb98e4d07de81581b4be4a2dab307596baa953",
+      "decision": "Preserve restored rights. Hold previous consumer label layouts pending outer assignment checks.",
+      "portable_inventory": 15074,
+      "historical_labels": 731243,
+      "corrected_labels": null,
+      "project_only": {
+        "v3": 553,
+        "seed29": 538
+      },
+      "unresolved_in_both": {
+        "changed_type": 56,
+        "errors": 3
+      },
+      "direct_generation": {
+        "received": "metadata",
+        "proof_payload": false,
+        "review": "YELLOW",
+        "uses": []
+      },
+      "candidate_profile": {
+        "phase": "syntax audit",
+        "parent_plan": "cf6065fcb818eee782a032da77d9ada15ae2bc3996214f2780638afcdad37ab8",
+        "receipt": "cc8ab54318a10637709e68ff06026b061caa7fc5976baf24ac9fd8d554b53104",
+        "producer_keys": 3374,
+        "strict": 3420,
+        "linked": 3431,
+        "confirmed": 4702,
+        "held": {
+          "equation": 3
+        },
+        "exposure": "pending",
+        "uses": []
+      },
+      "protected_access": false,
+      "training_authorization": false,
+      "release_approved": false
     }
   ]
 }
