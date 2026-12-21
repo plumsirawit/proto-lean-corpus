@@ -50,3 +50,22 @@ def test_profile_evidence_is_separate():
     calls[0]["source"] = "wrong"
     with pytest.raises(ValueError, match="check mismatch"):
         join()
+
+
+def test_type_components_retain_duplicates_across_sources():
+    rows = [dict(key=k, normalized=t, refs=["Nat"]) for k, t in zip("abcde", "xxyxz")]
+    groups = inventory.type_components(rows)
+    assert groups == {"x": ["a", "b", "d"], "y": ["c"], "z": ["e"]}
+    assert groups == inventory.type_components(rows[::-1])
+    assert inventory.overlap(rows[:3], rows[3:]) == dict(
+        left=2,
+        right=2,
+        shared=1,
+        union=3,
+        repeated=1,
+        repeated_members=3,
+        largest=3,
+        uses=[],
+    )
+    with pytest.raises(ValueError, match="invalid structural member"):
+        inventory.overlap(rows, rows[:1])

@@ -103,3 +103,35 @@ def summarize(items):
         largest=max(counts, default=0),
         uses=[],
     )
+
+
+def type_components(items):
+    """Retain each complete structural class across sources in one Lean profile.
+
+    The caller must align the expression encoding, universe policy and constant
+    identities first. Never infer a common origin from shared premises.
+    """
+    by_type = {}
+    seen = set()
+    for item in items:
+        key, signature = item["key"], item["normalized"]
+        require(key and signature and key not in seen, "invalid structural member")
+        by_type.setdefault(signature, []).append(key)
+        seen.add(key)
+    return {k: sorted(v) for k, v in sorted(by_type.items())}
+
+
+def overlap(left, right):
+    """Measure overlap before split or candidate selection. No admission path."""
+    groups = type_components([*left, *right])
+    a, b = set(type_components(left)), set(type_components(right))
+    return dict(
+        left=len(a),
+        right=len(b),
+        shared=len(a & b),
+        union=len(groups),
+        repeated=sum(len(v) > 1 for v in groups.values()),
+        repeated_members=sum(len(v) for v in groups.values() if len(v) > 1),
+        largest=max(map(len, groups.values()), default=0),
+        uses=[],
+    )

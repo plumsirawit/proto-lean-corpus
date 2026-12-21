@@ -60,3 +60,7 @@ Twelve pinned repository roots, terms and notices. Colors below apply to the nam
 ## 03:50 UTC · Candidate CC0 pairs
 
 [Agentic Commons](https://huggingface.co/datasets/AgenticCommons/formal-math-autoformalization/blob/3a620949a937bc4fce36de8e2168aaabafd0361f/README.md) describes a supervised training use. Pinned the card and one explicitly named training shard. Examined the first 128 KiB. All 150 complete sampled rows had CC0-1.0 labels, 150 distinct literal statement strings and 131 distinct proof strings. Five contributor handles in the sample. The reported Lean version is 4.30.0. Every sampled row is synthesized. Separate the semantic critic from the generator. Lack of generator revision and applicable output terms leaves the derived content under review. No affirmative clearance for sealed evaluations, no local replay and no expansion.
+
+## Current source review · 21 December 2026
+
+[Revised decisions](READMISSION.md) supersede origin-only holds. Keep actual restrictions, grant conflicts, educational-use conditions and third-party source reviews. Positive model acknowledgments and publication dates do not change a color. The [composition-algebra pilot](https://github.com/skipgaribaldi/compositionalgebras-lean/tree/0cd3aee5b22129d64c30dda6f476bcf3f395060a) at a pinned MathCorpus revision is an Apache-2.0 candidate. Checked the actual upstream Git blobs, root and three matching notices, dependency closure and isolated pair replays. Preserve attribution to Skip Garibaldi. No general clearance of the mirror, project or new statements.
