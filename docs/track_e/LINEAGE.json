@@ -1211,6 +1211,21 @@
       "admitted": false,
       "training_authorization": false,
       "release_approved": false
+    },
+    {
+      "batch": "e-screen-incidence-20261221-01",
+      "staging": "a5e84a32481fcb9720e0be12a10b4cf984062be1a103020506767886748f278c",
+      "projection": "4c1606d8e421d5769bc2ff0be0dab1ae083431b7fc9fa41b3e51ee0c9b7bfb40",
+      "manifest": "2af58535e2a42cdf56f104a6c3ee311fdc14327092b1d63760f4678e33de54b7",
+      "strict": 595,
+      "types": 595,
+      "templates": 2,
+      "decision": "diagnostic only",
+      "generator": "0a06bcab7dfa2f56c749a8988e5fb8ba6628e8d0",
+      "uses": [],
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false
     }
   ]
 }

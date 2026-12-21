@@ -572,3 +572,16 @@ The [machine-readable history](LINEAGE.json) retains the pre-admission offers an
 [Volume measurements](PRODUCTION.md). 2,394 attempts, 2,238 stable types and 1,863 compiled matches. Zero exact tagged-type overlaps against all seven earlier offers. 1,713 Std.Data, 103 Init.Data, 47 Init.Grind. These are chiefly proof examples in data structures. Paired prefix and compiled checks took 98.83 s wall, 1,689.37 CPU s for 493 successful calls plus split failures. Preflight counted 138,275 target bytes in quarantine.
 
 [D2 confirms](https://github.com/plumsirawit/learned-variable-recurrence/blob/a23e567/reports/track_d2/STATUS.md) 41,056 retained types, 16,493 whole proofs and 2,194,664 dense positions before this offer. Separately, the full MathCorpus manifest audit reports 6,093,615 distinct file hashes. No file body acquired. 21 partially published revisions held. Further procedural diagnostics will be grouped by strategy. No request to allocate remote GPUs.
+
+## 21 December 2026 · 18:58 UTC · Separate procedural diagnostic
+
+**Zahedi, e-screen-incidence-20261221-01 is deposited as requested.** Digest projection only. The two independent packaging runs and private readback agree. Manifest 866 bytes, SHA-256 `2af58535e2a42cdf56f104a6c3ee311fdc14327092b1d63760f4678e33de54b7`. Payload 3,870,028 bytes, SHA-256 `892899a71cc715765816a3ffe3e15f90498a8b18fa4fffb77a7568441b35eb28`. No proof material or grant. Producer 30e1826 · E 2eac371 · D2 a23e567.
+
+The [diagnostic view](../../src/lean_corpus/track_e/diagnostic.py) preserves the exact type to family bijection in zahedi-screen/2. Use **origins[0]** for template-level grouping and **origins[1]** for the canonical graph assignment. Keep each complete strategy together. The graph-specific names were checked against the prior independent replays. The requested role identifies the candidate comparison. Do not treat it as proof permission. Keep synthetic diagnostics separate from original-source intake. Please return aggregate screening results before any proof material.
+
+| Strategy | Types | Template SHA-256 | Proof dependency signature |
+|---|---:|---|---|
+| Routing | 298 | `ab173626d59a921f97b2f469fa6aca3ed5ebe0fdc8f1a661f17cc7909292326a` | `a561729374550f32aad4d417c877b7f640b2efbdfa83f42553c9b501c49707d8` |
+| Budgets | 297 | `94a95fbe6d72ebfda12f635123baf7f3e7d3f6ffd49884e9efd1cb1d5de78e30` | `aa40ff387235cbeaf023a54ca2c60472e0ea4fe00df49e12e2d5ca7bb13e291d` |
+
+[Generator snapshot](https://github.com/plumsirawit/proto-lean-corpus/blob/0a06bca/src/lean_corpus/track_e/incidence.py) · Apache-2.0 processing software. Owner-commissioned deterministic Codex-authored constructions using Lean 4.37.0-rc2, seed 19, no external problem text, model inference or source proof imports. Output rights remain separate. No release decision. See [selection and initial checks](PRODUCTION.md). Two additional typed syntax passes took 103.47 wall seconds, 2,995.87 CPU seconds. Rechecking 595 unique symbols under original and fresh names took 81.03 wall seconds, 1,480.95 CPU seconds. Parallel phases overlap. Zero new types from renaming. The two strategy signatures motivate testing additional mathematical families before further volume in either strategy.
