@@ -1,6 +1,6 @@
 import pytest
 
-from lean_corpus.track_e import inventory, library
+from lean_corpus.track_e import inventory, library, patterns
 
 
 def test_profile_evidence_is_separate():
@@ -69,3 +69,21 @@ def test_type_components_retain_duplicates_across_sources():
     )
     with pytest.raises(ValueError, match="invalid structural member"):
         inventory.overlap(rows, rows[:1])
+
+
+def test_implementation_patterns_preserve_map_and_set_roles():
+    rows = [
+        ("a", "Std.Data.TreeSet.Lemmas", ["Std.TreeSet.empty", "=", "t"]),
+        ("b", "Std.Data.HashSet.Lemmas", ["Std.HashSet.empty", "=", "t"]),
+        ("c", "Std.Data.TreeMap.Lemmas", ["Std.TreeMap.empty", "=", "t"]),
+        ("d", "Std.Data.ExtHashSet.Lemmas", ["Std.MyHashSet.empty", "=", "t"]),
+    ]
+    summary = patterns.implementation_patterns(rows)
+    assert summary == patterns.implementation_patterns(rows[::-1])
+    assert summary["records"] == 4 and summary["patterns"] == 3
+    assert summary["cross_implementation_patterns"] == 1
+    assert summary["cross_implementation_records"] == 2 and summary["uses"] == []
+    with pytest.raises(ValueError):
+        patterns.implementation_patterns(rows + rows)
+    with pytest.raises(ValueError):
+        patterns.implementation_patterns([("a", "Other", ["token"])])

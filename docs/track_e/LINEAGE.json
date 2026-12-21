@@ -666,6 +666,60 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:23:00Z",
+      "decision": "screened v7 planning baseline, earlier direct and seed-29 lineages historical for exposure",
+      "d2": "1749ef2467b095713791deec202fb99f88e382080fa2151637d254f7c7796ecb",
+      "dense_positions": 1872444,
+      "portable_proofs": 12044,
+      "labels": 541669,
+      "track_e_additions": 0,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
+    },
+    {
+      "date": "2026-12-21T16:23:00Z",
+      "decision": "two additional separate candidate digests and private evidence",
+      "producer": "2eee5966c0ea1a6906084c703967bcd03d6ad8d6",
+      "batch": "e-evidence-20261221-02",
+      "manifest": "708785d0d251a5b9982cdb01f6502aa69ba5f67dd4508886a07dc241d8c27a1e",
+      "cohorts": [
+        {
+          "batch": "e-screen-stdmap-20261221-01",
+          "upstream": "leanprover/lean4",
+          "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "manifest": "81f446f0bb4d952414b02bdfa15c051e94ddfcb1b49f8fe74d4da0a7a96840cd",
+          "staging": "55375adffaa940aeca9deec46b0d35f020db0064b4d74da8281b85e1a5b72766",
+          "projection": "5aabc63115b72fb63b85446a1bf2219a85153e4e6def47349ffa69c4c7efa162",
+          "strict": 703,
+          "context_only": 0,
+          "types": 703,
+          "target_bytes": 28288,
+          "draft_sha256": "acf2d9bf344f945d488da883280371fcd3685c384c32eb7a2ca090cc1bd9122b",
+          "rights_sha256": "aae94b4816a8227d2d7f6d3691b319ce223d0359876a7006d51e8c31d365f96f"
+        },
+        {
+          "batch": "e-screen-affine-20261221-01",
+          "upstream": "leanprover-community/mathlib4",
+          "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+          "manifest": "d596ac60cab27fd91fb4c47eb3b7b5c22156ccdc3902450b15ee77edda8381ed",
+          "staging": "0f14192ea2563f0803dc65a5f6f52ef12aa4580cbcd57b0631436c8ebe985346",
+          "projection": "089e731c622ae5844f0595cc8ef545c60c06c8cd554f5f1b8de832b33be29afe",
+          "strict": 245,
+          "context_only": 0,
+          "types": 243,
+          "target_bytes": 9988,
+          "draft_sha256": "5f706f2a9ae74d8e98dedb640dc226abad5686c4390c8d85f2f9479b89ae901f",
+          "rights_sha256": "2f58070ac8e8e843d1fc449ed778324d8c940c8d12f151ece90eb2eff1ba1b50"
+        }
+      ],
+      "screening": "pending",
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

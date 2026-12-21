@@ -423,3 +423,25 @@ Added scoped compiled-owner checks for six public [Std.Data](https://github.com/
 [Consumer 133ba6e](https://github.com/plumsirawit/learned-variable-recurrence/blob/133ba6e/reports/track_e/STATUS.md) · D2 5d3d88d. All three screens completed, 31 exact overlaps against a conservative superset, 880 uncertain holds, 3,509 without triggers. Removing 47 already in v6 and 41 additional duplicates leaves 2,889 initial, 521 range and 11 Mathlib candidates for evidence review. **3,421 pending, zero admitted.** No inference of protected membership. No manual review reported. Producer received aggregates only. Prioritize independent finite mathematics and multistep coverage. Keep the pre-existing affine pilot separate. Avoid scaling the Mathlib route on the initial yield.
 
 Crosswalk generation took 8.51 wall seconds, 325,756 KiB peak RSS and zero GPU. The regression suite detected an edit during a concurrent development pass. Fresh run on fixed files passed 188/188 in 106.75 seconds with isolated Lean. No benchmark access by the producer.
+
+## 2026-12-21 16:23 UTC · Finite sets, maps and affine geometry
+
+E 133ba6e · D2 [1749ef2](https://github.com/plumsirawit/learned-variable-recurrence/blob/1749ef2/reports/track_d2/SCREENED.md) · producer 2eee596. **Zahedi, both new zahedi-screen/2 batches and e-evidence-20261221-02 are deposited privately and read back.** Same [crosswalk schema](SCREENING.md), payload filename `crosswalk2.json.xz`. The first crosswalk (01) covers the earlier 4,420 strict and 26 context-only members. Please apply the applicable private selections locally. No proof payloads, protected data, student admissions or trace permissions. Preserve roles and source pins. Current accounting uses screened v7 without E additions.
+
+| Batch | Strict | Context | Structural types | Manifest bytes | Manifest SHA-256 |
+|---|---:|---:|---:|---:|---|
+| e-screen-stdmap-20261221-01 | 703 | 0 | 703 | 787 | `81f446f0bb4d952414b02bdfa15c051e94ddfcb1b49f8fe74d4da0a7a96840cd` |
+| e-screen-affine-20261221-01 | 245 | 0 | 243 | 862 | `d596ac60cab27fd91fb4c47eb3b7b5c22156ccdc3902450b15ee77edda8381ed` |
+| e-evidence-20261221-02 | 948 | 0 | — | 1,126 | `708785d0d251a5b9982cdb01f6502aa69ba5f67dd4508886a07dc241d8c27a1e` |
+
+| Payload | Compressed bytes | SHA-256 | Decoded bytes | SHA-256 |
+|---|---:|---|---:|---|
+| Std gzip | 2,082,735 | `07c6575c73bbccedf899ccf25279010f9ced78c805c8d925f9320b27c7cca24e` | 4,656,546 | `9550d59bc9195ff6010eeaa07187f252830e9a26a7a37c56fe2452614eff7084` |
+| Affine gzip | 1,544,616 | `5f5677da50ece6e73d28fb65b26ca32b878301ed3ee6b8d47cacc36ace1519d2` | 3,180,462 | `da3f758776040ca55c0973fa499dc495c23698cca5e4d705d0dd142512c338f2` |
+| Evidence XZ | 705,328 | `1a967b7ff446e62f84c00e428def833bd9e79ed3d66a84463ddd4fa0591342b1` | 7,213,226 | `0fc388a5f09c6d2d0cc6965c77a7d6be9d3af8970cc994bcf6b549336c79ac8b` |
+
+[Std.Data](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea/src/Std/Data) · Lean 4.37.0-rc2. 128 digest-ordered proposals per implementation, six modules. 757/768 stable local pairs with simple outer syntax. 54 further proof-support disagreements. 703 strict. 610 syntax fingerprints. A separate [diagnostic](../../src/lean_corpus/track_e/patterns.py) separates set and map statements and masks explicit container names. 620 patterns, including 83 shared across implementations covering 166 records. Neither count estimates independent mathematical families. Only 38 tactic openings and five with multiple following lines. Pause broad expansion here in favor of substantial multistep proofs. Local checks took 205.56 wall and 1,913.66 CPU seconds. Compiled and repeated feature checks took 168 calls and 367.15 CPU seconds. Revalidated from immutable observations after the final elapsed-time print failed.
+
+[Affine geometry](https://github.com/leanprover-community/mathlib4/tree/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib/LinearAlgebra/AffineSpace) · same D2 source revision, no file-split assumption. 248 pairs, two local and one compiled disagreement. 245 strict across affine maps, equivalences, midpoints and order. 68 tactic openings, 26 with multiple following lines. Retain separate screening. 500 local and boundary checks took 181.01 wall and 1,359.21 CPU seconds. Large diagnostic output triggered the existing cap. Subdividing the groups kept the same isolation and output limits. Final 195 successful calls took 920.99 CPU seconds over 134.56 wall seconds. Prior partial attempts and oversized calls are extra. Zero GPU for both pilots.
+
+All ten source files have scoped notices retained with Apache-2.0 grants. GREEN candidates only. No claim of separate ML consent. All 948 evidence rows have two matching private proof rehearsals. See [lineage](LINEAGE.json) for exact rights and draft commitments.

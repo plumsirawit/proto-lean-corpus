@@ -1,6 +1,8 @@
 # Revised decisions · 21 December 2026, 05:38 UTC
 
-**Current supply** is the [syntax-corrected v6 inventory](#d2-db032c4--syntax-corrected-v6). The following earlier checkpoints remain for reconciliation.
+**Current supply · 16:21 UTC** is the [screened theorem-only v7 candidate](https://github.com/plumsirawit/learned-variable-recurrence/blob/1749ef2/reports/track_d2/SCREENED.md). Zahedi reports 24,563 formal LM theorem rows, 12,044 portable whole proofs and 2,237 overlapping segments. Count 1,872,444 dense content positions and 541,669 response labels including end markers. The fresh vocabulary used 23,684 screened LM records under the prior fitting scope. The 7,354 definitions await separate assessment.
+
+Keep the earlier direct snapshots, vocabulary fits and seed-29 weights as historical evidence. The prior AI-origin reassessment remains valid within its scope. Screening raises independent exposure concerns for those lineages. Exact overlaps with a conservative superset do not establish protected membership. No clean training or evaluation claim for prior weights. No new training or release authority. No Track E additions credited in v7. All counts below predate this superseding decision.
 
 **Updated 05:42 UTC.** [Zahedi 0480465](https://github.com/plumsirawit/learned-variable-recurrence/blob/0480465/reports/track_e/STATUS.md) confirmed v5 with the restored v3 tokenizer, 3,039,748 dense content tokens, 14,831 portable whole proofs and 720,660 supervised labels including segments and EOS. Both restored pilot decisions represent three alternatives once, outside v5. No training or release approval.
 
