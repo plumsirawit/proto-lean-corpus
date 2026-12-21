@@ -58,3 +58,22 @@ def test_source_only_is_exact_and_auditable():
         dense.project([dict(x, target_lean=" by sorry")], [a], [rec])
     with pytest.raises(ValueError):
         dense.project([x, x], [a], [rec])
+
+
+def test_domain_receipts_limit_mathlib_grants_to_selected_subsets():
+    domain = {
+        batch: original._SCOPES[batch]
+        for batch in original._MATHLIB_BATCHES
+        if batch != "e-screen-fields-20261221-01"
+    }
+    assert len(domain) == 5
+    assert sum(scope[2] for scope in domain.values()) == 2135
+    assert sum(scope[5] for scope in domain.values()) == 92
+    assert len({scope[0] for scope in domain.values()}) == 5
+    assert len({scope[1] for scope in domain.values()}) == 2
+    assert all(scope[4] == 0 and 0 < scope[5] < scope[2] for scope in domain.values())
+    assert "e-screen-domaingroups-20261221-01" not in original._MATHLIB_BATCHES
+    with pytest.raises(ValueError):
+        original.scope(
+            {"offer": {"batch_id": "e-screen-domaingroups-20261221-01"}}, "0" * 64
+        )

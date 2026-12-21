@@ -182,3 +182,17 @@ def test_mathlib_breadth_is_disjoint_and_exact():
         assert f"import all {module}\n" in bridge.query(module, ["probe"])
         with pytest.raises(ValueError):
             bridge.query(module + ".Unreviewed", ["probe"])
+
+
+def test_mathlib_extension_is_disjoint_and_exact():
+    assert len(bridge.MATHLIB_EXTENSION) == 89
+    assert bridge.MATHLIB_EXTENSION.isdisjoint(
+        bridge.MATHLIB_BREADTH | bridge.MATHLIB_DOMAINS | bridge.MATHLIB_SAMPLE
+    )
+    assert digest(sorted(bridge.MATHLIB_EXTENSION)) == (
+        "2db6c2791a81bde4fcb8ea558a7d4135a6b77f05cce356fb9fd29ed31520a77f"
+    )
+    for module in bridge.MATHLIB_EXTENSION:
+        assert f"import all {module}\n" in bridge.query(module, ["probe"])
+        with pytest.raises(ValueError):
+            bridge.query(module + ".Unreviewed", ["probe"])

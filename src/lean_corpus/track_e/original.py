@@ -18,6 +18,20 @@ USE = "proof_supervision"
 SPLIT = "zahedi-screen-2-subset-v1"
 
 
+# Only the five nonempty consumer selections and the original Fields pilot.
+_MATHLIB_BATCHES = frozenset(
+    f"e-screen-{tag}-20261221-01"
+    for tag in (
+        "fields",
+        "domainfinite",
+        "domainlinear",
+        "domainfunctions",
+        "domaincollections",
+        "domainorders",
+    )
+)
+
+
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     source = manifest["render_policy_id"] == dense.RENDER
     use = dense.USE if source else USE
@@ -46,7 +60,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                 pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
                 or (
                     pin["origin"] == "leanprover-community/mathlib4"
-                    and cohort["batch"] == "e-screen-fields-20261221-01"
+                    and cohort["batch"] in _MATHLIB_BATCHES
                     and pin["revision"] == "0c200c9b54fe785fbaeea52be8f47c60245788bc"
                     and pin["grant"]
                     == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
@@ -146,6 +160,46 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-domainfinite-20261221-01": (
+        "9aba1d499c14a072f2808f8a825a14fa83fb8eb07f00412ebd13bd311fcc9390",
+        "ff92c951c64bf00024aac89e04157da976a37383068d0204f5c9b9c164ad9a4f",
+        343,
+        343,
+        0,
+        10,
+    ),
+    "e-screen-domainlinear-20261221-01": (
+        "455541a08232968dc965e330f43eaad7c9ce5b14acc25f490a1ee4ca1e456850",
+        "ff92c951c64bf00024aac89e04157da976a37383068d0204f5c9b9c164ad9a4f",
+        487,
+        486,
+        0,
+        12,
+    ),
+    "e-screen-domainfunctions-20261221-01": (
+        "0a2ace6959aafb5a115c7e7a227b162c29e9e6206ad7433762ae90a54c524f2a",
+        "1703d7612be9c7fda79cfd4dfaaab76d2e9e21e6f9f89e81f60e6551221b9b1e",
+        519,
+        518,
+        0,
+        25,
+    ),
+    "e-screen-domaincollections-20261221-01": (
+        "38e2417a1ca4c347eede028729c98cd907a44a55aacd72961b7ff399045c1491",
+        "1703d7612be9c7fda79cfd4dfaaab76d2e9e21e6f9f89e81f60e6551221b9b1e",
+        384,
+        384,
+        0,
+        34,
+    ),
+    "e-screen-domainorders-20261221-01": (
+        "581928d1fffd5a25996382d31e085e97b5cc9baf3db5a46a749f86fc33d95152",
+        "1703d7612be9c7fda79cfd4dfaaab76d2e9e21e6f9f89e81f60e6551221b9b1e",
+        402,
+        402,
+        0,
+        11,
+    ),
     "e-screen-replaycore-20261221-01": (
         "b3cc52f6a8605fdc4a1c20765b134710505773a5c0b8814a7650d04e269aafb4",
         "cc8fcee9733c84948a7d03aa0cd25e4eb0dc8bbc357abd7550fb2fb9ab4f3de9",
