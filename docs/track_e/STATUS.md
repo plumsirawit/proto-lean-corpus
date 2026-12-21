@@ -26,3 +26,7 @@ CPU only. Limit the fixture and concurrency pilot to 4 CPU hours, four simultane
 Reviewed E `266f0e0` and D2 `f533217`. Fixture received, validation pending. [Release policy and F2 evidence audit](RIGHTS.md) apply immediately. Only positively reviewed GREEN ancestry for every student use and generated supervision. Consumer should verify per-file grants and notice retention, trace parents, fitting set, software and all four historical recovery image lineages before reuse. No blanket clearance from the Mathlib root license or existing receipts. No training on fixtures.
 
 The pilot will keep the same three wire files plus manifest. A separate private rights sidecar will bind the offer SHA-256 and upstream evidence. New library families remain excluded. OProofs lacks per-row source and teacher terms in the reviewed card. MathCorpus requires individual upstream review. Nemotron's CC BY-SA goes to separate YELLOW inventory.
+
+### 02:24 UTC · First pilot encoding
+
+[Positive logic profile](WIRE.md) proposed for the three training-only identifiers supplied by D2. Original, alternative and core checks are separate. Rights evidence is mandatory and separate from the wire directory. No adoption implied.
