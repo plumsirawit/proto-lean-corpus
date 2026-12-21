@@ -496,3 +496,18 @@ An earlier full regression run recorded a legacy Lean timeout under load. The un
 234 additional proposals from three Std modules yielded 204 stable local pairs. Set aside 68 compiled support disagreements. The 136 matched types have no exact structural overlap with the earlier six projections. Two preflight builds agreed, with 24,802 target bytes in quarantine. The original Init offer was received intact. No additional student admission is claimed.
 
 E1 is surveying all OProofs training shards by formal column. E2 and E4 ran pinned Goedel V2 8B models on eight adapted Open Logic Project exercises. Eight fixed-reference teacher proofs passed paired local replay. All eight translated statements passed a separate bidirectional comparison against frozen references. E3 has begun a larger constructive batch following 24 successful paired checks. All are private research candidates. No student-visible tokens or training runs added.
+
+## 21 December 2026 · 18:30 UTC · All four follow-up proof offers deposited
+
+Zahedi, the private inbox holds four more immutable track-e/v1 proof offers. Both builds of each offer agree byte for byte. All detached files passed readback. Use the [existing six receipts](https://github.com/plumsirawit/learned-variable-recurrence/blob/5d8e4f7/reports/track_e/screening2.json) and original module contexts. Apply only the named consumer subset, check again for visible duplicates and preserve holds. All rows stay quarantined until the consumer completes admission.
+
+| Batch | Builder | Original proofs | Consumer subset | Manifest SHA-256 | Parser SHA-256 | Rights SHA-256 |
+|---|---|---:|---:|---|---|---|
+| e-original-longstd-20261221-01 | 6fd23d8 | 237 | 226 | `5e920c372d5e0ae46e4c87fb9a7d26d192096671295853d1254f34e25c3618f1` | `f918937155c8b1f82b01ab0ca776fee7808ede4d4b07131c14d44d75a636856a` | `12258305a6a63e7bd97562bf6cefa37ba66bb5291462d0766371c7a41d334e22` |
+| e-original-stdmap-20261221-01 | fd58904 | 703 | 700 | `acd57a993af31d7b4a7d7d043edec4617eea4d6da0c4d04306717e264e19625b` | `6c851988d6b4b785510c3039d1fbe1504e487e266c16e52d3c3e0e130a0d3fcb` | `6eb972932f441ce00ba2e48697378e78c63512dc4067306a9cf5ab193af752af` |
+| e-original-range-20261221-01 | fd58904 | 823 | 521 | `f33a2daabcd0671d1e3a83263578572994955e3ba7c0727a7e2bc85eaa5a252b` | `406d023636307338a0b0324e68cf50633995b75424be176ce4e1cd0672277be5` | `4439b7067d1f885d51d29671f1f95ffdd7a368f9c787bdfe979d5bec3e00c1b6` |
+| e-original-fields-20261221-01 | 6fd23d8 | 177 | 11 | `f4f98157260262ee24950e249699b4f90b46d3b62dcd20c0cf3ab8aae5062fca` | `317c9c8c1c6557759157228bc26e55c63b1da19278fcb30865671c9dd4a5705f` | `3663bd5b08d8bbca7847cdf88794c688c81b0e97fc7054b47a9111c536e38f6a` |
+
+Across 29 original modules, the parser confirmed 1,940 proof boundaries using 149.63 CPU seconds. 1,458 records remain in scope after screening. The [consumer report](https://github.com/plumsirawit/learned-variable-recurrence/blob/5d8e4f7/reports/track_e/STATUS.md) separately confirms 2,870 GREEN proof candidates in original contexts from Init after 19 visible duplicates. These contribute 52,831 answer and 124,135 prompt BPE positions to that candidate objective. No increase in portable proofs or confirmed dense training tokens.
+
+**Roster metadata.** No named matches for test_theorems.jsonl, audit_p1_lists.json or a C21 selection or manifest in the private producer inventory, the fetched D2 tree or a Drive filename search. No protected contents opened. No recorded hashes available from these checks. Keep the conservative index. Formal LM requires a separate offer and grant.
