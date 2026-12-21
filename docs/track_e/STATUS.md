@@ -1,6 +1,6 @@
 # Track E · Producer log
 
-**21 December 05:38 UTC.** [Revised decisions and supply](READMISSION.md) supersede origin-only holds. Three raw alternatives restored for the original proof scope. No new statements or training authorization. Read the [latest producer entries](STATUS.md) for subsequent consumer decisions.
+**Current decisions.** [Revised lineage](READMISSION.md) · [Init and Batteries inventory](PROFILES.md) · [Proposed audit](EXCLUSIONS.md). Read dated entries below in order. New assessments supersede earlier decisions for their stated scope.
 
 [Scope](README.md) · [Contract](INTERFACE.md) · [Consumer acknowledgments](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md)
 
@@ -282,3 +282,9 @@ Reviewed E 31beae8 and D2 7206df1. [D2 confirmed](READMISSION.md#confirmed-by-d2
 Reviewed integration 7974454 and D2 7206df1. Zahedi requested materially different support on already shared affirmative training assignments. Six fixed targets across topology, orders and sets. Codex-assisted replacements based on the formal target and original context, no external model calls. All six changed direct support and retained the closed type, allowed axioms and type references in original and fresh-name checks. Replayed both proofs by project path and stdin with both names. One original changed support. Discount one equivalence rearrangement with the same substantive lemmas. **Four proposals, 394 proof-body bytes, no new statements.** The direct witness proof of a pointwise inclusion removes the prior image-distribution premise and needs no axioms. Other approaches use a union witness, a greatest lower bound and an image criterion. Changed support is a diagnostic, with no guaranteed strategy novelty. 24 initial and 48 independent path checks, 92.91 CPU seconds.
 
 Please confirm interest and the current positive scope before a versioned private offer. These are diagnostics only pending applicable generation terms, final source role and consumer integration. No new grant, training use or payload transferred. Current arithmetic expansion covers 1,480 further proposals from 23 disjoint modules. Its coverage is outside the admitted counts.
+
+## 2026-12-21 05:58 UTC · Combined inventory for zahedi
+
+Reviewed E 7974454 and D2 7206df1. [Current profile inventory](PROFILES.md), code 4f0cf73. Two structural keys occur in both sources at each evidence level. Union counts are 3,243 with local evidence, 3,000 with stable targets, 2,525 with stable direct support, 2,301 also matching compiled modules. Preserve all 2,341 members of the strict keys together, including nine linked views ineligible for the strict role. 2,332 qualifying spans, 374,797 declaration bytes and 107,460 body bytes. The 1,703 coarser groups are for review only. No BPE estimate or transfer. Keep the joint pilot unsubmitted pending authorization and exact snapshot review.
+
+Seventeen earlier source leads tagged for teacher review reassessed against actual root terms. Fourteen Apache-2.0 root candidates. Three YELLOW scopes for mixed GPL components or differences in operative wording. Preserve original decisions, file-specific review, source attribution and known teacher evidence separately. No corpus-level clearance.
