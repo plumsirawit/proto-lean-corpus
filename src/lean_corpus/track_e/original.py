@@ -43,6 +43,7 @@ _MATHLIB_BATCHES = frozenset(
         "nestb",
         "mida",
         "midb",
+        "frontorder0",
     )
 )
 
@@ -175,6 +176,22 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-frontorder0-20261221-01": (
+        "b163f05095f6d61bf32e3f1681ff52fc98cbb1896e9bcb4a9a278400efd2bf5a",
+        "9a1acfd23087658cec8d1e5a23cd3cfdd904678587ded828c26d1376af322c17",
+        133,
+        133,
+        0,
+        4,
+    ),
+    "e-screen-extralane5-20261221-01": (
+        "89f037117408a555fac1974dee6a8038fad658d0303914b1ca7c109e2fd767f1",
+        "8a4f5e2fd8174156f397dfd7e3b0e78a188010c37e2107f93ceeaecbd21592fc",
+        23,
+        23,
+        0,
+        19,
+    ),
     "e-screen-mida-20261221-01": (
         "6b6eee0c276c8e7bdabf2e61bfccf3df3b8f4f07df7ec47a53f67d9ad576b10d",
         "981f480da1eccea09314236200efb6aadd12ecda51845afdc24c24ac58af3f57",

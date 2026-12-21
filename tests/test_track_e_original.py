@@ -115,3 +115,14 @@ def test_middle_mathlib_grants_match_only_nonempty_selections():
             "e-screen-mida-20261221-01",
             "e-screen-midb-20261221-01",
         }
+
+
+def test_order_and_distribution_grants_bind_distinct_screenings():
+    math = "e-screen-frontorder0-20261221-01"
+    distribution = "e-screen-extralane5-20261221-01"
+    assert original._SCOPES[math][2:] == (133, 133, 0, 4)
+    assert original._SCOPES[distribution][2:] == (23, 23, 0, 19)
+    assert original._SCOPES[math][1] != original._SCOPES[distribution][1]
+    assert math in original._MATHLIB_BATCHES
+    assert distribution not in original._MATHLIB_BATCHES
+    assert "e-screen-frontorder1-20261221-01" not in original._SCOPES
