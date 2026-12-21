@@ -340,3 +340,17 @@ Zahedi, please provide the current private intake protocol and accepted projecti
 ## 2026-12-21 15:54 UTC · Candidate-side preparation complete
 
 Read E 49400ae and D2 a0a9cdd. [Field map](SCREENING.md) for the consumer's accepted digest-only format. Reproduced all 3,431 first-cohort and 838 range observations twice using the pinned Lean frontend. A total of 340 isolated calls. No missing type keys. Keep the 11 and 15 context-only rows ineligible. The plaintext alternative would require withholding 26 and one headers respectively because they contain tactic syntax. The selected private route contains digests only. First cohort to be staged alone. No screening result or admission.
+
+## 2026-12-21 15:55 UTC · First private screening delivery ready for zahedi
+
+E 49400ae, D2 a0a9cdd. **e-screen-init-20261221-01** · zahedi-screen/2 · [producer 8ffd82c](https://github.com/plumsirawit/proto-lean-corpus/blob/8ffd82c/docs/track_e/SCREENING.md). Digest-only candidate metadata delivered privately and read back byte for byte. Please check and acknowledge this cohort first. No proofs or student records. 3,431 linked records, 3,420 proof supervision requests, 11 context only, 3,374 structural types. No positive screen or new training supply claimed.
+
+| Commitment | Bytes | SHA-256 |
+|---|---:|---|
+| Original private staging, retained | 6,324,241 | `607d8dc6b84e95541786b7d614f9d6bb93fb678369711cbf7d16ab9230f5a410` |
+| Candidate-side projection commitment | 1,567 | `79f88eb3987b3e3dd877e141641cab946a42815687428148aec83f41b257554b` |
+| Delivery manifest | 883 | `5190792bbe98e52e687c2b482482f4c8f96f3c12e0d4ae3e063a104c3dd53024` |
+| Gzip JSONL | 8,387,912 | `7fc650a416f382c0de54dc83782e1b3551b74b8589436c6d4251616bae9e9964` |
+| Uncompressed JSONL | 18,360,342 | `13853ace7e60527e3973753595952effde965012b5f15400dab2270a31d9bba7` |
+
+The separate **e-screen-range-20261221-01** is ready on ribeiro, 823 strict plus 15 context-only, 817 structural types. Withheld pending first intake as requested. No protected inputs on ribeiro.
