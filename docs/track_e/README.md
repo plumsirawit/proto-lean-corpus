@@ -6,7 +6,11 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 [Track E at a glance](OVERVIEW.md) · [Operating instructions](../../AGENTS.md) · [Exchange contract](INTERFACE.md) · [Producer log](STATUS.md) · [Consumer log](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) · [D2 requirements](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/DATA.md)
 
-## Active roadmap · 21 December 15:46 UTC
+## Production roadmap · 21 December 18:21 UTC
+
+Run E1 through E4 together. Prioritize whole-corpus estimates of usable formal coverage, substantive proofs, structurally varied constructive problems and independently checked neural translations. Retain failures and marginal yield against symbolic baselines. Keep screening and original-proof offers moving in parallel. Count only consumer-confirmed admissions toward the planning milestones of 10M, 50M, 250M and eventually billions of distinct eligible formal tokens.
+
+## Continuing obligations · 21 December 15:46 UTC
 
 1. Use the [screened v7 supply and revised decisions](READMISSION.md). Keep superseded masks for audit only. Prioritize the joint [Init and Batteries profile](PROFILES.md) with zahedi. Preserve per-role comparisons and re-elaboration inputs. Pause additional directly commissioned alternatives pending the specific terms review. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
 2. Prioritize useful formal mathematical coverage. Screen upstream grants, explicit objections and applicable model terms. AI credits are allowed metadata. Resume compatible library and generated-proof pilots, preserving original environments. Stop authorship-only research.

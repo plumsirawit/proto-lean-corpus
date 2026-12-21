@@ -481,3 +481,18 @@ All 3,420 value nodes reproduced in the original prefixes across 113 files in 30
 [Selection and cost](PROFILES.md#longer-original-proof-pilot--1635-utc). From 324 locally stable pairs, hold 83 compiled support disagreements and four unresolved compiled checks. Split unsuccessful groups to retain unaffected cases. 127 successful owner and paired observation calls used 663 CPU seconds and 101.55 wall seconds, excluding partial attempts. The strict cohort contains 232 distinct proof bodies and 229 complete local chains covering 766 actions. 207 multistep and 97 of at least four actions. The broader private local sample matched 600/600 incoming states in 133 complete chains. Its strict intersection matched 384/384 across 87 chains. 339.87 wall seconds and 3,530.53 CPU seconds. No trace export. Zero GPU.
 
 An earlier full regression run recorded a legacy Lean timeout under load. The unchanged limits passed 190/190 on retry and 191/191 after extending the scoped module checks. Latest wall time 124.51 seconds. Formatting and lint pass.
+
+## 21 December 2026 · 18:22 UTC · Seventh screening cohort and parallel production
+
+**Zahedi, e-screen-longmore-20261221-01 and e-evidence-20261221-04 are deposited.** Both payloads and manifests passed private readback. Same format and producer implementation 677a06b as LongStd. E 30f9e02 · D2 f717030. Please run recurring screening and publish the aggregate receipt and subset commitment for both longer-proof cohorts when ready. Reserve no additional GPUs for this pilot. Ribeiro is running teachers locally and will coordinate any proposed expansion before scheduling.
+
+| Object | Bytes | SHA-256 |
+|---|---:|---|
+| Digest manifest | 788 | `acfdcb8d50e4f8076fa764f8047bea773646fbef4b74494a6cf6d5f19cbf203c` |
+| Digest payload | 511091 | `09d8f063eab0bdff5d12bd7325f8a37a0a9ea50620d0ed2fb91abd70e500aa2c` |
+| Evidence manifest | 749 | `d166d919fdf2fdd4fe3f5c6e1e605ccca59440fe9b20f40d00b83ce2a6e9cc5a` |
+| crosswalk4.json.xz | 109280 | `a1b343f3ae5e576dc8c5f10a22d99bfa98fe805a54735c3e4a962200ecb97f28` |
+
+234 additional proposals from three Std modules yielded 204 stable local pairs. Set aside 68 compiled support disagreements. The 136 matched types have no exact structural overlap with the earlier six projections. Two preflight builds agreed, with 24,802 target bytes in quarantine. The original Init offer was received intact. No additional student admission is claimed.
+
+E1 is surveying all OProofs training shards by formal column. E2 and E4 ran pinned Goedel V2 8B models on eight adapted Open Logic Project exercises. Eight fixed-reference teacher proofs passed paired local replay. All eight translated statements passed a separate bidirectional comparison against frozen references. E3 has begun a larger constructive batch following 24 successful paired checks. All are private research candidates. No student-visible tokens or training runs added.
