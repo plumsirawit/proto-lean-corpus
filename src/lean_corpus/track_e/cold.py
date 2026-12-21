@@ -17,7 +17,11 @@ class CheckFailure(RuntimeError):
 
 
 def run(
-    toolchain: Path, source: str, libraries: tuple[Path, ...] = ()
+    toolchain: Path,
+    source: str,
+    libraries: tuple[Path, ...] = (),
+    *,
+    compact_stack: bool = False,
 ) -> tuple[str, dict]:
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
@@ -90,6 +94,9 @@ def run(
             "RESOURCE %U %S %M",
             "/lean/bin/lean",
             "-j1",
+            # Bound worker stack reservations for large module prefixes.
+            # The sandbox and process address-space limits are unchanged.
+            *(["-s65536"] if compact_stack else []),
             "/Task.lean",
         ]
         start = time.monotonic()

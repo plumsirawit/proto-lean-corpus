@@ -123,8 +123,8 @@ def screen(text):
     return "permissive_candidate"
 
 
-def proposals(text, module):
-    for match in START.finditer(text):
+def proposals(text, module, pattern=START):
+    for match in pattern.finditer(text):
         end = re.search(r"\n(?=\S)", text[match.end() - 1 :])
         stop = match.end() - 1 + end.start() if end else len(text)
         decl = text[match.start() : stop].rstrip()
@@ -233,7 +233,8 @@ def report(output, name):
             return None
         axioms = m[1].split(", ")
     require(set(axioms) <= set(AXIOMS), "forbidden axiom")
-    start = "@" + full
+    # Lean can omit the display marker on fully explicit declarations.
+    start = ("@" if lines[1].startswith("@") else "") + full
     if not lines[1].startswith(start):
         return None
     typ = lines[1][len(start) :]
@@ -256,11 +257,15 @@ def report(output, name):
 
 def check(row, project, tools, lib):
     raw = paths(project)[row["module"]].read_bytes()
+    return check_source(row, raw, tools, (lib,))
+
+
+def check_source(row, raw, tools, libraries, *, compact_stack=False):
     checks = []
     for fresh in (False, True):
         task, name = source_for(raw, row, fresh)
         try:
-            out, cost = cold.run(tools, task, (lib,))
+            out, cost = cold.run(tools, task, libraries, compact_stack=compact_stack)
         except cold.CheckFailure as err:
             if err.status != 1 or "error:" not in str(err):
                 raise

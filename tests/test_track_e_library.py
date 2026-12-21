@@ -50,5 +50,11 @@ def test_unambiguous_checker_outcome():
 
 
 def test_name_dependent_auxiliary_remains_unresolved():
-    text="'Demo.x' does not depend on any axioms\n@Demo.x : @D Demo.x._proof_1\n"
-    assert report(text,"x") is None
+    text = "'Demo.x' does not depend on any axioms\n@Demo.x : @D Demo.x._proof_1\n"
+    assert report(text, "x") is None
+
+
+def test_explicit_arguments_omit_display_marker():
+    s = "'Demo.x' does not depend on any axioms\nDemo.x : ∀ p : Prop, p → p\n"
+    assert report(s, "x") == report(s.replace("\nDemo.", "\n@Demo."), "x")
+    assert report(s.replace("\nDemo.x", "\nDemo.xy"), "x") is None
