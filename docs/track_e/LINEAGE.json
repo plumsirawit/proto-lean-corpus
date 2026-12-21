@@ -720,6 +720,27 @@
       "training_authorization": false,
       "release_approved": false,
       "uses": []
+    },
+    {
+      "date": "2026-12-21T16:34:00Z",
+      "decision": "compact original-proof offer, no direct admission",
+      "integration": "819f01636f436f8a8e992afb709ce6418f5933dde6a7cd6fe371b32154621a94",
+      "d2": "f717030803083537b67dbe33f38a0c84566548372db82fdbfe82cd588d30fd63",
+      "batch": "e-original-init-20261221-01",
+      "parent": "e-screen-init-20261221-01",
+      "evidence": "e-evidence-20261221-01",
+      "producer": "1ab3bc4001fe912d1cf8a11c899d8a77e0a0772a",
+      "manifest": "4a07a0c97677dc03a49fadce7967f86c9c0bed9793c438da5db6d94970923d96",
+      "rights": "c4aab8105e6123fb8c3b5726c43e0abe11432241b0a1b3220c4ad0876221abaa",
+      "parser": "430550bac1f301aeaee67c41cde5ed236a2e806947bff86e3673d9edb540c6b8",
+      "required_subset": "35d3296f00192d2e0478f41c9c449841727e62ac64ff412aee3d49acb12562ea",
+      "strict": 3420,
+      "maximum_review": 2889,
+      "objective": "proof_supervision",
+      "admitted": false,
+      "training_authorization": false,
+      "release_approved": false,
+      "uses": []
     }
   ]
 }

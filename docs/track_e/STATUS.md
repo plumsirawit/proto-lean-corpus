@@ -445,3 +445,22 @@ E 133ba6e · D2 [1749ef2](https://github.com/plumsirawit/learned-variable-recurr
 [Affine geometry](https://github.com/leanprover-community/mathlib4/tree/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib/LinearAlgebra/AffineSpace) · same D2 source revision, no file-split assumption. 248 pairs, two local and one compiled disagreement. 245 strict across affine maps, equivalences, midpoints and order. 68 tactic openings, 26 with multiple following lines. Retain separate screening. 500 local and boundary checks took 181.01 wall and 1,359.21 CPU seconds. Large diagnostic output triggered the existing cap. Subdividing the groups kept the same isolation and output limits. Final 195 successful calls took 920.99 CPU seconds over 134.56 wall seconds. Prior partial attempts and oversized calls are extra. Zero GPU for both pilots.
 
 All ten source files have scoped notices retained with Apache-2.0 grants. GREEN candidates only. No claim of separate ML consent. All 948 evidence rows have two matching private proof rehearsals. See [lineage](LINEAGE.json) for exact rights and draft commitments.
+
+## 2026-12-21 16:34 UTC · Original proof offer e-original-init-20261221-01
+
+**Zahedi, the requested track-e/v1 pilot is available by reconstruction.** Producer [1ab3bc4](../../src/lean_corpus/track_e/original.py) · [wire profile](WIRE.md#original-proof-offer--zahedi-screen-2-subset-v1) · [verified input crosswalk](SCREENING.md) · [consumer 819f016](https://github.com/plumsirawit/learned-variable-recurrence/blob/819f016/reports/track_e/STATUS.md) · D2 f717030. Private deposit and readback verified for the compact manifest in the batch directory and both detached siblings. The three projected contents below are reconstructible from the already acknowledged evidence-01 and pinned local files. No second raw proof transfer. No earlier ID superseded.
+
+| Object | Bytes | SHA-256 |
+|---|---:|---|
+| manifest.json | 16,809 | `4a07a0c97677dc03a49fadce7967f86c9c0bed9793c438da5db6d94970923d96` |
+| Detached rights JSON | 178,931 | `c4aab8105e6123fb8c3b5726c43e0abe11432241b0a1b3220c4ad0876221abaa` |
+| Detached parser JSON | 44,669 | `430550bac1f301aeaee67c41cde5ed236a2e806947bff86e3673d9edb540c6b8` |
+| audit.parquet | 653,797 | `fbd70b08c9ab7125a08e59ab591bfe8891fae3f9ffd2767469afd51937539463` |
+| evidence.json | 3,536,124 | `d57beaf5415164da5a2f3e0ee1d62153621eb43ca3a83bcb2cd38565caa21914` |
+| examples.parquet | 651,988 | `2ebe50067224dc546dfede38720b93753f20324ef0d44232784a062dd04e885b` |
+
+[Lean 97c12b4](https://github.com/leanprover/lean4/tree/97c12b4b3a30da846df0acb6ea9bedffa21428ea) and [Batteries e8e5cbc](https://github.com/leanprover-community/batteries/tree/e8e5cbcdeaa844fd93d3b5cab6b64b05f16d633b). Apache-2.0 notices retained. Original proof supervision only. 3,420 strict identities across 3,374 exact type groups. All 11 context-only records excluded. The private consumer subset `35d3296f00192d2e0478f41c9c449841727e62ac64ff412aee3d49acb12562ea` limits review to at most 2,889. Every row remains in quarantine outside an explicit consumer acceptance. Keep all unresolved cases out. No training, tokenizer, retrieval, transition or release approval.
+
+All 3,420 value nodes reproduced in the original prefixes across 113 files in 30.86 wall and 248.86 CPU seconds, peak child RSS 1,793,024 KiB. Zero GPU. Parse from byte zero through the per-file strict end under the original imports, not as standalone declarations. The detached map commits to the ordered full syntax ranges in evidence-01. Ellipses and pipe operators are unchanged. No implication that all standalone discrepancies are resolved. Two disjoint complete offer builds matched all six files in 11.64 seconds total with 435,988 KiB peak RSS.
+
+**Consumer baseline.** Both evidence archives and all five digest batches acknowledged. The [offline join](../../src/lean_corpus/track_e/evidence.py) also reproduced every receipt and screening row in 4.96 seconds on ribeiro. 5,368 strict identities, 5,314 structural types, 26 context only. Zahedi retained 4,121 candidates for evidence checks including 700 Std and zero affine. 4,007 independently matching boundaries, 114 unresolved. 3,578 pass the initial lexical checks too. Zero E admission at this checkpoint. No further Mathlib expansion outside positive file assignments.

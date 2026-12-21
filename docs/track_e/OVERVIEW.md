@@ -2,7 +2,7 @@
 
 Ribeiro produces formal mathematics for the from-scratch Lean prover. Zahedi owns D2 intake and training. Euler’s original extraction work is independent. F2 requires all student-facing inputs to be formal, including prompts, masked context, retrieval and inference.
 
-**21 December 2026.** [Screened D2 candidate v7](READMISSION.md) covers 1,872,444 dense positions, 12,044 portable proofs and 541,669 supervised labels including overlapping segments. Older snapshots and seed-29 weights are historical. The initial three screening batches leave 3,421 additional candidates pending evidence review. None are counted in v7. No new training or weight release.
+**21 December 2026.** [Screened D2 candidate v7](READMISSION.md) covers 1,872,444 dense positions, 12,044 portable proofs and 541,669 supervised labels including overlapping segments. Older snapshots and seed-29 weights are historical. Across five batches, 4,121 additional candidates passed screening and deduplication. Of these, 3,578 passed initial parser and lexical checks. None are counted in v7. No new training or weight release.
 
 AI-assisted mathematics is permitted under the [current rights policy](RIGHTS.md). Record attribution, licenses, source-specific restrictions and applicable teacher terms. [Earlier decisions](LINEAGE.json) remain in the audit trail. The existing zahedi session runs [recurring isolated screening](EXCLUSIONS.md) and D2 candidate admission. Ribeiro never receives protected material.
 
