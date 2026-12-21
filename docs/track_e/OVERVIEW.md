@@ -13,7 +13,7 @@ Ribeiro produces private formal mathematics for the from-scratch Lean prover. Za
 | MathCorpus lean-source | Index of 11,365 revisions. Locate upstream versions and check each file. Sampled projects include FLT, Ray, Sphere Eversion, PFR and Tau Ceti. Ray and Sphere Eversion need more attribution evidence. |
 | OProofs | Five sampled shards contained 388,193 rows. After coarse holds, 208,453 distinct statement strings remain. Most responses contain whole declarations. Source, teacher, target alignment and contamination checks remain open. |
 | Goedel Pset and SFT, NuminaMath-LEAN, Lean-Workbook, FineLeanCorpus and Nemotron | Inventory and historical evidence only. Separate goals from proofs, resolve underlying terms and recover exact environments. Keep share-alike material in separate review. |
-| Generated and translated mathematics | First use deterministic Lean methods on approved targets. Explore constructive generators and eligible LaTeX sources separately. Check meaning independently of proof success. No bulk paper or neural teacher run. |
+| Generated and translated mathematics | First use deterministic Lean methods on approved targets. Explore constructive generators and eligible LaTeX sources separately. Check meaning independently of proof success. A [first textbook pilot](STATUS.md) translated four elementary set statements. No bulk paper or neural teacher run. |
 
 The [survey](SURVEY.md) links source revisions and measurements. Distinct strings, successful replays, independent families, accepted rows and consumed tokens measure different things.
 
