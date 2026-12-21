@@ -156,3 +156,15 @@ def test_distribution_scope_binds_original_path():
         bridge.corroborate(name, [dict(row, path="other.lean")], line)
     with pytest.raises(ValueError):
         bridge.query(name + "Extra", ["sample"])
+
+
+def test_mathlib_domain_sample_is_finite_and_explicit():
+    assert len(bridge.MATHLIB_DOMAINS) == 90
+    assert not bridge.MATHLIB_DOMAINS.intersection(bridge.MATHLIB_SAMPLE)
+    assert digest(sorted(bridge.MATHLIB_DOMAINS)) == (
+        "5d60532962d3edc40d164b6b90b471c66530c5181d13ea0a91efcbbb64849100"
+    )
+    for module in bridge.MATHLIB_DOMAINS:
+        assert f"import all {module}\n" in bridge.query(module, ["probe"])
+    with pytest.raises(ValueError):
+        bridge.query("Mathlib.LinearAlgebra.Span.Basic.Unreviewed", ["probe"])
