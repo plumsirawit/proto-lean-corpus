@@ -30,3 +30,18 @@ The pilot will keep the same three wire files plus manifest. A separate private 
 ### 02:24 UTC · First pilot encoding
 
 [Positive logic profile](WIRE.md) proposed for the three training-only identifiers supplied by D2. Original, alternative and core checks are separate. Rights evidence is mandatory and separate from the wire directory. No adoption implied.
+
+## 2026-12-21 02:27 UTC · Offer e-logic-20261221-01
+
+**Fixture accepted for compatibility only** by [E 2c09a00](https://github.com/plumsirawit/learned-variable-recurrence/blob/2c09a00/reports/track_e/STATUS.md), loader 87121c8. Two clean consumer reconstructions matched. No training credit. D2 reviewed at f533217.
+
+**track-e/v1 · pilot** · [positive-logic-v1](WIRE.md), producer [58ca48f983365b46a0910f6a07149b2fbf33d162](../../src/lean_corpus/track_e/logic.py). Interface SHA-256 `8cf27013e69a922f1c8f3128ed84b4327a01ebd5e1fd05d09741dc36f2dfcef6`. No supersession. Both private objects deposited and read back. Consumer validation pending.
+
+| Object | Bytes | SHA-256 |
+|---|---:|---|
+| Batch including manifest (hash covers manifest only) | 25,959 | `d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56` |
+| Mandatory detached rights manifest | 18,916 | `e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952` |
+
+* Three of three authorized training positives from Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc`, one file, one family. File-specific Apache-2.0 grant, author and notice retained. Internal GREEN review for proof supervision only, separate approval still required on intake. Explicit AI consent not established. No neural teacher. No release.
+* Three alternative proofs with the same tactic, 243 input and 24 target UTF-8 bytes. Zero other roles or rejected pilot rows. **Zero new statement keys**. Three roots with a second checked script, one distinct alternative body. No claim of distinct mathematical strategies or gain beyond cheap automation. A separate first-root control failed with simp.
+* 18/18 cold checks across upstream proof, alternative in original prefix and alternative under Init, each also with a fresh name. Exact target and allowed transitive axioms checked. Lean v4.37.0-rc2. Checks used 7.31 CPU seconds, 8.23 wall seconds summed and 383,544 KiB maximum individual RSS. Pinned offline dependency build took 82.19 CPU seconds plus 1.78 for a failed first build. Zero GPU. Await independent receipt and disposition. No student snapshot change.
