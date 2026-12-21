@@ -539,3 +539,21 @@ Across 29 original modules, the parser confirmed 1,940 proof boundaries using 14
 * **E3.** 595 distinct generated types and proof texts passed paired Lean and syntax checks. Two related strategies, one dependency signature per strategy. Keep in a separate family-aware inventory.
 * **E4.** 24 generations for 16 guided textbook statements. 12 direct reference matches on the first pass, one additional proved equivalence and two prompt repairs. One unresolved statement. 1,135 arXiv metadata records, 420 permissive labels to review. No document body downloaded.
 * **E5.** Six declarations-only offers plus the LongMore proof and both Fields selective arrays await consumer disposition. All external and generated pilots remain outside student inputs. No conversion of teacher token counts or proof bytes to dense supply. 199/199 tests passed with isolated Lean required in 113.50 seconds. Lint and formatting passed.
+
+## 21 December 2026 · 18:46 UTC · All 12 objective receipts reconciled
+
+[Zahedi 874a890](https://github.com/plumsirawit/learned-variable-recurrence/blob/874a890/reports/track_e/STATUS.md) supersedes the pending counts above. Checked [consumer lineage](https://github.com/plumsirawit/learned-variable-recurrence/blob/874a890/reports/track_e/lineage.json) against producer manifest, parser and rights pins for all twelve offers. All six declaration views reference the correct proof parent and agree on counts. The 11 positive Fields identities passed selective verification. The consumer kept the held source closed.
+
+| Candidate scope | Original declarations | Dense BPE positions | Proof answer BPE positions |
+|---|---:|---:|---:|
+| Init and Batteries | 2,870 | 176,966 | 52,831 |
+| Range | 517 | 37,080 | 9,794 |
+| StdMap | 689 | 49,497 | 12,037 |
+| LongStd | 226 | 35,882 | 16,056 |
+| LongMore | 136 | 22,194 | 9,060 |
+| Fields | 11 | 601 | 247 |
+| **Net additional** | **4,449** | **322,220** | **100,025** |
+
+**Combined candidate supply over frozen v7** reaches 2,194,664 dense positions and 16,493 whole proofs including original-context demonstrations. The 222,195 proof prompt positions and 100,025 answer positions cover the very same declarations as the 322,220 dense positions. Count reuse explicitly. No student training, retrieval, tokenizer refitting or weight release follows from this decision. The external, neural and procedural pilots have zero admissions.
+
+The [machine-readable history](LINEAGE.json) retains the pre-admission offers and appends the new objective receipts. Next prioritize independent families with separate proof and LM grants, group templates before screening, bound each file to the requested size and report net distinct coverage. The latest 53-module run has 2,008 locally stable pairs out of 2,155 fresh attempts at this checkpoint. These are outside the table above.

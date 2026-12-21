@@ -1026,6 +1026,175 @@
       "admitted": false,
       "training_authorization": false,
       "release_approved": false
+    },
+    {
+      "date": "2026-12-21T18:42:00Z",
+      "consumer": "874a89023a4b348a78b3b4042b41e425998c32b96c4cc2477310317b7d76c98f",
+      "consumer_lineage_sha256": "740a1501f292c2f46e6b6d90d75abecd73223761f7582ec41b9dd9359c172f0a",
+      "decision": "admitted to candidate inventories only",
+      "roles_overlap": true,
+      "records": [
+        {
+          "batch": "e-original-init-20261221-01",
+          "manifest": "4a07a0c97677dc03a49fadce7967f86c9c0bed9793c438da5db6d94970923d96",
+          "consumer_receipt": "92013a70cbbb1c3ea80d2a7bb154788c7f7d8e23b33f7962c15911d7fcabbdc3",
+          "decision_sha256": "8d2117eccad9c953271e4a5e54eaf40de9d03ef3cb2f763aacad6aa4a01db957",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 52831,
+          "input": 124135,
+          "records": 2870
+        },
+        {
+          "batch": "e-source-init-20261221-01",
+          "manifest": "24dd4784409b7f2ff1a4fe5a47241cf36085b23ca31f1475f427601adbc9e559",
+          "consumer_receipt": "2213088375d9f257e75b577d3537a75cc86203abc73667dc3f6a558647b7b371",
+          "decision_sha256": "3b8c8444cfafddd684bf3c6d331ed7b6a1b75b55a2e844e224858ba5731724df",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 176966,
+          "records": 2870
+        },
+        {
+          "batch": "e-original-range-20261221-01",
+          "manifest": "f33a2daabcd0671d1e3a83263578572994955e3ba7c0727a7e2bc85eaa5a252b",
+          "consumer_receipt": "ab5943db569aff13819707b886417aaa0014fb5fe969ce3012ea6c80cf504d7c",
+          "decision_sha256": "15c4c21379fd63f209d2376ee50d35282201dbb1b372eaca151ed4488c96aaa2",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 9794,
+          "input": 27286,
+          "records": 517
+        },
+        {
+          "batch": "e-source-range-20261221-01",
+          "manifest": "82714ded1234d2a078a688786c3c5a6b442ddebe4f8bb58061acebcb51d3de5a",
+          "consumer_receipt": "da02ef22c836debc662ebc3edae334d8e2884ef99175c4da0c5f91f3e5a998a4",
+          "decision_sha256": "8c7bc9ababb55a596a9452db4c3e029ea83e4c5a30bbffab9b4cb0f1d4d0e628",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 37080,
+          "records": 517
+        },
+        {
+          "batch": "e-original-stdmap-20261221-01",
+          "manifest": "acd57a993af31d7b4a7d7d043edec4617eea4d6da0c4d04306717e264e19625b",
+          "consumer_receipt": "029b2ec763d0ce72bad60339563e15e34c609bd8b5fa65136afe239a7f776ada",
+          "decision_sha256": "1ce7bd6212518e813d239c3f166c738ac26a8e581d74a724c911bd574d2a45d1",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 12037,
+          "input": 37460,
+          "records": 689
+        },
+        {
+          "batch": "e-source-stdmap-20261221-01",
+          "manifest": "0f2c079f48db602f29597b9b31f3871a37f8228c8d6ccbf3ac258234e394984e",
+          "consumer_receipt": "68c67122cbe87b4103c3ab75c3f71be90d00ede8160980c294da2cc2caf332cc",
+          "decision_sha256": "5324a9006ada5bf43b5b55f7c2fb5aaccf5270e804c1331104ff87723cc9928e",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 49497,
+          "records": 689
+        },
+        {
+          "batch": "e-original-longstd-20261221-01",
+          "manifest": "5e920c372d5e0ae46e4c87fb9a7d26d192096671295853d1254f34e25c3618f1",
+          "consumer_receipt": "36b82ecfa59e406ba289fe7457320198a99ae899abec6b3e2b8c4dd2d89fd40f",
+          "decision_sha256": "cf520af38e31c2a1b1bf8491c3ff634b1a1dd6e0b4e2703c03354074f3e84fbf",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 16056,
+          "input": 19826,
+          "records": 226
+        },
+        {
+          "batch": "e-source-longstd-20261221-01",
+          "manifest": "7deeb83d253b0572b50f5be4eaa61c4de52ef4e2af9a629ac15e728f34d8164e",
+          "consumer_receipt": "368887ff7fea203479983a9bd2b3d74c58d5ee08fc5ed364f7b56b813169bed0",
+          "decision_sha256": "2744316727d1499af68c152bdcc9bff1340ffb7df23fb067e1150bf132bbf55f",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 35882,
+          "records": 226
+        },
+        {
+          "batch": "e-original-fields-20261221-01",
+          "manifest": "f4f98157260262ee24950e249699b4f90b46d3b62dcd20c0cf3ab8aae5062fca",
+          "consumer_receipt": "6b9ecd11219a77fd6d9c0630c3510889b7b9f1b53f09d68bfc8c15f39fda6b22",
+          "decision_sha256": "9c15811277c13d46644121606f20922e53d189e5eee8928eec6950a1567f9926",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 247,
+          "input": 354,
+          "records": 11
+        },
+        {
+          "batch": "e-source-fields-20261221-01",
+          "manifest": "0d50a6f65f22acbdb7fbff146973641d0b1e36dcb395980a3da3fa60ac7b7a92",
+          "consumer_receipt": "512423e62d2aa815e7a56e3bf3b794a7a604ac4297fbce5963b94e65ad2a1e96",
+          "decision_sha256": "e3b6b873539dc98c6452ae3b0c303281a98d753367463a43d158b78d66910eb5",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 601,
+          "records": 11
+        },
+        {
+          "batch": "e-original-longmore-20261221-01",
+          "manifest": "d9229ccdf17923e0f337542fb118504e520dd31a4c6ce9c434bd2e6454ddff37",
+          "consumer_receipt": "66754292787b9c9711f007542cf3bf07082e34d36ad2ed8428b85febc3505347",
+          "decision_sha256": "7570c01d76441d4d4dad24c8a30f3e6e06911d88e3467c35f11d77628a621ead",
+          "uses": [
+            "proof_supervision"
+          ],
+          "answer": 9060,
+          "input": 13134,
+          "records": 136
+        },
+        {
+          "batch": "e-source-longmore-20261221-01",
+          "manifest": "7b7becbc22c131eaf64419ffb0cc3ac91f29efffe8690101c241ad7af0bcbd5e",
+          "consumer_receipt": "a3bbb08ced443ef22813ed29f01c2e83b3ce690f79d779e047c1e5438d6bb304",
+          "decision_sha256": "9ecca4a0ad1e9aa2afc9b97af8608dab290b2e6f129582579220e87f30e9af2a",
+          "uses": [
+            "source_lm"
+          ],
+          "answer": 0,
+          "input": 22194,
+          "records": 136
+        }
+      ],
+      "distinct_declarations": 4449,
+      "dense_increment": 322220,
+      "proof_answer_increment": 100025,
+      "training_authorization": false,
+      "release_approved": false,
+      "tokenizer_fit": false,
+      "retrieval": false
+    },
+    {
+      "date": "2026-12-21T18:45:00Z",
+      "role": "production experiments",
+      "review_index": "3eaa8354d7e99ef93a0b0ffabb3172ff88eeea7d2560b05aefb68b49083732a2",
+      "decision": "offline only",
+      "uses": [],
+      "training_authorization": false,
+      "release_approved": false
     }
   ]
 }
