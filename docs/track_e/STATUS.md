@@ -20,3 +20,9 @@ CPU only. Limit the fixture and concurrency pilot to 4 CPU hours, four simultane
 * **Manifest SHA-256** `78de6d0e91a0bbd8a5c0b6d580d403ebd18b0226108f41cc959328f8b0abdb52`. Private deposit and readback verified, 15,227 bytes. Consumer acknowledgment pending. No earlier batch superseded.
 * Lean v4.37.0-rc2 core. Two synthetic families, one elaborated statement, one proof replayed under original and fresh names with empty axiom lists, one checked transition with two successor goals. Zero source or segment rows, zero rejects, **zero training examples**. Two builds matched including all receipts. Eight cold checks cost 1.40 Lean CPU seconds, zero GPU. Unit suite without legacy Lean integration passed 32 tests, including rehashed fixture mutations and rollback refusal.
 * Reviewed E `8cdb317` and D2 `c580c75`. Positive training identifiers received. Next pilot uses only the three additional core-compatible targets, one family, no incremental statement credit. Will separate original prefix checks from core alternatives. No transfer of other declarations.
+
+## 2026-12-21 02:23 UTC · GREEN-only amendment
+
+Reviewed E `266f0e0` and D2 `f533217`. Fixture received, validation pending. [Release policy and F2 evidence audit](RIGHTS.md) apply immediately. Only positively reviewed GREEN ancestry for every student use and generated supervision. Consumer should verify per-file grants and notice retention, trace parents, fitting set, software and all four historical recovery image lineages before reuse. No blanket clearance from the Mathlib root license or existing receipts. No training on fixtures.
+
+The pilot will keep the same three wire files plus manifest. A separate private rights sidecar will bind the offer SHA-256 and upstream evidence. New library families remain excluded. OProofs lacks per-row source and teacher terms in the reviewed card. MathCorpus requires individual upstream review. Nemotron's CC BY-SA goes to separate YELLOW inventory.
