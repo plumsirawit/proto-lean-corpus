@@ -52,7 +52,10 @@ PILOT = frozenset(
 PILOT_MANIFEST = "d686d10f47741e2db36015b70af31f8c4a029e02a1bb4def8d9e7761e1560b56"
 PILOT_SIDECAR = "e1dd129810f63df8a6105d6cd297fb9874b0de9d5a5f20abfed90790cb499952"
 HISTORICAL_WITHDRAWALS = SEED29 | V3 | PILOT
-# No implicit repurposing of old artifacts. Consumer decisions remain separate.
+# D2 7206df1 restored internal data rights. Only D2 authenticates its own
+# artifact roles. A producer sidecar may not relabel these as new sources.
+CONSUMER_MANAGED = SEED29 | V3
+ACTIVE_ORIGIN_HOLDS = frozenset()
 RESERVED_BATCHES = frozenset({"e-logic-20261221-01"})
 
 
@@ -119,12 +122,14 @@ def verify(record, expected_artifact, use, *, additional_holds=()):
     ):
         raise ValueError("wrong rights binding")
     holds = frozenset(additional_holds)
-    blocked = HISTORICAL_WITHDRAWALS
+    blocked = PILOT | ACTIVE_ORIGIN_HOLDS
     if restored(record, expected_artifact, use) and not holds.intersection(PILOT):
         blocked = blocked - PILOT
     blocked = blocked.union(holds)
     if expected_artifact in blocked:
         raise ValueError("withdrawn artifact")
+    if expected_artifact in CONSUMER_MANAGED:
+        raise ValueError("consumer lineage requires D2 review")
     nodes = record["nodes"]
     seen = set()
 
@@ -136,6 +141,8 @@ def verify(record, expected_artifact, use, *, additional_holds=()):
             raise ValueError("unresolved parent")
         if key in blocked or node.get("sha256") in blocked:
             raise ValueError("withdrawn ancestry")
+        if key in CONSUMER_MANAGED or node.get("sha256") in CONSUMER_MANAGED:
+            raise ValueError("consumer lineage requires D2 review")
         role = node["role"]
         if (
             role not in REQUIRED
@@ -154,9 +161,15 @@ def verify(record, expected_artifact, use, *, additional_holds=()):
             or not node["evidence"]
         ):
             raise ValueError("unapproved ancestry")
-        if role == "teacher" and not all(
-            node["evidence"].get(key)
-            for key in ("identity", "revision", "terms_sha256", "output_review")
+        if role == "teacher" and (
+            not isinstance(node["evidence"], dict)
+            or not re.fullmatch(
+                "[0-9a-f]{64}", str(node["evidence"].get("terms_sha256"))
+            )
+            or not all(
+                node["evidence"].get(key)
+                for key in ("identity", "revision", "terms_sha256", "output_review")
+            )
         ):
             raise ValueError("teacher evidence required")
         parents = node["parents"]

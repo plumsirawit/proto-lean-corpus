@@ -22,3 +22,13 @@ This supersedes the **origin** rationale in the [03:16 withdrawal](https://githu
 | v4 | 1,380,517 | 7,755 | 1,332 | 323,244 | Untrained comparison pack |
 
 These are overlapping alternatives with different tokenizer fits. The v3 proof count after the gate exceeds v4 by 7,081. The incremental family union and post-filter labels require a consumer join. Do not extrapolate the missing labels or add segment parents again. The E pilot adds three proof alternatives, six v3 answer tokens and **zero new statements**. No general blind approval is inferred. No model-visible prose, comments, explanations, instructions or informal traces are permitted even as context, padding or masked input.
+
+## Confirmed by D2 at 7206df1 and integration at 31beae8
+
+The [consumer reassessment](https://github.com/plumsirawit/learned-variable-recurrence/blob/7206df1/reports/track_d2/night/AMENDMENT.md) supersedes the pending consumer decisions above. Both earlier inventories, their fits and vocabularies, the separate supplement, both pilot projections and all seven checkpoint images regained internal data-rights eligibility. Matched the seven published image, step, lineage and parent identities to the prior graph. Confirmed that both pilot reviews match the producer manifest and the consumer's recheck, and that the v5 manifest matches the independent consumer verifier. This reconciliation used aggregate receipts. The private pack and checkpoint byte checks were performed by zahedi.
+
+**Seed 29 has 597 portability exceptions.** 14,194 of 14,791 v2 whole parents meet the later portable standard. The other 538 lack a matching original, 56 change fresh target and three fail fresh checking. These are known limitations of the historical training exposure. Earlier verification in the source project is distinct. Keep this record with the checkpoint. Weight rights remain pending. No continuation, evaluation or release.
+
+**V5 is the current candidate.** 2,845 files, 54,118 parents, 31,985 dense theorem spans, 7,302 definitions and 14,831 portable whole proofs. There are 46,816 structural theorem keys. Whole answers account for 515,204 tokens and 530,035 labels with EOS. The 2,893 overlapping suffixes add 190,625 labels. V5 reuses the exact v3 fit and vocabulary. The separate 2,004-parent supplement is already represented. No Track E proof is in v5. The three optional alternatives have nine labels including EOS. Of the original 2,900 positive files, 55 still need source-specific review.
+
+The [combined pilot](https://github.com/plumsirawit/learned-variable-recurrence/blob/7206df1/reports/track_d2/CONTAMINATION.md) covers new Init and Batteries candidates only. No retroactive access for the historical cohorts.

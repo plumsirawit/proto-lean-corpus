@@ -83,12 +83,18 @@ def test_checkpoint_closure():
         rights.verify(graph(), digest("other"), "training")
 
 
-def test_consumer_withdrawal_transitive_and_nonoptional():
+def test_role_bound_restoration_and_new_vetoes():
+    assert not rights.ACTIVE_ORIGIN_HOLDS
     assert len(rights.HISTORICAL_WITHDRAWALS) == 26
     assert len(rights.V3) == 9 and len(rights.PILOT) == 2
     for revoked in rights.HISTORICAL_WITHDRAWALS:
         for role in ("tokenizer", "fit_data", "source"):
-            with pytest.raises(ValueError, match="withdrawn ancestry"):
+            message = (
+                "consumer lineage"
+                if revoked in rights.CONSUMER_MANAGED
+                else "withdrawn ancestry"
+            )
+            with pytest.raises(ValueError, match=message):
                 rights.verify(
                     graph(override={role: revoked}),
                     digest("checkpoint"),

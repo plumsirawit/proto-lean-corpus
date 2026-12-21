@@ -227,6 +227,143 @@
         "verification_exclusions": 612,
         "duplicate_types": 5
       }
+    },
+    {
+      "d2": "7206df11ffcc6e5856009f583837d6484ea77c2870b71612c33c482daeba8370",
+      "integration": "31beae8ab38ad5265e427484bbf28e0fb12d8412ea86ea41727485737eeb9aea",
+      "decision": "GREEN internal data rights",
+      "evidence": {
+        "7206df1-candidate5.json": "51299f6c6b672c441c492e0c7623f79bf0d19f61479256a9e47fc6d5860d293e",
+        "7206df1-lineage.json": "5c3676e58829b6db38c7cf7254732d7427844d2666c493020750df1989ea5b4a",
+        "7206df1-reassessment.json": "d33c35184b58dea8630f22475e77f7130d31ab046d063067dc02b43654f56c7c",
+        "7206df1-verify5.json": "c002755da32507cc4ba0fb74e459c736ecf7573703a2efb6f4cf8784825af056"
+      },
+      "review": "b67124e33f4e4a3466c58221d599388804305e9e4ec387ca758bf251acec89b3",
+      "origin_only_holds_active": false,
+      "restored": {
+        "direct_v2": {
+          "rights": "4160d5cef181ed89a2b716665b24d59f24ade2f8d19d5bccc72606aa699cfee7",
+          "manifest": "fe6a7b2c68cd6b88f8881a202a69dbe529c44c5174d9901dbb9a6629fb9d0641",
+          "tokenizer": "fa13d75adb2d746440ee826c9286764e9b2859aec16a58a2aec0ee1b22f4a8b3",
+          "reviewed_uses": [
+            "dense_tokenizer_fit",
+            "dense_pretraining",
+            "original_environment_demonstration",
+            "portable_supervision_by_filtered_record_only"
+          ],
+          "release_approved": false,
+          "training_authorization": false,
+          "uses": [
+            "tokenizer",
+            "formal_lm",
+            "project_demonstrations"
+          ]
+        },
+        "direct_v3": {
+          "manifest": "4ee45a30553171191db8581dbf3237359f64bb9babd8b50cd33c3ed402992261",
+          "rights": "e145296c1c8d5d79c9a54f4d6b4ef38c07d12f2b039e86cce4d4631de025c11a",
+          "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+          "reviewed_uses": [
+            "dense_tokenizer_fit",
+            "dense_pretraining",
+            "original_environment_demonstration",
+            "portable_supervision_by_filtered_record_only"
+          ],
+          "training_authorization": false,
+          "release_approved": false,
+          "uses": [
+            "tokenizer",
+            "formal_lm",
+            "project_demonstrations"
+          ]
+        },
+        "direct_v5": {
+          "manifest": "547522a180d8bc3ce8c2217e46ff30d2684aed85c29fbc6db629e7289999f79e",
+          "rights": "2527303cf049573a52e2caa872ce2ea279601261c26b6153b81b2bb1ff1ce531",
+          "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+          "training_authorization": false,
+          "release_approved": false,
+          "reviewed_uses": [
+            "dense_pretraining",
+            "portable_whole_segment"
+          ]
+        },
+        "supplement_1": {
+          "manifest": "eb22899462b22a658c83e8e2da177cf45fe8acb54c710b953ca92b39be8c78ee",
+          "rights": "b320b778f93cd388e46f043a976f3cd736f5b78ba4346fcfaa12776f997a9889",
+          "uses": [
+            "formal_lm",
+            "project_demonstrations"
+          ],
+          "training_authorization": false,
+          "release_approved": false
+        },
+        "e_logic": {
+          "tokenizer": "fa13d75adb2d746440ee826c9286764e9b2859aec16a58a2aec0ee1b22f4a8b3",
+          "rights": "b8b1f9dc31637241c0070d372132f537e7336fe0d230b0c5e28dd804950171e3",
+          "projection": "7cd2bf13949d04171388d246d1a7c6aaccdf014015eccde9184655416587f2b8",
+          "uses": [
+            "supervision"
+          ],
+          "release_approved": false,
+          "training_authorization": false
+        },
+        "e_logic_v3": {
+          "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+          "rights": "1eea4d1f68f1a73f82365403e6c29c0ae5a959319fdfda1747b71c6ee7097cc4",
+          "projection": "abd0e6c1db4e9dfdfff2a7f374a1279caae5f6c77994334cedcce0f393984b52",
+          "uses": [
+            "supervision"
+          ],
+          "release_approved": false,
+          "training_authorization": false
+        }
+      },
+      "portable": {
+        "2": {
+          "ok": 14194,
+          "no_portable_original": 538,
+          "fresh_changed_target": 56,
+          "fresh_error": 3
+        },
+        "3": {
+          "ok": 14836,
+          "no_portable_original": 553,
+          "fresh_changed_target": 56,
+          "fresh_error": 3
+        }
+      },
+      "seed29": {
+        "images": 7,
+        "matched_links": true,
+        "fit": "v2",
+        "data_review": "GREEN",
+        "weight_rights": "PENDING",
+        "portable_exceptions": 597,
+        "uses": []
+      },
+      "candidate5": {
+        "manifest": "547522a180d8bc3ce8c2217e46ff30d2684aed85c29fbc6db629e7289999f79e",
+        "rights": "2527303cf049573a52e2caa872ce2ea279601261c26b6153b81b2bb1ff1ce531",
+        "tokenizer": "03abf138e7637f28f6b03412239efef4ad88ca4091763537be9c143def0b97fe",
+        "fit_ids": "038239bede48e834743789be591bbd60809758b0bc1e9b599b84b00d280ca3ba",
+        "source": "174bcb04fdf1ab1ae1ed82aae78c49dfefd70bc2346016070e995b7fa62773d9",
+        "direct": "dc3bda8fe278319c483c184fc347c7e1d7937df2c6f41e6332639783100d9110",
+        "files": 2845,
+        "parents": 54118,
+        "excluded": {
+          "no_portable_original": 553,
+          "fresh_changed_target": 56,
+          "fresh_error": 3,
+          "sft_type_repeat": 5,
+          "dense_type_repeat": 20
+        },
+        "dense": 3039748,
+        "dense_positions": 3079035,
+        "training_authorization": false,
+        "release_approved": false,
+        "track_e_included": false
+      }
     }
   ]
 }

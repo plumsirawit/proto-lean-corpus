@@ -59,3 +59,7 @@ The [producer rights resolver](../../src/lean_corpus/track_e/rights.py) rejects 
 * The union of those earlier 990 and the 777 previously observed at release tags covers 1,215 current declarations. The older releases' selected trees match their common ancestors with the pinned compiler, preceding every flagged change. Current and earlier contexts are still distinct.
 
 Keep all uses empty. Reconstruct earlier work directly at a historical version, with its own compiler, dependency provenance, original notices, intervention review, and independent exposure decision. Do not retroactively grant the modern source.
+
+## Subsequent consumer confirmation · 05:52 UTC
+
+The [current decision](READMISSION.md#confirmed-by-d2-at-7206df1-and-integration-at-31beae8) supersedes every origin-only hold above. D2 restores data eligibility under its own role bindings. A producer sidecar cannot change the use, format or identity of a consumer artifact. The immutable raw pilot is restored only for its exact reviewed proof use. Explicit later holds take precedence.
