@@ -63,3 +63,39 @@ def test_groups_transitive_and_permutation_stable():
         ]
     ]
     assert groups(items) == groups(items[::-1]) == [["a", "b", "c", "e"], ["d"], ["f"]]
+
+
+def test_prefix_index_matches_exhaustive_components():
+    from itertools import combinations
+    from random import Random
+
+    rng = Random(2917)
+    universe = [str(i) for i in range(37)]
+    for trial in range(20):
+        items = []
+        for i in range(48):
+            refs = rng.sample(universe, rng.randrange(25))
+            if i and i % 3 == 0:
+                refs = items[i - 1]["refs"] + [rng.choice(universe)]
+            items.append(dict(key=i, normalized=rng.randrange(45), refs=refs))
+        expected = [{i} for i in range(len(items))]
+        for a, b in combinations(items, 2):
+            x, y = set(a["refs"]), set(b["refs"])
+            if a["normalized"] == b["normalized"] or 5 * len(x & y) >= 4 * len(x | y):
+                merged = expected[a["key"]] | expected[b["key"]]
+                for member in merged:
+                    expected[member] = merged
+        answer = sorted([list(t) for t in {tuple(sorted(v)) for v in expected}])
+        assert groups(items) == answer
+        rng.shuffle(items)
+        assert groups(items) == answer
+
+
+def test_prefix_boundary_including_empty():
+    # At the threshold the shorter set can miss one prefix element of
+    # the larger set. Empty supports coalesce without any posting.
+    rows = [
+        dict(key=i, normalized=i, refs=list(s))
+        for i, s in enumerate(["abcd", "xabcd", "abcdy", "", "", "q"])
+    ]
+    assert groups(rows) == [[0, 1, 2], [3, 4], [5]]

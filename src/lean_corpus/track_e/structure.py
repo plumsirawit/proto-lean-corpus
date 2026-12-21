@@ -107,15 +107,38 @@ def groups(items):
             i = parent[i]
         return i
 
-    sig = [frozenset(item["refs"]) for item in items]
-    for i, x in enumerate(items):
-        for j in range(i):
-            # Equal support or at least 80% Jaccard overlap. Also merge
-            # equivalent normalized trees regardless of signatures.
-            if x["normalized"] == items[j]["normalized"] or 5 * len(
-                sig[i] & sig[j]
-            ) >= 4 * len(sig[i] | sig[j]):
-                parent[find(i)] = find(j)
+    signatures = [frozenset(item["refs"]) for item in items]
+    counts = Counter(token for refs in signatures for token in refs)
+    by_type = {}
+    by_refs = {}
+    postings = defaultdict(list)
+    for i, refs in enumerate(signatures):
+        previous = by_type.setdefault(items[i]["normalized"], i)
+        parent[find(i)] = find(previous)
+        same = by_refs.setdefault(refs, i)
+        if same != i:
+            # This also links empty sets as in the exhaustive rule.
+            parent[find(i)] = find(same)
+            continue
+        # With Jaccard >= 4/5, each set can have at most floor(size/5)
+        # unmatched tokens. In a shared total order the first common token
+        # therefore appears in both prefixes. Rarest-first reduces postings.
+        prefix = sorted(refs, key=lambda token: (counts[token], token))[
+            : len(refs) // 5 + 1
+        ]
+        seen = set()
+        for token in prefix:
+            for j in postings[token]:
+                if j in seen:
+                    continue
+                seen.add(j)
+                other = signatures[j]
+                a, b = len(refs), len(other)
+                if 5 * min(a, b) < 4 * max(a, b):
+                    continue
+                if 9 * len(refs & other) >= 4 * (a + b):
+                    parent[find(i)] = find(j)
+            postings[token].append(i)
     bins = defaultdict(list)
     for i, x in enumerate(items):
         bins[find(i)].append(x["key"])

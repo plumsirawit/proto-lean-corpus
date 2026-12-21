@@ -34,3 +34,20 @@ Among the 2,301 strict structural keys, 29 have multiple qualifying members, cov
 [Accounting code](../../src/lean_corpus/track_e/inventory.py) keeps exact type groups separate from coarser review groups. The latter link identical types or at least 80% Jaccard similarity of type-reference sets transitively. 1,378 combined singletons, largest group 28. Shared constants alone never establish a common origin. The cosmetic surface key ignores the declaration name and normalizes whitespace. It is insufficient for admission. Structural keys include normalized binders and universe parameters, arity and ordered elaborated types. The [proposed independent audit](EXCLUSIONS.md) requires a separately approved snapshot, software and reviewer.
 
 Batteries used 1,008 isolated local calls in 806.41 wall seconds and 2,661.99 CPU seconds. Largest child 450,320 KiB. Another 25 compiled checks used 17.09 CPU seconds. No GPU use. [Producer decisions](STATUS.md) record the earlier Init runs and subsequent additions.
+
+## Expanded current profile · 06:19 UTC
+
+The arithmetic extension covers 1,480 further proposals from 23 disjoint Init modules. 1,223 have stable references locally. 1,088 also agree with the compiled owner. Their 1,074 structural keys share one with the earlier joint inventory. Marginal gain is **1,073 structural keys**. Preserve the earlier numbers above as a separate checkpoint.
+
+| Cumulative evidence | Combined spans | Init types | Batteries types | Shared | Union types | All linked members |
+|---|---:|---:|---:|---:|---:|---:|
+| Both local checks returned evidence | 4,705 | 4,145 | 504 | 2 | 4,647 | 4,705 |
+| Stable local type and axioms | 4,458 | 3,925 | 478 | 2 | 4,401 | 4,459 |
+| Also stable local proof references | 3,783 | 3,416 | 319 | 2 | 3,733 | 3,791 |
+| Also agree with compiled release | 3,420 | 3,083 | 293 | 2 | **3,374** | **3,431** |
+
+This covers 4,777 proposals in total, including 72 errors outside the comparison. Strict profile members cover 113 modules, 533,831 declaration bytes including 169,187 body bytes, 2,184 distinct body strings, 983 type constants and 4,207 proof constants. 1,871 internal proof links. 44 repeated keys cover 90 qualifying members. The largest exact class has three. Preserve all 11 connected lower-confidence views with their classes and retain their separate use restrictions. The one-per-key accounting view costs 527,240 declaration bytes including 167,349 body bytes. No tokenization has taken place.
+
+**Proposed audit scope.** Use one candidate-side inventory of 3,431 linked records with 3,420 strict roles and 11 context-only members. Keep the remaining records and failed checks outside that request. Do not commit this as a final request until the exposure channels, provenance, authority and snapshot are approved. No protected access. The combined 2,270 broader overlap groups (1,739 singletons, largest 28) provide manual review leads only.
+
+**Runtime.** 2,960 isolated arithmetic inspections took 1,342.85 elapsed seconds, 4,260.05 CPU seconds and peak child RSS 211,092 KiB. Another 78 compiled module queries cost 53.09 CPU seconds. The exact review grouping over all 3,420 strict records took 4.832 seconds under exhaustive pair comparison. The indexed implementation took 0.049–0.059 seconds on five local repetitions with identical sorted membership and digest. This measures the grouping operation only. The index joins identical types and equal reference sets, then scans a shared rare-first token prefix for every distinct reference set. With Jaccard at least 4/5, at most one fifth of each set may be missing from the intersection. Its first shared token must appear in both prefixes of length floor(size/5) + 1. All proposed pairs still undergo the exact comparison. No approximate rejection or lookup truncation.
