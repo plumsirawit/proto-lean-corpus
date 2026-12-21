@@ -143,3 +143,50 @@ def test_partial_manifest_does_not_promote_shared_content(tmp_path):
     assert result["partial_revisions"] == 1 and result["distinct"] == {9: 1}
     with pytest.raises(ValueError, match="missing"):
         census(entries, [])
+
+
+def test_procedural_projection_rejects_changed_identity():
+    from lean_corpus.track_e import diagnostic, fixture
+    from lean_corpus.common import digest
+
+    graph = next(incidence.graphs(4, 5, 1, 19))
+    header, proof = incidence.routing(graph)
+    key = digest(graph)
+    name = "incidence_" + key[:18]
+    updated = header.replace("incidence", name, 1)
+
+    def receipt(h, symbol):
+        text = h + " := " + proof
+        return dict(
+            source=fixture.sha(text),
+            qualified=symbol,
+            proof_refs=[],
+            type_refs=[],
+            type_sha256="t",
+            axioms=[],
+        )
+
+    a = receipt(header, "incidence")
+    b = receipt(updated, name)
+    raw = dict(
+        graph=graph,
+        role="routing",
+        header=header,
+        proof=proof,
+        ok=True,
+        admission=False,
+        receipt=dict(original=a),
+    )
+    named = dict(
+        role="routing",
+        key=key,
+        name=name,
+        header=updated,
+        proof=proof,
+        uses=[],
+        receipt=dict(original=b, fresh=dict(b, source="other", qualified="other")),
+    )
+    with pytest.raises(ValueError, match="incorrect replay binding"):
+        diagnostic.view(raw, dict(named, name="incidence"), {}, "h", "s", "r", "e")
+    with pytest.raises(ValueError, match="incorrect replay binding"):
+        diagnostic.view(raw, dict(named, role="budgets"), {}, "h", "s", "r", "e")
