@@ -4,7 +4,7 @@
 
 Build a reproducible supply of formal mathematics for a randomly initialized Lean prover. Deliver useful Lean source, problem statements, checked proofs and proof transitions incrementally. Expand mathematical coverage through existing corpora, new proofs, procedural generation and offline autoformalization. Keep the original [data contract](../contract.md) and [validation rules](../validation.md) usable by the existing extraction project.
 
-[Operating instructions](../../AGENTS.md) · [Exchange contract](INTERFACE.md) · [Producer log](STATUS.md) · [Consumer log](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) · [D2 requirements](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/DATA.md)
+[Track E at a glance](OVERVIEW.md) · [Operating instructions](../../AGENTS.md) · [Exchange contract](INTERFACE.md) · [Producer log](STATUS.md) · [Consumer log](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) · [D2 requirements](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/DATA.md)
 
 ## Work split
 

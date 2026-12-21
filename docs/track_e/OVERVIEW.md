@@ -1,0 +1,28 @@
+# Track E at a glance
+
+Ribeiro produces private formal mathematics for the from-scratch Lean prover. Zahedi owns D2 training and decides which offers to accept. Euler's earlier extraction work is independent. The current student programme is F2 only.
+
+**First handoff, 21 December 2026.** The consumer accepted the synthetic fixture and independently replayed three alternative proofs on one known Mathlib family. These remain staged. They contributed zero new statements, zero tokenizer inputs and zero training examples to the completed D2 demonstration. New library families still require an approved blind exclusion decision. See the [producer log](STATUS.md) and [consumer decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md) for subsequent changes.
+
+## Where the mathematics comes from
+
+| Route | Current evidence and decision |
+|---|---|
+| Mathlib | The first pilot used explicit training-only identifiers from D2. The historical register currently has no additional GREEN parents outside the direct pack. Investigate documented origin holds without weakening the policy. |
+| Batteries and Imperial College FLT | Independent Lean libraries under review. Check file rights and model contributions, reconstruct pinned dependencies and replay proofs. All candidates stay private while exposure is unresolved. |
+| MathCorpus lean-source | Index of 11,365 revisions. Locate upstream versions and check each file. Sampled projects include FLT, Ray, Sphere Eversion, PFR and Tau Ceti. Ray and Sphere Eversion need more attribution evidence. |
+| OProofs | Five sampled shards contained 388,193 rows. After coarse holds, 208,453 distinct statement strings remain. Most responses contain whole declarations. Source, teacher, target alignment and contamination checks remain open. |
+| Goedel Pset and SFT, NuminaMath-LEAN, Lean-Workbook, FineLeanCorpus and Nemotron | Inventory and historical evidence only. Separate goals from proofs, resolve underlying terms and recover exact environments. Keep share-alike material in separate review. |
+| Generated and translated mathematics | First use deterministic Lean methods on approved targets. Explore constructive generators and eligible LaTeX sources separately. Check meaning independently of proof success. No bulk paper or neural teacher run. |
+
+The [survey](SURVEY.md) links source revisions and measurements. Distinct strings, successful replays, independent families, accepted rows and consumed tokens measure different things.
+
+## From source to a student example
+
+1. Preserve the pinned source and hashes, upstream authors, notices, modifications, restrictions and teacher ancestry. Record explicit AI permission separately. Apply the [GREEN-only lineage policy](RIGHTS.md) to every derived use.
+2. Reconstruct the exact Lean environment and file prefix. Keep original source, problem and proof identities in the [three-table corpus](../contract.md). Freeze assumptions and target before proposing a new proof.
+3. Run isolated Lean processes with the original and fresh declaration names. Reject incomplete proofs, disallowed axioms and mismatched statements. Track dependencies, alternatives and resource cost. Verification establishes only the formal claim.
+4. Group related variants and inspect overlap. Require affirmative training scope or an approved [blind decision](EXCLUSIONS.md). No access to sealed evaluations. Quarantine unresolved records, including verified proofs.
+5. Offer separate formal source, statement, proof and checked transition products under the [exchange contract](INTERFACE.md). Keep natural language, audit details, licenses and verification logs out of student views. Zahedi independently verifies checksums and evidence before adoption.
+
+The headline measure is additional eligible mathematical coverage. A second proof of the same theorem can improve strategy diversity while adding zero new families.
