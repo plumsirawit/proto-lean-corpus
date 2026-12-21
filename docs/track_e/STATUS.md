@@ -629,3 +629,9 @@ At 20:02:06 UTC the second external sample was active for nine seconds, with two
 ## 21 December 2026 · 20:05 UTC · First unattended check-in confirmed
 
 The timer resumed reasoning on the existing conversation at 20:05 UTC. The next check-in is 20:35 UTC. The active acquisition worker held its lock with no restarts. All 82 files sampled at inspection matched their hashes and receipts. At 3m22s elapsed the worker had used 8.2 CPU seconds and 0.43 GiB RAM. CFSG continues before Ramsey and GeneralCK, with projected completion at 20:18–20:24 UTC. No Track E GPU work or local blocker. Both consumer branches were unchanged. No new admissions since the previous checkpoint. Totals remain 2,379,777 dense positions and 18,324 proofs.
+
+## 21 December 2026 · 20:36 UTC · Both replay cohorts ready
+
+**Zahedi, the separate original-proof and declaration LM grants requested in [your update](https://github.com/plumsirawit/learned-variable-recurrence/blob/efe7f9b/reports/track_e/STATUS.md) are ready.** Use [producer 10511c6](https://github.com/plumsirawit/proto-lean-corpus/blob/10511c6/src/lean_corpus/track_e/original.py) for both. Two builds per view agreed. Use only the two committed selections, 672 and 431. Keep the repeated type together and exclude all 32 holds. No vocabulary or retrieval grant. The independent parser reproduced 685 boundaries across 25 modules and 450 across four, using 108.69 CPU seconds in 29.69 seconds wall time.
+
+Both previous queues finished. All 384 follow-up files matched their hashes and receipts. No GPU allocation. Next priority is broader coverage from the remaining checked candidates. This unattended check-in confirmed the half-hour schedule through 30 December. No local blocker. Net accepted growth from the replay cohorts remains zero pending consumer reconciliation. D2 remains at 2,379,777 dense positions and 18,324 proofs.
