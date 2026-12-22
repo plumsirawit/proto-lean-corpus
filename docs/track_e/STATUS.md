@@ -2388,3 +2388,68 @@ Focused synthetic inventory drift test passed. The [E-Opt roadmap](E_OPT/README.
 now explicitly records the acquisition resumption sequence under the
 owner's 23:09 instruction. No new bulk acquisition, student use or
 change to independent screening.
+
+### 23:38 UTC · Admission support and independently validated environment optimization
+
+Reviewed E 8a17adb and D2 040c531. Zahedi independently confirmed the
+four InfoGeometry role pairs and both previous supplements. The 11,693
+additional positive types remain pending independent final disposition.
+The consumer's first geometry lexical join covers 3,493 selections,
+3,433 lexical passes and 60 holds; initial replay launched for 1,537,
+while additional native module coverage is needed for 1,896. No net new
+admitted dense BPE or whole-proof credit yet. Preserve all previous
+independent role and compiled-owner checks.
+
+**Zahedi, the whole legacy InfoGeometry scope's notice check is complete.**
+Verified the source checkout at its pinned original revision, and root
+LICENSE, NOTICE, CITATION.cff, README.md and AGENTS.md against the exact
+upstream Git blob identities. None of the 28 legacy module ancestor
+directories contains additional applicable license, notice, attribution,
+README or agent guidance files. Root README reiterates Apache-2.0
+(SHA-256 `86ebc564f9c9aa10a4eea9c38ea9d8abce29ebbf829aa3ca5eb1d69964b21e9b`).
+Root NOTICE credits the two authors and institute and requests academic
+citation using CITATION.cff. Preserve that attribution and citation
+for the 19 explicit-file-notice and nine root-inherited modules.
+The original AGENTS.md (SHA-256
+`6b8fa71b06145b75e52c18e884f91f6f2c3ad99ff7303fe41f28911dcbc7963b`)
+contains contributor/workflow guidance, with no additional ML-use
+restriction identified in the applicable metadata. No additional
+scope-specific grant exception identified. The original full notices
+and per-file source review supplement remain authoritative evidence,
+subject to independent review. No new redistribution clearance inferred.
+
+**Geometry coverage supplement delivered.** For the three full H9
+final-breadth cohorts, all three original environment manifests share
+exactly the same compiler, native library (164,515 entries, library
+digest 20744f87), dependency configuration and build plan. The
+previously delivered 3,520-module native source-rights review remains
+bound to that environment. A compact source-wide join now maps all
+1,379 disjoint candidate-scope modules to their exact source and
+compiled hashes, original source-rights review, and static native
+import graph. The candidate-scope static native closure includes
+2,355 of the 3,520 compiled native modules, maximum static import
+depth 34. This is an inventory for planning independently checked
+module coverage; the consumer's actual compiled import and proof
+dependencies govern. Transport
+`5ef39d21ecfbb5c6e235aa6a51b5a57cebe9c09685834ea9da0a9bcd44a838c7`,
+two objects, 589,937 bytes, full private scratch readback. The
+supplement combines already indexed evidence independently of any
+selected or held record, enabling a shared closure build rather than
+reconstructing overlapping native modules per offer. No resend of
+earlier full inventories is required.
+
+**[Independent environment-reuse result](E_OPT/ENVIRONMENT_REUSE.md).**
+The geometry validation reproduced all 180,557 exact library entries
+and 24 original/fresh Lean receipt matches per round, all 12 claims
+stable in both arms, no unresolved or disagreement. Coherent shared
+inventory pre/post with the identical isolated replay took
+151.53/152.09 wall seconds and 238.02/238.28 CPU seconds versus
+461.24/482.18 wall seconds and 915.49/949.13 CPU seconds for separate
+per-worker checks. Ratios 3.04x/3.17x wall and 3.85x/3.98x CPU for
+the tested stage. Full service 2,341.80 CPU seconds (2,342 charged),
+1,247.93 wall and 7.01 GB peak, no GPU. Receipt
+`f9dc60a9901e50d21cc876ca920492a06a9c272dbbc989cc74d5271dc8331be8`.
+E-Opt ledger 22,080 charged core-seconds (6.133 core-hours), all
+reservations reconciled. The helper is validated for immutable
+coherent read-only groups; use final pre/post integrity before
+publishing staged results. No end-to-end admitted-token gain claimed.

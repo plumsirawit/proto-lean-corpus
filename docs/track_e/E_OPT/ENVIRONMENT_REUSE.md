@@ -59,3 +59,32 @@ mount those dependencies read-only. Final integrity failure holds the
 entire affected group. No output is admitted or transferred from this
 study. Bound validation to four CPU cores, 32 GB and at most 45 minutes,
 zero GPU, and retain all reservations, STOP conditions and failures.
+
+## Independent Lean validation result · 22 December 23:35 UTC
+
+The separate exact DifferentialGeometry environment contained 180,557
+library files. Four module strata and twelve fixed claims each ran
+original and fresh-name isolated replay. All 24 proof checks per round
+had identical substantive receipt fields across the two arms. All twelve
+claims remained independently paired and stable in both arms in each
+round, with no unresolved checks or disagreements. The exact full
+environment inventory matched before and after every required group.
+
+| Arm | R0 wall s | R1 wall s | R0 CPU s | R1 CPU s |
+|---|---:|---:|---:|---:|
+| Four independent pre/post inventories plus Lean replay | 461.24 | 482.18 | 915.49 | 949.13 |
+| One coherent pre/post inventory plus the identical Lean replay | 151.53 | 152.09 | 238.02 | 238.28 |
+| Paired stage ratio | 3.04x | 3.17x | 3.85x | 3.98x |
+
+Full validation service 2,341.80 CPU seconds (2,342 charged), 1,247.93
+wall seconds, 7.01 GB peak memory, zero GPU. Frozen validation plan
+`2f1987685a839c4100a96b6093d6d3bcd3549a375da21c372354cd9a9a283019`,
+completed receipt
+`f9dc60a9901e50d21cc876ca920492a06a9c272dbbc989cc74d5271dc8331be8`.
+Results reproducible across both source environments and, for the validation
+scope, actual independently isolated Lean work. This supports the coherent
+shared-verification optimization for source-pinned read-only worker groups.
+A new production service must keep exact pre/post hashes and stage outputs
+until successful final integrity validation. The improvement is measured
+for the tested replay-plus-environment stage; full acquisition, screening,
+role rights and packed admission remain separate.
