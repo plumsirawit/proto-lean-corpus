@@ -63,3 +63,20 @@ whether independently repeated proof and candidate observations can share
 one frontend per run. A source-local exact-cache census (H1/H6) compares
 complete prior producer receipts on earlier independent cohorts without
 consulting protected screening or the untouched consumer validation cohort.
+
+### Production transition · owner decision 22 December 23:09 UTC
+
+The admission backlog of 11,693 independently screened candidates is the
+immediate priority. All conditional proof/source commitments and requested
+native source evidence have been delivered. Continue coordinating
+independent final verification, rights, F2, structural deduplication and
+role-specific packing with Zahedi, while completing the bounded E-Opt
+comparisons. Resolve backlog items through actual admission or explicitly
+recorded holds/exclusions. Once the backlog is resolved and E-Opt is
+validated, resume substantial acquisition using the validated improvements.
+Preparation of new independently eligible source scopes and reconstruction
+plans may proceed during the admission/optimization phase. Keep throughput
+claims based on actual admitted unique positions, independent new family
+coverage and complete producer plus consumer cost. The existing hardware,
+cumulative budget, individual runtime, 24-hour discussion rule and
+reservation limits remain in place.

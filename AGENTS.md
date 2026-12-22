@@ -110,3 +110,19 @@ commitments. Do not change the source candidate generation or tune any
 algorithm using screening outcomes. Retain the E-Opt resource ceiling,
 existing worker limits, F2, GREEN policy, private handoff and authorization
 boundaries.
+
+## Owner production sequencing · 22 December 2026 23:09 UTC
+
+Prioritize conversion of the existing 11,693 independently screened
+candidates to admitted unique formal positions. Supply exact complete
+producer evidence promptly and coordinate the independent verification,
+rights, role and packing stages with Zahedi. Resolve the backlog through
+actual consumer admission or recorded hold/exclusion dispositions,
+preserving the separate FormalMath redistribution review. Continue bounded
+E-Opt and source preparation while admission is in progress. Once the
+backlog is resolved and E-Opt results are validated, resume larger-scale
+acquisition autonomously using the validated pipeline improvements within
+the existing resource, cumulative, reservation and individual runtime
+limits. Retain the separate advance discussion requirement for any planned
+workload that could exceed 24 hours. No change to eligibility, isolation,
+benchmark custody, student training or public release authorization.

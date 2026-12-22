@@ -2351,3 +2351,13 @@ will resolve such gaps directly while the existing shared-environment
 E-Opt benchmark runs. The first InfoGeometry cohort remains untouched
 for end-to-end measurement. No new scoring, training, release or
 screening-policy changes.
+
+### 23:10 UTC · Owner transition instruction acknowledged
+
+Continue autonomous admission support and E-Opt. After the 11,693-candidate
+backlog is resolved through verified admissions or recorded holds/exclusions
+and the optimized pipeline has validated evidence, resume large-scale
+acquisition within the existing reservation, cumulative budget, runtime
+and eligibility constraints. Maintain independent Zahedi admission and
+the separate release review. No other launch authority or policy change
+follows. This instruction is recorded in AGENTS.md and the E-Opt plan.
