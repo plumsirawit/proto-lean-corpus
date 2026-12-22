@@ -5,6 +5,9 @@ private per-file attribution, environment, and proof records. They never serve
 as a redistribution grant or an independent per-example admission decision.
 """
 
+import hashlib
+import json
+import lzma
 from pathlib import Path
 import re
 
@@ -116,12 +119,15 @@ def historical_rights_evidence(path):
     for (origin, revision, grant), files in sorted(by_origin.items()):
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", origin):
             raise ValueError("unknown historical upstream")
+        if not isinstance(grants[grant], str) or hashlib.sha256(grants[grant].encode()).hexdigest() != grant:
+            raise ValueError("historical grant bytes drift")
         sources.append(dict(
             origin="https://github.com/" + origin, revision=revision,
             root_grant_sha256=grant,
             observed_file_licenses=sorted({row["review"]["license"] for row in files}),
             file_notice_and_attribution_commitment=digest(files),
             grant_record_commitment=digest(grants[grant]),
+            root_grant_bytes_verified=True,
             reviewed_origin_record_count=len(files),
             teacher_status="review_required" if any(row["teacher"] is not None for row in files) else "none_reported",
             redistribution="pending_affirmative_independent_review",
@@ -131,7 +137,94 @@ def historical_rights_evidence(path):
                 evidence_level="historical_producer_rights")
 
 
-def build_register(supply, fallback, stages, early_stages=(), historical_rights=None):
+def definition_offer_evidence(directory):
+    """Reconcile all source-only candidates with their exact original evidence."""
+    directory = Path(directory)
+    manifest = read_json(directory / "manifest.json")
+    rights = read_json(directory / "rights.json")
+    screening = read_json(directory / "screening.json")
+    if (
+        manifest["schema"] != "track-e/source-definition-pilot-1"
+        or rights["schema"] != "track-e/source-definition-candidate-rights-1"
+        or rights["role"] != "source_lm"
+        or rights["publication"]
+        or rights["screening"] != digest(screening)
+    ):
+        raise ValueError("unexpected source-only candidate offer")
+    paths = {row["path"]: row for row in manifest["files"]}
+    if set(paths) != {"rights.json", "screening.json", "evidence.json.xz"}:
+        raise ValueError("unexpected source-only offer members")
+    for path, entry in paths.items():
+        member = directory / path
+        if file_hash(member) != entry["sha256"] or member.stat().st_size != entry["bytes"]:
+            raise ValueError("source-only offer member drift")
+    raw = lzma.decompress((directory / "evidence.json.xz").read_bytes())
+    if hashlib.sha256(raw).hexdigest() != manifest["evidence_uncompressed_sha256"]:
+        raise ValueError("source-only evidence drift")
+    evidence = json.loads(raw)
+    if evidence["schema"] != "track-e/source-definition-evidence-1":
+        raise ValueError("unexpected source-only evidence")
+    for obj in (manifest, rights, screening, evidence):
+        if obj["batch_id"] != manifest["batch_id"] or obj["uses"] != [] or obj["training_authorization"]:
+            raise ValueError("unexpected source-only batch state")
+    grants = {row["id"]: row for row in rights["records"]}
+    if (
+        len(grants) != len(rights["records"])
+        or len(grants) != len(evidence["records"])
+        or len(grants) != manifest["screening_candidates"]
+        or set(grants) != {row["id"] for row in evidence["records"]}
+    ):
+        raise ValueError("source-only candidate membership drift")
+    by_origin = {}
+    for row in evidence["records"]:
+        grant = grants[row["id"]]
+        review = row["review"]
+        source = review["source"]
+        file = review["file"]
+        anchor = row["source_anchor"]
+        origin = source["origin"]
+        if (
+            grant["evidence"] != digest(row)
+            or grant["source_id"] != row["source_id"]
+            or grant["grant"] != source["license"]
+            or grant["license"] != file["license"]
+            or grant["permitted_use_after_screening"] != "source_lm"
+            or not grant["consumer_admission_required"]
+            or hashlib.sha256(review["license_text"].encode()).hexdigest() != grant["grant"]
+            or row["path"] != anchor["path"]
+            or row["path"] != file["upstream_path"]
+            or anchor["revision"] != source["revision"]
+            or any(obj["uses"] != [] for obj in (row, grant, review, file, source))
+            or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", origin)
+        ):
+            raise ValueError("source-only source or grant mismatch")
+        by_origin.setdefault((origin, source["revision"], grant["grant"]), []).append(row)
+    sources = []
+    for (origin, revision, grant), rows in sorted(by_origin.items()):
+        files = {r["path"]: r["review"]["file"] for r in rows}
+        if any(r["review"]["file"] != files[r["path"]] for r in rows):
+            raise ValueError("ambiguous source-only file review")
+        sources.append(dict(
+            origin="https://github.com/" + origin, revision=revision,
+            root_grant_sha256=grant, root_grant_bytes_verified=True,
+            observed_file_licenses=sorted({f["license"] for f in files.values()}),
+            reviewed_file_count=len(files),
+            file_notice_and_attribution_commitment=digest(files),
+            source_review_commitment=digest(sorted({digest(r["review"]["source"]) for r in rows})),
+            environment_commitment=digest(sorted({digest(r["review"]["source"]["environment"]) for r in rows})),
+            candidate_count=len(rows),
+            teacher_status="review_required" if any(r["review"]["source"]["teacher"] is not None for r in rows) else "none_reported",
+            redistribution="pending_affirmative_independent_review",
+        ))
+    return dict(
+        offer_manifest_sha256=file_hash(directory / "manifest.json"),
+        candidate_rights_sha256=file_hash(directory / "rights.json"),
+        evidence_sha256=manifest["evidence_uncompressed_sha256"], sources=sources,
+        evidence_level="exact_source_definition_offer",
+    )
+
+
+def build_register(supply, fallback, stages, early_stages=(), historical_rights=None, definition_offers=None):
     if supply["snapshot"] != fallback["internal"]["snapshot"] or fallback["cleared_for_redistribution"] != 0:
         raise ValueError("unexpected fallback snapshot or redistribution state")
     producer = supply["producer"]
@@ -171,6 +264,11 @@ def build_register(supply, fallback, stages, early_stages=(), historical_rights=
                                              historical_review_key=parent)
                                         for parent, review in sorted(stage["source_reviews"].items())])
     historical = {name: historical_rights_evidence(path) for name, path in (historical_rights or {}).items()}
+    definitions = {}
+    for name, directory in (definition_offers or {}).items():
+        if cohort_name(read_json(Path(directory) / "manifest.json")["batch_id"]) != name:
+            raise ValueError("source-only cohort identity drift")
+        definitions[name] = definition_offer_evidence(directory)
     origins = registered_origins()
     cohorts = {}
     for key, commit in sorted(producer.items()):
@@ -183,6 +281,10 @@ def build_register(supply, fallback, stages, early_stages=(), historical_rights=
             info.update(early[name])
         elif name in historical:
             info.update(historical[name])
+        elif name in definitions:
+            if info["role"] != "source_lm":
+                raise ValueError("source-only offer cannot carry proof role")
+            info.update(definitions[name])
         elif name in origins:
             info.update(sources=[origins[name]], evidence_level="pinned_registry_origin")
         else:

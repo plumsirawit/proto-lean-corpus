@@ -52,3 +52,14 @@ has promising geometry and InfoGeometry stage timings, negligible improvement
 in class-field theory, and unresolved replay cases. Independent fresh checks
 remain mandatory. The result does not establish the requested end-to-end
 speedup. All development receipts and failed charges are reconciled.
+
+The [untouched H3 validation](PREFIX_RESULTS.md#untouched-validation--completed-22-december)
+reproduced roughly 3.5–4x summed replay wall improvement in geometry and
+InfoGeometry and negligible improvement in class-field. Existing production
+already uses the original batch route. The measured comparison quantifies
+its benefit and does not establish a further improvement over that production
+baseline. The [H6 joint observer pilot](COMBINED_OBSERVATION.md) now tests
+whether independently repeated proof and candidate observations can share
+one frontend per run. A source-local exact-cache census (H1/H6) compares
+complete prior producer receipts on earlier independent cohorts without
+consulting protected screening or the untouched consumer validation cohort.

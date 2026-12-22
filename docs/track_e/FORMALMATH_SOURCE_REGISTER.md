@@ -4,9 +4,11 @@
 for the exact frozen internal consumer snapshot in the [draft dataset card](FORMALMATH_CARD.md).
 It enumerates 182 producer cohort references (89 proof, 93 source LM) and
 separately records the historical base. All cohort names resolve to a source
-origin. The evidence levels are 98 exact local candidate offer manifests,
-4 exact historical staging references, 18 historical producer rights references
-and 62 pinned registry origins. Several roles reference the same original
+origin. The evidence levels after the 22 December second reconciliation are
+98 exact local candidate offer manifests, 4 exact historical staging references,
+72 historical producer rights references with exact root grant bytes verified,
+4 complete source-definition offer references and 4 pinned registry origins.
+Several roles reference the same original
 cohort. The counts below are cohort references mentioning each origin and
 must not be interpreted as unique proofs or admitted records.
 
@@ -32,10 +34,15 @@ where applicable. Root license labels are scoped observations. Exact revision
 and grant digests, review and notice commitments, and any available compiler
 pins are in the JSON. Original files, author and notice text and verification
 records are preserved privately. The historical source review keys bind the
-pinned immutable staging receipt. Older registry-only mappings still require
-the exact per-record join; source-family identity does not establish individual
-record rights. The candidate dataset must include the applicable notices and
-attribution accompanying its actual member records.
+pinned immutable staging receipt. The four source-definition offers bind every
+candidate to its exact compressed and uncompressed evidence, source anchor,
+source-specific review, original grant bytes and source-LM-only role. The four
+registry-only references are the proof and LM roles of the BHPT recovery and
+Foundation closure consumer cohorts. Their original source family and reviewed
+revision are pinned, but the exact recovery/closure parent joins require the
+consumer's original member records. Source-family identity does not establish
+individual record rights. The candidate dataset must include the applicable
+notices and attribution accompanying its actual member records.
 
 ## Consumer join and next action
 

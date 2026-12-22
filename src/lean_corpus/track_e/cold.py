@@ -44,7 +44,7 @@ def run(
         raise ValueError("invalid checker address-space limit")
     if observation is not None:
         if (
-            observation not in ("prefix", "candidate", "definitions", "batch")
+            observation not in ("prefix", "candidate", "definitions", "batch", "combined")
             or structural
             or boundaries
             or legacy_module is not None
@@ -162,6 +162,11 @@ def run(
                     original.split(marker, 1)[0] + "\n"
                     + (base / "BatchInspectMain.lean.inc").read_text()
                 )
+            if observation == "combined":
+                from .combined import driver as combined_driver
+
+                driver = Path(directory) / "CombinedInspect.lean"
+                driver.write_text(combined_driver())
             if legacy_module is not None:
                 from .legacy import driver as expand
 

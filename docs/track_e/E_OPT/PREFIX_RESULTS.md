@@ -62,3 +62,40 @@ diagnostics. The downstream common cohort has no newly admitted positions at
 this frozen observation, so end-to-end improvement and projected CPU efficiency
 remain unmeasured. Existing independent screening, rights and proof checks
 remain required.
+
+## Untouched validation · completed 22 December
+
+The exact frozen sample commitment matched the development plan. Nine disjoint
+modules and 36 claims were measured without outcome-dependent sampling. All
+independent fresh checks and both original prefix arms ran again.
+
+| Source | Matching / unresolved, each round | Individual wall s R0 / R1 | Batch wall s R0 / R1 | Fresh independent matches |
+|---|---:|---:|---:|---:|
+| Differential geometry | 12 / 0 | 66.79 / 59.92 | 19.36 / 16.22 | 12 |
+| Class-field theory | 6 / 6 | 100.29 / 96.40 | 100.49 / 100.39 | 5 |
+| InfoGeometry | 12 / 0 | 73.63 / 70.12 | 19.06 / 18.65 | 11 |
+| All | 30 / 6 | 240.71 / 226.44 | 138.91 / 135.27 | 28 |
+
+No observed disagreements among resolved pairs. Two of nine batches required
+individual fallback in each round. Six unresolved claims per round in
+class-field theory require further local diagnosis. The validation wall
+speedups are 1.73x and 1.67x overall, 3.45x and 3.69x for geometry, 3.86x
+and 3.76x for InfoGeometry, 1.00x and 0.96x for class-field. The per-call
+CPU totals were 175.39/168.77 seconds individual and 59.87/58.06 seconds
+batch, with respectively six and eight missing costs in each round; the
+whole-service cgroup charge includes them. The total was 1,095.06 CPU seconds
+(1,096 rounded charged), with 144.71 CPU seconds preparation and 950.34
+experiment. Preparation wall 144.80 s, experiment wall 267.90 s,
+peak cgroup memory 7.56 GB. Zero GPU. Archived receipt
+`e9bccd6256dea77cd51283653366ee0ab61478e7344a9261295aabbe046b5c4a`.
+Total E-Opt charge including previous failures and conservative setup is
+5,955 core-seconds (1.654 core-hours). No outstanding reservation at 22:05 UTC.
+
+The source-specific H3 improvement reproduced on disjoint modules. Use
+existing batch replay where productive and retain separate fresh-name checks
+and individual fallback. For class-field, no gain established; investigate
+memory and prefix complexity before increasing batch size. Across the 72
+development and validation claims, 63 resolved paired matches each round
+and 57 independently fresh matches. These measures overlap and must not be
+summed as admissions. There are zero new downstream admissions on the
+unchanged consumer snapshot, and end-to-end speedup remains unmeasured.

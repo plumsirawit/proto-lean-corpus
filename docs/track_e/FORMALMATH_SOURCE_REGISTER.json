@@ -656,6 +656,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 10,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -679,104 +680,153 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 3,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "domaincollections": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "3be5be1cf5d4fc73e4e5c86e0475a322d395a2315fd52a447035b14e0aa79674",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "0a8226d329f2c693e3206a7bcc8c9249e663048b7a6000ae492ef186518bfce3",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "be31b40db5a6620cc2c988cf318e72a33b6304cb144ff1e7301ea208243973d1",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "domainfinite": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "b07409638fad9ed60bc6b98380ddacceb2ef557e2debf9c2c29bfc14a4aec68d",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "e94b33668dcdf82115426d08e52120bc0c1b6ab1d53e69cba20d5d366d713a65",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "2830abaad8a232cd6e393b744e943ae0649ffc411078fbfb51138b98ca4537e9",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "domainfunctions": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "9af585fa370a1b217bebac6554e0a22aafde571d5dd3fd67dfc33ad3dd8e2bc9",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "c571f1441d84fe6065d933a8c3ee5ec2da48c4b2826f9dfbd10dd1985feb7a14",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "54f8dbe6738c68fa0060fdb5b03d90e41a858b9a2de6f08a80aebc01e91f9d25",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 13,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "domainlinear": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "47fdb71ea889cbb9d3cc9acf22618d900073f516a1348c9cdb5b65f33055a1fb",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "c3d4fff5493e946aaf82fc600f4c24df233536b516f024447011a0746d747d76",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "99402d5befc72b2277258c695cd1ae36abc0e041012c8d1c4b351874bc5689b1",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 23,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "domainorders": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "3a9633f8f5eed57115af875b37883c28b619c1997db3f4ef1c450948946358bf",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "d612e8c9c3e781fd1db4e36b6d0b7fb35738fdc415e2484b781c483960362e84",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "7afa67724af14df33d6a2235f4112a92a6931608ab2f8e32b82a7e5f80605e40",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 9,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "extlattice": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ba6dcc3f2f85e9d7258dac90c781103a25f1e22a5a49bfc9f479ba0b27fc8dc4",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "9b7e5f70f45091023e6b42bfb34f83f2d3c7985b383bcae31d419cb7e033a861",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "15e304d8838ff79f44531eaa893535bda80c1d56995d0d47bcb318ac6fcea34b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 18,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -798,56 +848,81 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 6,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "extscalars": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ca264ea03427c868e72e06ff4b8edddeb02ffa6ae81cea0cea9675a6e2192f9a",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "e443670f8bbb33ebcb9ad975247fc299470c547f123825c4a21a0e4e39232a0c",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "8aeb7651831a71d87c1c8fc3bf511a2aaa2bd3947b6b965220ae5c8bc4a23b17",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 33,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "extstructures": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "b99b24f840d78ef68e8c9efa872ca1b09e286c6f267428d3d8445cd022a542ce",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "37f9389d1139f56f2dc9a51fe70607ee7bfe812abd53896891983ede537f2e7e",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "ea73f7dfac695cb714659093cbc92335c73cb4081e0ebbe0e7950f6eda4f6b09",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 35,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "fields": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "7ef1fe98767c6366434311a178f652061294a3d480630f2e3a83008bd9f0aaf0",
       "producer_commit": "6fd23d8ba1f081c18a046696a3787047792b5b97",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "ce6f3c46faa4d25eaff5d8863956c1617b3728c7e4100ee9c825a3b615d775a2",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "87bf1b65753d1ae119684aab40db7d560caeded8bcb28073f10255dcaebe7e29",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 5,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -950,34 +1025,50 @@
       ]
     },
     "frontorder0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "5eef1229601a4ab6c67765cb976e12ad5365086ecf4f6038422b40041e95a10d",
       "producer_commit": "c12aa4ec5a289ef05f2935592646b76b79978937",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "bd415fdba124670df19e10691d1f63351e07986c824e9f1fbbab599acb03bbc1",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "40664e803fd485c127aecf1b8a627bf3293174435de9ad19b9caac176224f385",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 12,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "horizlane1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "508075b97464b012b40e2199f483084fa6cc5761cb51b4482a4a285c4b43515a",
       "producer_commit": "5485db96116021a1f262eaf3d04472b17487b55f",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "cbfa644a549b51cabd7b9b8855d2166023790f5e6fbc9d58fc929f9a9b1bc879",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "424ed0fee25757bd352f70100405d99ee534eae6d353aa0718e5237c82e01d15",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 10,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -1437,6 +1528,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 3,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -1460,6 +1552,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 7,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -1574,50 +1667,74 @@
       ]
     },
     "mida": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "17a0cc42cf1960f03d26aa892aad84f731507f60498031fe49a63460328dc84b",
       "producer_commit": "63a812919dd4e78feda09182b26661ce48f6c7f1",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "29de65008a7ae6c901da0e336b9a8bee32f0470cd494f9f2c896ea8b80bce6bb",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f1a387475746ab35ba73af09c737a9176440870b4d9cea098c3cc7e356315390",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 38,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "midb": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "13f9853ce2dcef09cf7a01be6e8bf9888e6ca52f65fdd4a25beb3c07d74b7789",
       "producer_commit": "63a812919dd4e78feda09182b26661ce48f6c7f1",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "4bfd13596b83c2922d8543661cff8c6bca26ce53deb3b2a575358367d419d61a",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "2fcf752becd56d27ed148ffeead6830ac065dbc8327ef623a58cd2dad45c0a30",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 38,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "nestb": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "e12baa8a3767fab78154f173727a8ced25b68fd679987655de3ad058ad438614",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "d3224bbaa883256c2bf67ae3b543f064f5c7f1bedc10c9e86c602f1b4cdd3ab7",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f3e9718014b38da9b4cdcc3e28677b2b904bfc15859adca06a1dc786d1afeab6",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 45,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -1982,82 +2099,122 @@
       ]
     },
     "nestpilot": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "daef764d65b8f55ce37890045c9e6b2eeff1c097232c4141f133b87948da03b7",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "6f2ef03b1ac7bae08f8241cd88051ad9b251c5b6ee11e4e0b1bfc4b09e5538e3",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "a2839fb0c4e2683de97b6fe2fdf608abdb56f73c39e7c401b255375e9169fd51",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 16,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "parlinear0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "a057b1cbdc3d69948da815f8de83c976c4cc9722c7a5dc3af5c128cb161bab01",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "d63091c1dbebc89aa9f0e6bd330b194797dbfdbaf185cca4a6b0b8dcef3743f6",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "4f1a4cdbaa4a69280ab573afa8c159bc86b8fbd5b3f9e3820e6bbfff5a1ffa19",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 10,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "parlinear1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "e38d9f4e31d043125b6149fc9ca9703a4e3077d9ae172762d1f313f8bf50f976",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "fe6c3b6f2c49899147d89f42a66180799acbb74cd9ed0b581f9fb9998a4c4a8a",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "95a49ed0612a001897f6d42a4fe5547b771792baae1fcf2b96f5899f8e202f3b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 4,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "parnumbers0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "dd01e83ce4771d658fa5d4c5262582966881f27f57ba5e4dcfe1521496bbbb6b",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "26549da91dea35be4c1974175ee2fcc8bd0ef09139fd43c95802eb5239893887",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "833dd21d0c41c07bdd375e44add962c4ad95d407e3dbc4e1ab48edb1baab2b27",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 12,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "parrings1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "8b025802b716b26753d6335c164f0a4673748a01c8d9ab529176684f946e3043",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "70e40dc01139dccb767506a754cc1c22ac21ee7e2f96197f23d23f457ecd5789",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "194ede66479b9c36745eb6fe14bddeac7caff61406a58b20626702cfe7968f12",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 11,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -2264,6 +2421,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 25,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -2287,21 +2445,36 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 4,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "source_alphacentauridefinitions": {
-      "evidence_level": "pinned_registry_origin",
+      "candidate_rights_sha256": "03cd1d4168a935648ba77f1288f79f3c3bc0fd1061416a695fb021b494faa5ba",
+      "evidence_level": "exact_source_definition_offer",
+      "evidence_sha256": "0632e9b04ca6a22f6113b346ecf25f650dc7dca30c64ba60c9b836e4e4b71ccd",
+      "offer_manifest_sha256": "4455e42214c34f4d1253b4e48e5d58292d3ebd8366cf7300e6a86e5772c03fb1",
       "producer_commit": "d2ce5f99d4f5bcdeb0f2aeceaba2966189a802ed",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
       "sources": [
         {
+          "candidate_count": 2,
+          "environment_commitment": "6f7f59642f97ade7b195feddd3668b48eb05f4d2b58545825dbc70c0a7bcf4ed",
+          "file_notice_and_attribution_commitment": "6b59cb315a0f85268ab435c6ca305b4cad29cd01d8f270fd4bef2ecb5e65ad04",
+          "observed_file_licenses": [
+            "Apache-2.0"
+          ],
           "origin": "https://github.com/FormalizedFormalLogic/AlphaCentauri",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_file_count": 1,
           "revision": "639affd056abde0ec92b786abed50df1fcb1c377",
-          "root_grant_sha256": "37823cdb626011c7f658442954b53cfca18c34c589c5326d4fe307f1158b1145"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "37823cdb626011c7f658442954b53cfca18c34c589c5326d4fe307f1158b1145",
+          "source_review_commitment": "fe91183e1e7fbc871a9eff3b8f1e67df7712f724c78e95d73b9891db4b2b78c0",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -2960,6 +3133,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 10,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -2983,104 +3157,153 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 3,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "source_domaincollections": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "3be5be1cf5d4fc73e4e5c86e0475a322d395a2315fd52a447035b14e0aa79674",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "0a8226d329f2c693e3206a7bcc8c9249e663048b7a6000ae492ef186518bfce3",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "be31b40db5a6620cc2c988cf318e72a33b6304cb144ff1e7301ea208243973d1",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_domainfinite": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "b07409638fad9ed60bc6b98380ddacceb2ef557e2debf9c2c29bfc14a4aec68d",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "e94b33668dcdf82115426d08e52120bc0c1b6ab1d53e69cba20d5d366d713a65",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "2830abaad8a232cd6e393b744e943ae0649ffc411078fbfb51138b98ca4537e9",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_domainfunctions": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "9af585fa370a1b217bebac6554e0a22aafde571d5dd3fd67dfc33ad3dd8e2bc9",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "c571f1441d84fe6065d933a8c3ee5ec2da48c4b2826f9dfbd10dd1985feb7a14",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "54f8dbe6738c68fa0060fdb5b03d90e41a858b9a2de6f08a80aebc01e91f9d25",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 13,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_domainlinear": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "47fdb71ea889cbb9d3cc9acf22618d900073f516a1348c9cdb5b65f33055a1fb",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "c3d4fff5493e946aaf82fc600f4c24df233536b516f024447011a0746d747d76",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "99402d5befc72b2277258c695cd1ae36abc0e041012c8d1c4b351874bc5689b1",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 23,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_domainorders": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "3a9633f8f5eed57115af875b37883c28b619c1997db3f4ef1c450948946358bf",
       "producer_commit": "b73d9d990a791b92656abe7aa15db5d01d009a60",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "d612e8c9c3e781fd1db4e36b6d0b7fb35738fdc415e2484b781c483960362e84",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "7afa67724af14df33d6a2235f4112a92a6931608ab2f8e32b82a7e5f80605e40",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 9,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_extlattice": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ba6dcc3f2f85e9d7258dac90c781103a25f1e22a5a49bfc9f479ba0b27fc8dc4",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "9b7e5f70f45091023e6b42bfb34f83f2d3c7985b383bcae31d419cb7e033a861",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "15e304d8838ff79f44531eaa893535bda80c1d56995d0d47bcb318ac6fcea34b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 18,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -3102,56 +3325,81 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 6,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "source_extscalars": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ca264ea03427c868e72e06ff4b8edddeb02ffa6ae81cea0cea9675a6e2192f9a",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "e443670f8bbb33ebcb9ad975247fc299470c547f123825c4a21a0e4e39232a0c",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "8aeb7651831a71d87c1c8fc3bf511a2aaa2bd3947b6b965220ae5c8bc4a23b17",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 33,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_extstructures": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "b99b24f840d78ef68e8c9efa872ca1b09e286c6f267428d3d8445cd022a542ce",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "37f9389d1139f56f2dc9a51fe70607ee7bfe812abd53896891983ede537f2e7e",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "ea73f7dfac695cb714659093cbc92335c73cb4081e0ebbe0e7950f6eda4f6b09",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 35,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_fields": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "7ef1fe98767c6366434311a178f652061294a3d480630f2e3a83008bd9f0aaf0",
       "producer_commit": "687cca453a0fcbd322d02d192a02faabd6fcf1b7",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "ce6f3c46faa4d25eaff5d8863956c1617b3728c7e4100ee9c825a3b615d775a2",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "87bf1b65753d1ae119684aab40db7d560caeded8bcb28073f10255dcaebe7e29",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 5,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -3212,15 +3460,29 @@
       ]
     },
     "source_foundationexpansiondefinitions": {
-      "evidence_level": "pinned_registry_origin",
+      "candidate_rights_sha256": "7203ce13ed8d0308d1010cdf0f2a0f26edd4093b73796855eb76b7345e19027a",
+      "evidence_level": "exact_source_definition_offer",
+      "evidence_sha256": "0b58f483a8d4fc71d7a4bf85dc35366ec81f1cd4ba0431b46f0d853f05f43d7e",
+      "offer_manifest_sha256": "d37d00b19f8a23b729e49938151cf585818d97c8fab6c83457384231a4f17e0f",
       "producer_commit": "457818746707bed2935b423c2ef1a4cd15dd0c38",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
       "sources": [
         {
+          "candidate_count": 232,
+          "environment_commitment": "76f8c61c5ab8ac9c833d688958e6d47a3cfb476e80dc27aa0cc4de11bace53c9",
+          "file_notice_and_attribution_commitment": "26ff30e8e3d31bee52e44600a88a2f3ad1a3a8681014ed59db4b467fc4571cea",
+          "observed_file_licenses": [
+            "Apache-2.0"
+          ],
           "origin": "https://github.com/FormalizedFormalLogic/Foundation",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_file_count": 58,
           "revision": "9167f2d0e383d5ab6bd2ff4af6d00a4eca893de5",
-          "root_grant_sha256": "37823cdb626011c7f658442954b53cfca18c34c589c5326d4fe307f1158b1145"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "37823cdb626011c7f658442954b53cfca18c34c589c5326d4fe307f1158b1145",
+          "source_review_commitment": "6312e5f7fdba9be9d5907b08e4e42f5bd9642e0789595c300ac13ddb6a7299b6",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -3267,60 +3529,104 @@
       ]
     },
     "source_frontorder0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "5eef1229601a4ab6c67765cb976e12ad5365086ecf4f6038422b40041e95a10d",
       "producer_commit": "c12aa4ec5a289ef05f2935592646b76b79978937",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "bd415fdba124670df19e10691d1f63351e07986c824e9f1fbbab599acb03bbc1",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "40664e803fd485c127aecf1b8a627bf3293174435de9ad19b9caac176224f385",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 12,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_geometrydefinitionspilot": {
-      "evidence_level": "pinned_registry_origin",
+      "candidate_rights_sha256": "8ff55674c5386f3324c956f6a8de67de7752e4a3cec913aaf59eab9983292aaa",
+      "evidence_level": "exact_source_definition_offer",
+      "evidence_sha256": "0ffc1a4439f0c15ffa48022df30d2efafdc53040fe539484cc9ba10c070f9005",
+      "offer_manifest_sha256": "a8c06ab44e16190cdf47f5c74f85a513e8f1b34a1cd68d22620ba579bf8a9410",
       "producer_commit": "bb017bdbfdd2bdc5955c80c79ca0dcc415255a49",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
       "sources": [
         {
+          "candidate_count": 238,
+          "environment_commitment": "2ba3dbb29af04099f4133059839a4408adb6766a574a5f22540c495040322680",
+          "file_notice_and_attribution_commitment": "7b4167a9d1e302d484a07152716ceee25208fe147bf3e19af28bb9fde308b18d",
+          "observed_file_licenses": [
+            "Apache-2.0"
+          ],
           "origin": "https://github.com/qinz1yang/differential-geometry",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_file_count": 128,
           "revision": "260d78bde1734eea2c25ed8b015c254d680f481f",
-          "root_grant_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "source_review_commitment": "36d6b30e3bf17864868eaee20dd547f1a2860d095909bdd2e1983736745bbb91",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_geometrydefinitionsvolume": {
-      "evidence_level": "pinned_registry_origin",
+      "candidate_rights_sha256": "db8ba25483797c9cca1fef6a18d85d0d86fa669c2814fcaf2945d5db74a89537",
+      "evidence_level": "exact_source_definition_offer",
+      "evidence_sha256": "1fb43cdb14f285726d5f29deff9ff123a47526bc4b5095054411eb9e7c791280",
+      "offer_manifest_sha256": "a849395af8d8e0a4bdc7f66642addc179473ec5ddc3da6082d63eb21230258d3",
       "producer_commit": "bb017bdbfdd2bdc5955c80c79ca0dcc415255a49",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
       "sources": [
         {
+          "candidate_count": 926,
+          "environment_commitment": "2ba3dbb29af04099f4133059839a4408adb6766a574a5f22540c495040322680",
+          "file_notice_and_attribution_commitment": "f9b151f6b5acca36ba6bb36be7955d59c37ff50c23d5405124af7f5d7558403a",
+          "observed_file_licenses": [
+            "Apache-2.0"
+          ],
           "origin": "https://github.com/qinz1yang/differential-geometry",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_file_count": 424,
           "revision": "260d78bde1734eea2c25ed8b015c254d680f481f",
-          "root_grant_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "source_review_commitment": "e4734d24123383fc4177bd21aaa114f8207399f1e29ed96752c21d12db483bcd",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_horizlane1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "508075b97464b012b40e2199f483084fa6cc5761cb51b4482a4a285c4b43515a",
       "producer_commit": "5485db96116021a1f262eaf3d04472b17487b55f",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "cbfa644a549b51cabd7b9b8855d2166023790f5e6fbc9d58fc929f9a9b1bc879",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "424ed0fee25757bd352f70100405d99ee534eae6d353aa0718e5237c82e01d15",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 10,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -3780,6 +4086,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 3,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -3803,6 +4110,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 7,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -3917,50 +4225,74 @@
       ]
     },
     "source_mida": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "17a0cc42cf1960f03d26aa892aad84f731507f60498031fe49a63460328dc84b",
       "producer_commit": "63a812919dd4e78feda09182b26661ce48f6c7f1",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "29de65008a7ae6c901da0e336b9a8bee32f0470cd494f9f2c896ea8b80bce6bb",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f1a387475746ab35ba73af09c737a9176440870b4d9cea098c3cc7e356315390",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 38,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_midb": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "13f9853ce2dcef09cf7a01be6e8bf9888e6ca52f65fdd4a25beb3c07d74b7789",
       "producer_commit": "63a812919dd4e78feda09182b26661ce48f6c7f1",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "4bfd13596b83c2922d8543661cff8c6bca26ce53deb3b2a575358367d419d61a",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "2fcf752becd56d27ed148ffeead6830ac065dbc8327ef623a58cd2dad45c0a30",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 38,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_nestb": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "e12baa8a3767fab78154f173727a8ced25b68fd679987655de3ad058ad438614",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "d3224bbaa883256c2bf67ae3b543f064f5c7f1bedc10c9e86c602f1b4cdd3ab7",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f3e9718014b38da9b4cdcc3e28677b2b904bfc15859adca06a1dc786d1afeab6",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 45,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -4325,82 +4657,122 @@
       ]
     },
     "source_nestpilot": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "daef764d65b8f55ce37890045c9e6b2eeff1c097232c4141f133b87948da03b7",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "6f2ef03b1ac7bae08f8241cd88051ad9b251c5b6ee11e4e0b1bfc4b09e5538e3",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "a2839fb0c4e2683de97b6fe2fdf608abdb56f73c39e7c401b255375e9169fd51",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 16,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_parlinear0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "a057b1cbdc3d69948da815f8de83c976c4cc9722c7a5dc3af5c128cb161bab01",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "d63091c1dbebc89aa9f0e6bd330b194797dbfdbaf185cca4a6b0b8dcef3743f6",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "4f1a4cdbaa4a69280ab573afa8c159bc86b8fbd5b3f9e3820e6bbfff5a1ffa19",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 10,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_parlinear1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "e38d9f4e31d043125b6149fc9ca9703a4e3077d9ae172762d1f313f8bf50f976",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "fe6c3b6f2c49899147d89f42a66180799acbb74cd9ed0b581f9fb9998a4c4a8a",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "95a49ed0612a001897f6d42a4fe5547b771792baae1fcf2b96f5899f8e202f3b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 4,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_parnumbers0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "dd01e83ce4771d658fa5d4c5262582966881f27f57ba5e4dcfe1521496bbbb6b",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "26549da91dea35be4c1974175ee2fcc8bd0ef09139fd43c95802eb5239893887",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "833dd21d0c41c07bdd375e44add962c4ad95d407e3dbc4e1ab48edb1baab2b27",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 12,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_parrings1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "8b025802b716b26753d6335c164f0a4673748a01c8d9ab529176684f946e3043",
       "producer_commit": "816ba7551499bd6c47c93a409aa418653b838e85",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "70e40dc01139dccb767506a754cc1c22ac21ee7e2f96197f23d23f457ecd5789",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "194ede66479b9c36745eb6fe14bddeac7caff61406a58b20626702cfe7968f12",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 11,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -4607,6 +4979,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 25,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -4630,6 +5003,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 4,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -4653,6 +5027,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 6,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -4820,136 +5195,201 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 41,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "source_widecardinality": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "9430328ea59ce5b0c8c75efff04df6d22d65087f84335443059c0c444d1eff74",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "736994dc6d5d1b2a9a08c024e0fd8e8e6410c1b497ee1307d1e1136d033c5bb8",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "4c3341e04227d1934d7a88f1e8e7d79ceb8bc94fda1c2695ba4f7f7029d2c402",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_wideorder0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "06e91e58865d72471f56a2d5db354b55a1a90cdc23bf80056d037cdf9586505f",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "ea56d68a157ba68f03f8dc0041e3b01a2ae1f91fd614f8df403615f3eca6dd33",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "3be3ae2b63f28d7f96470bffc5d5778270a5a5413796fa0839a01128206afb0c",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 19,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_wideorder1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "5e1b8a98252f579a5ac400d9be3669cf89e0a89d72f76261d298b38bb66f0df8",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "518fec625fd58c23c4b68a62213b5881de7e2e51583cd6825a83d4f2b55ffa97",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f09b8cfe4024d0d393c167d4a87ae1af936872a2b9e5f94da77e72d3533b3e90",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 18,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_wideorder2": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "96ee256c80bf7d23c03556d4d2181ca1751d5ef43b6b8df2c62ebcd9a36a1ae7",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "e8d0373d5c33ba1056b645ba5624bd75610b8e23b83c343a69502a3279cacfc1",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "de9a836d6c2290e18ace9a6a945f70d3a7e34ae198a8b23cefcf161ff506f3c9",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 16,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_wideordered": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ad8976a21ec3f1fcb6eb8de7b20fef7e4fe090f9bb82b234352673b0090fe0f0",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "11f795bd7942060385698c2880f867415a18e5742162a84c3a155257a28d2921",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "5290ee5e2cf91d1d199390df3f86c2ba182bd17f075faa05a0ff6001fbfe8c3b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 15,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_wideproducts": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "f08f093642514bf0a6a71b1481dd9e0b014cdd1bdf9116441c2589d7c89947ce",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "13fff82516ddf7d290e5ef6a05643a5c2dfdeb478fa5953eaf48c465ca7b56f7",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "08ab6d5bb098ef9a51a4cadf8959f25314d5a9f50db497b5c8a6b542293f68a4",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 33,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_widerings": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "dbe690350981a859cb07272a162d94872dcbb5de52b573c2451d478fa350a68a",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "97cdb7d79891316b1ed47e643bec8165fb891e48190a0a7f4ff6eb8124256eee",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "cd9dc11fb73e8c5a2c37de5069812eb58eede88c84e63221972b0f4da0366e87",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 11,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "source_widetopology": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "74d5ff091e15c9d7c42fdd8fcfc1a29cccafb118e526375c2dc72576df78ffd2",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "source_lm",
+      "screening_commitment": "0a888c3e3bbaa017c4fbba98bf4639c7c9decf3427d0425767023dbce62e2c35",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "3f99e88f87c43ba2563fbe44db81bcc8437ec2f4c92248e6e99ff193032e9a8d",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 13,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
@@ -4971,6 +5411,7 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 6,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
@@ -5138,136 +5579,201 @@
           "redistribution": "pending_affirmative_independent_review",
           "reviewed_origin_record_count": 41,
           "revision": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+          "root_grant_bytes_verified": true,
           "root_grant_sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
           "teacher_status": "none_reported"
         }
       ]
     },
     "widecardinality": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "9430328ea59ce5b0c8c75efff04df6d22d65087f84335443059c0c444d1eff74",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "736994dc6d5d1b2a9a08c024e0fd8e8e6410c1b497ee1307d1e1136d033c5bb8",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "4c3341e04227d1934d7a88f1e8e7d79ceb8bc94fda1c2695ba4f7f7029d2c402",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 20,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "wideorder0": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "06e91e58865d72471f56a2d5db354b55a1a90cdc23bf80056d037cdf9586505f",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "ea56d68a157ba68f03f8dc0041e3b01a2ae1f91fd614f8df403615f3eca6dd33",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "3be3ae2b63f28d7f96470bffc5d5778270a5a5413796fa0839a01128206afb0c",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 19,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "wideorder1": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "5e1b8a98252f579a5ac400d9be3669cf89e0a89d72f76261d298b38bb66f0df8",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "518fec625fd58c23c4b68a62213b5881de7e2e51583cd6825a83d4f2b55ffa97",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "f09b8cfe4024d0d393c167d4a87ae1af936872a2b9e5f94da77e72d3533b3e90",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 18,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "wideorder2": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "96ee256c80bf7d23c03556d4d2181ca1751d5ef43b6b8df2c62ebcd9a36a1ae7",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "e8d0373d5c33ba1056b645ba5624bd75610b8e23b83c343a69502a3279cacfc1",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "de9a836d6c2290e18ace9a6a945f70d3a7e34ae198a8b23cefcf161ff506f3c9",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 16,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "wideordered": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "ad8976a21ec3f1fcb6eb8de7b20fef7e4fe090f9bb82b234352673b0090fe0f0",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "11f795bd7942060385698c2880f867415a18e5742162a84c3a155257a28d2921",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "5290ee5e2cf91d1d199390df3f86c2ba182bd17f075faa05a0ff6001fbfe8c3b",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 15,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "wideproducts": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "f08f093642514bf0a6a71b1481dd9e0b014cdd1bdf9116441c2589d7c89947ce",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "13fff82516ddf7d290e5ef6a05643a5c2dfdeb478fa5953eaf48c465ca7b56f7",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "08ab6d5bb098ef9a51a4cadf8959f25314d5a9f50db497b5c8a6b542293f68a4",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 33,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "widerings": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "dbe690350981a859cb07272a162d94872dcbb5de52b573c2451d478fa350a68a",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "97cdb7d79891316b1ed47e643bec8165fb891e48190a0a7f4ff6eb8124256eee",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "cd9dc11fb73e8c5a2c37de5069812eb58eede88c84e63221972b0f4da0366e87",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 11,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     },
     "widetopology": {
-      "evidence_level": "pinned_registry_origin",
+      "evidence_level": "historical_producer_rights",
+      "historical_rights_sha256": "74d5ff091e15c9d7c42fdd8fcfc1a29cccafb118e526375c2dc72576df78ffd2",
       "producer_commit": "2be35105454da4ff73642cd6f6971014732c4237",
       "redistribution": "pending_affirmative_independent_review",
       "role": "proof",
+      "screening_commitment": "0a888c3e3bbaa017c4fbba98bf4639c7c9decf3427d0425767023dbce62e2c35",
       "sources": [
         {
+          "file_notice_and_attribution_commitment": "3f99e88f87c43ba2563fbe44db81bcc8437ec2f4c92248e6e99ff193032e9a8d",
+          "grant_record_commitment": "1b99d4fcd2a1da381440c060c44480f4405ef2f2540705c4b56a59d0fea2ff00",
           "observed_file_licenses": [
             "Apache-2.0"
           ],
           "origin": "https://github.com/leanprover-community/mathlib4",
+          "redistribution": "pending_affirmative_independent_review",
+          "reviewed_origin_record_count": 13,
           "revision": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
-          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+          "root_grant_bytes_verified": true,
+          "root_grant_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "teacher_status": "none_reported"
         }
       ]
     }

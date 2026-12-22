@@ -2075,3 +2075,65 @@ automatic successor after this pilot. Next check-in will reconcile progress
 or the immutable receipt. Four focused synthetic tests passed. A host
 visualization-directory quota prevented the ordinary test invocation,
 but running the tests in the existing private environment succeeded.
+
+### 22:19 UTC · E-Opt validation, source-cache census and provenance reconciliation
+
+Read the authorized consumer integration branch at 72cef70 and D2 at
+2582e60. The newer D2 update is a shared-transfer coordination request,
+with no changed Track E admission. No new acknowledged InfoGeometry
+admissions or grants. The internal supply remains 3,965,111 unique dense BPE
+positions, 28,437 whole proofs and 53,000 structural keys. Pending independent
+review of the previously delivered full cohorts continues on Zahedi. No
+resend or source selection based on screening outcomes.
+
+The [untouched H3 replay validation](E_OPT/PREFIX_RESULTS.md) completed
+36 claims in nine disjoint modules, 30 exact resolved paired matches and
+six unresolved class-field claims per round, no observed disagreements.
+Independent fresh-name matches 28/36. Stage wall speedups 1.73x and 1.67x
+overall, around 3.5–4x for geometry and InfoGeometry, negligible for
+class-field. Whole service CPU 1,095.06 seconds, 1,096 charged, peak 7.56 GB.
+Existing production already uses batch replay; these comparisons measure
+that route's benefit. End-to-end admission gain remains unmeasured.
+
+[Source-local cache census](E_OPT/SOURCE_CACHE.md) examined 13,378 prior
+attempts across five completed source cohorts, avoiding the untouched
+consumer cohort. No repeated exact source row or fully pinned replay
+identity. 13 declaration-text repeats and 95 proof-body repeats are
+insufficient evidence to bypass checks. 9,579 stable local pair receipts,
+9,553 distinct normalized types within source classes. 2.060 CPU seconds
+(three charged), no GPU; zero additional admissions. Existing disjoint
+scheduling already addresses this duplication hypothesis.
+
+The [H6 combined-observer experiment](E_OPT/COMBINED_OBSERVATION.md) is
+active and healthy. Two isolated co-observations preserve the separately
+checked original proof and statement syntax collectors in one frontend
+per run. Both synthetic toolchain controls passed before measuring the
+frozen nine development modules, with eight immutable group receipts
+complete by 22:19:10 UTC. Elapsed approximately 9.5 minutes, 1,209 actual
+CPU seconds, 1.98 GB current cgroup memory. Four-core quota, 40 GB ceiling,
+zero GPU, individual stop by 22:29 UTC. One group remains. No automatic
+successor. The separate fresh-name check and consumer verification
+continue as mandatory gates. No new production use of the experimental
+checker pin. E-Opt budget 5,958 charged core-seconds (1.655 core-hours)
+plus 4,800 reserved; no other active E-Opt reservation. Nine focused
+synthetic tests passed across the ledger, source evidence, cache identity
+and combined frontend. The [revised conditional capacity model](E_OPT/PROJECTIONS.md)
+uses the measured local rate and explicit final admission assumptions for
+32/128/512/1216 cores, 10M/100M/1B targets, storage and consumer constraints.
+No new hardware allocation or Euler access.
+
+The [FormalMath source register](FORMALMATH_SOURCE_REGISTER.md) now resolves
+178 of 182 producer references to exact local candidate, historical rights
+or staging, or source-only offer evidence. In particular, 27 additional
+historical cohorts have fully rehashed original grant bytes, and four
+source-definition offers were reconciled against complete compressed and
+uncompressed evidence, per-record file/source anchors, role, review and
+grant identities. Only BHPT recovery and Foundation closure's two role pairs
+retain registry-only origin pins. All 14 upstream roots unchanged. The
+consumer must join those derived parent identities and all actual packed
+members before redistribution review. No affirmative redistribution-cleared
+records or positions recorded.
+
+New large acquisition campaigns remain deferred during E-Opt. The current
+bounded CPU production is the H6 pilot, with no GPU work and no scheduler
+change.
