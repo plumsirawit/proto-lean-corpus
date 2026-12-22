@@ -190,3 +190,39 @@ def test_external_lineage_preserves_mit_grant_and_exact_scope():
     with pytest.raises(ValueError):
         original.lineage(manifest, "3" * 64, dict(cohort, batch="unreviewed"),
                          dict(sources={"s": pin}), "4" * 64)
+
+
+def test_economics_lineage_binds_compiler_dependency_notices(monkeypatch):
+    from lean_corpus.track_e import intake
+
+    grant = "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    name = "MathEconLib/Fixture.lean"
+    file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=name)
+    pin = dict(
+        origin="matheconlib/matheconlib",
+        revision="d8863a6e174d5c6d210595c9367280f187fda8bf",
+        grant=grant, module=name, teacher=None, review=file,
+    )
+    dependencies = {"fixture": dict(license="MIT", revision="1" * 40, notice="2" * 64, uses=[])}
+    review = dict(files={name: file}, dependency_notices=dependencies, environment=["fixture"])
+    monkeypatch.setattr(original, "_ECON_DEPENDENCIES", digest(dependencies))
+    monkeypatch.setattr(original, "_ECON_ENVIRONMENT", digest(review["environment"]))
+    cohort = dict(
+        batch=original._ECON_BATCH, licenses={grant: "synthetic test grant"},
+        source_reviews={"fixture": review}, draft="e" * 64, rights="f" * 64,
+        projection="1" * 64, staging="2" * 64,
+    )
+    manifest = dict(
+        render_policy_id=intake.RENDER, producer_commit="b" * 40,
+        batch_id="e-original-fixture", exclusion_digest="c" * 64,
+        files=[dict(path="examples.parquet", sha256="d" * 64)],
+    )
+    lineage = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
+    source, = [node for node in lineage["nodes"].values() if node["role"] == "source"]
+    assert source["evidence"]["compiler_dependencies"] == dependencies
+    with pytest.raises(ValueError):
+        original.lineage(
+            manifest, "3" * 64,
+            dict(cohort, source_reviews={"fixture": dict(review, dependency_notices={})}),
+            dict(sources={"s": pin}), "4" * 64,
+        )

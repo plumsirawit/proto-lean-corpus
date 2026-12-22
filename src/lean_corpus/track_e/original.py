@@ -56,9 +56,14 @@ _JAMES_BATCHES = frozenset(
     for tag in (
         "jamesbhpt", "jameserdosposa", "jamespivotgray",
         "jamesexpbhpt", "jamesexperdosposa", "jamesexppivotgray",
+        "bhptscalebhpt",
     )
 )
 _TAUTOLOGY_BATCH = "e-screen-tautology-20261222-01"
+_TAUTOLOGY_BATCHES = frozenset({_TAUTOLOGY_BATCH, "e-screen-tautexp-20261222-01"})
+_ECON_BATCH = "e-screen-mathecon-20261222-01"
+_ECON_DEPENDENCIES = "e9af9ad929094423ddc93fc00ab0e764ceb9cce6e95e5bacd2213ffb3587a3ff"
+_ECON_ENVIRONMENT = "4ce6a6d7e4253567fa038cac86f93e9536ec4021e6619f62adc6172414b16362"
 
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
@@ -86,6 +91,18 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
         return digest(node)
 
     parents = []
+    dependency_notices = None
+    economics_review = None
+    if cohort["batch"] == _ECON_BATCH:
+        reviews = list(cohort["source_reviews"].values())
+        require(
+            len(reviews) == 1
+            and digest(reviews[0]["dependency_notices"]) == _ECON_DEPENDENCIES
+            and digest(reviews[0]["environment"]) == _ECON_ENVIRONMENT,
+            "unreviewed economics compiler dependencies",
+        )
+        economics_review = reviews[0]
+        dependency_notices = economics_review["dependency_notices"]
     for sid, pin in sorted(private["sources"].items()):
         external_project = {
             "BHPT": "BHPT",
@@ -103,7 +120,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["license"] == "MIT"
         )
         tautology = (
-            cohort["batch"] == _TAUTOLOGY_BATCH
+            cohort["batch"] in _TAUTOLOGY_BATCHES
             and pin["origin"] == source_review.TAUTOLOGY_ORIGIN
             and pin["revision"] == source_review.TAUTOLOGY_REVISION
             and pin["grant"] == source_review.TAUTOLOGY_GRANT
@@ -111,10 +128,22 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["upstream_path"] == pin["module"]
             and pin["review"]["license"] == "MIT"
         )
+        economics = (
+            cohort["batch"] == _ECON_BATCH
+            and pin["origin"] == "matheconlib/matheconlib"
+            and pin["revision"] == "d8863a6e174d5c6d210595c9367280f187fda8bf"
+            and pin["grant"] == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+            and economics_review is not None
+            and economics_review["files"].get(pin["module"]) == pin["review"]
+            and re.fullmatch(r"MathEconLib(?:/[A-Za-z0-9_]+)*\.lean", pin["module"])
+            and pin["review"]["upstream_path"] == pin["module"]
+            and pin["review"]["license"] == "Apache-2.0"
+        )
         require(
             (
                 external
                 or tautology
+                or economics
                 or (
                     pin["review"]["license"] == "Apache-2.0"
                     and (
@@ -133,12 +162,15 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["grant"] in cohort["licenses"],
             "unreviewed source",
         )
+        source_evidence = dict(source_id=sid, review=pin, license_key=pin["grant"])
+        if economics:
+            source_evidence["compiler_dependencies"] = dependency_notices
         parents.append(
             add(
                 "source",
                 pin["review"]["sha256"],
                 [],
-                dict(source_id=sid, review=pin, license_key=pin["grant"]),
+                source_evidence,
             )
         )
     supervision = add(
@@ -222,6 +254,21 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-tautexp-20261222-01": (
+        "2ff00da45b110b6dad71a6df611d53030dba91d066ac0c1acb62c7a25357bdb5",
+        "741d41825f750fc81349c9c9063b64bea1b646466528ab0fdfdef8e160b7f0b2",
+        62, 62, 0, 61,
+    ),
+    "e-screen-bhptscalebhpt-20261222-01": (
+        "3ca225e3852d1bab58063a97db3f56ca007296b6f272b5cd235c23ce99b9b228",
+        "576709f2c4767c94326f3cb724e096d036ee5aac5907b04caaab7d721361fb19",
+        68, 68, 0, 61,
+    ),
+    _ECON_BATCH: (
+        "29749debfc0251b9ee8be841f16e0e2bcd40b60c227ed41b7075558adb00aa4f",
+        "fb196f3bd4b7e8b4af131663179ab25e02b8ca357e61a37d52cabf62118ae5c7",
+        25, 25, 0, 19,
+    ),
     _TAUTOLOGY_BATCH: (
         "1e10fd63d1928bdaaa5738a0a91c204b6e1d1cdc3dd8a51c9dccf897db44ded8",
         "4c1644c17753846f260c5727d9ec486c973cc287440253b5e62964f5c68366c2",
