@@ -2361,3 +2361,30 @@ acquisition within the existing reservation, cumulative budget, runtime
 and eligibility constraints. Maintain independent Zahedi admission and
 the separate release review. No other launch authority or policy change
 follows. This instruction is recorded in AGENTS.md and the E-Opt plan.
+
+### 23:14 UTC · Environment reuse development measured, independent validation started
+
+[H2 results](E_OPT/ENVIRONMENT_REUSE.md) reproduced all 117,224 exact
+InfoGeometry library entries in two paired alternating rounds. Four
+per-worker full pre/post checks cost 334.28/326.44 wall and
+594.19/578.62 CPU seconds, versus 52.22/52.36 wall and 52.22/52.36 CPU
+seconds for coherent shared full pre/post checks. Verification stage
+ratios 6.40x/6.23x wall and 11.38x/11.05x CPU under this tested
+filesystem workload. No end-to-end throughput or admission claim.
+Full service 1,277.68 CPU seconds (1,278 charged), 765.58 wall, peak
+385 MB; all reservations settled. Exact receipt
+`953e70a4ca4560876ac84a77717b7c887f4f844f0eea318d149691c11811f3e4`.
+
+The independent validation service is active on the different
+180,557-entry geometry environment, with four disjoint source-module
+strata and 12 exact claims. Each arm repeats identical isolated
+original/fresh checks, compares complete proof receipts and independently
+verifies all byte hashes pre/post. The plan is frozen. Four CPU cores,
+32 GB memory, zero GPU, runtime cap 45 minutes ending by 23:58 UTC;
+no automatic successor. At 23:13:32 UTC the plan was ready, 13.38 CPU
+seconds and 260 MB current memory. E-Opt charged 19,738 core-seconds
+(5.483 core-hours) plus 10,800 reserved under the unchanged ceiling.
+Focused synthetic inventory drift test passed. The [E-Opt roadmap](E_OPT/README.md)
+now explicitly records the acquisition resumption sequence under the
+owner's 23:09 instruction. No new bulk acquisition, student use or
+change to independent screening.

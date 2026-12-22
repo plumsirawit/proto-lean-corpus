@@ -80,3 +80,37 @@ claims based on actual admitted unique positions, independent new family
 coverage and complete producer plus consumer cost. The existing hardware,
 cumulative budget, individual runtime, 24-hour discussion rule and
 reservation limits remain in place.
+
+### Measured shared-environment verification and independent validation
+
+[H2 environment verification reuse](ENVIRONMENT_REUSE.md) reproduced the
+complete immutable InfoGeometry library in two alternating rounds.
+Full shared pre/post hashing took about 52 seconds, compared with
+326–334 seconds for four independent workers rehashing the same input.
+The existing validation now measures the analogous stage with actual
+isolated original/fresh checks on a distinct geometry environment.
+The measured development gain is limited to environment verification.
+Future shared processing must retain exact pre/post integrity, immutable
+read-only input and per-task receipts. The complete consumer comparison
+remains pending.
+
+### Acquisition resumption sequence
+
+After the owner's admission-backlog and E-Opt transition conditions are
+satisfied, begin with the existing disjoint, reconstructed candidate
+scopes. For example, AnabelianGeometry has 360 reconstructed native
+modules and 517 original lexical proof proposals from the 96 disjoint
+targets, still requiring independent replay and rights/role processing.
+Select further disjoint modules from already reviewed native
+developments by source-local scope, mathematical domain and measured
+acquisition cost. Do not choose examples using protected comparisons.
+Use the MathCorpus origin-recovery strata to select additional exact
+upstream commits with recoverable compiler environments and cleared
+rights (see [initial MathCorpus evidence](../MATHCORPUS_RECOVERY.md)).
+Maintain the large-corpus origin and teacher lineage quarantine
+for unresolved material. Use compact rolling role and environment
+handoffs and measure actual novel dense BPE per complete producer
+and consumer core-hour. Scale by bounded queue increments and actual
+consumer capacity, with the existing runtime discussion rule and
+reservation. Continue the independently scoped E2/E4 and auxiliary
+supervision preparations when their compute and eligibility permit.
