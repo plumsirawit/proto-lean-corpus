@@ -56,6 +56,21 @@ FOUNDATION_METADATA = "8e373e93db1ce823929f5542b5c7d95f28fb27ce9016e8c44d763201b
 FOUNDATION_CONTRIBUTION_REVIEW = "eda0ee3cf8ffce433da67f941e4556e4b010a6a4e135590a29d53185e8011bdb"
 FOUNDATION_CITATION = "7f3eba1aba0eb922833285c7ae6315507a9d777d97eddb15fc5b1d0b250b1584"
 FOUNDATION_REFERENCES = "67b482365fe8a822bc8d81a237a31726f4a96c1ac5f44043dab7b43d177a0bfc"
+FOUNDATION_SIGNAL_REVIEW = "3c9446e00aeb3c9737cfb3b0f44a59b4cc36f57af25ade8cbb90cb5ce35dd3cd"
+FOUNDATION_METAMATH_RECEIPT = "3e0f5b2a1c83f5966a946c03502de0103a867c719bad6e5bf4f7d5cc6980390c"
+FOUNDATION_METAMATH_PATH = "Foundation/FirstOrder/SetTheory/FunctionSet.lean"
+FOUNDATION_REVIEWED_SIGNALS = {
+    "Foundation/FirstOrder/Syntax/Classical/BoundingHierarchy.lean":
+        "518c0b37bbe8896aa4e7f864bfa8b972d29daa6791d02d7052e4fcbc52786644",
+    "Foundation/Logic/Semantics.lean":
+        "a9557c4f3531d17cb5ea104ee02b3caa53ca731db86c9e7dbbcaaee9a19c5264",
+    "Foundation/Propositional/Entailment/Minimal.lean":
+        "1385a1fc4bc40ddecc40375e2a2770a3a8591a9e9b3e3969d1c1b8dba03cf88e",
+    "Foundation/FirstOrder/Syntax/Classical/BinderNotation.lean":
+        "3d4b6b36076d9679765474c48ebf8dcae1fe123732ee7232a562c48b8314db5f",
+    FOUNDATION_METAMATH_PATH:
+        "be9bf746a559a158c194235b3f330d377d00a6230052cf074306a3e9c5ec9770",
+}
 # The contribution guide identifies the arithmetic library as a port from
 # AlphaCentauri. Leave that source scope held pending its separate rights review.
 FOUNDATION_SCOPE = re.compile(
@@ -101,6 +116,18 @@ def validate(source, file, raw, path):
     )
     if source["origin"] == FOUNDATION_ORIGIN:
         text = raw.decode()
+        reviewed_signal = path in FOUNDATION_REVIEWED_SIGNALS
+        if reviewed_signal:
+            require(
+                file["sha256"] == FOUNDATION_REVIEWED_SIGNALS[path]
+                and source.get("source_signal_review") == FOUNDATION_SIGNAL_REVIEW,
+                "unbound Foundation source-specific review",
+            )
+            if path == FOUNDATION_METAMATH_PATH:
+                require(
+                    source.get("metamath_fv3_receipt") == FOUNDATION_METAMATH_RECEIPT,
+                    "unbound Metamath adaptation grant",
+                )
         require(
             source["revision"] == FOUNDATION_REVISION
             and source["license"] == FOUNDATION_GRANT
@@ -113,8 +140,7 @@ def validate(source, file, raw, path):
             and file["license"] == "Apache-2.0"
             and file["review"] == "candidate"
             and not file["notice"]
-            and not EXTRA_RIGHTS.search(text)
-            and not library.SIGNALS.search(text)
+            and (reviewed_signal or (not EXTRA_RIGHTS.search(text) and not library.SIGNALS.search(text)))
             and not re.search(r"Alpha.?Centauri", text, re.I)
             and not re.search(r"(?m)^\s*(?:#eval|run_cmd|axiom |unsafe |initialize )", text),
             "unreviewed Foundation source or dependency provenance",

@@ -415,7 +415,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                               "prior_compiled_hold", "derived_build_plan", "original_source_scope",
                               "library_inventory", "checker_address_space_limit", "source_dir",
                               "yesmeta_environment", "yesmeta_plan", "source_metadata",
-                              "contribution_review", "citation", "references", "compiler_options"):
+                              "contribution_review", "citation", "references", "compiler_options",
+                              "source_signal_review", "metamath_fv3_receipt"):
                     if field in native_review:
                         source_evidence[field] = native_review[field]
         parents.append(

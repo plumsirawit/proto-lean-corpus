@@ -171,3 +171,29 @@ def test_foundation_non_arithmetic_scope_requires_exact_porting_and_citation_evi
     adapted = b"/- Ported from AlphaCentauri. -/\n" + raw
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)
+
+
+def test_foundation_signal_review_requires_exact_bytes_and_receipt(monkeypatch):
+    path = source_review.FOUNDATION_METAMATH_PATH
+    raw = b"/- adapted from a separately reviewed formal source -/\ntheorem fixture : True := by trivial"
+    checksum = library.sha(raw.decode())
+    monkeypatch.setitem(source_review.FOUNDATION_REVIEWED_SIGNALS, path, checksum)
+    source = dict(
+        origin=source_review.FOUNDATION_ORIGIN,
+        revision=source_review.FOUNDATION_REVISION,
+        license=source_review.FOUNDATION_GRANT,
+        source_metadata=source_review.FOUNDATION_METADATA,
+        contribution_review=source_review.FOUNDATION_CONTRIBUTION_REVIEW,
+        citation=source_review.FOUNDATION_CITATION,
+        references=source_review.FOUNDATION_REFERENCES,
+        source_signal_review=source_review.FOUNDATION_SIGNAL_REVIEW,
+        metamath_fv3_receipt=source_review.FOUNDATION_METAMATH_RECEIPT,
+    )
+    file = dict(sha256=checksum, license="Apache-2.0", review="candidate",
+                upstream_path=path, notice="", uses=[])
+    source_review.validate(source, file, raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(dict(source, metamath_fv3_receipt="unbound"), file, raw, path)
+    changed = raw + b"\n"
+    with pytest.raises(ValueError):
+        source_review.validate(source, dict(file, sha256=library.sha(changed.decode())), changed, path)
