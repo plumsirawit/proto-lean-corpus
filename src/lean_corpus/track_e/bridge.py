@@ -2167,6 +2167,60 @@ MATHFIN_MODULES = frozenset(
         "MathFinLib.Risk.SACCRExposure",
     }
 )
+DIFFERENTIAL_NATIVE_MODULES = frozenset(
+    {
+        "DifferentialGeometry.Analysis.Calculus.Compactness.Lipschitz",
+        "DifferentialGeometry.Analysis.Calculus.Cutoff.BufferedEdgeCutoff",
+        "DifferentialGeometry.Analysis.Calculus.Cutoff.UniformAxisCutoff",
+        "DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+        "DifferentialGeometry.Analysis.Calculus.Interpolation.LipschitzSelection",
+        "DifferentialGeometry.Analysis.Calculus.ParametricIntegral.ParametricIntervalIntegral",
+        "DifferentialGeometry.Analysis.Calculus.RadialStretch",
+        "DifferentialGeometry.Analysis.Calculus.Taylor",
+        "DifferentialGeometry.Analysis.Calculus.Taylor.QuadraticBound",
+        "DifferentialGeometry.Analysis.Calculus.TimeJet.Commutation",
+        "DifferentialGeometry.Analysis.Calculus.TimeJet.PartialDerivatives",
+        "DifferentialGeometry.Analysis.Complex.DiskAutomorphism.Basic",
+        "DifferentialGeometry.Analysis.Integration.Measure.LipschitzChangeOfVariables",
+        "DifferentialGeometry.Analysis.Integration.Measure.LipschitzSetTransport",
+        "DifferentialGeometry.Analysis.Integration.Measure.SmoothNullImage",
+        "DifferentialGeometry.Analysis.LinearAlgebra.QuadraticForm.GramFactorization",
+        "DifferentialGeometry.Analysis.LinearAlgebra.QuadraticForm.SchurComplement",
+        "DifferentialGeometry.Analysis.Multilinear.Alternating.Shuffle.Decomposition",
+        "DifferentialGeometry.Analysis.ODE.RadialFlow",
+        "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Convolution.Lp",
+        "DifferentialGeometry.Analysis.Real.Reciprocal",
+        "DifferentialGeometry.Analysis.Real.TrigBounds",
+        "DifferentialGeometry.Analysis.Schauder.Holder.Basic",
+        "DifferentialGeometry.Analysis.Spectral.Intrinsic.DeTurckCoefficients.LieCorrection.Zero.NormalForm.FirstDerivativeRemainder",
+        "DifferentialGeometry.Geometry.Conformal.Euclidean.DifferentialIdentities",
+        "DifferentialGeometry.Geometry.Curvature.DimensionThree.Algebra.Pinching",
+        "DifferentialGeometry.Geometry.Curvature.IndexFormAlgebraGE",
+        "DifferentialGeometry.Geometry.Curvature.IndexFormPointwiseGE",
+        "DifferentialGeometry.Geometry.Euclidean.EuclideanTriangleGroup",
+        "DifferentialGeometry.Geometry.Hyperbolic.IdealTriangle",
+        "DifferentialGeometry.Topology.Algebra.Group.FiniteNormalForm",
+        "DifferentialGeometry.Topology.Algebra.Group.SphericalTriangleGroup",
+        "DifferentialGeometry.Topology.Attachment.Basic",
+        "DifferentialGeometry.Topology.Attachment.Defs",
+        "DifferentialGeometry.Topology.Attachment.EuclideanSplit",
+        "DifferentialGeometry.Topology.Attachment.MappingCylinder",
+        "DifferentialGeometry.Topology.Attachment.Union",
+        "DifferentialGeometry.Topology.Engulfing.Prism.Stretch",
+        "DifferentialGeometry.Topology.Handle.Basic",
+        "DifferentialGeometry.Topology.Handle.ModelHandle",
+        "DifferentialGeometry.Topology.Homology.HurewiczCube",
+        "DifferentialGeometry.Topology.Homology.SingularPair",
+        "DifferentialGeometry.Topology.Homotopy.Map",
+        "DifferentialGeometry.Topology.MetricSpace.RadialBandPush",
+        "DifferentialGeometry.Topology.Morse.Attachment.ModelCell.Basic",
+        "DifferentialGeometry.Topology.Planar.SlitRegluing",
+        "DifferentialGeometry.Topology.ProperMap.HalfCylinder",
+        "DifferentialGeometry.Topology.Simplex.Coordinates",
+        "DifferentialGeometry.Topology.Sphere.SphereSimplyConnected",
+        "DifferentialGeometry.Topology.SphereSeparation.SingularSubdivision",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -2194,6 +2248,7 @@ COMPILED_MODULES = (
     | EXTERNAL_NESTED2_MODULES
     | CLASSFIELD_MODULES
     | MATHFIN_MODULES
+    | DIFFERENTIAL_NATIVE_MODULES
     | TAUTOLOGY_NESTED2_MODULES
 )
 

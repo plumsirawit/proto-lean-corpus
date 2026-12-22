@@ -382,3 +382,11 @@ def test_mathfin_exact_module_scope():
     assert len(bridge.MATHFIN_MODULES) == 287
     assert digest(sorted(bridge.MATHFIN_MODULES)) == "2b559d24fa939565f632f6a8b3c03415f1553ec5df894e31261a8073991a22d2"
     assert bridge.MATHFIN_MODULES <= bridge.COMPILED_MODULES
+
+
+def test_native_differential_exact_module_scope():
+    assert len(bridge.DIFFERENTIAL_NATIVE_MODULES) == 50
+    assert digest(sorted(bridge.DIFFERENTIAL_NATIVE_MODULES)) == "e88c87d447917fff92c46c7cc027c1e774a0efa2e13ae026d118471f04f035ed"
+    assert bridge.DIFFERENTIAL_NATIVE_MODULES <= bridge.COMPILED_MODULES
+    for module in bridge.DIFFERENTIAL_NATIVE_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])
