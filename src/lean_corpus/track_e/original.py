@@ -84,6 +84,20 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-differentialadditional-20261222-01": (
+        "77fa809c5b629667d364230946243d4f498b8936fe214ab0a69de692aabbab3c",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-infogeometrypilot-20261222-01": (
+        "8841090c17db04bddeb6bd5690e5c9f710e11e391605459a4be9610d99e4641e",
+        source_review.INFOGEOMETRY_ORIGIN,
+        source_review.INFOGEOMETRY_REVISION,
+        source_review.INFOGEOMETRY_GRANT,
+        source_review.INFOGEOMETRY_SCOPE,
+    ),
     "e-screen-geometrymemoryrecovery-20261222-01": (
         "5c52c58c7a013ddcce51dd816f5154d1891734f37a95e3a1f6c8de702cc9e20f",
         source_review.DIFFERENTIAL_ORIGIN,
@@ -375,6 +389,10 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     economics_review = None
     native_review = external_native_review(cohort)
     native_mit = cohort["batch"] in _EXTERNAL_MIT_REVIEWS
+    native_prefix = "formal/" if native_mit else ""
+    if native_review and native_review["origin"] == source_review.INFOGEOMETRY_ORIGIN:
+        require(native_review.get("source_dir") == "lean", "wrong InfoGeometry source directory")
+        native_prefix = "lean/"
     if cohort["batch"] in _ECON_BATCHES:
         reviews = list(cohort["source_reviews"].values())
         environment = (
@@ -431,7 +449,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             == (native_review["origin"], native_review["revision"], native_review["license"])
             and re.fullmatch(external_native_scope(cohort["batch"])[4], pin["review"]["upstream_path"])
             and native_review["files"].get(pin["module"]) == pin["review"]
-            and pin["review"]["upstream_path"] == ("formal/" if native_mit else "") + pin["module"]
+            and pin["review"]["upstream_path"] == native_prefix + pin["module"]
             and pin["review"]["license"] == ("MIT" if native_mit else "Apache-2.0")
             and pin["permission"] == native_review["permission"]
             and pin["modification"] == native_review["modification"]
@@ -589,6 +607,16 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-differentialadditional-20261222-01": (
+        "19caf909eb08e0feba5184a7d9a2f256d71b714872fbf250ac1c4595e0d20fba",
+        "6f941faea629504137210ebc4733ba34862afdf575245bab8f46bf7b860a6461",
+        1870, 1870, 0, 106,
+    ),
+    "e-screen-infogeometrypilot-20261222-01": (
+        "5a9383fc92bb68f44fc3e17213722a1fa7caf5af6e6a06a371c6b87981b48e0c",
+        "f8be06e0a43f4593288f2fa87f5e1a2da21cd667832f1251004f505423cc97f5",
+        249, 249, 0, 42,
+    ),
     "e-screen-geometrymemoryrecovery-20261222-01": (
         "7e3f8555a24e0f2ca0e916e806edd499170e12043a66dd856e3eae5f1fd35e9c",
         "a74b14aa366f96f4e93296bad2a5bd2285f7e728f6c169d57ad7cfe482f66849",
