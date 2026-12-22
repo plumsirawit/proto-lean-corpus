@@ -2061,3 +2061,17 @@ for the export candidate. No public payload or new model training.
 
 Existing acquisition jobs have completed and large new acquisition remains
 deferred during E-Opt. The systematic check-in cadence is unchanged.
+
+### 21:32 UTC · Untouched replay worker launched
+
+The preregistered nine untouched validation modules (36 claims within all
+three source strata) are now running both original-prefix replay arms and
+independent fresh replay. The four-core private service is active as of
+21:31:34 UTC, 7.68 CPU seconds and 127 MB current memory during preparation.
+It has a 20-minute service cap, explicit earlier guard and zero GPU; expected
+completion within the cap by 21:51 UTC. E-Opt ledger 4,859 charged plus 4,800
+reserved core-seconds, below 128 core-hours and 24 concurrent cores. No
+automatic successor after this pilot. Next check-in will reconcile progress
+or the immutable receipt. Four focused synthetic tests passed. A host
+visualization-directory quota prevented the ordinary test invocation,
+but running the tests in the existing private environment succeeded.
