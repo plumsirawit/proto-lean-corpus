@@ -1489,6 +1489,104 @@ JAMES_VOLUME_MODULES = frozenset(
         "BHPT.Traversal",
     }
 )
+TAUTOLOGY_FINAL_MODULES = frozenset(
+    {
+        "Tautology.Foundation.List",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Approximation",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Archimedean",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Complete",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.DedekindComplete",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Inv",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.MulNeg",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Add",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Basic",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.DedekindComplete",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Error",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Estimate",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.IntCast",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Inv",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.MulAlgebra",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.MulNeg",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.MulOrd",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.NatBound",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Order",
+        "Tautology.RealBasic.ModuleBackend.Int.Bounded",
+        "Tautology.RealBootstrap.Bernoulli",
+        "Tautology.RealBootstrap.Formal.Bell.Exponential",
+        "Tautology.RealBootstrap.Formal.Bell.Ordinary",
+        "Tautology.RealDerivative.AlmostEverywhere",
+        "Tautology.RealDerivative.Curve.CantorStaircase",
+        "Tautology.RealDerivative.FaaDiBruno.Composition",
+        "Tautology.RealDerivative.FaaDiBruno.InverseEuler",
+        "Tautology.RealDerivative.FaaDiBruno.InverseExponentialBell",
+        "Tautology.RealDerivative.FaaDiBruno.InverseOrdinaryBell",
+        "Tautology.RealDerivative.Integral.Applications.ArcLength",
+        "Tautology.RealDerivative.Integral.Applications.EulerMaclaurin.Core",
+        "Tautology.RealDerivative.Integral.Applications.EulerMaclaurin.DerivativeKernels",
+        "Tautology.RealDerivative.Integral.Applications.EulerMaclaurin.EulerGamma",
+        "Tautology.RealDerivative.Integral.Applications.PiSquaredIrrational",
+        "Tautology.RealDerivative.Integral.HenstockKurzweil.AbsoluteContinuity",
+        "Tautology.RealDerivative.Integral.HenstockKurzweil.ExceptionalSet",
+        "Tautology.RealDerivative.Integral.HenstockKurzweil.FundamentalTheorem",
+        "Tautology.RealDerivative.Integral.HenstockKurzweil.FundamentalTheorem.ExceptionalSet",
+        "Tautology.RealDerivative.Taylor.Jet",
+        "Tautology.RealDerivative.Trigonometric.Angle",
+        "Tautology.RealDerivative.Trigonometric.Higher",
+        "Tautology.RealElliptic.Landen.Core",
+        "Tautology.RealElliptic.Lemniscatic",
+        "Tautology.RealFacade.BoundedVariation",
+        "Tautology.RealFacade.DerivativeAdvanced",
+        "Tautology.RealFacade.Trigonometric",
+        "Tautology.RealFunction.AbsoluteContinuity",
+        "Tautology.RealFunction.Curve.AccumulatedLength",
+        "Tautology.RealFunction.Curve.CantorStaircase.Digits",
+        "Tautology.RealFunction.Curve.CantorStaircase.GraphLength",
+        "Tautology.RealFunction.Curve.Length",
+        "Tautology.RealFunction.Curve.Plane",
+        "Tautology.RealFunction.Curve.Properties",
+        "Tautology.RealFunction.Elementary.EulerNormalization",
+        "Tautology.RealFunction.Elementary.EulerNumber",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.Basic",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.Estimates",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.ExpAdd",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.ExpConvergence",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.ExpCore",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.LogAlgebra",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.LogEstimates",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.SmallPower",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.Values",
+        "Tautology.RealFunction.Elementary.Route.RationalExtension.Core.Coordinates",
+        "Tautology.RealFunction.Elementary.Route.RationalExtension.Core.Dedekind",
+        "Tautology.RealFunction.Elementary.Route.RationalExtension.Core.ExpLog",
+        "Tautology.RealFunction.Elementary.Route.RationalExtension.Core.SignedPower",
+        "Tautology.RealFunction.Elementary.SharedEulerLimit",
+        "Tautology.RealFunction.Elementary.ValveRoom",
+        "Tautology.RealFunction.Trigonometric.Derived.Uniqueness",
+        "Tautology.RealIntegral.HenstockKurzweil.Absolute",
+        "Tautology.RealIntegral.HenstockKurzweil.AbsoluteCriterion",
+        "Tautology.RealIntegral.HenstockKurzweil.Algebra",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.Gauge",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.HenstockLemma.Absolute",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.HenstockLemma.Basics",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.HenstockLemma.CompletionThroughSaks",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.Integrability",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.TaggedSum",
+        "Tautology.RealIntegral.HenstockKurzweil.FiniteLevelGrouping",
+        "Tautology.RealIntegral.HenstockKurzweil.Hake",
+        "Tautology.RealIntegral.HenstockKurzweil.NegligibleVariation",
+        "Tautology.RealIntegral.HenstockKurzweil.RiemannCompatibility",
+        "Tautology.RealIntegral.HenstockKurzweil.Truncation",
+        "Tautology.RealIntegral.Riemann.Improper.Decomposition",
+        "Tautology.RealIntegral.RiemannStieltjes.BoundedVariation",
+        "Tautology.RealIntegral.RiemannStieltjes.StepIntegrator",
+        "Tautology.RealNegligibility.CantorSet",
+        "Tautology.RealSequence.Principles.FromCauchyMonotone",
+        "Tautology.RealSequence.Principles.FromMonotoneNested",
+        "Tautology.RealSequence.Principles.FromSupCauchy",
+        "Tautology.RealSequence.Principles.FromSupMonotone",
+        "Tautology.RealTrigonometric.Route.Geometry.Principal",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1510,6 +1608,7 @@ COMPILED_MODULES = (
     | BHPT_SCALE_MODULES
     | JAMES_VOLUME_MODULES
     | TAUTOLOGY_VOLUME_MODULES
+    | TAUTOLOGY_FINAL_MODULES
 )
 
 
@@ -1543,7 +1642,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES:
         # These pinned Lean 4.30 libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
