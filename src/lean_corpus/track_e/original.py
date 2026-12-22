@@ -666,6 +666,46 @@ _SCOPES = {
         0,
         700,
     ),
+    "e-screen-nested2taut-20261222-01": (
+        "77b4c835ad6abbbf417657272eb5479fa66d03b542b14e124c856687b7bc656b",
+        "035fd413f8d6d195948f6420f7cc1e328517650c2bba4e0d9e29d8e6f0c10bf6",
+        792,
+        792,
+        0,
+        723,
+    ),
+    "e-screen-nested2jamesbhpt-20261222-01": (
+        "dc03925528986ec7dbfac3c0e36bcdaedc70b6781bef31f2ce2aa51ba63a4f35",
+        "59e4f0d824cfd6765b412ccfbd632f99914c61df056119e2dc86d582d43b0db0",
+        94,
+        94,
+        0,
+        90,
+    ),
+    "e-screen-nested2jameserdosposa-20261222-01": (
+        "1d06da275349700f111009f02de7ca002d79977e5dc9b6ecfa76e3fc559642bd",
+        "59e4f0d824cfd6765b412ccfbd632f99914c61df056119e2dc86d582d43b0db0",
+        4,
+        4,
+        0,
+        3,
+    ),
+    "e-screen-nested2jamespivotgray-20261222-01": (
+        "acdde874ecb404ad120dcf5b85832c8ccbb4b4d59454e38a81ae7bb1b438b37f",
+        "59e4f0d824cfd6765b412ccfbd632f99914c61df056119e2dc86d582d43b0db0",
+        102,
+        102,
+        0,
+        49,
+    ),
+    "e-screen-nested2mathecon-20261222-01": (
+        "312e6a028d41f6481575de96390427f888c3c4525fb38c8e363c9ceccd674e0e",
+        "57fcc5f2721e7d518fe00f4a6fddfeabb2012e0f3c46bdd2a5f89bd8f9a5f5f3",
+        1,
+        1,
+        0,
+        1,
+    ),
 }
 
 

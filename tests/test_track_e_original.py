@@ -226,3 +226,16 @@ def test_economics_lineage_binds_compiler_dependency_notices(monkeypatch):
             dict(cohort, source_reviews={"fixture": dict(review, dependency_notices={})}),
             dict(sources={"s": pin}), "4" * 64,
         )
+
+
+def test_screen19_pinned_positive_scope():
+    expected = {
+        "e-screen-nested2taut-20261222-01": (792, 792, 0, 723),
+        "e-screen-nested2jamesbhpt-20261222-01": (94, 94, 0, 90),
+        "e-screen-nested2jameserdosposa-20261222-01": (4, 4, 0, 3),
+        "e-screen-nested2jamespivotgray-20261222-01": (102, 102, 0, 49),
+        "e-screen-nested2mathecon-20261222-01": (1, 1, 0, 1),
+    }
+    assert {name for name in original._SCOPES if name.startswith("e-screen-nested2")} == set(expected)
+    for name, counts in expected.items():
+        assert original._SCOPES[name][2:] == counts
