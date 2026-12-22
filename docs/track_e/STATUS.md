@@ -1008,3 +1008,21 @@ The larger economics replay completed 251 attempts, with 236 stable exact spans,
 **Zahedi, please screen 215 further mathematical economics structural types**, `e-screen-mateconvolume-20261222-01`, producer [71e6dda](https://github.com/plumsirawit/proto-lean-corpus/commit/71e6dda). All 215 passed duplicate candidate observation and both draft reconstructions, with exact versioned dependency notices and original file-specific Apache-2.0 grants. Four objects, 761,274 bytes, private scratch transport SHA-256 `8128ffa57fa65c3aa7634c7225d7f6e27300e00627570a85bd669e12b34129e1`, readback verified. The original economics environment and larger incremental one are versioned separately. Total external screening-only candidates now 2,181. No additional admitted token credit until consumer replay.
 
 The three-project James volume worker started 02:13:50 UTC, 437 new candidate attempts, 32 CPU, 64 GiB, 20-minute cap, stop 02:33:50 UTC. Tautology's remaining targeted build succeeded in 68 seconds and now has 516 project oleans. The 94 newly eligible modules contain 493 unsampled proposals with at least 40 proof bytes, including 150 with at least 160 bytes. Scope the same independently checked exact released compiler and original file hashes for these modules.
+
+### 02:18 UTC · Parser-first recovery of substantive proofs
+
+A 310-file representative scan across the five exact external project environments reused the existing Lean outer-declaration parser and nested-assignment extraction. It compiled and parsed full in-scope source files in isolated processes, keeping the original byte boundaries and skipping unresolved files. Results are candidate inventory, prior to independent original/fresh proof replay.
+
+| Project | Files scanned / successful | Nested-assignment proof proposals | Proofs at least 160 bytes | Total proof bytes |
+|---|---:|---:|---:|---:|
+| Tautology | 100 / 100 | 2,380 | 2,218 | 2,027,169 |
+| BHPT | 100 / 91 | 515 | 429 | 262,956 |
+| ErdosPosa | 20 / 20 | 155 | 143 | 112,187 |
+| PivotGray | 60 / 60 | 540 | 441 | 300,857 |
+| MathEconLib | 30 / 30 | 120 | 91 | 47,547 |
+
+The 3,710 new outer-assignment proposals (3,322 longer bodies, 2,750,716 total proof UTF-8 bytes) are disjoint from the earlier single-assignment lexical selection. The scan uses original formal source only and does not infer novelty from lexical differences or waive local fresh replay. Split entire files into three balanced lanes of 1,237, 1,237 and 1,236 proposals, scoped the structural query to the 29 additional compiled source modules, and bind the scan and original compiler receipts. With 32 parallel single-threaded slots per lane, the following check applies the exact parser node, source hash, original/fresh code, independent boundary reproduction and compiled structural comparison. Stop after the bounded service deadline; hold all unresolved cases. This is the highest-volume substantive proof route currently measured and merits further scaling after full pipeline results. The source-LM coordination proposal remains independent.
+
+**Zahedi, please screen 362 additional combinatorics candidates** from James's three pinned project environments, producer [1500060](https://github.com/plumsirawit/proto-lean-corpus/commit/1500060). The larger replay checked 437 targets, 373 stable spans and 362 compiled matches, all distinct after local deduplication. BHPT 255, ErdosPosa 19 and PivotGray 88, all exact original MIT source spans. Both private drafts agreed. Eight objects, 1,447,508 bytes, private scratch transport SHA-256 `f2471fc31e98f01236a5ccd5dfda359d3a01722426792c211b6fd54319e7504b`, readback verified. Total external offered candidates now 2,543. No admission credit yet.
+
+The final Tautology set has 493 original/fresh attempts, 480 stable spans and 292 compiled matches and distinct further types. Holds are 138 unresolved, 50 support disagreements and 13 unsuccessful paired checks. Both source views will be prepared by the new 24-concurrency projection worker begun 02:19:09 UTC (64 GiB, 15 minutes, stop 02:34:09 UTC). Preserve exact 516-olean library and release 4.30.0. Independent finance build remains in progress.

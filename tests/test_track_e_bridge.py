@@ -344,3 +344,15 @@ def test_tautology_final_exact_modules():
     assert bridge.TAUTOLOGY_FINAL_MODULES.isdisjoint(bridge.TAUTOLOGY_PILOT_MODULES | bridge.TAUTOLOGY_EXPANSION_MODULES | bridge.TAUTOLOGY_VOLUME_MODULES)
     for module in bridge.TAUTOLOGY_FINAL_MODULES:
         assert bridge.query(module, ["fixture"]).startswith(f"import {module}\nimport Lean\n")
+
+
+def test_tautology_nested_modules_scope():
+    assert len(bridge.TAUTOLOGY_NESTED_MODULES) == 6
+    assert digest(sorted(bridge.TAUTOLOGY_NESTED_MODULES)) == "d51c1d26ebc92020d04e284b0ceab82e247456d77a34236b0a7585c25d8dadc6"
+    assert bridge.TAUTOLOGY_NESTED_MODULES <= bridge.COMPILED_MODULES
+
+
+def test_external_nested_modules_scope():
+    assert len(bridge.EXTERNAL_NESTED_MODULES) == 23
+    assert digest(sorted(bridge.EXTERNAL_NESTED_MODULES)) == "b3e0df635b035f44376ca8f3c57d348be67788e16a974b04b4e3b332436d2d39"
+    assert bridge.EXTERNAL_NESTED_MODULES <= bridge.COMPILED_MODULES

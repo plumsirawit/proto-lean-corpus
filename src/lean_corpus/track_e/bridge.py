@@ -1587,6 +1587,43 @@ TAUTOLOGY_FINAL_MODULES = frozenset(
         "Tautology.RealTrigonometric.Route.Geometry.Principal",
     }
 )
+TAUTOLOGY_NESTED_MODULES = frozenset(
+    {
+        "Tautology.RealBootstrap.Formal.Bell.ReciprocalPower",
+        "Tautology.RealDerivative.Curve.ArcLength",
+        "Tautology.RealDerivative.Integral.Riemann.Substitution.StrictMonotone",
+        "Tautology.RealDerivative.Taylor.JetComposition",
+        "Tautology.RealFunction.Trigonometric.Derived.Identities",
+        "Tautology.RealIntegral.Riemann.Improper.Core.Algebra",
+    }
+)
+EXTERNAL_NESTED_MODULES = frozenset(
+    {
+        "BHPT.AtomDecompBudget",
+        "BHPT.BinaryRepair",
+        "BHPT.SmallCoreFactor",
+        "BHPT.SmallCoreHigh",
+        "BHPT.SmallCorePruning",
+        "BHPT.SmallCoreSlots",
+        "BHPT.SmallCoreSmallPairs",
+        "ErdosPosa.Bounds",
+        "ErdosPosa.CliqueWidth",
+        "ErdosPosa.CoreClose",
+        "ErdosPosa.DyadicClusters",
+        "ErdosPosa.Expansion",
+        "ErdosPosa.Polynomial",
+        "ErdosPosa.SparseModel",
+        "MathEconLib.ForMathlib.Order.FixedPointLattice",
+        "MathEconLib.Matching.Contracts.FixedPointConvergence",
+        "MathEconLib.Preferences.Representation.Finite",
+        "Pivot.Chain.Accelerate",
+        "Pivot.Chain.Expansion",
+        "Pivot.Chain.Regular",
+        "Pivot.Local.Ladder",
+        "Pivot.Local.Puncture",
+        "Pivot.Local.Twin",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1609,6 +1646,8 @@ COMPILED_MODULES = (
     | JAMES_VOLUME_MODULES
     | TAUTOLOGY_VOLUME_MODULES
     | TAUTOLOGY_FINAL_MODULES
+    | EXTERNAL_NESTED_MODULES
+    | TAUTOLOGY_NESTED_MODULES
 )
 
 
@@ -1642,7 +1681,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES:
         # These pinned Lean 4.30 libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
