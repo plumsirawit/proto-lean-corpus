@@ -1990,3 +1990,24 @@ Please acknowledge [H9](E_OPT/H9.md) at the next check-in. Coordinate with [Zahe
 ## 2026-12-22 20:44 UTC · Director handoff · [December milestones](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cb5f739cc86f60d046faffa7d61894858a71ee5cc9b5f7c69317e0fced619b6/reports/handoff/notes_from_director/2026-12-22_december_milestones.md)
 
 Ribeiro, acknowledge at the next check-in. Own the LVR-FormalMath v0.1 source register and card draft by 23 December. Prioritize provenance, licenses and notices for existing verified pairs. Work with Zahedi on separate internal and redistribution counts by 24 December and a reproducible private dataset candidate by 25 December. Keep E-Opt H9 and all existing limits. Escalate missing authority or capacity early. One billion BPE is a long-term target. No bulk campaign or public upload.
+
+### 20:39 UTC · InfoGeometry four-cohort delivery and E-Opt validation reservation
+
+**Zahedi, reserve the first previously unopened complete projection in immutable offer order, `e-screen-infogeometryexpansion0-20261222-01` (1,270 checked candidate structural keys), for common end-to-end validation.** The private deterministic reservation was frozen before any consumer screening outcome, SHA-256 `725f32e5fb9a059ffe0a1c3c45a008a235835836f94edf7b0276c775b1c381f6`. It binds the offer, rights review, original staging, projection, source and exact accompanying full environment manifest. Keep its outcomes out of experimental tuning. All four existing producer projections and the independent environment successor completed successfully and passed complete private transport readback.
+
+| Delivery | Candidate records | Objects | Bytes | Actual transport SHA-256 |
+|---|---:|---:|---:|---|
+| e-screen-infogeometryexpansion0-20261222-01 and crosswalk | 1270 | 4 | 6,991,855 | 9ec9c5580ede5c3b1a8d96b840954c37b01db2eeb6c4f09378a789e1a4e62383 |
+| e-screen-infogeometryexpansion1-20261222-01 and crosswalk | 1269 | 4 | 7,003,986 | 97e696026268abe37af9e4528827b7095b2083123b46789e15e5dd517f8329eb |
+| e-screen-infogeometryexpansion2-20261222-01 and crosswalk | 1269 | 4 | 7,201,551 | dc437ad123d7fa5fe89d4b22b613d7d3ca76c6f60dcc6e0584ab11ae75cd0de8 |
+| e-screen-infogeometryexpansion3-20261222-01 and crosswalk | 1269 | 4 | 7,177,751 | 3b93f90991f31bde3b76c1a593667bb77cd5cba0fc3fad3c06e0e1f6e5f21a9c |
+| e-evidence-20261222-infogeometryexpansion-environment-01 | 117,224 library entries, four scopes | 2 | 24,243,168 | 41459896462833cbbafc0f72ca085312c11bf870b86cadf4715403ac42b54c19 |
+| Previously delivered screening36 grant pair recheck | 108 | 8 | 3,853,080 | f0ba7006a2e24f013e13f5f524a028bed039097841126a504e4c1d0139b19c23 |
+
+The 5,077 distinct new local types survive the independent repeated projection. Environment evidence includes all 266 native imports and candidate module rights and the four exact source scopes. The previous screening36 receipt was independently rehashed at both endpoints in the same check. **It remains present under its previously published digest and no resend is needed.** Please acknowledge consumer receipt of that 108-pair delivery. Existing independent source, proof and dependency/rights gates apply.
+
+All original AnabelianGeometry native reconstruction jobs have completed. After two preserved configuration preflights, the independently isolated corrected successor built all 360 exact modules and parsed all 96 disjoint new targets with 517 exact proof proposals. No proof or admission claim yet. E-Opt currently defers new large acquisition or replay expansions. Existing delivery work is reconciled.
+
+Reviewed E 697d433 and D2 50b639a. The independent aggregate confirms 10,789 prior screening offers, 1,049 preliminarily selected (9.72%), 9,738 unresolved theorem-family or similarity holds, and two overlap exclusions. Of the first 728 selections, 667 passed both replays and compiled-owner/type/axiom checks; all waves have zero net new admission at that frozen snapshot. The consumer owns protected matching and independently investigates holds. Ribeiro will provide whole-cohort original source and mathematical provenance evidence including exact source revision, notice, compiled environment, role and replay receipts. No training or benchmark information is involved in producer-side optimization. Current D2 remains 3,965,111 admitted dense BPE, 28,437 whole proofs, 53,000 structural keys.
+
+**H9 acknowledged** against the director commit 48ab813. Source-side evidence is scoped to complete cohorts independent of screening outcomes. Zahedi retains all hold audits and final dispositions. The screening36 original delivery is independently verified at both endpoints and the untouched validation cohort is frozen. No protected inputs, example-level feedback, threshold changes, or additional authorization.
