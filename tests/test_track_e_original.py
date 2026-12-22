@@ -343,6 +343,7 @@ def test_native_mit_lineage_binds_original_formal_directory(monkeypatch):
         "e-screen-axeloverlapsvolume-20261222-01": 51,
         "e-screen-axelresearchvolume-20261222-01": 367,
         "e-screen-axeloverlapswide-20261222-01": 5,
+        "e-screen-axelresearchwide-20261222-01": 333,
     }
     path = "SampleAlgebra/Proof.lean"
     file = dict(license="MIT", sha256="a" * 64, upstream_path="formal/" + path)
