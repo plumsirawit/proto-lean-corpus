@@ -435,6 +435,46 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-differentialbreadth-20261222-01": (
+        "4f5c590b347403ac66f54980420352670ea6de4288e3652c5719f9df7b942083",
+        "b06bd59b81a11bd524fb8378f7d7c3e20591038618827863602f56b236dccb0b",
+        4757,
+        4757,
+        0,
+        470,
+    ),
+    "e-screen-infinitaryyesmeta-20261222-01": (
+        "07f3cad0cebdd7adc1243dc39ad1358965f0d1e4ee6b26be7d47b48e50011183",
+        "7e47954df98eca6489254df9fdaa1f7134e6d76da7691ed2f0d0ee6468600c85",
+        45,
+        45,
+        0,
+        13,
+    ),
+    "e-screen-yesmetavolume-20261222-01": (
+        "55ff679806cbc2e96cea4c5fa183452b8a088c98c5cabfa8cca00c5490d22f7e",
+        "ad3a92240fc68a17546122014f78378ce8c011a001b4da552fb7927c4943e630",
+        3,
+        3,
+        0,
+        3,
+    ),
+    "e-screen-axeloverlapspilot-20261222-01": (
+        "2001ccd39a4b78e257003f3356a0913f069b66883bab9ae784854588f52eae17",
+        "3dd9a535b447935cd2a99ed81a66e0f564025786bd05a880992b47434f5138ab",
+        47,
+        47,
+        0,
+        4,
+    ),
+    "e-screen-axelresearchpilot-20261222-01": (
+        "bffaf46a6ac87e924161b6dd89cd258c31705598af1b767065c3004786957ead",
+        "5c4642404253aca144fb4575de73ea95942d06be75cb68e054d10e35fce54886",
+        597,
+        597,
+        0,
+        61,
+    ),
     "e-screen-infinitarynative-20261222-01": (
         "1bdc612c08150086be1d915fe7c4b742922722525bf0df85e909c5b818b02a3f",
         "d63a636768121d61e89be55e5c94cafdf0bc7c3292ca6354d7d4336aebb8c946",
