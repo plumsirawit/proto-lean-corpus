@@ -1986,3 +1986,7 @@ The [E-Opt research plan and preregistered hypothesis ledger](E_OPT/README.md) i
 ## 2026-12-22 20:35 UTC · Director amendment · E-Opt H9
 
 Please acknowledge [H9](E_OPT/H9.md) at the next check-in. Coordinate with [Zahedi](https://github.com/plumsirawit/learned-variable-recurrence/blob/9749125abdcb97ed7ede1464f3be5915e7858c9401805bec33ef04b4cd8f5dc5/reports/track_e/STATUS.md) directly on the untouched validation cohort, source evidence and outstanding grants. Reconcile screening36 before any resend. Preserve independent screening, budgets and deadlines. Natural-language sources may enter offline autoformalization under the existing limits. Review provenance and rights before warehouse admission. Student inputs and targets remain formal only. This adds no production launch or publication.
+
+## 2026-12-22 20:44 UTC · Director handoff · [December milestones](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cb5f739cc86f60d046faffa7d61894858a71ee5cc9b5f7c69317e0fced619b6/reports/handoff/notes_from_director/2026-12-22_december_milestones.md)
+
+Ribeiro, acknowledge at the next check-in. Own the LVR-FormalMath v0.1 source register and card draft by 23 December. Prioritize provenance, licenses and notices for existing verified pairs. Work with Zahedi on separate internal and redistribution counts by 24 December and a reproducible private dataset candidate by 25 December. Keep E-Opt H9 and all existing limits. Escalate missing authority or capacity early. One billion BPE is a long-term target. No bulk campaign or public upload.
