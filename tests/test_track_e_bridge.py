@@ -310,3 +310,12 @@ def test_bhpt_scale_exact_module_scope():
     assert digest(sorted(bridge.BHPT_SCALE_MODULES)) == "053dc5342d39cfa1450b2a44e73076fc5644aa6cb5b63ce20a51ef6541da5276"
     assert bridge.BHPT_SCALE_MODULES <= bridge.COMPILED_MODULES
     assert bridge.BHPT_SCALE_MODULES.isdisjoint(bridge.JAMES_PILOT_MODULES | bridge.JAMES_EXPANSION_MODULES)
+
+
+def test_tautology_volume_exact_modules():
+    assert len(bridge.TAUTOLOGY_VOLUME_MODULES) == 181
+    assert digest(sorted(bridge.TAUTOLOGY_VOLUME_MODULES)) == "eecfcf674835bd9f663fee72cdc6a72947a571d8680e9c5685bd0582defe3d06"
+    assert bridge.TAUTOLOGY_VOLUME_MODULES <= bridge.COMPILED_MODULES
+    assert bridge.TAUTOLOGY_VOLUME_MODULES.isdisjoint(bridge.TAUTOLOGY_PILOT_MODULES | bridge.TAUTOLOGY_EXPANSION_MODULES)
+    for module in bridge.TAUTOLOGY_VOLUME_MODULES:
+        assert bridge.query(module, ["fixture"]).startswith(f"import {module}\nimport Lean\n")
