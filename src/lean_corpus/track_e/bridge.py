@@ -5608,6 +5608,441 @@ AXEL_OVERLAPS_NEXT_MODULES = frozenset(
         "SimilaritySlices.HeavyKeys",
     }
 )
+AXEL_RESEARCH_VOLUME_MODULES = frozenset(
+    """
+AnalyticOverlaps.FieldAmbient AnalyticOverlaps.FieldAnnulus AnalyticOverlaps.FieldDichotomy
+AnalyticOverlaps.FieldGenerated AnalyticOverlaps.FieldInverse AnalyticOverlaps.FieldJoukowski
+AnalyticOverlaps.FieldLimit AnalyticOverlaps.FieldOscillation AnalyticOverlaps.FieldPullback
+AnalyticOverlaps.FieldRatio AnalyticOverlaps.FieldTaylor AnalyticOverlaps.FieldTranslation
+AnalyticOverlaps.FieldZoom AnalyticOverlaps.GuardCore AnalyticOverlaps.GuardObstruction
+AnalyticOverlaps.InformationTree AnalyticOverlaps.LimitComponents AnalyticOverlaps.LimitEntropy
+AnalyticOverlaps.LimitGap AnalyticOverlaps.LimitPartitions AnalyticOverlaps.LimitPassage
+AnalyticOverlaps.LimitRadius AnalyticOverlaps.LimitScale AnalyticOverlaps.LimitSum AnalyticOverlaps.Region
+AnalyticOverlaps.SlotChain AnalyticOverlaps.SlotClasses AnalyticOverlaps.SlotLayout
+AnalyticOverlaps.SlotLetters AnalyticOverlaps.SlotPacket AnalyticOverlaps.SlotProducts
+AnalyticOverlaps.SlotPush AnalyticOverlaps.SlotUncertainty AnalyticOverlaps.TestUnion AnalyticSpectrum.Flag
+AnalyticSpectrum.FlagData AnalyticSpectrum.FlagGap AnalyticSpectrum.FlagOptimizer AnalyticSpectrum.Occupied
+AnalyticSpectrum.Overlap AnalyticSpectrum.Renyi AnalyticSpectrum.Uncross.Compact
+AnalyticSpectrum.Uncross.Feasible AtomPerturbations.Boundary AtomPerturbations.Gaps
+AtomPerturbations.PowerReadings AtomPerturbations.Shape AtomPerturbations.Triangular AtomPerturbations.Triple
+AtomicProfiles.Budget AtomicProfiles.Capacity AtomicProfiles.Digits AtomicProfiles.Hamming
+AtomicProfiles.Rates AtomicProfiles.Rotate AtomicProfiles.Target AtomicProfiles.Words BarrierFronts.Averaging
+BarrierFronts.Envelope BarrierFronts.Exceptions BarrierFronts.Ground BarrierFronts.Mixing
+BarrierFronts.Transition BarrierPhase.InfinitePath BarrierPhase.Taylor BinaryTransverse.Frobenius
+BooleanLayers.Clip BooleanLayers.Constant BooleanLayers.Power BooleanMixing.Arch BooleanMixing.Curvature
+BooleanMixing.Fourier BooleanMixing.Frequencies BooleanMixing.Green BooleanMixing.Integration
+BooleanMixing.Interlace BooleanMixing.Mixture BooleanMixing.Nodes BooleanMixing.Representation
+BooleanMixing.Signs BooleanMixing.Waves BooleanMixing.Zeros BooleanThreshold.Barriers
+BooleanThreshold.ClockStep BooleanThreshold.LogClock BooleanThreshold.PairPhase BooleanThreshold.SoftInput
+BooleanThreshold.Universal BoundedRemainder.Digits BoundedRemainder.Grid BoundedRemainder.Information
+BoundedRemainder.Markers BoundedRemainder.Transport CayleyGame.Based CayleyGame.Certificate CayleyGame.Padding
+CayleyGame.Reflection CayleyGame.Sweep ChainDynamics.Finite ChainDynamics.Integrability ChainDynamics.Strong
+ChainOptima.Controlled ChainOptima.Envelope ChainOptima.FamilyGap ChainOptima.Isolated
+ChainOptima.IsolatedChain ChainOptima.MaxFamily ChainOptima.Pareto ChainOptima.ParetoActive
+ChainOptima.ParetoCover ChainOptima.ParetoSets ChainOptima.Residual ChainOptima.Vanishing
+ChainSpectra.CompactImage ChainSpectra.Kernel ChainSpectra.NaturalSum ChainSpectra.Splice ChainSpectra.Tower
+CircleLists.Ancestor CircleLists.Density CircleLists.Gram CircleLists.Ordered.Average
+CircleLists.Ordered.Boxes CircleLists.Ordered.Comparison CircleLists.Ordered.Cumulative
+CircleLists.Ordered.Decomposition CircleLists.Ordered.Diagonal CircleLists.Ordered.OrderedKernel
+CircleLists.Ordered.Products CircleLists.Ordered.Resolvent CircleLists.Ordered.SquareSum CircleLists.Overlap
+CircleLists.UnitBands CommonExtrema.Closing CommonExtrema.Listing CommonExtrema.Lower CommonExtrema.System
+CommonStates.Centered CommonStates.Law CommonStates.LayerTail CommonStates.Mismatch CommonStates.OneFifth
+CommonStates.TailCount CommonStates.TwoCut CompactOrbit.Atoms CompactOrbit.Blocks CompactOrbit.Catalogue
+CompactOrbit.Coincidence CompactOrbit.Escape CompactOrbit.Exact CompactOrbit.FiniteComponents
+CompactOrbit.OrbitClosure CompactOrbit.OrbitReach CompactOrbit.RateGap CompactOrbit.RowTransport
+CompactOrbit.SuffixEntropy CompactOrbit.Transfer CompactOrbit.WordLaws ConditionalPowers.AffineTubeGrid
+ConditionalPowers.Backward ConditionalPowers.BallCover ConditionalPowers.BandLimit ConditionalPowers.BandLp
+ConditionalPowers.BlockGridGeometry ConditionalPowers.Characteristic ConditionalPowers.ClockAverageEnvelope
+ConditionalPowers.ClockCoupling ConditionalPowers.ClockDensityNormalization ConditionalPowers.ClockHaarMass
+ConditionalPowers.ClockHaarStationary ConditionalPowers.ClockLimit ConditionalPowers.ClockStateLaw
+ConditionalPowers.ClockTimeMeasurability ConditionalPowers.ClockWordGroup ConditionalPowers.CoefficientIBP
+ConditionalPowers.ConditionalCenters ConditionalPowers.CopyFourier ConditionalPowers.CoveredSlope
+ConditionalPowers.EuclideanTailCap ConditionalPowers.FirstGoodCylinders ConditionalPowers.FourierSampling
+ConditionalPowers.GPBlockScales ConditionalPowers.GPBlockSelection ConditionalPowers.GPCollisionBlocks
+ConditionalPowers.GPDirectionGrid ConditionalPowers.GPGridAverage ConditionalPowers.GPWordWeights
+ConditionalPowers.GPWords ConditionalPowers.GaussianPairs ConditionalPowers.GridJump
+ConditionalPowers.Histories ConditionalPowers.HistoryBlockKernel ConditionalPowers.HistoryConcentration
+ConditionalPowers.HistoryDeletion ConditionalPowers.HistoryMean ConditionalPowers.LabelNetGeometry
+ConditionalPowers.LabelSurprise ConditionalPowers.MassPacking ConditionalPowers.OriginalCanonicalCodes
+ConditionalPowers.OriginalCantorDimension ConditionalPowers.OriginalCylinderCapacity
+ConditionalPowers.OriginalDeterminantalDimension ConditionalPowers.OriginalDustCollision
+ConditionalPowers.OriginalDustEuclidean ConditionalPowers.OriginalDustIFS ConditionalPowers.OriginalDustPlanar
+ConditionalPowers.OriginalDustPlanarLaw ConditionalPowers.OriginalDyadicDecode
+ConditionalPowers.OriginalDyadicOpen ConditionalPowers.OriginalDyadicStops
+ConditionalPowers.OriginalDyadicSubmodular ConditionalPowers.OriginalFrostmanCapacity
+ConditionalPowers.OriginalFrostmanDyadic ConditionalPowers.OriginalFrostmanFlow
+ConditionalPowers.OriginalFrostmanFront ConditionalPowers.OriginalFrostmanFusion
+ConditionalPowers.OriginalMovingProjection ConditionalPowers.OriginalOpenCapacity
+ConditionalPowers.OriginalPlaneAtlas ConditionalPowers.OriginalPlaneChartMetric
+ConditionalPowers.OriginalReturnClock ConditionalPowers.OriginalReturnCosets
+ConditionalPowers.OriginalReturnGridMass ConditionalPowers.OriginalReturnGridRate
+ConditionalPowers.OriginalReturnSurprise ConditionalPowers.OriginalSymbolicCylinders
+ConditionalPowers.ProductClockEquilibrium ConditionalPowers.ProjectionGrid ConditionalPowers.QuadraticKernel
+ConditionalPowers.SharpNullSlope ConditionalPowers.SharpScalePassage ConditionalPowers.TaylorSmoothing
+ConditionalPowers.TerminalCellPotential ConditionalPowers.TransferStops ConditionalPowers.Translation
+ConditionalPowers.TubeGridLabels ConformalFibres.Along ConformalFibres.Charts ConformalFibres.Disintegration
+ConformalFibres.StopLevel ConformalFibres.WeakTail ContactProfiles.Locality ContactProfiles.Tilt
+CoordinateLaws.ClipScore CoordinateLaws.Deviation CoordinateLaws.OptimalShape CoordinateLaws.PrefixScore
+CoordinateLaws.Rigidity CoordinateLaws.TangentScore CriticalAbsorption.Confinement CriticalAbsorption.Corridor
+CriticalAbsorption.FiniteSpectrum CriticalAbsorption.Scale CriticalAbsorption.Tail CriticalAbsorption.Tilt
+CriticalNullity.Columns CriticalNullity.Cover CriticalNullity.Density CriticalNullity.Grid
+CriticalNullity.Window CriticalPartners.AnalyticWindow CriticalPartners.Array CriticalPartners.Bit
+CriticalPartners.Budget CriticalPartners.Cells CriticalPartners.Certificate CriticalPartners.Energy
+CriticalPartners.Entropy CriticalPartners.Germ CriticalPartners.Growth CriticalPartners.Limits
+CriticalPartners.Linear CriticalPartners.ParameterTests CriticalPartners.Product CriticalPartners.Scales
+CriticalPartners.Threshold CriticalPartners.Window CriticalTubes.Selection CurvedFibres.Averaged
+CurvedFibres.Cuts CurvedFibres.Energy CurvedFibres.Environment CurvedFibres.High CurvedFibres.HistoryCount
+CurvedFibres.MainExponential CurvedFibres.MainPart CurvedFibres.Normalized CurvedFibres.Posterior
+CurvedFibres.Quantitative CurvedFibres.Rescale CurvedFibres.Spatial CurvedFibres.Switch CutOverlaps.Drift
+CutOverlaps.Rows DeathKernels.Commutant DeathKernels.Example DeathKernels.Links DeathKernels.Mass
+DeathKernels.Positive DeathKernels.Products DeathKernels.RootStrict DeathKernels.Stochastic
+DeathKernels.Transition DeathKernels.Walk DependentOverlaps.Reveal.Divergence DependentOverlaps.Reveal.Entropy
+DependentOverlaps.Reveal.Local DependentOverlaps.Reveal.Potential DependentOverlaps.Reveal.Rows
+DependentOverlaps.Reveal.Thinning DependentRotations.Amplify DependentRotations.Approximation
+DependentRotations.Chain DependentRotations.Dyadic DependentRotations.Pair DependentRotations.Supremum
+DependentRotations.WeakAdjacent DependentRotations.WeakCenter DependentRotations.WeakCover
+DependentRotations.WeakDecay DependentRotations.WeakFourth DependentRotations.WeakMatrix
+DependentRotations.WeakMean DependentRotations.WeakOrbit DependentRotations.WeakPower
+DependentRotations.WeakProject DependentRotations.WeakRate DependentRotations.WeakSupremum
+DerivativeDecay.Atoms DerivativeDecay.Partition DicksonSurfaces.Cover DistinctPressure.DirectBranch
+DistinctPressure.DirectFraction DistinctPressure.DirectMixed DistinctPressure.DirectObservation
+DistinctPressure.DirectSeparation DistinctPressure.DirectTaylor DistinctPressure.PacketAverage
+DividedQuintic.Budget DividedQuintic.Ratio EarlySaturation.Visible EllipticTraces.Chart
+EllipticTraces.Substitution EntropyIncidence.Minorant EntropyIncidence.Optimum EntropyIncidence.Shannon
+EntropyIncrements.Contact EntropyIncrements.Countable.Boxes EntropyIncrements.Countable.Budget
+EntropyIncrements.Countable.Channel EntropyIncrements.Countable.SmoothLimit
+EntropyIncrements.Countable.Uniform EntropyIncrements.Embedding.CountableSignal EntropyIncrements.EntireWindow
+EntropyIncrements.Heat.Curvature EntropyIncrements.IntervalCost EntropyIncrements.Odds
+EntropyIncrements.Primitive EntropyIncrements.Side EntropyIncrements.Simultaneous
+EntropyIncrements.SlidingMinimum EntropyIncrements.Tent EntropySlopes.AffinePieces EntropySlopes.CellSizes
+EntropySlopes.Cells EntropySlopes.CommonNeighbours EntropySlopes.CoverTransfer EntropySlopes.Differences
+EntropySlopes.Energy EntropySlopes.EnergyRoot EntropySlopes.FourSteps EntropySlopes.Grid
+EntropySlopes.LabelEntropy EntropySlopes.MixedEnergy EntropySlopes.Packing EntropySlopes.PieceUnion
+EntropySlopes.Pieces EntropySlopes.Removal EntropySlopes.Signal EntropySlopes.VisitCount
+EntropySlopes.VisitSum EntropyTangents.Costs EntropyTangents.Drift EntropyTangents.Martingale
+EntropyTangents.Rigidity EntropyTangents.Suffix EntropyTangents.Window EvenCotangentTop.Collect
+EvenCotangentTop.Freeze EvenCotangentTop.Hub EvenCotangentTop.Interpolation EvenCotangentTop.Joint
+EvenCotangentTop.Number EvenCotangentTop.Ordinary EvenCotangentTop.Residual EvenCotangentTop.Shapes
+EvenCotangentTop.Transfer EvenCotangentTop.Units ExactProfiles.Inverse ExactProfiles.Renewal
+ExactProfiles.Walk ExteriorLifting.Factorization ExteriorLifting.Jets ExteriorLifting.Lift
+ExteriorLifting.Transport FibreEntropy.Area FibreEntropy.Budget FibreEntropy.Dimensions FibreEntropy.Footprint
+FibreEntropy.Profile FibreEntropy.Record FiniteHeightDeficit.Chain FiniteHeightDeficit.Envelope
+FiniteHeightDeficit.Intervals FiniteHeightDeficit.Local FiniteHeightDeficit.Mixed FiniteHeightDeficit.Normal
+FiniteHeightDeficit.Product FiniteHeightDeficit.Profile FiniteHeightGrids.Budget FiniteHeightGrids.Columns
+FiniteHeightGrids.Fill FiniteHeightGrids.Increase FiniteHeightGrids.Models FiniteHeightGrids.Norm
+FiniteHeightGrids.Preserve FiniteHeightGrids.Zeros FlatEndpoints.Blocks FlatEndpoints.Codes FlatEndpoints.Grid
+FlatEndpoints.Radix FourierEnvelopes.Bins FourierEnvelopes.Factorization FourierEnvelopes.FlatWeights
+FourierEnvelopes.Inclusion FourierEnvelopes.Interactions FourierEnvelopes.Layers FourierEnvelopes.Recovery
+GaussianPins.Aligned GaussianPins.Banks GaussianPins.DarkDimensions GaussianPins.ExactPins.Geometry
+GaussianPins.ExactPins.Plan GaussianPins.Examples GaussianPins.FibreCost.Charge GaussianPins.FibreCost.Cover
+GaussianPins.FibreCost.Fatou GaussianPins.Grid GaussianPins.Interval GaussianPins.Law GaussianPins.Mask
+GaussianPins.Mass GaussianPins.Mesh GaussianPins.Natural GaussianPins.Open GaussianPins.Product
+GaussianPins.Roots GaussianPins.Round GaussianPins.Singular GaussianPins.Sizing GaussianPins.Small
+GaussianPins.Support GaussianPins.ThinBanks GaussianPins.ThinLimit GaussianPins.ThinMesh GaussianPins.ThinPair
+GaussianPins.Twin HermitianNormals.Alternating HermitianNormals.Contact HermitianNormals.Interpolation
+HighDegree.CriticalPoints HighDegree.Descent HighDegree.FourValues HighDegree.Reconstruction
+HighDegree.ThreeValues HolomorphicSpectra.Duality InterpolationHeight.Carries InterpolationHeight.Delay
+IrregularPins.SharpProfiles.Propagation JointCap.Bind JointCap.ChargeMoment JointCap.Clique JointCap.Grid
+JointCap.GridAtoms JointCap.GridGeometry JointCap.GridInfinity JointCap.GridMeasure JointCap.GridMoment
+JointCap.GridOverlap JointCap.GridPeakWindow JointCap.GridReverse JointCap.GridTransfer JointCap.GridWindow
+JointCap.PullPart JointCap.Space JointCap.Stop JointImages.Digits.Copies JointImages.Digits.Diagonal
+JointImages.Digits.Growth JointImages.Digits.Schedule KleinCorrelations.Averaging KleinCorrelations.Complex
+KleinCorrelations.Cyclic KleinCorrelations.Equatorial KleinCorrelations.Game KleinCorrelations.Incidence
+KleinCorrelations.Integral KleinCorrelations.Lifts KleinCorrelations.Minimum KleinCorrelations.Paired
+KleinCorrelations.Proportional KleinCorrelations.Qubits KleinCorrelations.Removal KleinCorrelations.Residual
+KleinCorrelations.Result KleinCorrelations.State KleinCorrelations.Triple KleinCorrelations.Values
+KleinCorrelations.Witness KleinCorrelations.Words KleinGame.Observable KleinGame.Relations KleinGame.Sector
+KleinGame.Signs KleinGame.State KleinGame.Strategy KleinGame.Tensor LabelledTrees.Counts LabelledTrees.Flow
+LabelledTrees.Iterates LabelledTrees.Population LatticeDefects.Density LatticeDefects.Transfer
+LatticeStationarity.Complex LatticeStationarity.ExactFinite LatticeStationarity.Extension
+LatticeStationarity.Intervals LatticeStationarity.LogGap LatticeStationarity.Product
+LatticeStationarity.Rational LatticeStationarity.Split LatticeStationarity.Words
+LineArrangementCutoff.AllPairs LineArrangementCutoff.Products LineArrangementCutoff.Reduce
+LineArrangementCutoff.Support LinearRate.Centered LinearRate.FiniteEndpoints LinearRate.StripVariation
+LocalPollard.PeriodicScoreCompression LocalPollard.PeriodicScoreEnvelope LocalPollard.PeriodicScoreFinite
+LocalPollard.PeriodicScoreLimits LocalPollard.PeriodicScoreSupremum LocalPollard.PeriodicScoreTail
+LocalPollard.PeriodicScoreTaylor LocalPollard.PeriodicScoreWindow MarkedSecants.Norm
+MixtureCosts.ThreeDirections MobiusOverlaps.CellComparison MobiusOverlaps.Cells MobiusOverlaps.DensityBound
+MobiusOverlaps.Dimension MobiusOverlaps.Pieces MobiusOverlaps.RootGap MovingExceptions.BlockCover
+MovingExceptions.Codimension MovingExceptions.Initial MovingExceptions.KernelChart MovingExceptions.Line
+MovingExceptions.Moment MovingExceptions.Pairing MovingExceptions.Products MovingExceptions.TubeTriangular
+MovingExceptions.Variations MultiplicativeConvolutions.ActualCalendarPosterior
+MultiplicativeConvolutions.ActualListDecodingTree MultiplicativeConvolutions.ActualObservationChain
+MultiplicativeConvolutions.ActualRenewalWordMass MultiplicativeConvolutions.AnalyticRowMinors
+MultiplicativeConvolutions.BernoulliPrefixLaw MultiplicativeConvolutions.CalendarConditionalExpectation
+MultiplicativeConvolutions.CalendarConditionalPathLaw MultiplicativeConvolutions.CalendarGridList
+MultiplicativeConvolutions.CalendarInhomogeneousTails MultiplicativeConvolutions.CalendarListInformation
+MultiplicativeConvolutions.CalendarPrefixConditioning MultiplicativeConvolutions.CalendarStoppedPosteriorSplit
+MultiplicativeConvolutions.CompactSubsystemDimension MultiplicativeConvolutions.CompactTaylorCoefficients
+MultiplicativeConvolutions.ConditionalDecoderAverage MultiplicativeConvolutions.CoupledKernelTaylor
+MultiplicativeConvolutions.Density MultiplicativeConvolutions.DisplacementProgression
+MultiplicativeConvolutions.DyadicSchwartzCutoff MultiplicativeConvolutions.EntropyInformationRateTelescoping
+MultiplicativeConvolutions.EntropyOffsetAveraging MultiplicativeConvolutions.FiniteCalendarFiberKernel
+MultiplicativeConvolutions.FiniteCoarseFineEntropy MultiplicativeConvolutions.FiniteEntropyCapacity
+MultiplicativeConvolutions.FiniteEntropyComparison MultiplicativeConvolutions.FiniteEntropyConditioning
+MultiplicativeConvolutions.FiniteEntropyRefinement MultiplicativeConvolutions.FiniteGridObservationEntropy
+MultiplicativeConvolutions.FiniteHitLIntegral MultiplicativeConvolutions.FiniteMaximumAgreement
+MultiplicativeConvolutions.FiniteMixtureEntropyUpper MultiplicativeConvolutions.FinitePosteriorTable
+MultiplicativeConvolutions.FiniteReportEntropy MultiplicativeConvolutions.FirstGoodCylinders
+MultiplicativeConvolutions.Frequency MultiplicativeConvolutions.GaussianFourierEnergy
+MultiplicativeConvolutions.GeometricSublevelIteration MultiplicativeConvolutions.IndependentCalendarPosterior
+MultiplicativeConvolutions.IndependentObservationFibers MultiplicativeConvolutions.IndependentStoppedTails
+MultiplicativeConvolutions.InfiniteSparseFourier MultiplicativeConvolutions.IntegratedKernelTranslation
+MultiplicativeConvolutions.LiftFiniteObservedCoupling MultiplicativeConvolutions.List
+MultiplicativeConvolutions.MaximalEqualWeightExchange
+MultiplicativeConvolutions.MeasurableFiniteAlphabetProduct
+MultiplicativeConvolutions.MeasurableMaximalExchange MultiplicativeConvolutions.MeasureBandConvolution
+MultiplicativeConvolutions.MeasureLawFourier MultiplicativeConvolutions.NormSquareFourier
+MultiplicativeConvolutions.PolynomialPerturbation MultiplicativeConvolutions.PrefixFrostmanMass
+MultiplicativeConvolutions.ProductFibreReparameterization MultiplicativeConvolutions.RealGaussianEnergy
+MultiplicativeConvolutions.RepresentativeDiscard MultiplicativeConvolutions.ScaledBallCover
+MultiplicativeConvolutions.ScaledBandTaylor MultiplicativeConvolutions.ScaledSchwartzBands
+MultiplicativeConvolutions.ShiftAveragedEntropyContinuity MultiplicativeConvolutions.ShiftedGridBoundary
+MultiplicativeConvolutions.ShiftedGridCoarseLists MultiplicativeConvolutions.ShiftedGridEntropySuperadditivity
+MultiplicativeConvolutions.SmallBallGaussian MultiplicativeConvolutions.SpareFixedPointExchange
+MultiplicativeConvolutions.SparseCosineBudget MultiplicativeConvolutions.StoppedCylinders
+MultiplicativeConvolutions.TrueBandKernel MultiplicativeConvolutions.UniformAnalyticJet
+MultiplicativeConvolutions.UniformPolynomialWitness MultiplicativeConvolutions.UniformSubsystemLaw
+NoSingleWindow.Mixed NoSingleWindow.State ObservedBands.Chart OptimalGrids.Concentration OptimalGrids.Cone
+OptimalGrids.Weak OrbitImages.Flags.Blocks OrbitImages.Flags.Chord OrbitImages.Linear.Action
+OrbitImages.Linear.Clopen OrbitImages.Spectrum OuterEntropy.Potential OuterEntropy.UpperMinimum
+PairedEntropy.Clock PairedEntropy.Removal PairedEntropy.ScalarBins PeakCoeff.CantorWaves
+PeakCoeff.CosineExpansion PeakCoeff.Digits.Angles PeakCoeff.Digits.Calibration PeakCoeff.Digits.DigitLaw
+PeakCoeff.Digits.Downward PeakCoeff.Link.ClockSemigroup PeakCoeff.PhasePair PeakCoeff.PhasePressure
+PeakCoeff.PressureLimit PeakCoeff.SpectrumIntegral PeakCoeff.TernarySpectrum PeakCoeff.Tripling
+PeakCoeff.TriplingIntegral PeakCoeff.TriplingLimit PeakCoeff.TwistedWords PeakCoeff.TwoLayerExpansion
+PeakCoeff.UnitDistortion PeakCoeff.WaveWords PeakCoeff.Window.BranchSum PeakCoeff.Window.Crossing
+PeakCoeff.Window.Extend PeakCoeff.Window.Exterior PeakCoeff.Window.Join PeakCoeff.Window.LargeBases
+PeakCoeff.Window.LocalExtension PeakCoeff.Window.Periodic PeakCoeff.Window.SineBounds
+PeakCoeff.Window.TailBounds PeakCoeff.Window.ThresholdRange PeakCoeff.Window.ThresholdSeries
+PeakCoeff.WordContraction PeakFlat.ActualArray PeakFlat.ActualArrayRecursion PeakFlat.ActualCellPhase
+PeakFlat.ActualFourierTransferLimit PeakFlat.ActualMeshRate PeakFlat.ActualMoment
+PeakFlat.ActualSpectrumPackingLower PeakFlat.ActualSpectrumUpperRate PeakFlat.ActualStoppedLaw
+PeakFlat.AffineWindowLaw PeakFlat.AnisotropicGaussian PeakFlat.ArrayFiniteMixture
+PeakFlat.ArrayGaussianCovariance PeakFlat.ArraySubgaussianTail PeakFlat.Barrier PeakFlat.Block
+PeakFlat.BlockExpectation PeakFlat.BlockTestStability PeakFlat.BoundedCharacteristicDerivatives
+PeakFlat.Bridge.Geometric PeakFlat.Bridge.HankelBound PeakFlat.Bridge.PairStop PeakFlat.Bridge.PeakCorrelation
+PeakFlat.Bridge.PeakDirections PeakFlat.Bridge.PeakSeparation PeakFlat.Bridge.PeakSystem
+PeakFlat.Bridge.PositiveQuotients PeakFlat.Bridge.ScaledAction PeakFlat.Bridge.SimilarityGroup
+PeakFlat.Bridge.SquareError PeakFlat.CenteredLaw PeakFlat.CenteredTaylor PeakFlat.ClockCentralPower
+PeakFlat.ClockFrequencyOrbit PeakFlat.ClockPathBlocks PeakFlat.Cone PeakFlat.ConvolutionEntropy
+PeakFlat.DeficitRootUpper PeakFlat.DiscreteLogarithmicClock PeakFlat.DyadicBallPotential
+PeakFlat.EntropyBarrier PeakFlat.EntropyCellCounting PeakFlat.EntropyPhase PeakFlat.EuclideanCellEntropy
+PeakFlat.EventualFiniteCovers PeakFlat.FiniteClockPaths PeakFlat.FiniteRenyiOrders
+PeakFlat.FiniteStationaryProbability PeakFlat.FiniteTransferPartition PeakFlat.FiniteTransferResidual
+PeakFlat.FirstStoppedMixture PeakFlat.FourierCellEntropy PeakFlat.FourierCollision PeakFlat.FourierQuadratic
+PeakFlat.FourierStrict PeakFlat.FourierWeightedWindow PeakFlat.GaugedFiniteTransfer
+PeakFlat.GeometricSmallBall PeakFlat.L1BandComparison PeakFlat.LogarithmicEntropyDeficit
+PeakFlat.LowPassProbability PeakFlat.MeshMaxMass PeakFlat.MeshShannonCollision
+PeakFlat.PeakWindowFactorization PeakFlat.PeakWindows PeakFlat.PhaseTestTail PeakFlat.PositiveBlockTests
+PeakFlat.PrimitiveMixingOperator PeakFlat.RadiusCover PeakFlat.ReadingsFromClippedPaths
+PeakFlat.RealOrbitExpansion PeakFlat.RealUnitaryComplexification PeakFlat.Renewal
+PeakFlat.RenewalWordSummability PeakFlat.RieszOrthogonality PeakFlat.ScaledCutoffDerivatives
+PeakFlat.ScaledSimilarityClosure PeakFlat.SignedFourierTransport PeakFlat.StoppedArrayTransport
+PeakFlat.StoppedShiftBounds PeakFlat.StoppedShiftLaw PeakFlat.UnitaryEigenSplit
+PeakFlat.UnitaryScalarExpansion PencilComponents.Coordinates PencilComponents.Relations PenultimateEven.Attach
+PenultimateEven.Blocks PenultimateEven.Center PenultimateEven.Four PenultimateEven.Labels
+PenultimateEven.Projection PenultimateEven.Reduction PenultimateEven.Seed PenultimateEven.SingleLine
+PhaseDetection.AdaptiveSearch PhaseDetection.AffineCover PhaseDetection.Circuits PhaseDetection.GlueArithmetic
+PhaseDetection.GlueDigits PhaseDetection.LocalExtension PhaseDetection.RefinementMinimal
+PhaseDetection.SparseQueries PhaseDetection.TensorGrouping PhaseScales.BorderedStability
+PhaseScales.ConstraintSum PhaseScales.Degenerate PhaseScales.MatrixGauss PhaseScales.NormRadius
+PhaseScales.Principal PhaseScales.Seven PhaseScales.ShortRatio PhaseScales.SplitNorm PhaseScales.SplitRadius
+PhaseScales.Stability PhaseScales.SumStability PinnedBands.Fibres PinnedBands.Lazy PinnedBands.Spare
+PinnedFourier.RecordsPrune PinnedFourier.RecordsSphere PinnedFourier.RecordsVolume PlaneDiagonals.Centers
+PlaneDiagonals.Reduction PlaneDiagonals.Top PlaneGap.FourthRoot PlaneGap.Potential PlaneGap.Resample
+PlaneGap.Selection PowerRecovery.Centers PowerRecovery.Decay PowerRecovery.Envelope PowerRecovery.Factorial
+PowerRecovery.Ideal PowerRecovery.Mixtures PowerRecovery.Perturbation PowerRecovery.Rounding
+PowerRecovery.Separation PowerRecovery.Spacing PowerRecovery.Weights PriorityChains.Charges
+PriorityChains.Mass PriorityCosts.Nine PriorityCosts.Orders PriorityCosts.Projection ProductFibres.AffineLeaf
+ProductFibres.Blocks ProductFibres.Coding ProductFibres.Cylinders ProductFibres.Frames
+ProductFibres.ImplicitPinCharts ProductFibres.NormalRank ProductFibres.Normals ProductFibres.PinCubeDimension
+ProductFibres.PinEquationJacobian ProductFibres.PinRadialPatch ProductFibres.PinSharpness
+ProductFibres.PinSphere ProductFibres.RealRadialCantor ProductFibres.Slicing ProductFibres.ThroughZero
+ProfileRigidity.Cancellation ProfileRigidity.Descent ProfileRigidity.Final ProjectiveMultipliers.Commutator
+ProjectiveMultipliers.Conjugating ProjectiveMultipliers.Connectors ProjectiveMultipliers.Eigenbasis
+ProjectiveMultipliers.EightObstruction ProjectiveMultipliers.Graded ProjectiveMultipliers.SixTraces
+ProjectiveMultipliers.WordWitness QuadraticRank.Winner QuarterGap.Average QuarterGap.Cells
+QuarterGap.Collision QuarterGap.Deficit QuarterGap.Grid QuarterGap.Near QuarterGap.Shell QuarterGap.Spatial
+QuarterGap.Transverse QuarterGap.Window QuarterSlices.Check QuarterSlices.Mean QuinticCoefficient.Flags
+QuinticScales.Alignment QuinticScales.Scales QuinticScales.Total QuinticTangents.Obstruction
+RareLevels.Adaptive RareLevels.Axis RareLevels.Binary RareLevels.Bound RareLevels.Convert RareLevels.Coupled
+RareLevels.Holder RareLevels.Ledger RareLevels.Level RareLevels.Midpoint RareLevels.Sample RareLevels.Sparse
+RareLevels.Sum RareLevels.Table RareLevels.Units RareLevels.Value RareLevels.Weight RareLevels.Witness
+RealMultipliers.Basin RealMultipliers.Bounds RealMultipliers.Coordinates RealMultipliers.CyclicGap
+RealMultipliers.Decay RealMultipliers.Diameter RealMultipliers.Dilation RealMultipliers.Distortion
+RealMultipliers.Endpoint RealMultipliers.Exterior RealMultipliers.FiniteCurve RealMultipliers.Fixed
+RealMultipliers.Forcing RealMultipliers.Intervals RealMultipliers.Koenigs RealMultipliers.LogCompact
+RealMultipliers.LogGap RealMultipliers.Maximum RealMultipliers.Necessary RealMultipliers.Period
+RealMultipliers.PeriodicPeak RealMultipliers.Probe RealMultipliers.Ratios RealMultipliers.Relative
+RealMultipliers.Series RealMultipliers.Slope RealMultipliers.Speed RealMultipliers.SpeedPeak
+RealMultipliers.SpeedProducts RealMultipliers.Stability RealMultipliers.Tail RealMultipliers.Tangent
+RealMultipliers.Terminal RealMultipliers.Transfer RealMultipliers.Transport RealMultipliers.Uniform
+RealMultipliers.Univalent RealMultipliers.Weight RealMultipliers.WeightEdit RealMultipliers.WeightWords
+RealMultipliers.Words ResonantClocks.Energy ResonantClocks.LabelPrice ResonantClocks.Probe
+ResonantClocks.Splitting RestrictionMoments.Anchor RestrictionMoments.Asymptotic RestrictionMoments.Below
+RestrictionMoments.Bias RestrictionMoments.Bins RestrictionMoments.CharacterTest RestrictionMoments.Discarded
+RestrictionMoments.Excision RestrictionMoments.Feasible RestrictionMoments.Fractional
+RestrictionMoments.Lorentz RestrictionMoments.Moment RestrictionMoments.PairCost RestrictionMoments.Perfect
+RestrictionMoments.Schedule RestrictionMoments.Signs RestrictionMoments.SpectrumCost RestrictionMoments.Trace
+RestrictionMoments.Translated RestrictionMoments.Uniform ReturnEntropy.Line RotatingProducts.Alternating
+RotatingProducts.Bounds RotatingProducts.Chart RotatingProducts.Descent RotatingProducts.Eliminate
+RotatingProducts.PivotCharts.Border RotatingProducts.PivotCharts.Bounds RotatingProducts.PivotCharts.Factors
+RotatingProducts.PivotCharts.Pivot RotatingProducts.PivotCharts.Sorted RotatingProducts.Transport
+RotatingProducts.Witness SemifieldMarkers.DirectionBounds SemifieldMarkers.ElementaryClosing
+SemifieldMarkers.FilterReduction SemifieldMarkers.GraphAssembly SemifieldMarkers.PencilMixing
+SemigroupLimits.Arrows SemigroupLimits.Column SemigroupLimits.Cover SemigroupLimits.Crossing
+SemigroupLimits.Draws SemigroupLimits.DualLower SemigroupLimits.FiniteSupport SemigroupLimits.FourRows
+SemigroupLimits.GapDensity SemigroupLimits.Incidence SemigroupLimits.MinimalZero SemigroupLimits.PairMass
+SemigroupLimits.Pattern SemigroupLimits.PhaseChoice SemigroupLimits.RatioCover SeparatedIndicators.Arc
+SeparatedIndicators.Blocks SeparatedIndicators.Directional SeparatedIndicators.Dirichlet
+SeparatedIndicators.Energy SeparatedIndicators.FlatValue SeparatedIndicators.Inverse SeparatedIndicators.Join
+SeparatedIndicators.Loads SeparatedIndicators.Match SeparatedIndicators.Matrix SeparatedIndicators.Minimum
+SeparatedIndicators.Multiplier SeparatedIndicators.Ordered SeparatedIndicators.Pair
+SeparatedIndicators.Pattern SeparatedIndicators.PhaseRise SeparatedIndicators.Profile
+SeparatedIndicators.Projection SeparatedIndicators.Rescue SeparatedIndicators.Separation
+SeparatedIndicators.Spread SeparatedIndicators.Step SeparatedIndicators.Support SeparatedIndicators.Swap
+SeparatedIndicators.Tag SeparatedIndicators.Width SharpChain.Augment SharpChain.Bands SharpChain.Edges
+SharpChain.Energy SharpChain.Graph SharpChain.Optimal SharpChain.PathBoundary SharpChain.PathForm
+SharpChain.PathGain SharpChain.PathScore SharpChain.Separator SharpChain.SeparatorBlocks
+SharpChain.SeparatorBudget SharpChain.SeparatorChain SharpChain.SeparatorDelete SharpChain.SeparatorDetect
+SharpChain.SeparatorEdit SharpChain.SeparatorPath SharpChain.SeparatorRuns SharpChain.SeparatorSum
+SharpChain.SeparatorTotal SharpChain.SeparatorTriple SharpCritical.Trials SharpRemainder.Advance
+SharpRemainder.MomentTransfer SharpRemainder.Step SidonSextics.Progression SidonSextics.Reduction
+SidonSextics.Trace SliceCoarea.Selection SliceOscillations.Averages.Maximal
+SliceOscillations.Averages.Transfer SliceOscillations.Distribution.AverageBound
+SliceOscillations.Distribution.Empirical SliceOscillations.Distribution.ErgodicMean
+SliceOscillations.Distribution.Frequencies SliceOscillations.Distribution.Returns
+SliceOscillations.Entropy.Budget SliceOscillations.Entropy.Coding SliceOscillations.Entropy.Drift
+SliceOscillations.Entropy.Weights SliceOscillations.Scalars.Weak SliceOscillations.Transfer.Closure
+SliceOscillations.Transfer.Hopf SliceOscillations.Transfer.Positive SliceOscillations.UpperLimits
+SliceWindows.BadStarts SliceWindows.Conditional SliceWindows.Criterion SliceWindows.FullScalar
+SliceWindows.Observation SliceWindows.Posterior SliceWindows.ScalarTest SliceWindows.Schedule
+SliceWindows.Sparse SliceWindows.Tail SliceWindows.UniformEpoch SliceWindows.Upper SmallCharacteristic.Chart
+SmallCharacteristic.Numerator SmoothDissonance.Bands SmoothDissonance.Collisions SmoothDissonance.Concatenate
+SmoothDissonance.EntropySlope SmoothDissonance.Frequency SmoothDissonance.GeometricSeries
+SmoothDissonance.InitialBlock SmoothDissonance.Joint SmoothDissonance.Parameters SmoothDissonance.Windows
+SparseReturns.Bounds SparseReturns.Budget SparseReturns.Packing SparseReturns.Products SparseReturns.Rounding
+SpectralSampling.Best SpectralSampling.Dictionaries SpectralSampling.Ergodic SpectralSampling.Estimate
+SpectralSampling.Frequencies SpectralSampling.Lists SpectralSampling.Orbit SpectralSampling.Product
+SpectralSampling.Sampler SpectralSampling.ShortReturn SpectralSampling.Variance SpectralThresholds.Cross
+SpectralThresholds.Displace SpectralThresholds.Energy SpectralThresholds.Loss SpectralThresholds.Messages
+SpectralThresholds.Orthogonal SpectralThresholds.Round SpectralThresholds.Thin TableFrequencies.Coding
+TableFrequencies.Ordered TableFrequencies.Spacing TableFrequencies.Strips TangentBands.Restriction
+TangentChains.BallNormal TangentChains.ContactPoint TangentChains.Indicator TangentChains.LiftRows
+TangentChains.LiftedCone TangentChains.MarkedRigidity TangentChains.RowChange TangentChains.RowDefect
+TangentChains.RowMix TerminalDensity.Balanced TerminalDensity.Bridge TerminalDensity.Charge
+TerminalDensity.Compensate TerminalDensity.Covered TerminalDensity.Critical TerminalDensity.CrossingCost
+TerminalDensity.Deficit TerminalDensity.Doubled TerminalDensity.Endpoints TerminalDensity.Fill
+TerminalDensity.First TerminalDensity.Holes TerminalDensity.Initial TerminalDensity.Interval
+TerminalDensity.Joint TerminalDensity.Limit TerminalDensity.LocalAdd.Compact TerminalDensity.Return
+TerminalDensity.Shapes TerminalDensity.Short TerminalDensity.Switch TerminalDensity.Threshold
+TerminalDensity.Tight TerminalDensity.Total TerminalDensity.Triad ThreeIndicators.Calculation
+ThreeIndicators.HigherBound ThreeIndicators.HigherHolder ThreeIndicators.HigherLinear
+ThreeIndicators.HigherMeasures ThreeIndicators.HigherMobius ThreeIndicators.HigherPriority
+ThreeIndicators.Loss ThreeIndicators.Polynomial ThreeIndicators.SharpFormula ThreeIndicators.Soundness
+TraceReflection.RowOperations TraceSwitching.Odd TraceSwitching.RootGap TrialitySlices.CubicGap
+TrialitySlices.Density TrialitySlices.LayerEnergy TrialitySlices.RationalGap TrialitySlices.Separation
+TrialitySlices.SpatialCover TrigonometricGaps.MellinIntegral TrigonometricGaps.MellinSeed
+TrigonometricGaps.OrderedExchange TrigonometricGaps.PairCriterion TrigonometricGaps.Pairs
+TrigonometricGaps.Separated TrigonometricGaps.SymmetricGrid TwoIndicators.Assignment TwoIndicators.Atoms
+TwoIndicators.Comparison TwoIndicators.Equal TwoIndicators.Location TwoIndicators.Measure
+TwoIndicators.Optimum TwoIndicators.Peak TwoIndicators.Probability TwoIndicators.Raw TwoIndicators.Reduction
+TwoIndicators.Rigidity TwoIndicators.Signs TwoIndicators.Witness TwoLines.Chord TwoLines.ConvolutionBounds
+TwoLines.ExactConvolution TwoLines.ExactDimensions TwoLines.ExactLaw TwoLines.Extension
+TwoLines.HorizontalSlices TwoLines.LocalDimension TwoLines.LowerFromMass TwoLines.MassCover
+TwoLines.MassPowers TwoLines.RadiusInterpolation TwoLines.SceneMeasurability TwoLines.SegmentTangents
+TwoLines.SegmentZoom TwoLines.TestLength TwoLines.TimeLaws TwoLines.UpperFromMass TwoStrips.Complements
+TwoStrips.Gram TwoStrips.Recurrence VariationTests.Center VariationTests.Price VerticalPrediction.Averages
+VerticalPrediction.Decoder VerticalPrediction.Discrepancy VerticalPrediction.Dyadic
+VerticalPrediction.Forecast VerticalPrediction.Gram VerticalPrediction.Mismatch VerticalPrediction.Packets
+VerticalPrediction.Powers VerticalPrediction.Risk VerticalPrediction.Shell VerticalPrediction.Singular
+VerticalPrediction.Templates VerticalPrediction.Trace VerticalPrediction.Transfer VerticalQuintic.Lanes
+WeightedSpectrum.AffineBoxes WeightedSpectrum.AffineBranches WeightedSpectrum.AffineBudget
+WeightedSpectrum.AffineCertificate WeightedSpectrum.AffineClasses WeightedSpectrum.AffineCoding
+WeightedSpectrum.AffineCost WeightedSpectrum.AffineCounterexample WeightedSpectrum.AffineCover
+WeightedSpectrum.AffineDigits WeightedSpectrum.AffineEntropy WeightedSpectrum.AffineEvents
+WeightedSpectrum.AffineFunctionals WeightedSpectrum.AffineGap WeightedSpectrum.AffineGaps
+WeightedSpectrum.AffineGrid WeightedSpectrum.AffineHalve WeightedSpectrum.AffineImage
+WeightedSpectrum.AffineLattice WeightedSpectrum.AffineLaw WeightedSpectrum.AffineMass
+WeightedSpectrum.AffineMaximum WeightedSpectrum.AffineMoment WeightedSpectrum.AffinePrefix
+WeightedSpectrum.AffineProducts WeightedSpectrum.AffinePure WeightedSpectrum.AffineScale
+WeightedSpectrum.AffineScore WeightedSpectrum.AffineSimplex WeightedSpectrum.AffineSource
+WeightedSpectrum.AffineStop WeightedSpectrum.AffineStream WeightedSpectrum.AffineStrong
+WeightedSpectrum.AffineTrial WeightedSpectrum.AffineUnit WeightedSpectrum.AffineUnitMaps
+WeightedSpectrum.AffineWeights WeightedSpectrum.FourBinary WeightedSpectrum.FourBudget
+WeightedSpectrum.FourClasses WeightedSpectrum.FourCoding WeightedSpectrum.FourCover
+WeightedSpectrum.FourEntropy WeightedSpectrum.FourExample WeightedSpectrum.FourLattice
+WeightedSpectrum.FourLaw WeightedSpectrum.FourLevel WeightedSpectrum.FourMass WeightedSpectrum.FourPath
+WeightedSpectrum.FourStop WeightedSpectrum.FourTilt WeightedSpectrum.FourWords WeightedSpectrum.Ledger
+WeightedSpectrum.LowOrders
+""".split()
+)
+AXEL_OVERLAPS_VOLUME_MODULES = frozenset(
+    """
+DiagonalDimension.Distributed DiagonalDimension.Hausdorff DiagonalDimension.Uniqueness
+SimilarityDimension.ArcPrice SimilarityDimension.Avoidance SimilarityDimension.Center
+SimilarityDimension.CenteredCost SimilarityDimension.CommonGate SimilarityDimension.Confusion
+SimilarityDimension.Correction SimilarityDimension.Drain SimilarityDimension.Energy
+SimilarityDimension.EnergyMean SimilarityDimension.EnergyPoint SimilarityDimension.Escape
+SimilarityDimension.Focus SimilarityDimension.Glass SimilarityDimension.Imitation SimilarityDimension.MixTime
+SimilarityDimension.Mixing SimilarityDimension.NormalizedHaar SimilarityDimension.OrbitRisk
+SimilarityDimension.Panels SimilarityDimension.PowerNets SimilarityDimension.Refine
+SimilarityDimension.Reynolds SimilarityDimension.Ripple SimilarityDimension.ScalarCompare
+SimilarityDimension.ScalarWeight SimilarityDimension.Scarce SimilarityDimension.Shear
+SimilarityDimension.ShortFactors SimilarityDimension.SmallCover SimilarityDimension.SoftEvent
+SimilarityDimension.Typical SimilarityDimension.WeightedBlocks
+""".split()
+)
+FOUNDATION_PILOT_MODULES = frozenset(
+    {
+        "Foundation.Logic.ForcingRelation",
+        "Foundation.Logic.LogicSymbol",
+        "Foundation.Meta.Qq",
+        "Foundation.Propositional.Formula.Basic",
+        "Foundation.Propositional.Formula.NNFormula",
+        "Foundation.ProvabilityLogic.A.Gentzen.Basic",
+        "Foundation.ProvabilityLogic.D.Gentzen.Basic",
+        "Foundation.ProvabilityLogic.Formula",
+        "Foundation.ProvabilityLogic.GL.Gentzen.Basic",
+        "Foundation.ProvabilityLogic.Grz.Gentzen.Basic",
+        "Foundation.ProvabilityLogic.Letterless",
+        "Foundation.ProvabilityLogic.S.Gentzen.Basic",
+        "Foundation.ProvabilityLogic.Sequent",
+        "Foundation.Syntax.Predicate.Quantifier",
+        "Foundation.Vorspiel.AdjunctiveSet",
+        "Foundation.Vorspiel.Computability",
+        "Foundation.Vorspiel.Computability.Primrec",
+        "Foundation.Vorspiel.ENat",
+        "Foundation.Vorspiel.Empty",
+        "Foundation.Vorspiel.ExistsUnique",
+        "Foundation.Vorspiel.Fin.Basic",
+        "Foundation.Vorspiel.Fin.Matrix",
+        "Foundation.Vorspiel.Finset.Basic",
+        "Foundation.Vorspiel.Function",
+        "Foundation.Vorspiel.Graph",
+        "Foundation.Vorspiel.IsEmpty",
+        "Foundation.Vorspiel.List.Basic",
+        "Foundation.Vorspiel.List.ChainI",
+        "Foundation.Vorspiel.List.OAOO",
+        "Foundation.Vorspiel.Matrix",
+        "Foundation.Vorspiel.Multiset",
+        "Foundation.Vorspiel.Nat.Basic",
+        "Foundation.Vorspiel.Nat.Matrix",
+        "Foundation.Vorspiel.Option",
+        "Foundation.Vorspiel.Order.BooleanAlgebra.Basic",
+        "Foundation.Vorspiel.Order.BooleanAlgebra.Extension",
+        "Foundation.Vorspiel.Order.BooleanAlgebra.Iso",
+        "Foundation.Vorspiel.Order.Dense",
+        "Foundation.Vorspiel.Order.Heyting",
+        "Foundation.Vorspiel.Part",
+        "Foundation.Vorspiel.Quotient",
+        "Foundation.Vorspiel.Rel.CWF",
+        "Foundation.Vorspiel.Rel.WCWF",
+        "Foundation.Vorspiel.Set.Basic",
+        "Foundation.Vorspiel.Small",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -5646,6 +6081,9 @@ COMPILED_MODULES = (
     | YESMETA_VOLUME_MODULES
     | AXEL_OVERLAPS_MODULES
     | AXEL_RESEARCH_MODULES
+    | FOUNDATION_PILOT_MODULES
+    | AXEL_OVERLAPS_VOLUME_MODULES
+    | AXEL_RESEARCH_VOLUME_MODULES
     | AXEL_OVERLAPS_NEXT_MODULES
     | AXEL_RESEARCH_NEXT_MODULES
     | AXEL_OVERLAPS_EXPANSION_MODULES
@@ -5685,7 +6123,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES | AXEL_RESEARCH_MODULES | AXEL_OVERLAPS_MODULES | AXEL_RESEARCH_EXPANSION_MODULES | AXEL_OVERLAPS_EXPANSION_MODULES | AXEL_RESEARCH_NEXT_MODULES | AXEL_OVERLAPS_NEXT_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES | AXEL_RESEARCH_MODULES | AXEL_OVERLAPS_MODULES | AXEL_RESEARCH_EXPANSION_MODULES | AXEL_OVERLAPS_EXPANSION_MODULES | AXEL_RESEARCH_NEXT_MODULES | AXEL_OVERLAPS_NEXT_MODULES | AXEL_RESEARCH_VOLUME_MODULES | AXEL_OVERLAPS_VOLUME_MODULES:
         # These pinned libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.

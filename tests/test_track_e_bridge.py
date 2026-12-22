@@ -523,3 +523,29 @@ def test_axel_overlaps_next_modules_exact_scope():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+def test_axel_research_volume_modules_exact_scope():
+    modules = bridge.AXEL_RESEARCH_VOLUME_MODULES
+    assert len(modules) == 1294
+    assert digest(sorted(modules)) == "4963696da12063035878f2884461b0246c881a3d369f7107e5cf9d8283fcbadc"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_axel_overlaps_volume_modules_exact_scope():
+    modules = bridge.AXEL_OVERLAPS_VOLUME_MODULES
+    assert len(modules) == 36
+    assert digest(sorted(modules)) == "9992c77c976d86bb8f22915e7ed1f01ae2b98bb96e0ce0589b3de1f0c7f8869a"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_foundation_pilot_native_module_scope():
+    modules = bridge.FOUNDATION_PILOT_MODULES
+    assert len(modules) == 45
+    assert digest(sorted(modules)) == "23738aa6933b5a7a16f0fbad33ce6d4c88660bd1f137aa86ffe9f5b1f4e99255"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
