@@ -2296,3 +2296,20 @@ have conditional role handoffs, with consumer verification and admission
 still pending. No increase to the confirmed 3,965,111 admitted dense
 BPE positions or 28,437 whole proofs yet. Current formal source- and
 proof-grant counts are not admitted dataset counts.
+
+### 22:58 UTC · E-Opt independent environment reuse benchmark
+
+With all twelve conditional grant handoffs completed, the next bounded
+H2 experiment has started on the already verified InfoGeometry native
+environment. It compares four independent complete byte-hash inventories
+before and after a coherent service versus one common complete verified
+inventory before and after, in two alternating paired rounds. Both arms
+must reproduce all 117,224 exact library entries and the pinned compiler,
+environment and source scope. The experiment uses no Lean or student
+input and includes no screening result. Only future workers sharing
+immutable read-only inputs in a coordinated service could use the common
+inventory; no bypass of content verification or admission. Four CPU
+cores, 8 GB memory cap, 20-minute service limit ending by 23:17 UTC,
+zero GPU. At 22:57:57 active preparation/checking had used 17.31 CPU
+seconds and held 92 MB. E-Opt ledger 18,460 charged plus 4,800 reserved
+core-seconds, no other running producer worker. No automatic successor.
