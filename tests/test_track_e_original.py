@@ -133,3 +133,12 @@ def test_horizontal_grant_excludes_all_empty_selections():
     assert original._SCOPES[batch][2:] == (111, 111, 0, 1)
     for registry in (original._MATHLIB_BATCHES, original._SCOPES):
         assert {b for b in registry if b.startswith("e-screen-horizlane")} == {batch}
+
+
+def test_parallel_grants_only_consumer_positive_scopes():
+    retained = {"parnumbers0": 10, "parrings1": 3, "parlinear0": 36, "parlinear1": 2}
+    batches = {f"e-screen-{tag}-20261221-01" for tag in retained}
+    for registry in (original._MATHLIB_BATCHES, original._SCOPES):
+        assert {b for b in registry if b.startswith("e-screen-par")} == batches
+    for tag, count in retained.items():
+        assert original._SCOPES[f"e-screen-{tag}-20261221-01"][5] == count

@@ -278,3 +278,14 @@ def test_tautology_pilot_exact_modules():
     assert digest(sorted(modules)) == "965c2db40677d80f032115677c1c8dc2145e2182dbb7fb7cbbd0bf9eedfe8ba5"
     assert all(m.startswith("Tautology.") for m in modules)
     assert modules <= bridge.COMPILED_MODULES
+
+
+def test_tautology_non_module_compiled_query():
+    module = sorted(bridge.TAUTOLOGY_PILOT_MODULES)[0]
+    query = bridge.query(module, ["fixture"])
+    assert query.startswith(f"import {module}\nimport Lean\n")
+    assert "private meta def" not in query
+    assert "private meta partial def" not in query
+    modern = bridge.query(sorted(bridge.JAMES_PILOT_MODULES)[0], ["fixture"])
+    assert modern.startswith("module\nimport all ")
+    assert "private meta def" in modern

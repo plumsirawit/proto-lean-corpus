@@ -1134,9 +1134,22 @@ def query(module, names):
     prelude = structure.PROBE.split("run_cmd do")[0].replace(
         "Batteries.Data.MOD", module
     )
+    encoder = ENCODER.read_text()
+    if module in TAUTOLOGY_PILOT_MODULES:
+        # These pinned Lean 4.30 libraries use the older non-module syntax.
+        # Only adapt the trusted import and metaprogram declarations. The
+        # structural encoder, comparison and isolation remain the same.
+        prelude = (
+            prelude.replace("module\nimport all ", "import ", 1)
+            .replace("meta import Lean", "import Lean", 1)
+            .replace("meta partial def", "partial def")
+        )
+        encoder = encoder.replace("private meta partial def", "private partial def").replace(
+            "private meta def", "private def"
+        )
     return (
         prelude
-        + ENCODER.read_text()
+        + encoder
         + """
 run_cmd do
   let env ← getEnv

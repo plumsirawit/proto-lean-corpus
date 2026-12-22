@@ -45,6 +45,10 @@ _MATHLIB_BATCHES = frozenset(
         "midb",
         "frontorder0",
         "horizlane1",
+        "parnumbers0",
+        "parrings1",
+        "parlinear0",
+        "parlinear1",
     )
 )
 
@@ -177,6 +181,26 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-parnumbers0-20261221-01": (
+        "3ddfe42c0f2a4b17b3728cd10abc9c057339afd4e2cf61daaad51bc58a23176a",
+        "3f2d6746d0d654f75da8093f7e8188b871562ee0434deb3d647f290d380ad8cb",
+        127, 127, 0, 10,
+    ),
+    "e-screen-parrings1-20261221-01": (
+        "773d54f3595499afdbad74c478652fc5e2b1042b865d68b62f76800c5ce41b3b",
+        "3f2d6746d0d654f75da8093f7e8188b871562ee0434deb3d647f290d380ad8cb",
+        101, 101, 0, 3,
+    ),
+    "e-screen-parlinear0-20261221-01": (
+        "1832e4422b113835ae814e2154e456f8e81b8170a0c0fe1ac72399c0fab80f9f",
+        "3f2d6746d0d654f75da8093f7e8188b871562ee0434deb3d647f290d380ad8cb",
+        162, 162, 0, 36,
+    ),
+    "e-screen-parlinear1-20261221-01": (
+        "28bfb1a22c6640cba5da67b575de3238ac9ee8d9cf26a91e6c52399cad0ed0a2",
+        "3f2d6746d0d654f75da8093f7e8188b871562ee0434deb3d647f290d380ad8cb",
+        12, 12, 0, 2,
+    ),
     "e-screen-horizlane1-20261221-01": (
         "54103f72f0e56b1392c8a7777c49fa0dfaa1f8e877a658ecd18037978fa36881",
         "eac1f9af9aa9cf3f18fd06621b803f3a87ee3612107bad49bb2a1f4aa080870a",
