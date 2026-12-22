@@ -622,3 +622,13 @@ def test_infogeometry_pilot_exact_legacy_scope():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_infogeometry_expansion_exact_legacy_scope():
+    modules = bridge.INFOGEOMETRY_EXPANSION_MODULES
+    assert len(modules) == 228
+    assert digest(sorted(modules)) == "6fa403752a4483bdce9c86c9737812cba2325e308a4aa7322ca5f1df6710360f"
+    assert not modules & bridge.INFOGEOMETRY_PILOT_MODULES
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")

@@ -1,0 +1,82 @@
+# MathCorpus original-source recovery assessment
+
+22 December 2026 · Programme C initial evidence
+
+[MathCorpus/lean-source](https://huggingface.co/datasets/MathCorpus/lean-source) is a discovery index and content-addressed file corpus. Index rows and file hashes do not establish independent original mathematical declarations, rights, verified proofs or admission. The existing [scaling inventory](SCALING_PLAN.md) records 11,365 repository/revision rows, approximately 6.09M file records advertised, and 5.78M candidate GREEN-hinted hashes representing 120.36 GB of uncompressed raw bytes. Root hints and per-file rights are separate. Use original exact Git revisions wherever reproducible.
+
+## Stage 1 — measured metadata cohort
+
+Read the pinned complete index (SHA-256 `ba7321ea664447c524545b32eca92353460d9e60ea9c160ad80d3467e93db2d0`). The deterministic plan excluded 21 incomplete revision rows, 543 non-GREEN hints, 151 risk/non-GitHub rows, 34 already named and three empty. Of 10,613 remaining rows, size strata contain 4,172 fewer than 20 files, 3,301 of 20–99, 2,274 of 100–999 and 866 at least 1,000. Selected five distinct roots per size stratum using a fixed hash order balanced by repository-name domain proxies. These are discovery proxies and sometimes misclassify projects. The design is purposive, equally stratified by root size and restricted to positive metadata hints, so raw proportions cannot be extrapolated as file-weighted corpus estimates.
+
+All 20 original commit and root-tree requests succeeded. 15 root Apache-2.0 and five MIT-text grants were detected. 16 had an explicit valid-shaped Lean toolchain and 15 had a root Lake manifest. The root notices and configs totaled 361,217 bytes. No coarse explicit restriction signal in these sampled documents. Individual nested source and dependency grants remain unresolved. The index associated 9,986 file records with the sampled revisions. This measured count is not a count of actual original Lean files.
+
+| Size stratum / original source | Root grant | Exact advertised toolchain | Lock package count |
+|---|---|---|---:|
+| <20 [unity-theory](https://github.com/jeffgurd888/unity-theory) | MIT | 4.33.0 | 0 |
+| <20 [supernatural-numbers](https://github.com/formalfrontier/supernatural-numbers) | Apache | 4.34.0-rc2 | 10 |
+| <20 [sum-diff-proof](https://github.com/linhaowei1/sum-diff-proof) | Apache | 4.32.1 | 9 |
+| <20 [distance-geometry-lean](https://github.com/lyfar/distance-geometry-lean) | Apache | 4.32.0-rc1 | 9 |
+| <20 [quiet-collisions-math](https://github.com/lizzolizard/quiet-collisions-math) | MIT | 4.15.0 | 0 |
+| 20–99 [small-height-lacunary-irrationality-exponent](https://github.com/ryzfsu/small-height-lacunary-irrationality-exponent) | Apache | absent | unknown |
+| 20–99 [goldbach-numbers-in-short-intervals](https://github.com/anser-software/goldbach-numbers-in-short-intervals) | MIT | absent | unknown |
+| 20–99 [complete intersection](https://github.com/grgaakash/moh-p3-set-theoretic-complete-intersection) | Apache | 4.35.0-rc2 | 9 |
+| 20–99 [lean-mil-pi-course](https://github.com/tropicalfatfish/lean-mil-pi-course) | Apache | 4.31.0 | 9 |
+| 20–99 [burning-path-token-graphs](https://github.com/jjyyy-jjy/burning-path-token-graphs) | Apache | 4.32.0 | 9 |
+| 100–999 [lean-ehmx](https://github.com/kadu-v/lean-ehmx) | MIT | 4.34.1 | 9 |
+| 100–999 [graphdimension](https://github.com/dishah3241/graphdimension) | Apache | 4.35.0-rc2 | 10 |
+| 100–999 [debrief-math-rooms](https://github.com/nervous-machine/debrief-math-rooms) | Apache | absent | unknown |
+| 100–999 [lean-dataset](https://github.com/aurasoph/lean-dataset) | MIT | 4.18.0 | 0 |
+| 100–999 [maofield](https://github.com/wangziqi0/maofield) | Apache | absent | unknown |
+| ≥1000 [z-in-q-lean](https://github.com/nasqret/z-in-q-lean) | Apache | 4.35.0 | 0 |
+| ≥1000 [verified-libtommath](https://github.com/basisresearch/verified-libtommath) | Apache | 4.34.0 | 8 |
+| ≥1000 [physicslogic](https://github.com/xiyin137/physicslogic) | Apache | 4.29.0-rc1 | 9 |
+| ≥1000 [normal-numbers](https://github.com/gotrevor/normal-numbers) | Apache | 4.33.1 | 24 |
+| ≥1000 [Euler finite-Lp nonuniqueness](https://github.com/geogleswift-glitch/-euler2d-finite-lp-nonuniqueness-palomar) | Apache | 4.35.0-rc4 | 9 |
+
+The root metadata cohort took under two minutes wall time, 4.868 CPU seconds. Plan commitment `a52170fa87059b3babe15f724831ca7bc0e4d25f2513558de2856b49463fdf40`. The roots span Lean 4.15 to 4.35 release candidates with lock complexity 0 to 24 packages. Missing locks/toolchain, custom build configurations, nested third-party source, unavailable historical releases and old import APIs are distinct reconstruction risks. A detected root grant does not clear file contents or teacher-derived supervision.
+
+## Stage 2 — measured original file sample and subsequent funnel
+
+A capped original-blob assessment completed on nine chosen mathematical roots with explicit toolchains and root grants. It retrieved recursive tree metadata at the exact revision, excludes risk paths and samples up to four original Lean blobs per root across byte-size bands. Counted unique Git blobs, exact bytes, lexical theorem and definition markers, and coarse source-specific restriction/provenance and safety flags. Keep every held case and nested dependency review separate. It executed no upstream code. The next stage will choose eligible independent native closures by exact Lean version, dependency complexity, domain, source family and novelty against the ordinary producer inventory. Use reviewed declarative build inputs, official compiler/cache pins, isolated checks, exact outer declaration value boundaries and compiled-owner match. Report acquisition and build failures separately from proof checking. D2 independently screens and grants roles.
+
+| Funnel stage | Denominator and receipt | Status |
+|---|---|---|
+| Raw compressed shard bytes / advertised uncompressed bytes | Pinned file index, byte columns, source revision map | 120.36 GB candidate hinted file inventory, not actual fetched corpus |
+| Original unique source | Pinned commit/tree and SHA-1/Git blob identity, SHA-256 over downloaded contents, exclude mirrors/vendor | 20/20 root metadata recovery, 36/36 original sample blobs across nine roots, 469,897 exact unique sampled bytes |
+| Reconstructable declarations | Native file status, exact toolchain and dependency environment, independently built module | 16/20 toolchain metadata, 429 lexical theorem/lemma and 173 definition markers in sample, no completed reconstruction yet |
+| Verified proofs | Parsed exact outer proof span, original/fresh isolated replay, transitive axioms and compiled-owner equality | Zero confirmed for this cohort |
+| Screened families | Consumer answer-free structural and family screening with immutable roster | Zero confirmed |
+| Admitted dense BPE | Consumer independently packed unique eligible fixed-tokenizer positions | Zero confirmed |
+
+Do not multiply uncertain stage point estimates to claim corpus-scale yield. For a broader representative estimate, sample independently across actual repository-size strata and file-size bands, source domain and dependency complexity, plus origin/attribution flags and toolchain generations. Include unusable origins and unknown rights as observed attrition in a separate all-index estimate, use inclusion weights for each target population and clustered intervals by origin (several files from one project are correlated). Measure unique source bytes after deduplication, exact native checked declarations per original byte and final admission per source. Repeat with matched root-license strata. Six-hour production forecasts must use these end-to-end measurements and observed consumer service rates.
+
+## Stage 2 results
+
+All nine recursive trees were complete. 2,743 native, regular, non-risk Lean paths totaling 33,810,319 bytes were enumerated, compared with the much larger mixed file counts in the original catalogue. All 36 selected original blobs were downloaded with exact Git blob and SHA-256 checks, all 36 distinct by exact content, 469,897 bytes in total. They contain 429 lexical theorem/lemma markers and 173 definition-like markers. Ten had permissive header candidates, 26 had missing/ambiguous per-file notice signals requiring root-grant/source-specific review, and two had source/provenance or unsafe signals. These flags overlap and are not final rights decisions.
+
+| Source | Scoped native files | Scoped native bytes | Sample bytes | Theorem markers | Definition markers | Flagged sample |
+|---|---:|---:|---:|---:|---:|---:|
+| graphdimension | 91 | 899,928 | 82,201 | 56 | 21 | 0 |
+| z-in-q-lean | 32 | 355,992 | 84,343 | 81 | 45 | 0 |
+| normal-numbers | 1,267 | 23,123,488 | 135,666 | 67 | 34 | 1 |
+| Euler finite-Lp nonuniqueness | 1,254 | 8,656,727 | 37,391 | 50 | 13 | 0 |
+| complete intersection | 21 | 189,367 | 33,706 | 62 | 16 | 0 |
+| burning-path-token-graphs | 56 | 413,665 | 25,424 | 25 | 11 | 0 |
+| supernatural-numbers | 9 | 62,461 | 19,292 | 28 | 6 | 0 |
+| sum-diff-proof | 7 | 64,976 | 25,066 | 40 | 23 | 1 |
+| distance-geometry-lean | 6 | 43,715 | 26,808 | 20 | 4 | 0 |
+| **Total** | **2,743** | **33,810,319** | **469,897** | **429** | **173** | **2** |
+
+Actual original native source volume and declaration density vary substantially by project. This sample produced approximately 913 lexical theorem markers per MB and 368 definition markers per MB. A length-stratified, root-equal, deliberately selected sample cannot justify extrapolation to MathCorpus as a whole. The original-byte to local-verified and local-verified to consumer-admitted conversions remain unmeasured. Stage 2 plan commitment `74b2e28dc8e8893b32517cf725d0052a5f4fad2e84861cb9948e3d0f2b3e1c2a`, completion SHA-256 `135649973c78ea241259f875d439879b9bd8d3eade885b33d3449b12e5952d79`. Stage 1 completion SHA-256 `616b8cfce5e0642f78eef276bcab878dd5952b64081810a6cc75106a28438867`.
+
+## Origin mapping and high-value owner outreach options
+
+| Origin | Independent recovery and next evidence | Potential owner outreach (only if separately authorized) |
+|---|---|---|
+| [OProofs](https://huggingface.co/datasets/OProver/OProofs) | Join 1.824M exact statement keys to original source IDs, revisions, file offsets or provenance-rich training shards. Overlap of sampled Numina/Workbook/Pset is measured, but exact text is insufficient origin. | Ask maintainers for immutable per-record original-source table, generator/teacher identity and applicable grants, exact environment and verification receipts. |
+| [MathCorpus](https://huggingface.co/datasets/MathCorpus/lean-source) | Native repo revision recovery measured above; join content hash to all original source paths, vendor/mirror copies, source inclusion and missing snapshots. | Request documented per-file origin map and license extraction method, versioned index and availability/recovery statistics for unreachable commits. |
+| [NuminaMath-LEAN](https://huggingface.co/datasets/project-numina/NuminaMath-LEAN), [Lean Workbook](https://huggingface.co/datasets/internlm/Lean-Workbook) | Reconcile original Drive catalogue and public training-only rows, exact original claims and formal environment, check source problem rights, specific author restrictions and overlap. | Request original problem sources and permission coverage distinguishing natural-language question authors, formalization authors and model teachers. |
+| [Goedel-Pset](https://huggingface.co/datasets/Goedel-LM/Goedel-Pset-v1), [Goedel SFT](https://huggingface.co/datasets/Goedel-LM/SFT_dataset_v2) | Exact dataset version and record-level Pset/SFT relation, frozen theorem types, producer code and model versions. Preserve historical receipt and retry isolated replay. | Request positive source/teacher grant map, exact Lean environment and proof/statement alignment. |
+| [Nemotron Math Proofs](https://huggingface.co/datasets/nvidia/Nemotron-Math-Proofs-v1), [FineLeanCorpus](https://huggingface.co/datasets/m-a-p/FineLeanCorpus) | Formal subset census and original source recovery, separate mixed prose and teacher outputs. | Request eligible original works, terms and record-level rights map where missing. |
+
+No outreach performed. Existing public metadata and authorized private artifacts remain available for independent analysis. Root metadata and sampled source bodies are private, and only aggregate statistics and digests are published.
