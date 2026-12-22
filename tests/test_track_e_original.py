@@ -292,6 +292,7 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-differentialfinalbreadth1-20261222-01": 197,
         "e-screen-differentialfinalbreadth2-20261222-01": 176,
         "e-screen-classfieldrecovery-20261222-01": 194,
+        "e-screen-classfieldmemoryrecovery-20261222-01": 108,
         "e-screen-geometrymemoryrecovery-20261222-01": 65,
         "e-screen-differentialadditional-20261222-01": 106,
         "e-screen-infogeometrypilot-20261222-01": 42,

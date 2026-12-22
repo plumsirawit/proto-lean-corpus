@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-classfieldmemoryrecovery-20261222-01": (
+        "c51585c0e946bb3f08de4d633a235d8e7339ba7eb791071a074515aa47b957fc",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
     "e-screen-differentialadditional-20261222-01": (
         "77fa809c5b629667d364230946243d4f498b8936fe214ab0a69de692aabbab3c",
         source_review.DIFFERENTIAL_ORIGIN,
@@ -607,6 +614,11 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-classfieldmemoryrecovery-20261222-01": (
+        "476e1514cc70621d41c7050c8689bbbfa769f7ab1684ba564b1736b9a4f3996b",
+        "1ad5776acd1b495d9db961a9ab84f17f6b672fd1a729b302d5ee32164b601cf2",
+        1158, 1158, 0, 108,
+    ),
     "e-screen-differentialadditional-20261222-01": (
         "19caf909eb08e0feba5184a7d9a2f256d71b714872fbf250ac1c4595e0d20fba",
         "6f941faea629504137210ebc4733ba34862afdf575245bab8f46bf7b860a6461",
