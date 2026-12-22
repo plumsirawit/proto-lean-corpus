@@ -138,3 +138,20 @@ def test_nested_declaration_uses_outer_byte_offsets():
     assert not list(
         boundary.nested_proposals(raw.replace(b"exact h", b"-- text"), "file", output)
     )
+
+
+def test_parser_proposal_preserves_exact_simple_declaration():
+    import json
+
+    from lean_corpus.track_e import boundary
+
+    raw = b"theorem fixture : True := True.intro -- following comment\n"
+    assignment = raw.index(b":=")
+    stop = raw.index(b" --")
+    node = [0, assignment, assignment + 2, assignment + 3, stop]
+    output = "BOUNDARIES " + json.dumps([node]) + "\n"
+    (row,) = boundary.outer_proposals(raw, "fixture", output)
+    assert row["stop"] == stop
+    assert row["body"] == library.sha(" True.intro")
+    assert row["outer"] == node
+    assert not list(boundary.nested_proposals(raw, "fixture", output))

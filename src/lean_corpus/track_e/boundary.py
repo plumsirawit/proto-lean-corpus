@@ -53,8 +53,8 @@ def parse(raw: bytes, output: str):
     return by_end
 
 
-def nested_proposals(raw: bytes, module: str, output: str):
-    """Use the Lean driver's outer node for targets missed by the single-assignment scan."""
+def outer_proposals(raw: bytes, module: str, output: str, *, nested_only=False):
+    """Use the Lean driver's exact outer node for original proof proposals."""
     for span in parse(raw, output).values():
         if len(span) != 5:
             continue
@@ -63,7 +63,7 @@ def nested_proposals(raw: bytes, module: str, output: str):
         match = library.START.match(decl)
         if (
             not match
-            or decl.count(":=") < 2
+            or (nested_only and decl.count(":=") < 2)
             or stop - start > 4096
             or library.UNSAFE.search(decl)
             or raw[after:term].strip()
@@ -87,6 +87,11 @@ def nested_proposals(raw: bytes, module: str, output: str):
             source_bytes=stop - start,
             outer=span,
         )
+
+
+def nested_proposals(raw: bytes, module: str, output: str):
+    """Recover original targets missed by the single-assignment scan."""
+    yield from outer_proposals(raw, module, output, nested_only=True)
 
 
 def reconcile(raw: bytes, row, by_end):
