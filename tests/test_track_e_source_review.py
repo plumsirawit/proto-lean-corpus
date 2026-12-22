@@ -3,12 +3,21 @@ import pytest
 from lean_corpus.track_e import library, source_review
 
 
-def test_exact_external_mit_candidate_scope():
+@pytest.mark.parametrize(
+    "origin,revision,grant,path",
+    [
+        (source_review.JAMES_ORIGIN, source_review.JAMES_REVISION,
+         source_review.JAMES_GRANT, "Pivot/Fixture.lean"),
+        (source_review.TAUTOLOGY_ORIGIN, source_review.TAUTOLOGY_REVISION,
+         source_review.TAUTOLOGY_GRANT, "Tautology/Fixture.lean"),
+    ],
+)
+def test_exact_external_mit_candidate_scope(origin, revision, grant, path):
     raw = b"theorem fixture : True := by trivial"
     source = {
-        "origin": source_review.JAMES_ORIGIN,
-        "revision": source_review.JAMES_REVISION,
-        "license": source_review.JAMES_GRANT,
+        "origin": origin,
+        "revision": revision,
+        "license": grant,
     }
     file = {
         "sha256": library.sha(raw.decode()),
@@ -17,12 +26,12 @@ def test_exact_external_mit_candidate_scope():
         "notice": "",
         "uses": [],
     }
-    source_review.validate(source, file, raw, "Pivot/Fixture.lean")
+    source_review.validate(source, file, raw, path)
     with pytest.raises(ValueError):
         source_review.validate(source, file, raw, "Unreviewed/Fixture.lean")
     with pytest.raises(ValueError):
-        source_review.validate(dict(source, revision="wrong"), file, raw, "Pivot/Fixture.lean")
+        source_review.validate(dict(source, revision="wrong"), file, raw, path)
     restricted = b"/- Do not use for training. -/\n" + raw
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(restricted.decode())),
-                               restricted, "Pivot/Fixture.lean")
+                               restricted, path)
