@@ -110,3 +110,16 @@ inode limits and node-local storage before distribution.
 The overall E-Opt objective remains admitted unique positions per total
 producer and consumer core-hour and wall-hour. These provisional envelopes
 do not credit any gain to a pending experiment or authorize Euler jobs.
+
+### 22:35 UTC owner-policy update
+
+The custodian independently added 6,867 screened types, producing
+7,916/10,789 positive selections under the ordinary-library-reuse amendment,
+and selected 4,826/5,077 new InfoGeometry types. The 11,693 additional
+positive types remain pending proof, role, rights and final packed
+admission. This increases the immediate independently screened work
+queue and shifts emphasis to completing existing verification and
+metadata handoffs. The conditional final acceptance rates in the
+capacity table remain scenarios until the consumer provides actual
+admission counts and complete costs. Do not recalibrate thresholds,
+source selection or experiments using these screening outcomes.

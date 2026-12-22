@@ -2199,3 +2199,53 @@ substantial avoided rework for supplemental positive subsets. No
 additional admitted BPE or release credit. The exact screening37 counts,
 crosswalk digests and four static original source review commitments are
 now pinned for the remaining InfoGeometry role reconstruction.
+
+### 22:48 UTC · InfoGeometry dependency supplement delivered, all four role workers active
+
+**Zahedi, the 28 legacy dependency records are now reconciled and delivered.**
+Transport `65cf3a4486a478265507d3b67e1c8f605ae3bbb471121e32c2690986db8f50de`,
+two objects, 38,665 bytes, verified private readback. Manifest
+`78f6c4bc30bc20d211d8d690a756bf2fc3d02476353fcf3bdc9c5ba5f19d090f`.
+Every legacy record was joined to the exact complete original source
+inventory, SHA-256 2949b985, original source blob and raw bytes, pinned
+compiled object, original and expanded build plans, native dependency
+inventory and root grant, NOTICE and citation. All 28 full records have
+explicit source restriction, provenance, safety and ordinary-source
+benchmark signal fields from the original inventory. No restriction,
+third-party provenance flag, unsafe or benchmark source signal in those
+records. Nineteen have explicit permissive headers, nine use the reviewed
+root grant with missing/ambiguous file header. All 28 independently pass
+the exact pilot source-specific candidate review; preserve the original
+notices and author attribution. The first preflight held on the original
+inventory's null notice hash for inherited headers; the exact corrected
+successor matched all 28. This is source evidence for independent
+custodian review, not a release or admission grant.
+
+The four screening37 conditional proof/source role reconstructions
+are active, each with six independent parser slots within a six-core
+service quota, 40 GB individual memory cap, zero GPUs and absolute
+cutoff before 23:45 UTC (60-minute service limit). Each worker validates
+the entire original offer scope and exact source/environment and prior
+replay receipts, independently reconstructs parser boundaries as needed,
+reproduces both role builds and automatically delivers its verified
+finished compact grant. The original parser driver and historical runner
+pins remain checked separately from the newer experimental observer.
+No new proof generation or dependency changes. At 22:47:41 UTC all four
+were healthy, approximately 555–557 charged service CPU seconds each
+after about 2 minutes 23 seconds elapsed, current memory respectively
+12.25, 6.82, 10.46 and 8.45 GB. Combined available host memory 168 GiB.
+No scope completed yet; the 5,077 full candidates across all four
+scopes await this delivery, with 4,826 independently selected. The first
+cohort's end-to-end validation reservation is intact. No automatic
+successor after the four independent deliveries. E-Opt ledger 7,417
+charged core-seconds (2.061 core-hours), with 86,400 reserved under the
+24-core ceiling. No other active worker. The two new synthetic role
+rebinding integrity tests and the exact original-scope tests passed.
+
+[Immutable grant reuse report](E_OPT/GRANT_REUSE.md) records all eight
+supplemental transfers and the avoided repeated full reconstruction.
+[Updated H9 coordination](E_OPT/H9.md) and [projections](E_OPT/PROJECTIONS.md)
+distinguish selected types and final admission. The ordinary-source
+screening policy amendment and Programme C evaluation decision remain
+separate from protected content, previous grants, and frozen corpus use.
+No new student training, bulk acquisition, GPU work or public release.

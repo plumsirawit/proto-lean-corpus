@@ -56,6 +56,7 @@ def rebind(archive, detached, old_screen, request, new_batch, commit, use):
     offer = old_screen["offer"]
     expected = original.scope(old_screen, supervision_evidence["crosswalk_sha256"])
     renderer = dense.RENDER if use == "source_lm" else intake.RENDER
+    payload = {entry["path"]: entry for entry in manifest["files"]}
     require(
         use in ("source_lm", original.USE)
         and manifest["render_policy_id"] == renderer
@@ -69,6 +70,9 @@ def rebind(archive, detached, old_screen, request, new_batch, commit, use):
         and root_evidence["batch_id"] == old_batch
         and root_evidence["producer_commit"] == manifest["producer_commit"]
         and root_evidence["review_scope"] == use
+        and set(payload) == {"examples.parquet", "audit.parquet", "evidence.json"}
+        and len(payload) == len(manifest["files"])
+        and graph["nodes"][supervision]["sha256"] == payload["examples.parquet"]["sha256"]
         and supervision_evidence["screening_batch"] == offer["batch_id"]
         and supervision_evidence["projection"] == offer["projection_sha256"]
         and supervision_evidence["staging"] == offer["staging_sha256"]
@@ -102,6 +106,7 @@ def rebind(archive, detached, old_screen, request, new_batch, commit, use):
         require(
             a["example_id"] == b["example_id"] == c["example_id"]
             and digest(c) == b["receipt_sha256"]
+            and b["permitted_use"] == use
             and b["split"] == "quarantine"
             and b["exclusion"] == "consumer_subset_required",
             "old record binding drift",
