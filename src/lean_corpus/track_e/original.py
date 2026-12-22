@@ -119,6 +119,13 @@ _EXTERNAL_APACHE_REVIEWS = {
         "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
         r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
     ),
+    "e-screen-privaterecoverclassfieldpartial-20261222-01": (
+        "344fa5fc7d5b91400188b9c22221049a888d03673cf9198bceeb9ad1c2fe964c",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
 }
 
 
@@ -262,6 +269,11 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             source_evidence["compiler_dependencies"] = apache_review["dependency_notices"]
             source_evidence["source_review_sha256"] = _EXTERNAL_APACHE_REVIEWS[cohort["batch"]][0]
             source_evidence["cache_provenance"] = apache_review["cache_provenance"]
+            if apache_review.get("semantic_module_profile") == "approved-original-module-v1":
+                source_evidence["semantic_module_profile"] = apache_review["semantic_module_profile"]
+                source_evidence["original_module"] = pin["module"].removesuffix(".lean").replace("/", ".")
+                source_evidence["recovery_receipt"] = apache_review["recovery_receipt"]
+                source_evidence["prior_hold_selection"] = apache_review["prior_hold_selection"]
         parents.append(
             add(
                 "source",
@@ -287,6 +299,14 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             screening_batch=cohort["batch"],
             projection=cohort["projection"],
             staging=cohort["staging"],
+            **(
+                dict(
+                    semantic_module_profile=apache_review["semantic_module_profile"],
+                    recovery_receipt=apache_review["recovery_receipt"],
+                )
+                if apache_review is not None and apache_review.get("semantic_module_profile")
+                else {}
+            ),
         ),
         method="original",
     )
@@ -345,12 +365,23 @@ def parser_map(rows, sources, reports):
             driver_sha256=r["driver"],
             output_sha256=r["output"],
         )
+        if r.get("semantic_module") is not None:
+            require(
+                r["semantic_module"] == path.removesuffix(".lean").replace("/", "."),
+                "parser main module drift",
+            )
+            result[path]["semantic_module"] = r["semantic_module"]
     return result
 
 
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-privaterecoverclassfieldpartial-20261222-01": (
+        "4ddded651dd4437aacf20f7879f701a2b75b4a4a9212958b05f074093bdeb459",
+        "dd655551a85e1435a687f8607b6507b7f2c92a136f05eba728ce0340dd0d43b9",
+        98, 98, 0, 13,
+    ),
     "e-screen-differentialscale-20261222-01": (
         "bfbcbcbe1aa546cde0c0e314f99a004122320f75ca78455a9e4d940044adac67",
         "b2bb883b5c2aa5403faa25f6ff3b5115db242b8bd726ff34edcb88c3f21146dd",
@@ -892,6 +923,11 @@ def build(
             source["review"], sources[source["module"]], source["module"],
         )
     context = parser_map([q["row"] for q in cohort["strict"]], sources, reports)
+    if apache_review is not None and apache_review.get("semantic_module_profile"):
+        require(
+            all("semantic_module" in report for report in context.values()),
+            "missing original-module parser evidence",
+        )
     for row in audits:
         row.update(
             rights=private["sources"][row["source_id"]]["review"]["license"],

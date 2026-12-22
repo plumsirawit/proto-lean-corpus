@@ -129,7 +129,9 @@ def reconcile(raw: bytes, row, by_end):
     )
 
 
-def inspect(tools, raw, rows, libraries=(), *, expected_lean_sha256=None):
+def inspect(
+    tools, raw, rows, libraries=(), *, expected_lean_sha256=None, semantic_module=None
+):
     # External projects may have a separately verified compiler release.
     # Existing callers retain the original compiler pin.
     pin = PINS["lean_sha256"] if expected_lean_sha256 is None else expected_lean_sha256
@@ -143,7 +145,8 @@ def inspect(tools, raw, rows, libraries=(), *, expected_lean_sha256=None):
     src = raw[: max(row["offsets"][1] for row in rows)]
     require(len(set(x["key"] for x in rows)) == len(rows), "duplicate key")
     output, cost = cold.run(
-        tools, src.decode(), libraries, compact_stack=True, boundaries=True
+        tools, src.decode(), libraries, compact_stack=True, boundaries=True,
+        **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
     )
     by_end = parse(src, output)
     simple = []
@@ -168,6 +171,7 @@ def inspect(tools, raw, rows, libraries=(), *, expected_lean_sha256=None):
         driver=file_hash(Path(__file__).with_name("Boundary.lean")),
         runner=file_hash(Path(cold.__file__)),
         implementation=file_hash(Path(__file__)),
+        **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
         spans=simple,
         held=held,
         uses=[],

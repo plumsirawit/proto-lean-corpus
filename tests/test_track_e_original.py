@@ -24,6 +24,23 @@ def test_offer_requires_pinned_receipt_and_crosswalk(monkeypatch):
         original.scope(dict(record, subset="f" * 64), "b" * 64)
 
 
+def test_parser_recipe_binds_original_module():
+    from lean_corpus.track_e import fixture
+
+    path = "Nyll/Fixture.lean"
+    raw = b"theorem demo : True := True.intro"
+    span = dict(proof=[22, len(raw)])
+    row = dict(local_receipt=dict(path=path), syntax=span)
+    report = dict(
+        path=path, held=[], spans=[span], prefix_end=len(raw),
+        prefix=fixture.sha(raw.decode()), driver="driver", output="output",
+        semantic_module="Nyll.Fixture",
+    )
+    assert original.parser_map([row], {path: raw}, [report])[path]["semantic_module"] == "Nyll.Fixture"
+    with pytest.raises(ValueError, match="parser main module drift"):
+        original.parser_map([row], {path: raw}, [dict(report, semantic_module="Task")])
+
+
 def test_source_only_is_exact_and_auditable():
     from lean_corpus.track_e import dense, fixture
 
@@ -257,6 +274,7 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-classfieldclean-20261222-01": 632,
         "e-screen-differentialscale-20261222-01": 236,
         "e-screen-classfieldpartial-20261222-01": 273,
+        "e-screen-privaterecoverclassfieldpartial-20261222-01": 13,
     }
     path = "DifferentialGeometry/Analysis/Fixture.lean"
     file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
