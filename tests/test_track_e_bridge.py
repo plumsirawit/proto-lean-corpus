@@ -567,3 +567,12 @@ def test_axel_research_breadth_modules_exact_scope():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_alphacentauri_native_scope_is_pinned_and_module_mode():
+    modules = bridge.ALPHACENTAURI_MODULES
+    assert len(modules) == 42
+    assert digest(sorted(modules)) == "f9e07c969b597719966a6020cdf83c5e0512aeb567397feb2ae651a62a8c4bcd"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")

@@ -197,3 +197,32 @@ def test_foundation_signal_review_requires_exact_bytes_and_receipt(monkeypatch):
     changed = raw + b"\n"
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(changed.decode())), changed, path)
+
+
+def test_alphacentauri_requires_pinned_provenance_and_excludes_open_problem_material():
+    path = "AlphaCentauri/Logic/Fixture.lean"
+    raw = b"theorem fixture : True := by trivial"
+    source = dict(
+        origin=source_review.ALPHACENTAURI_ORIGIN,
+        revision=source_review.ALPHACENTAURI_REVISION,
+        license=source_review.ALPHACENTAURI_GRANT,
+        source_metadata=source_review.ALPHACENTAURI_METADATA,
+        contribution_review=source_review.ALPHACENTAURI_CONTRIBUTION,
+        references=source_review.ALPHACENTAURI_REFERENCES,
+        source_inventory=source_review.ALPHACENTAURI_INVENTORY,
+        source_manifest=source_review.ALPHACENTAURI_MANIFEST,
+    )
+    file = dict(
+        sha256=library.sha(raw.decode()), license="Apache-2.0", review="candidate",
+        upstream_path=path, notice="", uses=[],
+    )
+    source_review.validate(source, file, raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(dict(source, source_inventory="wrong"), file, raw, path)
+    for other in ("AlphaCentauri/Zoo/Fixture.lean", "AlphaCentauri/Benchmark/Fixture.lean"):
+        with pytest.raises(ValueError):
+            source_review.validate(source, dict(file, upstream_path=other), raw, other)
+    for added in (b"open_problem fixture : True", b"/- Ported from an unknown source. -/"):
+        data = raw + b"\n" + added
+        with pytest.raises(ValueError):
+            source_review.validate(source, dict(file, sha256=library.sha(data.decode())), data, path)

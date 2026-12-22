@@ -6628,6 +6628,53 @@ VerticalQuintic.Polar VerticalQuintic.Thickening WeightedSpectrum.Angle Weighted
 WeightedSpectrum.FourImage WeightedSpectrum.FourSource WeightedSpectrum.Resolution
 """.split()
 )
+ALPHACENTAURI_MODULES = frozenset(
+    {
+        "AlphaCentauri.FirstOrder.Arithmetic.PRA.Basic",
+        "AlphaCentauri.FirstOrder.Axiomatizability",
+        "AlphaCentauri.FirstOrder.LK.Instantiation",
+        "AlphaCentauri.FirstOrder.LK.Interpretation.Basic",
+        "AlphaCentauri.FirstOrder.LK.Interpretation.DefinitionalEquivalence",
+        "AlphaCentauri.FirstOrder.LK.Interpretation.LocallyFinitelySatisfiable",
+        "AlphaCentauri.FirstOrder.Syntax",
+        "AlphaCentauri.FirstOrder.Syntax.Classical.BoundingHierarchy",
+        "AlphaCentauri.FirstOrder.Syntax.Classical.Coding",
+        "AlphaCentauri.InterpretabilityLogic.Formula",
+        "AlphaCentauri.Logic.Compact",
+        "AlphaCentauri.Syntax.Predicate.Language",
+        "AlphaCentauri.ToMathlib.Algebra.Order.Ring.RingOfDifferences",
+        "AlphaCentauri.ToMathlib.Algebra.Polynomial.LeadingCoeffOrder",
+        "AlphaCentauri.ToMathlib.Combinatorics.Ramsey",
+        "AlphaCentauri.ToMathlib.Computability.ElementaryClosure",
+        "AlphaCentauri.ToMathlib.Computability.Halting",
+        "AlphaCentauri.ToMathlib.Computability.Primrec.Basic",
+        "AlphaCentauri.ToMathlib.Computability.PrimrecCode",
+        "AlphaCentauri.ToMathlib.Data.Vector.Basic",
+        "AlphaCentauri.ToMathlib.FieldTheory.Galois.PrimePowerDegree",
+        "AlphaCentauri.ToMathlib.FieldTheory.IsRealClosed.Basic",
+        "AlphaCentauri.ToMathlib.FieldTheory.IsRealClosed.FilterProduct",
+        "AlphaCentauri.ToMathlib.Goodstein",
+        "AlphaCentauri.ToMathlib.NumberTheory.EisensteinInteger.Basic",
+        "AlphaCentauri.ToMathlib.NumberTheory.EisensteinInteger.CubicResidue",
+        "AlphaCentauri.ToMathlib.NumberTheory.EisensteinInteger.Lambda",
+        "AlphaCentauri.ToMathlib.NumberTheory.EisensteinInteger.Polynomial",
+        "AlphaCentauri.ToMathlib.NumberTheory.FLT.Three",
+        "AlphaCentauri.ToMathlib.OpenPredicate",
+        "AlphaCentauri.ToMathlib.OpenPredicate.AddMonoidHomToInt",
+        "AlphaCentauri.ToMathlib.OpenPredicate.IntegerConstantPolynomial",
+        "AlphaCentauri.ToMathlib.OpenPredicate.IntegerPolynomial",
+        "AlphaCentauri.ToMathlib.OpenPredicate.PadicIntegralPolynomial",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Bounds",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Coding",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Computability",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Epsilon0",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.FastGrowing",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Grzegorczyk",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Hardy",
+        "AlphaCentauri.ToMathlib.SetTheory.Ordinal.Rank",
+    }
+)
+
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -6669,6 +6716,7 @@ COMPILED_MODULES = (
     | AXEL_RESEARCH_BREADTH_MODULES
     | FOUNDATION_PILOT_MODULES
     | FOUNDATION_EXPANSION_MODULES
+    | ALPHACENTAURI_MODULES
     | AXEL_OVERLAPS_VOLUME_MODULES
     | AXEL_RESEARCH_VOLUME_MODULES
     | AXEL_OVERLAPS_NEXT_MODULES

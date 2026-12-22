@@ -78,6 +78,19 @@ FOUNDATION_SCOPE = re.compile(
     r"(?!(?:.*/)?(?i:arithmetic|tests?|eval(?:uation)?)(?:/|\.lean$))"
     r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean"
 )
+ALPHACENTAURI_ORIGIN = "FormalizedFormalLogic/AlphaCentauri"
+ALPHACENTAURI_REVISION = "639affd056abde0ec92b786abed50df1fcb1c377"
+ALPHACENTAURI_GRANT = FOUNDATION_GRANT
+ALPHACENTAURI_METADATA = "d6672b4829ab6912e68cbb247b6a0c1bc9ee11357ea97434dd0f1de959967a33"
+ALPHACENTAURI_CONTRIBUTION = "ccab1f53bb4d50a5cdebfb0ca51b51f978bad66e143eef8ba501c55d0dc5ddf4"
+ALPHACENTAURI_REFERENCES = "528e2c96828d2de8d5c4e5ee3c0c25c47efc190ec9f44a2dbcc6a752f0c6afd9"
+ALPHACENTAURI_INVENTORY = "9f34b1c9721088124d6f2137f11136f5e4a60a95b66b617c0b6900f0be34abad"
+ALPHACENTAURI_MANIFEST = "ce5ae7da3cef0aabbd80b2554a94912c2420398fd50ec61a081f87aece85ef9d"
+ALPHACENTAURI_SCOPE = re.compile(
+    r"AlphaCentauri/(?!.*(?i:mini.?f2f|putnambench|proofnet|benchmark|open.?problem))"
+    r"(?!(?:.*/)?(?i:zoo|tests?|eval(?:uation)?)(?:/|\.lean$))"
+    r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean"
+)
 ROOT_APACHE_SCOPES = {
     DIFFERENTIAL_ORIGIN: (
         DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,
@@ -144,6 +157,30 @@ def validate(source, file, raw, path):
             and not re.search(r"Alpha.?Centauri", text, re.I)
             and not re.search(r"(?m)^\s*(?:#eval|run_cmd|axiom |unsafe |initialize )", text),
             "unreviewed Foundation source or dependency provenance",
+        )
+        return
+    if source["origin"] == ALPHACENTAURI_ORIGIN:
+        text = raw.decode()
+        require(
+            source["revision"] == ALPHACENTAURI_REVISION
+            and source["license"] == ALPHACENTAURI_GRANT
+            and source["source_metadata"] == ALPHACENTAURI_METADATA
+            and source["contribution_review"] == ALPHACENTAURI_CONTRIBUTION
+            and source["references"] == ALPHACENTAURI_REFERENCES
+            and source["source_inventory"] == ALPHACENTAURI_INVENTORY
+            and source["source_manifest"] == ALPHACENTAURI_MANIFEST
+            and ALPHACENTAURI_SCOPE.fullmatch(path)
+            and file["upstream_path"] == path
+            and file["license"] == "Apache-2.0"
+            and file["review"] == "candidate"
+            and not file["notice"]
+            and not EXTRA_RIGHTS.search(text)
+            and not library.SIGNALS.search(text)
+            and not re.search(
+                r"(?m)^\s*(?:(?:public|private)\s+)*(?:#eval|run_cmd|axiom |unsafe |initialize )"
+                r"|\b(?:sorry|admit|sorryAx|native_decide|open_problem)\b", text
+            ),
+            "unreviewed AlphaCentauri source or dependency provenance",
         )
         return
     root_scope = ROOT_APACHE_SCOPES.get(source["origin"])
