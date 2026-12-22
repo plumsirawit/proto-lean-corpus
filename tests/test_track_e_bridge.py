@@ -254,3 +254,11 @@ def test_parallel_build_modules_are_disjoint_from_prior_production():
         | bridge.MATHLIB_HORIZONTAL
     )
     assert modules <= bridge.COMPILED_MODULES
+
+
+def test_james_external_module_scope():
+    modules = bridge.JAMES_PILOT_MODULES
+    assert len(modules) == 36
+    assert digest(sorted(modules)) == "8ecf8144f59e4dca1a2c7b5d9592ae5ea3376c4bb4e621a97e060ac6be869da5"
+    assert all(m.startswith(("Pivot.", "BHPT.", "ErdosPosa.")) for m in modules)
+    assert modules <= bridge.COMPILED_MODULES

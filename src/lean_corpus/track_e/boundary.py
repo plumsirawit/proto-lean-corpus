@@ -124,9 +124,15 @@ def reconcile(raw: bytes, row, by_end):
     )
 
 
-def inspect(tools, raw, rows, libraries=()):
+def inspect(tools, raw, rows, libraries=(), *, expected_lean_sha256=None):
+    # External projects may have a separately verified compiler release.
+    # Existing callers retain the original compiler pin.
+    pin = PINS["lean_sha256"] if expected_lean_sha256 is None else expected_lean_sha256
     require(
-        rows and file_hash(tools / "bin/lean") == PINS["lean_sha256"],
+        rows
+        and isinstance(pin, str)
+        and re.fullmatch(r"[0-9a-f]{64}", pin)
+        and file_hash(tools / "bin/lean") == pin,
         "missing rows or toolchain drift",
     )
     src = raw[: max(row["offsets"][1] for row in rows)]

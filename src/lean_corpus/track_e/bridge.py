@@ -937,6 +937,46 @@ MATHLIB_PARALLEL_BUILD = frozenset(
         "Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors",
     }
 )
+JAMES_PILOT_MODULES = frozenset(
+    {
+        "BHPT.AtomDecompQsets",
+        "BHPT.AtomDecompRoutes",
+        "BHPT.Coins",
+        "BHPT.ForestRoutes",
+        "BHPT.GraphLemmas",
+        "BHPT.Model",
+        "BHPT.NibbleRound",
+        "BHPT.PathChestTriangles",
+        "BHPT.PathLemmas",
+        "BHPT.PinColorSwitch",
+        "BHPT.Rooting",
+        "BHPT.SmallCoreHall",
+        "ErdosPosa.Choices",
+        "ErdosPosa.Clusters",
+        "ErdosPosa.Contraction",
+        "ErdosPosa.CoreIncidence",
+        "ErdosPosa.Counting",
+        "ErdosPosa.Density",
+        "ErdosPosa.Exchange",
+        "ErdosPosa.Graph",
+        "ErdosPosa.Main",
+        "ErdosPosa.MinimumCore",
+        "ErdosPosa.Routes",
+        "ErdosPosa.StarLift",
+        "Pivot.Chain.Bare",
+        "Pivot.Chain.Box",
+        "Pivot.Chain.Contraction",
+        "Pivot.Chain.Interval",
+        "Pivot.Chain.Mutual",
+        "Pivot.Chain.Scene",
+        "Pivot.Graph",
+        "Pivot.Local.Canvas",
+        "Pivot.Local.ClockFrame",
+        "Pivot.Local.ClockPlain",
+        "Pivot.Local.ClockReduce",
+        "Pivot.MultiGraph",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -949,6 +989,7 @@ COMPILED_MODULES = (
     | MATHLIB_FRONTIER
     | MATHLIB_HORIZONTAL
     | MATHLIB_PARALLEL_BUILD
+    | JAMES_PILOT_MODULES
 )
 
 

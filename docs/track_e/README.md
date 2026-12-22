@@ -10,6 +10,14 @@ Build a reproducible supply of formal mathematics for a randomly initialized Lea
 
 See [production measurements](PRODUCTION.md) for the first parallel batches. Run E1 through E4 together. Prioritize whole-corpus estimates of usable formal coverage, substantive proofs, structurally varied constructive problems and independently checked neural translations. Retain failures and marginal yield against symbolic baselines. Keep screening and original-proof offers moving in parallel. Count only consumer-confirmed admissions toward the planning milestones of 10M, 50M, 250M and eventually billions of distinct eligible formal tokens.
 
+## Director revision · 22 December 2026
+
+Track E on ribeiro now concentrates on genuinely new mathematical knowledge from independent external sources. Zahedi concurrently leads synthetic formal mathematics and retains engineering, integration and benchmark screening. Finish healthy existing extraction queues, then redirect marginal resources from repetitive Mathlib families into independent research libraries, formal textbooks and university projects, historical toolchain recovery, eligible public theorem corpora and rights-cleared autoformalization.
+
+Use representative source-specific rights reviews and pinned dependency graphs to choose small reconstruction pilots. Prefer substantive complete proofs across new domains. Record actual raw declarations acquired, reproducibly constructed environments, locally checked proofs, distinctive structural and mathematical families and accepted downstream proof and BPE positions. Measure marginal admitted yield by source and compute-hour. Source file counts, lexical declarations and unverified translations remain intermediate evidence.
+
+The verified private scratch transport supports larger compact checked offers without exhausting the shared home allocation. Use immutable, checksum-indexed transport objects and explicit inner manifest validation. Preserve all original artifacts and corrections. Open Math OS scouts may run bounded independent public discovery and acquisition research using the authorized free allocation. Independently verify their claims, grants, revisions and proof results on ribeiro. Prioritize measured routes with a useful downstream admission rate. Continue teacher and synthetic work where it complements the external acquisition programme.
+
 ## Continuing obligations · 21 December 15:46 UTC
 
 1. Use the [screened v7 supply and revised decisions](READMISSION.md). Keep superseded masks for audit only. Prioritize the joint [Init and Batteries profile](PROFILES.md) with zahedi. Preserve per-role comparisons and re-elaboration inputs. Pause additional directly commissioned alternatives pending the specific terms review. Count eligible supervised labels and distinct problem families separately. Keep every actual verification failure out of its failed use.
