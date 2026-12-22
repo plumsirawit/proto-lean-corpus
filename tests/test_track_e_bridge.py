@@ -328,3 +328,10 @@ def test_mathecon_volume_exact_modules():
     assert bridge.MATHECON_VOLUME_MODULES.isdisjoint(bridge.MATHECON_PILOT_MODULES)
     for module in bridge.MATHECON_VOLUME_MODULES:
         assert bridge.query(module, ["fixture"]).startswith("module\nimport all ")
+
+
+def test_james_volume_exact_modules():
+    assert len(bridge.JAMES_VOLUME_MODULES) == 108
+    assert digest(sorted(bridge.JAMES_VOLUME_MODULES)) == "4f53698435e4976cbe40d5f110f9366db39675c95863cac6043f91d7fe949c09"
+    assert bridge.JAMES_VOLUME_MODULES <= bridge.COMPILED_MODULES
+    assert bridge.JAMES_VOLUME_MODULES.isdisjoint(bridge.JAMES_PILOT_MODULES | bridge.JAMES_EXPANSION_MODULES | bridge.BHPT_SCALE_MODULES)
