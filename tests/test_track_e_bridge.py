@@ -417,3 +417,12 @@ def test_differential_volume_exact_modules():
     assert not bridge.DIFFERENTIAL_VOLUME_MODULES & (bridge.DIFFERENTIAL_NATIVE_MODULES | bridge.DIFFERENTIAL_SCALE_MODULES)
     for module in bridge.DIFFERENTIAL_VOLUME_MODULES:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_audited_classfield_volume_exact_modules():
+    assert len(bridge.CLASSFIELD_VOLUME_MODULES) == 275
+    assert digest(sorted(bridge.CLASSFIELD_VOLUME_MODULES)) == "7ddbb4b9591cb3471ac66f0ff9c14c713a26291b10eedee9d319f0e3416a7d4d"
+    assert bridge.CLASSFIELD_VOLUME_MODULES <= bridge.COMPILED_MODULES
+    assert not bridge.CLASSFIELD_VOLUME_MODULES & (bridge.CLASSFIELD_MODULES | bridge.CLASSFIELD_PARTIAL_MODULES)
+    for module in bridge.CLASSFIELD_VOLUME_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])
