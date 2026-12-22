@@ -84,6 +84,20 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-infinitarynative-20261222-01": (
+        "91bb0b41aa4c2d9654895fea68e2735aed6dd0832d4c685cb2c92f44867938d0",
+        source_review.INFINITARY_ORIGIN,
+        source_review.INFINITARY_REVISION,
+        source_review.INFINITARY_GRANT,
+        source_review.INFINITARY_SCOPE,
+    ),
+    "e-screen-yesmetapilot-20261222-01": (
+        "85242640a6283676da48f40d6a051591c04444e37f25a23c57d6ecbba8fd428a",
+        source_review.YESMETA_ORIGIN,
+        source_review.YESMETA_REVISION,
+        source_review.YESMETA_GRANT,
+        source_review.YESMETA_SCOPE,
+    ),
     "e-screen-classfieldvolume-20261222-01": (
         "45cbddd550b2fee6caa802d72f6d3621eeeb1c6f684a6aa51df97968c1c62776",
         "n-yamaguchi-0729/ClassFieldTheory",
@@ -311,7 +325,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                               "recovery_receipts", "prior_hold_selections",
                               "replay_receipts", "replay_selections",
                               "postflight_environment_receipt", "native_import_closure",
-                              "dependency_review", "dependency_supplement", "source_supplement"):
+                              "dependency_review", "dependency_supplement", "source_supplement",
+                              "prior_compiled_hold", "derived_build_plan", "original_source_scope"):
                     if field in apache_review:
                         source_evidence[field] = apache_review[field]
         parents.append(
@@ -420,6 +435,22 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-infinitarynative-20261222-01": (
+        "1bdc612c08150086be1d915fe7c4b742922722525bf0df85e909c5b818b02a3f",
+        "d63a636768121d61e89be55e5c94cafdf0bc7c3292ca6354d7d4336aebb8c946",
+        68,
+        68,
+        0,
+        30,
+    ),
+    "e-screen-yesmetapilot-20261222-01": (
+        "9f48085a6092a737335e301c96064051052a7abbf8ecb2c17c5c8bc09dec5e93",
+        "40dc07b1df8d9865de2bd6779ab52ae9f10319ab7e34b7b1cd92098f296d3b10",
+        215,
+        215,
+        0,
+        189,
+    ),
     "e-screen-classfieldvolume-20261222-01": (
         "741753931eef5f91613a61a74cced73714d7f4d5031ed489e4ff29fda56cd4e6",
         "a0b01d75fbc473ec814b525518479042c8f25d1c879876e29797b18a1acd3ccf",

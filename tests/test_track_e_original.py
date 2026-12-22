@@ -280,6 +280,8 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-privaterecovergeometryscale-20261222-01": 31,
         "e-screen-privaterecovergeometryvolume-20261222-01": 36,
         "e-screen-classfieldvolume-20261222-01": 140,
+        "e-screen-infinitarynative-20261222-01": 30,
+        "e-screen-yesmetapilot-20261222-01": 189,
     }
     path = "DifferentialGeometry/Analysis/Fixture.lean"
     file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
