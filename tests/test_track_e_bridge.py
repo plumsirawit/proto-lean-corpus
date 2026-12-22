@@ -444,3 +444,12 @@ def test_differential_breadth_exact_modules():
     assert modules.isdisjoint(bridge.DIFFERENTIAL_NATIVE_MODULES | bridge.DIFFERENTIAL_SCALE_MODULES | bridge.DIFFERENTIAL_VOLUME_MODULES)
     for module in modules:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_yesmeta_native_exact_modules():
+    modules = bridge.YESMETA_NATIVE_MODULES
+    assert len(modules) == 39
+    assert digest(sorted(modules)) == "1be726e3eda8670a0d69fd22698d40db40522fbdeefc9c900fda090c8b0c6d1d"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")

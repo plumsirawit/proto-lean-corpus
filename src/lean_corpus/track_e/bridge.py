@@ -4176,6 +4176,49 @@ DIFFERENTIAL_BREADTH_MODULES = frozenset(
         "DifferentialGeometry.Topology.VectorField.Transport",
     }
 )
+YESMETA_NATIVE_MODULES = frozenset(
+    {
+        "YesMetaZFC.Logic.Syntax",
+        "YesMetaZFC.Logic.Syntax.Core",
+        "YesMetaZFC.Model.SetTheory.ClosedFormula",
+        "YesMetaZFC.Model.SetTheory.DefinitionalSemantics",
+        "YesMetaZFC.Model.SetTheory.FormulaLocality",
+        "YesMetaZFC.Model.SetTheory.FunctionSemantics",
+        "YesMetaZFC.Model.SetTheory.OrderSemantics",
+        "YesMetaZFC.Model.SetTheory.Structure",
+        "YesMetaZFC.Model.SetTheory.Theory",
+        "YesMetaZFC.SetTheory.Axioms.Common",
+        "YesMetaZFC.SetTheory.Card.Aleph.Basic",
+        "YesMetaZFC.SetTheory.Card.Aleph.Existence",
+        "YesMetaZFC.SetTheory.Card.Aleph.Hartogs",
+        "YesMetaZFC.SetTheory.Card.Basic",
+        "YesMetaZFC.SetTheory.Card.CantorBernstein",
+        "YesMetaZFC.SetTheory.Choice",
+        "YesMetaZFC.SetTheory.Collection",
+        "YesMetaZFC.SetTheory.Definitional.ClosedFormula",
+        "YesMetaZFC.SetTheory.Definitional.Language",
+        "YesMetaZFC.SetTheory.Definitional.Project",
+        "YesMetaZFC.SetTheory.Definitional.Project.Hierarchy",
+        "YesMetaZFC.SetTheory.Definitional.Project.Hierarchy.Substitution",
+        "YesMetaZFC.SetTheory.Definitional.Project.Ord.Syntax",
+        "YesMetaZFC.SetTheory.Definitional.Project.Predicate",
+        "YesMetaZFC.SetTheory.Definitional.Project.Syntax",
+        "YesMetaZFC.SetTheory.Extension",
+        "YesMetaZFC.SetTheory.Foundation",
+        "YesMetaZFC.SetTheory.FunctionConstruction",
+        "YesMetaZFC.SetTheory.FunctionSeparation",
+        "YesMetaZFC.SetTheory.FunctionSpaceConstruction",
+        "YesMetaZFC.SetTheory.InnerModel.Recursion.Graph",
+        "YesMetaZFC.SetTheory.InnerModel.Rudimentary.Construction",
+        "YesMetaZFC.SetTheory.KP.Kuratowski",
+        "YesMetaZFC.SetTheory.KP.Sigma1",
+        "YesMetaZFC.SetTheory.Kuratowski",
+        "YesMetaZFC.SetTheory.ProductConstruction",
+        "YesMetaZFC.SetTheory.Replacement",
+        "YesMetaZFC.SetTheory.Separation",
+        "YesMetaZFC.SetTheory.SetConstruction",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -4210,6 +4253,7 @@ COMPILED_MODULES = (
     | DIFFERENTIAL_VOLUME_MODULES
     | DIFFERENTIAL_BREADTH_MODULES
     | INFINITARY_NATIVE_MODULES
+    | YESMETA_NATIVE_MODULES
     | TAUTOLOGY_NESTED2_MODULES
 )
 
@@ -4244,7 +4288,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES:
         # These pinned libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
