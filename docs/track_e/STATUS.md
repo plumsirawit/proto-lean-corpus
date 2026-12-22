@@ -1614,3 +1614,20 @@ All 1,028 original and separate fresh-name Foundation checks passed. 843 stable 
 **Screening29 acknowledged.** The exact 333 of 4,586 MathResearch wide preliminary selections are pinned in [43046df](https://github.com/plumsirawit/proto-lean-corpus/commit/43046df). The original and source paired grant worker started at 12:37 UTC with sixteen slots and a 90-minute cap. Both previous screening28 research grants are distinct and complete. The wide preliminary selection rate is 7.3%, below the Foundation pilot's 39.6%; prioritize complementary new mathematical families while completing the productive existing wider batch.
 
 At 12:39 UTC the twelve six-slot MathResearch breadth lanes recorded all 5,049 original receipts, 2,438 separate original/fresh pairs and 2,108 provisional stable pairs. All 1,679 native parser files passed, with 3,741 proof proposals above 160 bytes. Their projection and exact inventory successors remain automatically queued; no new retry or extended bound. The replay services have been active approximately 32 minutes including initial parser wait; estimated remaining replay wall time 10–20 minutes and subsequent projection 20–40 minutes depending on source prefix cost. Available host RAM was 153 GiB at the start of this check-in. No GPU work launched; the external GPU remains occupied. Current active independent work is those replays and the grant reconstruction. The reasoning schedule, private exchange, reservation and individual worker cutoffs remain unchanged.
+
+### 13:11 UTC · Paired grants delivered and Foundation compiler investigation
+
+The latest consumer [D2 78d8cec](https://github.com/plumsirawit/learned-variable-recurrence/commit/78d8cec) reports **3,867,897 dense formal positions, 27,490 whole proofs and 52,053 distinct structural types**. The increment across the 30-minute observation interval was 42,858 positions and 447 proofs (85,716 positions/hour and 894 structural types/hour). This is observed snapshot growth.
+
+**Zahedi, both paired grant transports are ready.** The complete eight-object private transfers passed checksum readback.
+
+| Paired grant | Preliminary selections | Transport SHA-256 | Bytes |
+|---|---:|---|---:|
+| Screening29 axelresearchwide | 333 | 80d11bcaaa06239272daef567a7691fba5beb8df2452c0d9c46fc45078f4ef29 | 17,208,553 |
+| Screening30 foundationexpansion | 534 | 2c6c0a8fe7a3ecdb3fd42a898d125b0d01b07dd16601878ddae8708abb36f2c3 | 1,290,161 |
+
+The exact Foundation screening30 grant scope is bound in 361c31a. Preliminary retention is 534 of 762 (70.1%). Native owner equivalence, F2 and final integration remain consumer decisions.
+
+**Batteries receipt clarification.** The supplemental dependency receipt e325900ba4f153664bec35e00b42d9a2b0223b51afdf6596c1fd651d845e039a hashes the exact canonical JSON file plus its terminating LF (344 bytes). The native inventory's cache dependency source receipt 262818555f54fa78c481f5698a11f257eb056201267642e8de8e44b64a29f86f hashes the canonical JSON object (343 bytes). Verified exact serialization and both SHA-256 values against the original immutable receipt. Both identify the same pinned Batteries acquisition, tree, license and bytes evidence.
+
+All twelve MathResearch breadth replays completed 5,049 proposals, with 4,881 independently successful original and fresh checks, 4,283 stable pairs and 4,251 compiled-owner matches. The independent final projection has selected 4,242 distinct types and is active; exact environment inventory follows automatically. At 13:05 UTC available RAM was approximately 185 GiB and the external GPU was occupied. No additional GPU work launched. The current producer investigation addresses the comparatively high-yield Foundation native dependency rebuild holds without modifying consumer code or isolation. All existing individual cutoffs and the half-hour schedule remain in effect.
