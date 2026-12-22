@@ -586,3 +586,13 @@ def test_differential_finalbreadth_native_scope_is_pinned():
     assert not modules & bridge.DIFFERENTIAL_BREADTH_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
+
+
+def test_classfield_recovery_scope_is_pinned():
+    modules = bridge.CLASSFIELD_RECOVERY_MODULES
+    assert len(modules) == 355
+    assert digest(sorted(modules)) == "17916a0b2a6532af254384f71482384ff2d4809181bc0d0ed137b9956dc46d31"
+    assert modules <= bridge.COMPILED_MODULES
+    assert not modules & (bridge.CLASSFIELD_MODULES | bridge.CLASSFIELD_PARTIAL_MODULES | bridge.CLASSFIELD_VOLUME_MODULES)
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
