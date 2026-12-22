@@ -356,3 +356,15 @@ def test_external_nested_modules_scope():
     assert len(bridge.EXTERNAL_NESTED_MODULES) == 23
     assert digest(sorted(bridge.EXTERNAL_NESTED_MODULES)) == "b3e0df635b035f44376ca8f3c57d348be67788e16a974b04b4e3b332436d2d39"
     assert bridge.EXTERNAL_NESTED_MODULES <= bridge.COMPILED_MODULES
+
+
+def test_tautology_nested2_modules_scope():
+    assert len(bridge.TAUTOLOGY_NESTED2_MODULES) == 54
+    assert digest(sorted(bridge.TAUTOLOGY_NESTED2_MODULES)) == "5383d0e3704beab91751b1e0469684de2fbca074660833ef3c3db3ef331355e7"
+    assert bridge.TAUTOLOGY_NESTED2_MODULES <= bridge.COMPILED_MODULES
+
+
+def test_external_nested2_modules_scope():
+    assert len(bridge.EXTERNAL_NESTED2_MODULES) == 65
+    assert digest(sorted(bridge.EXTERNAL_NESTED2_MODULES)) == "2fd35e3cbd46b08368a19cd7d3e5936dc628f8e50b7c0ddb981db9fe9eb11c23"
+    assert bridge.EXTERNAL_NESTED2_MODULES <= bridge.COMPILED_MODULES

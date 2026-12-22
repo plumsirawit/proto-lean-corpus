@@ -1624,6 +1624,133 @@ EXTERNAL_NESTED_MODULES = frozenset(
         "Pivot.Local.Twin",
     }
 )
+TAUTOLOGY_NESTED2_MODULES = frozenset(
+    {
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Quotient",
+        "Tautology.RealBasic.ModuleBackend.Cauchy.Separation",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Archi",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Basic",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Mul",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Quotient",
+        "Tautology.RealBasic.ModuleBackend.Eudoxus.Slope",
+        "Tautology.RealBootstrap.PositiveOne",
+        "Tautology.RealBootstrap.RationalApproximation",
+        "Tautology.RealBootstrap.RationalDensity",
+        "Tautology.RealCardinality.ContinuumUpper",
+        "Tautology.RealCompactness.CompactSequential",
+        "Tautology.RealConnectedness.OpenIntervalClassification",
+        "Tautology.RealDerivative.BoundedVariation.LeeVyborny",
+        "Tautology.RealDerivative.Elementary.Applications",
+        "Tautology.RealDerivative.HigherComposition",
+        "Tautology.RealDerivative.Inequalities",
+        "Tautology.RealDerivative.Integral.Applications.EulerMaclaurin.NatSum",
+        "Tautology.RealDerivative.Integral.FundamentalTheorem",
+        "Tautology.RealDerivative.Integral.HenstockKurzweil.PrimitiveDifferentiation",
+        "Tautology.RealDerivative.Integral.Riemann.Improper.Substitution",
+        "Tautology.RealDerivative.Integral.Riemann.Improper.Substitution.Landen",
+        "Tautology.RealDerivative.Integral.Riemann.Proper.Compatibility",
+        "Tautology.RealDerivative.Integral.Riemann.Proper.FundamentalTheorem.LCFTC",
+        "Tautology.RealDerivative.Integral.Riemann.Proper.FundamentalTheorem.PrimitiveDifferentiation",
+        "Tautology.RealDerivative.Integral.Riemann.Proper.GeneralizedPrimitive",
+        "Tautology.RealDerivative.Integral.Riemann.Proper.IntegrationByParts",
+        "Tautology.RealDerivative.Integral.Riemann.Substitution.RiemannC1",
+        "Tautology.RealDerivative.Integral.RiemannStieltjes",
+        "Tautology.RealDerivative.Inverse",
+        "Tautology.RealDerivative.Power",
+        "Tautology.RealDerivative.Taylor.LHopitalCore",
+        "Tautology.RealDerivative.Taylor.Peano",
+        "Tautology.RealFunction.ConvexInverse",
+        "Tautology.RealFunction.Curve.CantorStaircase.Continuity",
+        "Tautology.RealFunction.Curve.CantorStaircase.Gaps",
+        "Tautology.RealFunction.Elementary.ExpAlgebra",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.ExpAlgebra",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.ExpContinuity",
+        "Tautology.RealFunction.Elementary.Route.EulerLimit.LogConvergence",
+        "Tautology.RealFunction.IntervalPartition.Gauge",
+        "Tautology.RealFunction.Trigonometric.Derived.Basic",
+        "Tautology.RealIntegral.EqualPartition.AdditivityGrid",
+        "Tautology.RealIntegral.HenstockKurzweil.AbsoluteContinuity",
+        "Tautology.RealIntegral.HenstockKurzweil.Core.HenstockLemma.Subpartition",
+        "Tautology.RealIntegral.HenstockKurzweil.NullModification",
+        "Tautology.RealIntegral.Riemann.Boundary.Volterra",
+        "Tautology.RealIntegral.Riemann.Core.Congruence",
+        "Tautology.RealIntegral.Riemann.Core.Darboux.GapOrder",
+        "Tautology.RealIntegral.Riemann.Core.Darboux.IntegralConvergence",
+        "Tautology.RealIntegral.Riemann.Core.Darboux.MeshCombinatorics",
+        "Tautology.RealIntegral.Riemann.Proper.LebesgueCriterion.AlmostEverywhereZero",
+        "Tautology.RealSequence.Mul",
+        "Tautology.RealTopology.RationalBasis",
+    }
+)
+EXTERNAL_NESTED2_MODULES = frozenset(
+    {
+        "BHPT.AtomDecompDyadic",
+        "BHPT.AtomDecompQscale",
+        "BHPT.BinaryInput",
+        "BHPT.CoinValid",
+        "BHPT.ForestPruning",
+        "BHPT.GraphPruneLeaves",
+        "BHPT.OrientationSelect",
+        "BHPT.PathChestAssignment",
+        "BHPT.PathChestCalibration",
+        "BHPT.PathChestColumn",
+        "BHPT.PathChestScale",
+        "BHPT.PathChestSequential",
+        "BHPT.PinMergeRead",
+        "BHPT.RatBounds",
+        "BHPT.SmallCoreAnchor",
+        "BHPT.SmallCoreAnchorMass",
+        "BHPT.SmallCoreConflict",
+        "BHPT.SmallCoreExceptionalCellBalance",
+        "BHPT.SmallCoreExceptionalCellRoster",
+        "BHPT.SmallCoreForest",
+        "BHPT.SmallCoreForestChoices",
+        "BHPT.SmallCoreForestOrder",
+        "BHPT.SmallCoreForestPalette",
+        "BHPT.SmallCoreHalfRows",
+        "BHPT.SmallCorePartialColoring",
+        "BHPT.SmallCoreRowHall",
+        "ErdosPosa.DenseRetirement",
+        "ErdosPosa.ExchangeTheorem",
+        "ErdosPosa.ExpanderBall",
+        "ErdosPosa.Grid",
+        "ErdosPosa.GridCopies",
+        "ErdosPosa.Incidence",
+        "ErdosPosa.Reduction",
+        "ErdosPosa.Retirement",
+        "ErdosPosa.Revised",
+        "ErdosPosa.Spanning",
+        "MathEconLib.Matching.Classical.Marriage.Existence",
+        "Pivot.Chain.ArcMark",
+        "Pivot.Chain.EndsPair",
+        "Pivot.Chain.Excursion",
+        "Pivot.Chain.FrozenRows",
+        "Pivot.Chain.Induction",
+        "Pivot.Chain.Internal",
+        "Pivot.Chain.InwardEnds",
+        "Pivot.Chain.Mixed",
+        "Pivot.Chain.PairRepair",
+        "Pivot.Chain.Pairing",
+        "Pivot.Chain.Predecessor",
+        "Pivot.Chain.Replacement",
+        "Pivot.Chain.Reset",
+        "Pivot.Chain.RimBlue",
+        "Pivot.Chain.RimRed",
+        "Pivot.Chain.Runs",
+        "Pivot.Chain.Simplify",
+        "Pivot.Chain.Splice",
+        "Pivot.Local.Aperture",
+        "Pivot.Local.Chord",
+        "Pivot.Local.ColourBlocks",
+        "Pivot.Local.ColourOrder",
+        "Pivot.Local.Parity",
+        "Pivot.Local.Path",
+        "Pivot.Local.SingleImage",
+        "Pivot.Local.Strip",
+        "Pivot.Local.TailDetour",
+        "Pivot.Snake",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1648,6 +1775,8 @@ COMPILED_MODULES = (
     | TAUTOLOGY_FINAL_MODULES
     | EXTERNAL_NESTED_MODULES
     | TAUTOLOGY_NESTED_MODULES
+    | EXTERNAL_NESTED2_MODULES
+    | TAUTOLOGY_NESTED2_MODULES
 )
 
 
@@ -1681,7 +1810,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES:
         # These pinned Lean 4.30 libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
