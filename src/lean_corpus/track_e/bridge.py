@@ -3443,6 +3443,31 @@ CLASSFIELD_VOLUME_MODULES = frozenset(
         "Nyll.ValuedFieldTheory.Valuation.Subring.DirectedFieldUnion",
     }
 )
+INFINITARY_NATIVE_MODULES = frozenset(
+    {
+        "InfinitaryCombinatorics.Bridges.Palomar.Tools",
+        "InfinitaryCombinatorics.Forcing.Boolean.Ground",
+        "InfinitaryCombinatorics.Forcing.Boolean.Names",
+        "InfinitaryCombinatorics.Foundations.AlmostContainment",
+        "InfinitaryCombinatorics.Foundations.OrdinalLadders",
+        "InfinitaryCombinatorics.Invariants.CountableSplitting",
+        "InfinitaryCombinatorics.Invariants.Splitting",
+        "InfinitaryCombinatorics.Invariants.SplittingBounds",
+        "InfinitaryCombinatorics.MAD.FamilyIdeal",
+        "InfinitaryCombinatorics.MAD.FinIntersection",
+        "InfinitaryCombinatorics.MAD.FinIntersectionCountable",
+        "InfinitaryCombinatorics.MAD.FinIntersectionLower",
+        "InfinitaryCombinatorics.MAD.SeparabilityCore",
+        "InfinitaryCombinatorics.Partitions.Bracket",
+        "InfinitaryCombinatorics.Partitions.DirectedColoring",
+        "InfinitaryCombinatorics.Partitions.DisjointType",
+        "InfinitaryCombinatorics.Partitions.FirstDifference",
+        "InfinitaryCombinatorics.Partitions.OrdinalTypes",
+        "InfinitaryCombinatorics.Partitions.PairColoring",
+        "InfinitaryCombinatorics.Partitions.PairPartition",
+        "InfinitaryCombinatorics.Partitions.StrongColoringCore",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -3475,6 +3500,7 @@ COMPILED_MODULES = (
     | DIFFERENTIAL_NATIVE_MODULES
     | DIFFERENTIAL_SCALE_MODULES
     | DIFFERENTIAL_VOLUME_MODULES
+    | INFINITARY_NATIVE_MODULES
     | TAUTOLOGY_NESTED2_MODULES
 )
 

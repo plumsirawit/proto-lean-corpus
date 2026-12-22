@@ -426,3 +426,11 @@ def test_audited_classfield_volume_exact_modules():
     assert not bridge.CLASSFIELD_VOLUME_MODULES & (bridge.CLASSFIELD_MODULES | bridge.CLASSFIELD_PARTIAL_MODULES)
     for module in bridge.CLASSFIELD_VOLUME_MODULES:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_infinitary_native_exact_modules():
+    assert len(bridge.INFINITARY_NATIVE_MODULES) == 21
+    assert digest(sorted(bridge.INFINITARY_NATIVE_MODULES)) == "177ff09a3a51d6dd5c389034a522aeea4797e78f87d7700b5ddbcc1e5eb6adc8"
+    assert bridge.INFINITARY_NATIVE_MODULES <= bridge.COMPILED_MODULES
+    for module in bridge.INFINITARY_NATIVE_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])
