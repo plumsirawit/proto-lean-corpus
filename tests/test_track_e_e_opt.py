@@ -32,3 +32,9 @@ def test_replay_comparison_checks_semantic_fields():
     assert e_opt.same_replay(a, b) == 'disagree'
     b['error'] = 'held'
     assert e_opt.same_replay(a, b) == 'unresolved'
+
+
+def test_unavailable_metrics_remain_visible():
+    result = e_opt.measured_call_costs([{'cpu_s': 1.2, 'peak_rss_kib': 17}, None,
+                                       {'cpu_s': None, 'peak_rss_kib': None}])
+    assert result == {'cpu': 1.2, 'rss': 17, 'unpriced_calls': 2}

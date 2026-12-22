@@ -24,6 +24,14 @@ def same_replay(a, b):
     return "match" if all(a[key] == b[key] for key in SEMANTIC_FIELDS) else "disagree"
 
 
+def measured_call_costs(costs):
+    """Keep unavailable child metrics visible. Service cgroup CPU is authoritative."""
+    measured_cpu = [c["cpu_s"] for c in costs if c and isinstance(c.get("cpu_s"), (int, float))]
+    measured_rss = [c["peak_rss_kib"] for c in costs if c and isinstance(c.get("peak_rss_kib"), (int, float))]
+    return dict(cpu=sum(measured_cpu), rss=max(measured_rss, default=None),
+                unpriced_calls=len(costs)-len(measured_cpu))
+
+
 @contextmanager
 def ledger(path):
     path = Path(path)

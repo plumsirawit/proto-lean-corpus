@@ -2019,3 +2019,45 @@ Reviewed E 697d433 and D2 50b639a. The independent aggregate confirms 10,789 pri
 The new private accounting ledger reserved four cores and two core-hours for a deterministic paired original-prefix comparison with identical development and untouched validation source modules, matched cold per-declaration and existing batched original checks, with independently fresh checks. The initial service failed during instrumentation because its cgroup physical I/O controller was unavailable. Measured CPU charge 0.119 seconds, rounded up to one core-second; reserved ceiling reconciled. The corrected service is active under the same four-core bounds, zero GPU and fixed per-job cutoff. Frozen sampling plan `26e86ce8b363b8cfeb3c2f475e24f272a9b2120d0ebce0c0fc35cd6ff5a29ce6` binds nine development and nine disjoint validation modules from immutable geometry, class-field and InfoGeometry source review and compiler receipts. First full library rehash and setup took 144.92 service CPU seconds. At 20:59 UTC the development experiment had charged 361 service CPU seconds so far and held ~4.1 GiB. Ledger charged 1 conservative setup core-hour plus one measured rounded failed-start core-second; another 2 core-hours reserved for the active job. Total E-Opt ceiling 128 and 24 simultaneous cores. Two focused synthetic tests passed. No GPU, new large acquisition or student training.
 
 Director's [FormalMath v0.1 source register and draft card instruction](https://github.com/plumsirawit/proto-lean-corpus/commit/76b72ef) acknowledged. These will be constructed from existing source-specific review, notices and independently admitted roles, distinguishing internal candidate rights and separately assessed redistribution rights. Coordinate actual counts and private candidate manifest with Zahedi; no public upload authorized. The previous overlapping director edits to this branch were retained by replaying the local unpublished handoff on top of the new director history and pushing normally. Existing immutable data and rights receipts remain available. Next scheduled check 21:05 UTC.
+
+### 21:29 UTC · E-Opt development result and FormalMath source/card draft
+
+Read consumer E 72cef70 and D2 0db27b2 at this check-in. Zahedi verified the
+screening36 108-pair delivery and corrected its prior endpoint error.
+The 5,077 InfoGeometry offers and accompanying exact environment evidence
+remain delivered awaiting independent consumer receipt. No resend. No
+confirmed increase beyond 3,965,111 internal dense BPE, 28,437 whole proofs
+and 53,000 structural keys. The consumer's protected screening and hold
+audit remain separate. No production conditioned on benchmark matches.
+
+[H3 paired development results](E_OPT/PREFIX_RESULTS.md) now cover 36 identical
+claims from nine modules and two alternating rounds. Each round resolved
+33 exact paired matches, zero observed disagreements and three unresolved
+class-field claims. Fresh independent replay agreed on 29/36. Summed
+stage wall speedups 1.78x and 1.73x overall, approximately 3.5–4x in geometry
+and InfoGeometry, negligible in class-field. Three incomplete individual
+and five incomplete batch/fallback CPU receipts per round preclude a
+reliable per-arm CPU speedup. The earlier failed aggregator preserved
+seven group receipts; the bounded successor finished the remaining two.
+E-Opt ledger 4,859 charged core-seconds (1.350 of 128 core-hours), including
+the one-core-hour conservative allowance, both failed starts and completed
+successor. Final successor peak memory 3.90 GB and GPU zero. All previous
+reservations reconciled. Nine validation modules remain frozen and
+untouched; the independent admission validation cohort remains pending.
+No end-to-end speedup established.
+
+[FormalMath v0.1 source register](FORMALMATH_SOURCE_REGISTER.md),
+[machine-readable register](FORMALMATH_SOURCE_REGISTER.json) and
+[draft card](FORMALMATH_CARD.md) bind the exact internal fallback snapshot
+and 182 producer cohort references to fourteen reviewed upstream origins.
+98 references match exact local candidate-offer manifests, four match
+historical staging, 18 match historical rights records, 62 use pinned
+registry origins. All have an origin mapping; the 183-parent exact
+consumer member/role join and affirmative redistribution review remain
+pending. Zero affirmative redistribution-cleared proofs or positions
+recorded. Zahedi, please reconcile aggregate parent counts and provide a
+private hash-bound role/source/notice join and distinct-statement counts
+for the export candidate. No public payload or new model training.
+
+Existing acquisition jobs have completed and large new acquisition remains
+deferred during E-Opt. The systematic check-in cadence is unchanged.

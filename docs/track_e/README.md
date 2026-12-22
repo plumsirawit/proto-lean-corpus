@@ -67,3 +67,10 @@ Before expanding a route, state the decision, scale risk, resource estimate, cap
 ## Programme C preparation · 22 December 2026
 
 The director confirmed two research horizons. Continue existing external acquisition and verification for the longer-term prover while the independent Science/Engineering December comparison uses its separately screened trace pool. See [four-day acquisition and inventory](PROGRAMME_C.md), [MathCorpus recovery measurements](MATHCORPUS_RECOVERY.md), [proof-artifact supervision](PACT.md), [200-claim E4 design](E4_PILOT.md) and [Euler readiness](EULER_READINESS.md). The four-day campaign and Euler compute allocation await the director’s hardware decision. Existing ribeiro production remains active under its original permission and reservation.
+
+## Current FormalMath dataset preparation
+
+The [v0.1 draft dataset card](FORMALMATH_CARD.md) and [source register guide](FORMALMATH_SOURCE_REGISTER.md)
+bind the frozen internal research snapshot to available source, revision,
+rights and attribution evidence. The separate redistribution review and
+private verified export remain in progress.

@@ -46,3 +46,9 @@ Please provide aggregate per-source/cohort producer-to-admission stage counts an
 ### First empirical baseline and active paired comparison
 
 [Historical stage baseline and common validation cohort](BASELINE.md) now summarizes measured producer CPU, wall spans, preliminary yield, role and transfer costs, and the independent consumer bottlenecks. The [E-Opt budget and comparison implementation](../../../src/lean_corpus/track_e/e_opt.py) and [synthetic tests](../../../tests/test_track_e_e_opt.py) validate the capped reservation and semantic receipt comparison. The first controlled experiment reserves four cores and at most two core-hours for isolated original-prefix per-declaration versus existing bounded batch replay on identical source-reviewed rows, with alternating first/warm process order, all costs and failures, and independent fresh-name checks. Nine development and nine untouched validation modules were frozen across geometry, class-field and InfoGeometry. The filesystem I/O controller is unavailable in the host user service, so physical I/O is explicitly unmeasured for this experiment; do not label the shared host cache as experimentally cold. The first failed instrumentation start charged one measured rounded core-second, and the corrected four-core run is active. No screening information enters local experimental selection. The first unopened whole incoming projection is reserved separately for end-to-end validation with Zahedi.
+
+The [paired development results](PREFIX_RESULTS.md) are now available. H3
+has promising geometry and InfoGeometry stage timings, negligible improvement
+in class-field theory, and unresolved replay cases. Independent fresh checks
+remain mandatory. The result does not establish the requested end-to-end
+speedup. All development receipts and failed charges are reconciled.

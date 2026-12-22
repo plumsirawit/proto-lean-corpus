@@ -1,0 +1,91 @@
+# LVR-FormalMath v0.1 · preliminary dataset card
+
+Draft, 22 December 2026. This describes a frozen internal research corpus
+and the proposed independently rights-reviewed private dataset candidate.
+It is an engineering and provenance report, with public aggregate metadata
+only. Dataset publication and weight publication require separate authorization.
+The release-oriented license decisions are internal policy and subject to final
+rights review.
+
+## Intended use and contents
+
+Formal Lean mathematical language modelling and whole-proof supervision
+for research on a randomly initialized Lean theorem prover under Hypothesis B-F2.
+The internal consumer snapshot has source-language modelling, whole-proof
+and overlapping proof-segment roles. Student-facing data contain formal
+mathematical representations and structured control markers. Natural language
+may enter eligible offline acquisition and production only. The proposed
+candidate will preserve original eligible statements and proof pairs, record
+the exact environment for replay, and retain source and attribution evidence
+in a separate audit layer.
+
+| Frozen internal inventory | Count |
+|---|---:|
+| Unique dense BPE content positions across admitted roles | 3,965,111 |
+| Structural type keys across roles | 53,000 |
+| Source LM records | 41,095 |
+| Source LM positions including controls | 4,006,206 |
+| Whole proof records | 28,437 |
+| Whole proof answer positions excluding EOS | 1,414,034 |
+| Whole proof labelled positions including EOS | 1,442,471 |
+| Whole proof total positions | 3,056,736 |
+| Overlapping segment records | 2,237 |
+| Segment answer / labelled / total positions | 138,244 / 140,481 / 347,796 |
+| Distinct answer artifacts | 24,298 |
+| Immutable internal parent chunks | 304 |
+| Internal lineage parents | 183 |
+| Affirmatively redistribution-cleared proof records and dense positions | 0 / 0 |
+
+Role counts overlap. They must never be added as unique mathematical
+knowledge or unique dense token supply. Prospective published-candidate distinct
+statements and theorem families are unmeasured pending the exact export join.
+There are no admitted transition/action or teacher-generated proof roles in
+this fallback. The prior consumer internal fallback passed readback of two
+copies. Export-specific proof replay has yet to begin.
+
+Snapshot SHA-256 `d30645f2163191db75fb98915383fb0b7a0fbe8c0e4d2bfde0fa5fa4e56590ff`.
+Tokenizer SHA-256 `ba0fff413f070dc7dcc10d9cd7b2b9b29881234e78c9708ca9045403ca7d8a66`.
+Consumer registry SHA-256 `10ec34f418ac7bb3f3d27600b1c9a1e01c2f06fb794873f1fc85345774141738`.
+
+## Source and transformation policy
+
+See the [machine-readable source register](FORMALMATH_SOURCE_REGISTER.json)
+and [source register guide](FORMALMATH_SOURCE_REGISTER.md) for source pins,
+producer cohorts, rights evidence levels and the remaining parent joins.
+Source acquisition covers standard Lean and Mathlib material and independent
+mathematical libraries including number theory, economics, geometry, logic,
+set theory and mathematical foundations. The independent source-specific
+evidence is retained, including exact source revisions, file hashes, licenses,
+notice text, author attribution, modifications, compiler and dependency
+identities and known AI or teacher contributions. Full per-record rights,
+lineage and proof verification receipts remain private. The historical base and
+any source-only declaration require the same affirmative per-record release
+review as proof roles.
+
+Source-local projection extracts Lean declarations using parser-bound outer
+value and statement ranges, removes comments and prose from student-facing
+surfaces, and preserves the proof and type with exact source binding. Fresh
+renaming may be used inside independently reconstructed verification only.
+Source code, notices, proof texts, teacher logs, token sequences, and transfers
+stay private. A compatible student surface does not grant redistribution
+rights, and root licensing does not settle nested source obligations.
+
+## Validation, splits and limitations
+
+The consumer owns independent isolated verification, statement and structural
+family deduplication, protected benchmark exclusion, and release review.
+Ribeiro supplies complete source-cohort evidence and never accesses protected
+sets. The independent benchmark scoring remains sealed. The prospective
+candidate is train-only with family grouping; any future public split needs
+a separately reviewed deterministic partition and leakage audit. Exact
+candidate membership requires the consumer's parent/role join and immutable
+export receipt. A sample replay with source revision, statement type and
+proof body equality and approved axioms is pending. Export-specific sample
+size is currently zero. No new training or release was authorized by the
+dataset preparation decision.
+
+The broad internal source inventory is a useful starting point for review.
+There are zero affirmative redistribution grants yet; this means review is
+pending and does not establish that every record is ineligible. Any
+unresolved origin, nested grant, attribution or replay remains held for the
+proposed candidate independently of its historical internal admission.
