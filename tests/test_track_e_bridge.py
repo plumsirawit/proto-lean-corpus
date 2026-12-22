@@ -270,3 +270,11 @@ def test_james_expansion_is_disjoint_from_the_pilot():
     assert digest(sorted(modules)) == "4357d9eba609ac1169b4d5c1ff07a26f982ebe5956cf3e698c1773d1110bb889"
     assert modules.isdisjoint(bridge.JAMES_PILOT_MODULES)
     assert modules <= bridge.COMPILED_MODULES
+
+
+def test_tautology_pilot_exact_modules():
+    modules = bridge.TAUTOLOGY_PILOT_MODULES
+    assert len(modules) == 16
+    assert digest(sorted(modules)) == "965c2db40677d80f032115677c1c8dc2145e2182dbb7fb7cbbd0bf9eedfe8ba5"
+    assert all(m.startswith("Tautology.") for m in modules)
+    assert modules <= bridge.COMPILED_MODULES

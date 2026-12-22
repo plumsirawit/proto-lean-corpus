@@ -1067,6 +1067,26 @@ JAMES_EXPANSION_MODULES = frozenset(
         "Pivot.Segment",
     }
 )
+TAUTOLOGY_PILOT_MODULES = frozenset(
+    {
+        "Tautology.Foundation.Cardinal.Countable",
+        "Tautology.Foundation.Cardinal.Finite",
+        "Tautology.Foundation.Cardinal.Maps",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Mul",
+        "Tautology.RealBootstrap.Abs",
+        "Tautology.RealBootstrap.Lattice",
+        "Tautology.RealBootstrap.OrderAlgebra",
+        "Tautology.RealBootstrap.SupremumTools",
+        "Tautology.RealCompactness.ClosedInterval.AccumToSeq",
+        "Tautology.RealConnectedness.Connected",
+        "Tautology.RealSequence.BaseExpansionDigits",
+        "Tautology.RealSequence.BaseExpansionExistence",
+        "Tautology.RealSequence.Subsequence",
+        "Tautology.RealTopology.Closed",
+        "Tautology.RealTopology.Intervals",
+        "Tautology.RealTopology.Subspace",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1081,6 +1101,7 @@ COMPILED_MODULES = (
     | MATHLIB_PARALLEL_BUILD
     | JAMES_PILOT_MODULES
     | JAMES_EXPANSION_MODULES
+    | TAUTOLOGY_PILOT_MODULES
 )
 
 
