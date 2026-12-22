@@ -37,6 +37,10 @@ def inspect(
         **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
         **(dict(address_space_limit=address_space_limit) if address_space_limit is not None else {}),
     )
+    return _receipt(output, cost, source, name, legacy_module, semantic_module)
+
+
+def _receipt(output, cost, source, name, legacy_module, semantic_module):
     require(
         output.startswith("TRACK_E ")
         and output.count("\n") == 1
@@ -76,6 +80,48 @@ def inspect(
         proof_refs=sorted(result["proof_refs"]),
         uses=[],
     )
+
+
+def inspect_batch(tools, source, targets, libs=(), *, semantic_module=None,
+                  address_space_limit=None):
+    """Check original declaration prefixes in one clean compiler invocation."""
+    raw = source.encode()
+    require(
+        0 < len(targets) <= 32 and "\0" not in source
+        and all(type(stop) is int and 0 < stop <= len(raw)
+                and re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name)
+                for stop, name in targets)
+        and [stop for stop, _ in targets] == sorted({stop for stop, _ in targets})
+        and targets[-1][0] == len(raw),
+        "invalid batch request",
+    )
+    request = ",".join(f"{stop}:{name}" for stop, name in targets)
+    output, cost = cold.run(
+        tools, request + "\n" + source, libs,
+        compact_stack=True, observation="batch",
+        **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
+        **(dict(address_space_limit=address_space_limit) if address_space_limit is not None else {}),
+    )
+    lines = output.splitlines(keepends=True)
+    require(len(lines) == len(targets), "incomplete batch output")
+    batch = dict(
+        source=sha(source), targets=[list(target) for target in targets],
+        output=sha(output), cost=cost, implementation=pins(),
+        batch_frontend=file_hash(Path(__file__).with_name("BatchInspectMain.lean.inc")),
+        semantic_module=semantic_module, uses=[],
+    )
+    per_record = dict(
+        cost,
+        wall_s=cost["wall_s"] / len(targets),
+        cpu_s=cost["cpu_s"] / len(targets),
+        allocation="equal share of measured batch",
+        batch_receipt=digest(batch),
+    )
+    records = [
+        _receipt(line, per_record, raw[:stop].decode(), name, None, semantic_module)
+        for line, (stop, name) in zip(lines, targets, strict=True)
+    ]
+    return records, batch
 
 
 def paired(original, fresh):

@@ -4239,6 +4239,111 @@ YESMETA_VOLUME_MODULES = frozenset(
         "YesMetaZFC.SetTheory.KP.OrdinalCore",
     }
 )
+AXEL_RESEARCH_MODULES = frozenset(
+    {
+        "AnalyticOverlaps.SlotEntropy",
+        "AtomPerturbations.PowerDivisors",
+        "BarrierPhase.Law",
+        "BooleanReplicas",
+        "BooleanThreshold.BinaryLaw",
+        "BoundedIncidence",
+        "ChainDynamics.Transfer",
+        "CommonExtrema.Profile",
+        "CommonExtrema.Step",
+        "CompactOrbit.Orbit",
+        "ConditionalPowers.Coarea",
+        "ContactProfiles.Section",
+        "CutOverlaps.Peak",
+        "DependentRotations.WeightedSample",
+        "EarlySaturation.Cells",
+        "EightPlanes",
+        "EntropyIncrements.Heat.Posterior",
+        "EvenCotangentTop.Paths",
+        "ExactProfiles.Masks",
+        "FiniteContacts.Paths",
+        "GaussianPins.Series",
+        "HighDegree.Twelve",
+        "HolomorphicSpectra.Values",
+        "InterpolationHeight.Transfer",
+        "JointRank.Flags",
+        "LocalPollard.PeriodicScoreFixed",
+        "LocalizedPerturbations",
+        "MobiusOverlaps.FiniteTable",
+        "MultiplicativeConvolutions.FirstClockCut",
+        "NonicTraces.Taylor",
+        "PeakFlat.EuclideanGrid",
+        "PhaseDetection.TensorContraction",
+        "PhaseLattices",
+        "PinnedFourier.RecordsTree",
+        "PlaneTraces.Length",
+        "PrimeFermat",
+        "QuadraticRank.Profile",
+        "QuarterGap.Law",
+        "QuinticTangents.Identities",
+        "QuinticTrees",
+        "QuinticZooms",
+        "RealMultipliers.Windows",
+        "SecantThresholds",
+        "SectionPrograms",
+        "SemifieldMarkers.FourierMixing",
+        "SemigroupLimits.CircleAverage",
+        "SeparatedIndicators.Slope",
+        "SepticQuadrics",
+        "SexticContacts",
+        "SharpRemainder.GapExit",
+        "SidonPeaks.FieldTower",
+        "SidonSextics.Sextic",
+        "SidonTransfer.AffineShell",
+        "SmoothDeformations",
+        "SpectralSampling.Law",
+        "TableFrequencies.Orthants",
+        "TranscendentalSlopes",
+        "TrigonometricGaps.DualFinite",
+        "TruncatedEntropy",
+        "TruncatedEntropy.Lower",
+        "TwoIndicators.Norm",
+        "UltrametricModuli",
+        "WeightedSpectrum.AffineWords",
+        "WindowProducts",
+    }
+)
+AXEL_OVERLAPS_MODULES = frozenset(
+    {
+        "AffineOverlap.BallBudget",
+        "AffineOverlap.Dispersion",
+        "AffineOverlap.Dyadic",
+        "AffineOverlap.TailBudget",
+        "DiagonalDimension.Chain",
+        "DiagonalDimension.Kraft",
+        "DiagonalDimension.Posterior",
+        "DiagonalDimension.Support",
+        "DiagonalOverlap.Backward",
+        "DiagonalOverlap.Band",
+        "DiagonalOverlap.Choice",
+        "DiagonalOverlap.Expand",
+        "DiagonalOverlap.Mean",
+        "DiagonalOverlap.Offset",
+        "DiagonalOverlap.Refresh",
+        "DiagonalOverlap.Selection",
+        "DiagonalOverlap.Stack",
+        "DiagonalOverlap.Triangle",
+        "DiagonalOverlap.Window",
+        "PadicOverlap.Cover",
+        "PadicOverlap.EntropyBound",
+        "PadicOverlap.Masks",
+        "PadicOverlap.Mistakes",
+        "PadicOverlap.Product",
+        "PadicOverlap.Sample",
+        "RealOverlap.Areas",
+        "RealOverlap.FluxIntegral",
+        "RealOverlap.Odds",
+        "RealOverlap.Predictor",
+        "RealOverlap.Quantile",
+        "RealOverlap.TestArea",
+        "RealOverlap.TestIntegral",
+        "RealOverlap.Threshold",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -4275,6 +4380,8 @@ COMPILED_MODULES = (
     | INFINITARY_NATIVE_MODULES
     | YESMETA_NATIVE_MODULES
     | YESMETA_VOLUME_MODULES
+    | AXEL_OVERLAPS_MODULES
+    | AXEL_RESEARCH_MODULES
     | INFINITARY_YESMETA_MODULES
     | TAUTOLOGY_NESTED2_MODULES
 )
@@ -4310,7 +4417,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES | AXEL_RESEARCH_MODULES | AXEL_OVERLAPS_MODULES:
         # These pinned libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.

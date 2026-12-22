@@ -117,12 +117,21 @@ def validate(source, file, raw, path):
         require(library.screen(raw.decode()) == "permissive_candidate", "source drift")
         return
     scope = MIT_SCOPES.get(source["origin"])
+    scope_path = path
+    if source["origin"] in (AXEL_RESEARCH_ORIGIN, AXEL_OVERLAPS_ORIGIN):
+        # Lake's srcDir is formal. Receipts may use a module-relative path,
+        # but the source grant remains bound to its exact upstream path.
+        scope_path = file.get("upstream_path", "")
+        require(
+            scope_path in (path, "formal/" + path),
+            "unbound formal source anchor",
+        )
     require(
         file["license"] == "MIT"
         and scope is not None
         and source["revision"] == scope[0]
         and source["license"] == scope[1]
-        and scope[2].fullmatch(path)
+        and scope[2].fullmatch(scope_path)
         and file["notice"] == ""
         and file["review"] == "candidate"
         and not EXTRA_RIGHTS.search(raw.decode()),

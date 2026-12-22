@@ -28,6 +28,7 @@ def test_exact_external_mit_candidate_scope(origin, revision, grant, path):
         "license": "MIT",
         "review": "candidate",
         "notice": "",
+        "upstream_path": path,
         "uses": [],
     }
     source_review.validate(source, file, raw, path)
@@ -46,6 +47,18 @@ def test_axel_formal_scope_excludes_manuscripts_and_protected_paths():
     for path in ("papers/Example.lean", "formal/Example/Benchmark/Hidden.lean",
                  "formal/Tests.lean", "formal/Example/miniF2F.lean"):
         assert not source_review.AXEL_SCOPE.fullmatch(path)
+
+
+def test_axel_module_relative_anchor_is_bound_to_formal_srcdir():
+    raw = b"theorem fixture : True := by trivial"
+    source = dict(origin=source_review.AXEL_RESEARCH_ORIGIN,
+                  revision=source_review.AXEL_RESEARCH_REVISION,
+                  license=source_review.AXEL_GRANT)
+    file = dict(sha256=library.sha(raw.decode()), license="MIT", review="candidate",
+                notice="", upstream_path="formal/Example/Construction.lean", uses=[])
+    source_review.validate(source, file, raw, "Example/Construction.lean")
+    with pytest.raises(ValueError):
+        source_review.validate(source, file, raw, "Other/Construction.lean")
 
 
 def test_inherited_native_apache_grant_is_scoped_to_verified_root_notice():

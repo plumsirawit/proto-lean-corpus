@@ -471,3 +471,21 @@ def test_yesmeta_volume_modules_exact_scope():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_axel_research_modules_exact_scope():
+    modules = bridge.AXEL_RESEARCH_MODULES
+    assert len(modules) == 64
+    assert digest(sorted(modules)) == "39d69c297ec9a344eaefe33ed0a44ee7b6250d5227300a9de6d1eb913b56a3fa"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_axel_overlaps_modules_exact_scope():
+    modules = bridge.AXEL_OVERLAPS_MODULES
+    assert len(modules) == 33
+    assert digest(sorted(modules)) == "b6b09a3f0b92a0d6abecff1d589cdff7ba60b711e712cd3dce7a6d321b42cdc2"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")

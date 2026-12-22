@@ -44,7 +44,7 @@ def run(
         raise ValueError("invalid checker address-space limit")
     if observation is not None:
         if (
-            observation not in ("prefix", "candidate", "definitions")
+            observation not in ("prefix", "candidate", "definitions", "batch")
             or structural
             or boundaries
             or legacy_module is not None
@@ -151,6 +151,17 @@ def run(
                 )
                 driver = Path(directory) / "Inspect.lean"
                 driver.write_text(template.replace("-- INSERT TAGGED ENCODER", encoder))
+            if observation == "batch":
+                base = Path(__file__).resolve().parent
+                original = (base / "Inspect.lean").read_text()
+                marker = "\nunsafe def main : IO Unit := do\n"
+                if original.count(marker) != 1:
+                    raise ValueError("structural collector mismatch")
+                driver = Path(directory) / "BatchInspect.lean"
+                driver.write_text(
+                    original.split(marker, 1)[0] + "\n"
+                    + (base / "BatchInspectMain.lean.inc").read_text()
+                )
             if legacy_module is not None:
                 from .legacy import driver as expand
 
