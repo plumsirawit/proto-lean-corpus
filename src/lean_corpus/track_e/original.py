@@ -200,6 +200,13 @@ _EXTERNAL_APACHE_REVIEWS = {
 
 
 _EXTERNAL_MIT_REVIEWS = {
+    "e-screen-axeloverlapsexpansion-20261222-01": (
+        "87f4f7800aaddd821b17bf935b8e8be928e20192b025f2347a9827f64e69c4e5",
+        source_review.AXEL_OVERLAPS_ORIGIN,
+        source_review.AXEL_OVERLAPS_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
     "e-screen-axelresearchpilot-20261222-01": (
         "18641fe8ba7e2fcfa2b7e7352b353cf824fad3f72dd00ccbad64d5a860dc578f",
         source_review.AXEL_RESEARCH_ORIGIN,
@@ -481,6 +488,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-axeloverlapsexpansion-20261222-01": (
+        "10fcc9e84e891fc70e694135a4fe9271843704fe439e89acfcccea9aa10cc68d",
+        "4ab23c622df06e2260bacc08b32fdb09fbdffc1a8e019b87258c3bb7a8b8d8fa",
+        661,
+        661,
+        0,
+        140,
+    ),
     "e-screen-differentialbreadth-20261222-01": (
         "4f5c590b347403ac66f54980420352670ea6de4288e3652c5719f9df7b942083",
         "b06bd59b81a11bd524fb8378f7d7c3e20591038618827863602f56b236dccb0b",

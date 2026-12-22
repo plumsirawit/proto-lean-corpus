@@ -337,6 +337,7 @@ def test_native_mit_lineage_binds_original_formal_directory(monkeypatch):
     assert {name: original._SCOPES[name][5] for name in original._EXTERNAL_MIT_REVIEWS} == {
         batch: 61,
         "e-screen-axeloverlapspilot-20261222-01": 4,
+        "e-screen-axeloverlapsexpansion-20261222-01": 140,
     }
     path = "SampleAlgebra/Proof.lean"
     file = dict(license="MIT", sha256="a" * 64, upstream_path="formal/" + path)
