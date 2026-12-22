@@ -132,7 +132,7 @@ def prepare(stage, crosswalk, sources, acquired):
         require(
             not library.UNSAFE.search(head + body)
             and body.strip()
-            and library.START.match(head),
+            and library.PROOF_START.match(head),
             "unsafe surface",
         )
         loc = f"{path}#{start}-{end}"

@@ -12,8 +12,10 @@ private partial def ranges (s : Syntax) : Array (Nat × Nat) := Id.run do
 private partial def declaration (cmd : Syntax) : IO Syntax := do
   if cmd.getKind == ``Parser.Command.«in» && cmd[2].getTailPos? == cmd.getTailPos? then
     return ← declaration cmd[2]
-  unless cmd.getKind == ``Parser.Command.declaration &&
-      cmd[1].getKind == ``Parser.Command.theorem &&
+  let isLemma := cmd.getKind == Name.mkSimple "lemma"
+  unless (cmd.getKind == ``Parser.Command.declaration || isLemma) &&
+      (cmd[1].getKind == ``Parser.Command.theorem ||
+        (isLemma && cmd[1][0].isAtom && cmd[1][0].getAtomVal == "lemma")) &&
       cmd[1][3].getKind == ``Parser.Command.declValSimple &&
       cmd[1][3][0].getAtomVal == ":=" &&
       cmd[1][3][1].getTailPos? == cmd.getTailPos? do

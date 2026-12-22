@@ -35,7 +35,7 @@ def parse(raw: bytes, output: str):
             start, end = span
             require(
                 prior <= start < end <= len(raw)
-                and raw[start : start + 7] == b"theorem",
+                and raw.startswith((b"theorem", b"lemma"), start),
                 "invalid equation",
             )
             by_end[end] = span
@@ -44,7 +44,7 @@ def parse(raw: bytes, output: str):
         start, assign, after, term, end = span
         require(
             prior <= start < assign < after <= term < end <= len(raw)
-            and raw[start : start + 7] == b"theorem"
+            and raw.startswith((b"theorem", b"lemma"), start)
             and raw[assign:after] == b":=",
             "assignment mismatch",
         )
@@ -60,7 +60,7 @@ def outer_proposals(raw: bytes, module: str, output: str, *, nested_only=False):
             continue
         start, assign, after, term, stop = span
         decl = raw[start:stop].decode()
-        match = library.START.match(decl)
+        match = library.PROOF_START.match(decl)
         if (
             not match
             or (nested_only and decl.count(":=") < 2)
@@ -97,7 +97,7 @@ def nested_proposals(raw: bytes, module: str, output: str):
 def reconcile(raw: bytes, row, by_end):
     start, stop = row["offsets"]
     decl = raw[start:stop].decode()
-    match = library.START.match(decl)
+    match = library.PROOF_START.match(decl)
     require(
         match
         and row["name"].split(".")[-1] == match["name"]
@@ -112,7 +112,7 @@ def reconcile(raw: bytes, row, by_end):
     thm, assign, after, term, end = span
     require(
         start <= thm
-        and thm == start + decl[: match.start("name")].encode().rindex(b"theorem ")
+        and thm == start + len(decl[: match.start("keyword")].encode())
         and end == stop
         and not raw[after:term].strip()
         and sha(raw[after:end].decode()) == row["body"]

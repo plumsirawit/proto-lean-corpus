@@ -31,8 +31,9 @@ SIGNALS = re.compile(
     re.I,
 )
 START = re.compile(
-    r"^(?:@\[[^\n]*?\] +)?(?:public +)?theorem +(?P<name>[A-Za-z_][\w'?!]*)\s", re.M
+    r"^(?:@\[[^\n]*?\] +)?(?:public +)?(?P<keyword>theorem) +(?P<name>[A-Za-z_][\w'?!]*)\s", re.M
 )
+PROOF_START = re.compile(START.pattern.replace("(?P<keyword>theorem)", "(?P<keyword>theorem|lemma)"), re.M)
 UNSAFE = re.compile(
     r'--|/-|-/|["`«»#]|\b(?:axiom|sorry|admit|sorryAx|native_decide|run_tac|unsafe|set_option|elab|macro|where|termination_by)\b'
 )

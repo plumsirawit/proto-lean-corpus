@@ -109,7 +109,7 @@ def features(raw, row, obs, expected_type):
         "source binding",
     )
     head = raw[start:assign].decode()
-    match = library.START.match(head)
+    match = library.PROOF_START.match(head)
     require(
         match
         and match["name"] == obs["name"].split(".")[-1]

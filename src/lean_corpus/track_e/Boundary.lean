@@ -2,15 +2,17 @@ import Lean
 
 open Lean Lean.Elab
 
-/- Report only the top-level theorem's own simple assignment and term.
+/- Report only the top-level theorem or lemma's simple assignment and term.
    Never walk into its type, a nested declaration, or an equation block. -/
 private partial def boundary? (cmd : Syntax) : Option Json := do
   if cmd.getKind == ``Parser.Command.«in» then
     guard (cmd[2].getTailPos? == cmd.getTailPos?)
     return ← boundary? cmd[2]
-  guard (cmd.getKind == ``Parser.Command.declaration)
+  let isLemma := cmd.getKind == Name.mkSimple "lemma"
+  guard (cmd.getKind == ``Parser.Command.declaration || isLemma)
   let thm := cmd[1]
-  guard (thm.getKind == ``Parser.Command.theorem)
+  guard (thm.getKind == ``Parser.Command.theorem ||
+    (isLemma && thm[0].isAtom && thm[0].getAtomVal == "lemma"))
   let val := thm[3]
   if val.getKind == ``Parser.Command.declValEqns then
     let start ← thm.getPos?

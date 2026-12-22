@@ -47,6 +47,21 @@ def test_nested_assignments_and_utf8():
             )
 
 
+def test_lemma_outer_assignment():
+    raw = "private lemma fixture (α : Type) (x : α) : (let y := x; y = x) := by rfl".encode()
+    start = raw.index(b"lemma")
+    assign = raw.rindex(b":=")
+    term = raw.index(b"by rfl")
+    stop = len(raw)
+    output = "BOUNDARIES " + json.dumps([[start, assign, assign + 2, term, stop]]) + "\n"
+    [proposal] = b.outer_proposals(raw, "Fixture", output)
+    row = dict(proposal, offsets=[start, stop], key=proposal["declaration"])
+    receipt = b.reconcile(raw, row, b.parse(raw, output))
+    assert proposal["name"] == "fixture"
+    assert receipt["statement"] == [start, assign]
+    assert receipt["proof"] == [assign + 2, stop]
+
+
 def test_local_assignment_in_equation_is_not_a_proof_boundary():
     with pytest.raises(ValueError, match="equation"):
         b.reconcile(RAW, candidate(184, 258, 235), observed())

@@ -23,7 +23,7 @@ Mathlib/Order/Filter/Cofinite Mathlib/Topology/Algebra/ContinuousSMulDiscrete
 Mathlib/Topology/Algebra/Group/Basic Mathlib/Topology/Algebra/Monoid Mathlib/Topology/HomToDiscrete""".split()
 FILES_SHA = "4756e281ffdf01ab7325f5179c3b6e581c5dfcafa9a65e3dcdc802983461de23"
 MODULES_SHA = "6d47d6464a4ea19e67c96707b957699798f688b05e6ede776324f932344cf68b"
-START = re.compile(library.START.pattern.replace("theorem", "(?:theorem|lemma)"), re.M)
+START = library.PROOF_START
 
 
 def selection(project: Path):

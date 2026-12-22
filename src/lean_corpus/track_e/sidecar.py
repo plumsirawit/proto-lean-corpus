@@ -16,12 +16,12 @@ def header(raw, row):
         "operator drift",
     )
     s = raw[a:b].decode()
-    m = library.START.match(s)
+    m = library.PROOF_START.match(s)
     require(
         m and m["name"] == row["local_receipt"]["name"].split(".")[-1], "name drift"
     )
     # Omit command modifiers, including tactic-like attribute arguments.
-    start = s.rindex("theorem ", 0, m.start("name"))
+    start = m.start("keyword")
     s = s[start:].rstrip()
     if library.UNSAFE.search(s) or re.search(r"\b(?:by|exact|calc|have|show)\b|:=", s):
         return None
