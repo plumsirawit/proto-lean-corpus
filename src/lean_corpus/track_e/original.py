@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-geometrymemoryrecovery-20261222-01": (
+        "5c52c58c7a013ddcce51dd816f5154d1891734f37a95e3a1f6c8de702cc9e20f",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
     "e-screen-differentialfinalbreadth0-20261222-01": (
         "7694dfbedab11ebe9820648e6aa70c165fd5b10fd0a54c59239aa9c66ca93379",
         source_review.DIFFERENTIAL_ORIGIN,
@@ -582,6 +589,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-geometrymemoryrecovery-20261222-01": (
+        "7e3f8555a24e0f2ca0e916e806edd499170e12043a66dd856e3eae5f1fd35e9c",
+        "a74b14aa366f96f4e93296bad2a5bd2285f7e728f6c169d57ad7cfe482f66849",
+        715,
+        715,
+        0,
+        65,
+    ),
     "e-screen-differentialfinalbreadth0-20261222-01": (
         "ef12998fd2ee5c9b7c6ce717ff641db5a3b0a4e9bb37ba0e7a5ff820e7c027e4",
         "641d8cf75af071b7c1607f9a9e96584570fd813afeea1f70e2c1a5903413a06c",
