@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-foundationexpansion-20261222-01": (
+        "aed18affee1842d9c4753788f80927eb856450c1916c5a19736a3ad0560ea09b",
+        source_review.FOUNDATION_ORIGIN,
+        source_review.FOUNDATION_REVISION,
+        source_review.FOUNDATION_GRANT,
+        source_review.FOUNDATION_SCOPE,
+    ),
     "e-screen-foundationpilot-20261222-01": (
         "652066371bf27d712f28032462ef431bd85264464720d671a5a5597dfce770dd",
         source_review.FOUNDATION_ORIGIN,
@@ -532,6 +539,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-foundationexpansion-20261222-01": (
+        "1f9a97ed243472bad69cba07b6d2f910649bc4cb26202027f28698c87a01b0f2",
+        "73596058fb4c4012d4eeefe19adb032bd171905867692679d03ee2915b9f53c6",
+        762,
+        762,
+        0,
+        534,
+    ),
     "e-screen-axelresearchwide-20261222-01": (
         "513896a5dc6239f9ebcb0e37edb1e0ce7c867e2ef878de2e4fa13e0942e3cd28",
         "309df2fcd8ea9e68475cc6e328f7da83ff31570c2c738cf2c695a0e8cd43452a",
