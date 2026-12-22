@@ -86,3 +86,21 @@ def test_failed_probe_keeps_costs(tmp_path, monkeypatch):
         cold.run(tmp_path, "test")
     assert exc.value.cost["cpu_s"] == pytest.approx(0.3)
     assert exc.value.cost["peak_rss_kib"] == 1024
+
+
+def test_explicit_checker_address_space_keeps_isolation(tmp_path, monkeypatch):
+    from lean_corpus.track_e import cold
+
+    limit = 16 * 1024**3
+
+    def run(command, **kwargs):
+        assert f"--as={limit}" in command
+        assert "--unshare-net" in command and "--remount-ro" in command
+        kwargs["stdout"].write(b"RESOURCE 0.10 0.20 1024\n")
+        return cold.subprocess.CompletedProcess(command, 0)
+
+    monkeypatch.setattr(cold.subprocess, "run", run)
+    _, cost = cold.run(tmp_path, "test", address_space_limit=limit)
+    assert cost["address_space_limit"] == limit
+    with pytest.raises(ValueError):
+        cold.run(tmp_path, "test", address_space_limit=64 * 1024**3)

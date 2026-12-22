@@ -130,7 +130,8 @@ def reconcile(raw: bytes, row, by_end):
 
 
 def inspect(
-    tools, raw, rows, libraries=(), *, expected_lean_sha256=None, semantic_module=None
+    tools, raw, rows, libraries=(), *, expected_lean_sha256=None, semantic_module=None,
+    address_space_limit=None,
 ):
     # External projects may have a separately verified compiler release.
     # Existing callers retain the original compiler pin.
@@ -147,6 +148,7 @@ def inspect(
     output, cost = cold.run(
         tools, src.decode(), libraries, compact_stack=True, boundaries=True,
         **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
+        **(dict(address_space_limit=address_space_limit) if address_space_limit is not None else {}),
     )
     by_end = parse(src, output)
     simple = []

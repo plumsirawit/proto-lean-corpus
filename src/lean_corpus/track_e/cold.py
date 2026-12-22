@@ -8,6 +8,10 @@ import tempfile
 import time
 
 
+DEFAULT_ADDRESS_SPACE = 8 * 1024**3
+MAX_ADDRESS_SPACE = 32 * 1024**3
+
+
 class CheckFailure(RuntimeError):
     """An unsuccessful check has costs but never implies a training negative."""
 
@@ -31,7 +35,13 @@ def run(
     stdin: bool = False,
     legacy_module: str | None = None,
     semantic_module: str | None = None,
+    address_space_limit: int = DEFAULT_ADDRESS_SPACE,
 ) -> tuple[str, dict]:
+    if (
+        type(address_space_limit) is not int
+        or not DEFAULT_ADDRESS_SPACE <= address_space_limit <= MAX_ADDRESS_SPACE
+    ):
+        raise ValueError("invalid checker address-space limit")
     if observation is not None:
         if (
             observation not in ("prefix", "candidate", "definitions")
@@ -164,7 +174,7 @@ def run(
             bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])
         command = [
             "/usr/bin/prlimit",
-            "--as=8589934592",
+            f"--as={address_space_limit}",
             "--cpu=60",
             "--fsize=16777216",
             "--core=0",
@@ -238,6 +248,8 @@ def run(
         output = log.read(1024**2).decode()
         text, marker, usage = output.rpartition("RESOURCE ")
         cost = dict(wall_s=time.monotonic() - start, cpu_s=None, peak_rss_kib=None)
+        if address_space_limit != DEFAULT_ADDRESS_SPACE:
+            cost["address_space_limit"] = address_space_limit
         if not marker or log.read(1):
             raise CheckFailure(result.returncode, output, cost)
         user, system, rss = usage.split()

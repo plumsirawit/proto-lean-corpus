@@ -105,7 +105,7 @@ def _receipt(output, name):
     return row
 
 
-def inspect(tools, raw, row, libraries=(), *, semantic_module=None):
+def inspect(tools, raw, row, libraries=(), *, semantic_module=None, address_space_limit=None):
     """Re-elaborate the exact rendered declaration and its independent fresh name."""
     start, stop, a, b = (row[k] for k in ("start", "stop", "name_start", "name_end"))
     declaration = raw[start:stop]
@@ -124,6 +124,7 @@ def inspect(tools, raw, row, libraries=(), *, semantic_module=None):
             tools, str(len(source)) + "\n" + source.decode(), libraries,
             compact_stack=True, observation="definitions",
             semantic_module=semantic_module,
+            **(dict(address_space_limit=address_space_limit) if address_space_limit is not None else {}),
         )
         checks.append(dict(receipt=_receipt(output, name), cost=cost))
     original, renamed = (x["receipt"] for x in checks)

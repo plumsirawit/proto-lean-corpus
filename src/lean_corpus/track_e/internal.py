@@ -20,7 +20,7 @@ def pins():
 
 def inspect(
     tools, source, name, libs=(), *, native_binary=None, legacy_module=None,
-    semantic_module=None,
+    semantic_module=None, address_space_limit=None,
 ):
     require(
         re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name) and "\0" not in source,
@@ -35,6 +35,7 @@ def inspect(
         native_binary=native_binary,
         legacy_module=legacy_module,
         **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
+        **(dict(address_space_limit=address_space_limit) if address_space_limit is not None else {}),
     )
     require(
         output.startswith("TRACK_E ")
