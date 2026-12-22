@@ -376,3 +376,9 @@ def test_classfield_exact_modules():
     assert bridge.CLASSFIELD_MODULES <= bridge.COMPILED_MODULES
     for module in bridge.CLASSFIELD_MODULES:
         assert bridge.query(module, ["fixture"]).startswith("module\nimport all ")
+
+
+def test_mathfin_exact_module_scope():
+    assert len(bridge.MATHFIN_MODULES) == 287
+    assert digest(sorted(bridge.MATHFIN_MODULES)) == "2b559d24fa939565f632f6a8b3c03415f1553ec5df894e31261a8073991a22d2"
+    assert bridge.MATHFIN_MODULES <= bridge.COMPILED_MODULES
