@@ -59,6 +59,7 @@ _JAMES_BATCHES = frozenset(
         "bhptscalebhpt",
         "jamesvolumebhpt", "jamesvolumeerdosposa", "jamesvolumepivotgray",
         "nestedjamesbhpt", "nestedjameserdosposa", "nestedjamespivotgray",
+        "nested2jamesbhpt", "nested2jameserdosposa", "nested2jamespivotgray",
     )
 )
 _TAUTOLOGY_BATCH = "e-screen-tautology-20261222-01"
@@ -66,11 +67,15 @@ _TAUTOLOGY_BATCHES = frozenset({
     _TAUTOLOGY_BATCH, "e-screen-tautexp-20261222-01",
     "e-screen-tautvolume-20261222-01",
     "e-screen-tautfinal-20261222-01", "e-screen-nestedtaut-20261222-01",
+    "e-screen-nested2taut-20261222-01",
 })
 _ECON_BATCH = "e-screen-mathecon-20261222-01"
 _ECON_VOLUME_BATCH = "e-screen-mateconvolume-20261222-01"
 _ECON_NESTED_BATCH = "e-screen-nestedmathecon-20261222-01"
-_ECON_BATCHES = frozenset({_ECON_BATCH, _ECON_VOLUME_BATCH, _ECON_NESTED_BATCH})
+_ECON_BATCHES = frozenset({
+    _ECON_BATCH, _ECON_VOLUME_BATCH, _ECON_NESTED_BATCH,
+    "e-screen-nested2mathecon-20261222-01",
+})
 _ECON_DEPENDENCIES = "e9af9ad929094423ddc93fc00ab0e764ceb9cce6e95e5bacd2213ffb3587a3ff"
 _ECON_ENVIRONMENT = "4ce6a6d7e4253567fa038cac86f93e9536ec4021e6619f62adc6172414b16362"
 _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f1326082782f7bb"

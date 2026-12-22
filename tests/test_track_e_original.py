@@ -239,3 +239,9 @@ def test_screen19_pinned_positive_scope():
     assert {name for name in original._SCOPES if name.startswith("e-screen-nested2")} == set(expected)
     for name, counts in expected.items():
         assert original._SCOPES[name][2:] == counts
+        registry = (
+            original._JAMES_BATCHES if name.startswith("e-screen-nested2james")
+            else original._TAUTOLOGY_BATCHES if name.startswith("e-screen-nested2taut")
+            else original._ECON_BATCHES
+        )
+        assert name in registry
