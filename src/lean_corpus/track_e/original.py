@@ -11,7 +11,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from ..common import digest, file_hash, write_json
-from . import dense, evidence, fixture, intake, library, rights
+from . import dense, evidence, fixture, intake, library, rights, source_review
 from .logic import require
 
 USE = "proof_supervision"
@@ -51,12 +51,22 @@ _MATHLIB_BATCHES = frozenset(
         "parlinear1",
     )
 )
+_JAMES_BATCHES = frozenset(
+    f"e-screen-{tag}-20261222-01"
+    for tag in (
+        "jamesbhpt", "jameserdosposa", "jamespivotgray",
+        "jamesexpbhpt", "jamesexperdosposa", "jamesexppivotgray",
+    )
+)
 
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     source = manifest["render_policy_id"] == dense.RENDER
     use = dense.USE if source else USE
     nodes = {}
+    licenses = {pin["review"]["license"] for pin in private["sources"].values()}
+    require(len(licenses) == 1, "mixed grant lineage requires separate batches")
+    license_id = next(iter(licenses))
 
     def add(role, checksum, parents, info, **extra):
         node = dict(
@@ -64,7 +74,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             sha256=checksum,
             parents=parents,
             review="GREEN",
-            license="Apache-2.0",
+            license=license_id,
             objections=False,
             unauthorized=False,
             uses=[use],
@@ -76,19 +86,39 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
 
     parents = []
     for sid, pin in sorted(private["sources"].items()):
+        external_project = {
+            "BHPT": "BHPT",
+            "ErdosPosa": "ErdosPosa",
+            "Pivot": "PivotGray",
+        }.get(pin["module"].split("/")[0])
+        external = (
+            cohort["batch"] in _JAMES_BATCHES
+            and pin["origin"] == source_review.JAMES_ORIGIN
+            and pin["revision"] == source_review.JAMES_REVISION
+            and pin["grant"] == source_review.JAMES_GRANT
+            and source_review.JAMES_SCOPE.fullmatch(pin["module"])
+            and external_project is not None
+            and pin["review"]["upstream_path"] == external_project + "/" + pin["module"]
+            and pin["review"]["license"] == "MIT"
+        )
         require(
             (
-                pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
+                external
                 or (
-                    pin["origin"] == "leanprover-community/mathlib4"
-                    and cohort["batch"] in _MATHLIB_BATCHES
-                    and pin["revision"] == "0c200c9b54fe785fbaeea52be8f47c60245788bc"
-                    and pin["grant"]
-                    == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+                    pin["review"]["license"] == "Apache-2.0"
+                    and (
+                        pin["origin"] in ("leanprover/lean4", "leanprover-community/batteries")
+                        or (
+                            pin["origin"] == "leanprover-community/mathlib4"
+                            and cohort["batch"] in _MATHLIB_BATCHES
+                            and pin["revision"] == "0c200c9b54fe785fbaeea52be8f47c60245788bc"
+                            and pin["grant"]
+                            == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+                        )
+                    )
                 )
             )
             and pin["teacher"] is None
-            and pin["review"]["license"] == "Apache-2.0"
             and pin["grant"] in cohort["licenses"],
             "unreviewed source",
         )
@@ -181,6 +211,36 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-jamesbhpt-20261222-01": (
+        "179828ca48c9a211183d4f604dea6e44407381318139d6f1a11088f537255e67",
+        "0713784edd7ea545349e4506b5a942f545934f5c0aef3bf9599e4f486229ea0c",
+        33, 33, 0, 33,
+    ),
+    "e-screen-jameserdosposa-20261222-01": (
+        "a1ed9c145a6234b456c7edaa08f147d5853a3ff55da4548ee820f27a5207c682",
+        "0713784edd7ea545349e4506b5a942f545934f5c0aef3bf9599e4f486229ea0c",
+        17, 17, 0, 17,
+    ),
+    "e-screen-jamespivotgray-20261222-01": (
+        "240a56fc76c024b2cd20f2f30638a0e61ab3d36d78922fe5492c4aa1b2304d1d",
+        "0713784edd7ea545349e4506b5a942f545934f5c0aef3bf9599e4f486229ea0c",
+        33, 33, 0, 22,
+    ),
+    "e-screen-jamesexpbhpt-20261222-01": (
+        "d0ef2beda4f963a0fc5cb53d266030439b45291b7f346cdaef125204bb8290de",
+        "8eb415ae9320ce3ecfdb575773bdcbf069d27528b9738693cb485873d1576e01",
+        2, 2, 0, 2,
+    ),
+    "e-screen-jamesexperdosposa-20261222-01": (
+        "27e1ffb390751f4a2a7b2aa1b979ac3e2b8db7a68c2e9f31a588ddcd0859ae9f",
+        "8eb415ae9320ce3ecfdb575773bdcbf069d27528b9738693cb485873d1576e01",
+        1, 1, 0, 1,
+    ),
+    "e-screen-jamesexppivotgray-20261222-01": (
+        "7f222c15ba4c7111917eb043fe915b09c6b5c00fbdb45314a306c73ef1bea2db",
+        "8eb415ae9320ce3ecfdb575773bdcbf069d27528b9738693cb485873d1576e01",
+        154, 154, 0, 78,
+    ),
     "e-screen-parnumbers0-20261221-01": (
         "3ddfe42c0f2a4b17b3728cd10abc9c057339afd4e2cf61daaad51bc58a23176a",
         "3f2d6746d0d654f75da8093f7e8188b871562ee0434deb3d647f290d380ad8cb",
@@ -541,15 +601,17 @@ def build(
     )
     for source in private["sources"].values():
         require(
-            offer["source_revisions"][source["origin"]] == source["revision"]
-            and library.screen(sources[source["module"]].decode())
-            == "permissive_candidate",
+            offer["source_revisions"][source["origin"]] == source["revision"],
             "source review",
+        )
+        source_review.validate(
+            dict(origin=source["origin"], revision=source["revision"], license=source["grant"]),
+            source["review"], sources[source["module"]], source["module"],
         )
     context = parser_map([q["row"] for q in cohort["strict"]], sources, reports)
     for row in audits:
         row.update(
-            rights="Apache-2.0",
+            rights=private["sources"][row["source_id"]]["review"]["license"],
             permitted_use=USE,
             split="quarantine",
             exclusion="consumer_subset_required",

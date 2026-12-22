@@ -142,3 +142,31 @@ def test_parallel_grants_only_consumer_positive_scopes():
         assert {b for b in registry if b.startswith("e-screen-par")} == batches
     for tag, count in retained.items():
         assert original._SCOPES[f"e-screen-{tag}-20261221-01"][5] == count
+
+
+def test_external_lineage_preserves_mit_grant_and_exact_scope():
+    from lean_corpus.track_e import intake, source_review
+
+    batch = "e-screen-jamesbhpt-20261222-01"
+    pin = dict(
+        origin=source_review.JAMES_ORIGIN,
+        revision=source_review.JAMES_REVISION,
+        grant=source_review.JAMES_GRANT,
+        module="BHPT/Fixture.lean",
+        teacher=None,
+        review=dict(license="MIT", sha256="a" * 64, upstream_path="BHPT/BHPT/Fixture.lean"),
+    )
+    manifest = dict(
+        render_policy_id=intake.RENDER, producer_commit="b" * 40,
+        batch_id="e-original-fixture", exclusion_digest="c" * 64,
+        files=[dict(path="examples.parquet", sha256="d" * 64)],
+    )
+    cohort = dict(
+        batch=batch, licenses={source_review.JAMES_GRANT: "synthetic test grant"},
+        draft="e" * 64, rights="f" * 64, projection="1" * 64, staging="2" * 64,
+    )
+    result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
+    assert {node["license"] for node in result["nodes"].values()} == {"MIT"}
+    with pytest.raises(ValueError):
+        original.lineage(manifest, "3" * 64, dict(cohort, batch="unreviewed"),
+                         dict(sources={"s": pin}), "4" * 64)
