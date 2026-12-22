@@ -60,10 +60,16 @@ _JAMES_BATCHES = frozenset(
     )
 )
 _TAUTOLOGY_BATCH = "e-screen-tautology-20261222-01"
-_TAUTOLOGY_BATCHES = frozenset({_TAUTOLOGY_BATCH, "e-screen-tautexp-20261222-01"})
+_TAUTOLOGY_BATCHES = frozenset({
+    _TAUTOLOGY_BATCH, "e-screen-tautexp-20261222-01",
+    "e-screen-tautvolume-20261222-01",
+})
 _ECON_BATCH = "e-screen-mathecon-20261222-01"
+_ECON_VOLUME_BATCH = "e-screen-mateconvolume-20261222-01"
+_ECON_BATCHES = frozenset({_ECON_BATCH, _ECON_VOLUME_BATCH})
 _ECON_DEPENDENCIES = "e9af9ad929094423ddc93fc00ab0e764ceb9cce6e95e5bacd2213ffb3587a3ff"
 _ECON_ENVIRONMENT = "4ce6a6d7e4253567fa038cac86f93e9536ec4021e6619f62adc6172414b16362"
+_ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f1326082782f7bb"
 
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
@@ -93,12 +99,16 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     parents = []
     dependency_notices = None
     economics_review = None
-    if cohort["batch"] == _ECON_BATCH:
+    if cohort["batch"] in _ECON_BATCHES:
         reviews = list(cohort["source_reviews"].values())
+        environment = (
+            _ECON_ENVIRONMENT if cohort["batch"] == _ECON_BATCH
+            else _ECON_VOLUME_ENVIRONMENT
+        )
         require(
             len(reviews) == 1
             and digest(reviews[0]["dependency_notices"]) == _ECON_DEPENDENCIES
-            and digest(reviews[0]["environment"]) == _ECON_ENVIRONMENT,
+            and digest(reviews[0]["environment"]) == environment,
             "unreviewed economics compiler dependencies",
         )
         economics_review = reviews[0]
@@ -129,7 +139,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["license"] == "MIT"
         )
         economics = (
-            cohort["batch"] == _ECON_BATCH
+            cohort["batch"] in _ECON_BATCHES
             and pin["origin"] == "matheconlib/matheconlib"
             and pin["revision"] == "d8863a6e174d5c6d210595c9367280f187fda8bf"
             and pin["grant"] == "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
@@ -254,6 +264,16 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-tautvolume-20261222-01": (
+        "9af10dede5e15c17c10ed95c66acef7104320916c8aceeaeaf38540ce2d84619",
+        "55a5406c807049427cacffbaf01d23c4fc9320822255388f88d4f5e5dd789847",
+        1513, 1513, 0, 1407,
+    ),
+    _ECON_VOLUME_BATCH: (
+        "efda3d0ec0f1d98c1c03f5340fe8dc77dd9673d21dd47d94cf0ddf210a376dc4",
+        "a6bcfb53a86693bc454c70de36b606f17b743a0b38db197bc656708f43f09b08",
+        215, 215, 0, 186,
+    ),
     "e-screen-tautexp-20261222-01": (
         "2ff00da45b110b6dad71a6df611d53030dba91d066ac0c1acb62c7a25357bdb5",
         "741d41825f750fc81349c9c9063b64bea1b646466528ab0fdfdef8e160b7f0b2",
