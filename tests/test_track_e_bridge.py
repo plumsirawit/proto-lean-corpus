@@ -596,3 +596,20 @@ def test_classfield_recovery_scope_is_pinned():
     assert not modules & (bridge.CLASSFIELD_MODULES | bridge.CLASSFIELD_PARTIAL_MODULES | bridge.CLASSFIELD_VOLUME_MODULES)
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
+
+
+def test_additional_native_and_memory_recovery_scopes_are_pinned():
+    scopes = (
+        (bridge.DIFFERENTIAL_MEMORY_RECOVERY_MODULES, 162, "489fd75a315bdd083c5a3d3381641c90253e4bc6bc4be147006e0ce241fa6961"),
+        (bridge.DIFFERENTIAL_ADDITIONAL_MODULES, 995, "85ff656f4d03c792df9eed243254b5d1d4ed2c293b27ac15c1064923f4adb46f"),
+        (bridge.CLASSFIELD_MEMORY_RECOVERY_MODULES, 349, "e72042e8e6f3189caa40072918129f657f71508ad3a0ffde45d473bd8d5bc623"),
+    )
+    previous = bridge.COMPILED_MODULES.difference(*(modules for modules, _, _ in scopes))
+    for modules, count, expected in scopes:
+        assert len(modules) == count
+        assert digest(sorted(modules)) == expected
+        assert modules <= bridge.COMPILED_MODULES
+        assert not modules & previous
+        previous |= modules
+        for module in modules:
+            assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")

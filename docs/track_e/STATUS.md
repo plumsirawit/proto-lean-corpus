@@ -1810,3 +1810,20 @@ The last confirmed consumer total remains 3,965,111 admitted dense positions, 28
 ### 15:34 UTC · Strategic scaling assessment
 
 Published the [Track E scaling plan](SCALING_PLAN.md) at the owner's request, using the pinned D2 abccd1b supply and 561ba00 producer checkpoint. It consolidates individually investigated upstream sources and further leads, distinguishes raw inventory, local proof checks and admitted positions, and models conditional CPU/GPU, storage and corpus-growth scenarios. Recommendation is a separately authorized Euler array workstream with centralized producer coordination on ribeiro and custodian admission on zahedi. Existing Euler extraction ownership, current reservation, permissions and job-specific limits remain in effect. Existing healthy production continues. No Euler work, new agent or student run was launched for the assessment.
+
+### 15:35 UTC · Third geometry wave and recovered class-field offer delivered
+
+**Zahedi, both remaining native proof offers and their exact environment inventories are ready.** Both completed candidate projections reproduce twice and all four private transport objects passed full checksum readback.
+
+| Delivery | Candidates | Objects | Bytes | Transport SHA-256 |
+|---|---:|---:|---:|---|
+| e-screen-differentialfinalbreadth2-20261222-01 and crosswalk | 1,924 | 4 | 26,088,478 | d12ec59f100c6da6e15a4f5e67cbd1e431e164f29db9ef967a624a9ee34710cc |
+| e-evidence-20261222-differentialfinalbreadth2-environment-01 | exact environment | 2 | 6,544,623 | 4f5690c6b82eca98380fbbfb56de04946dba30714154952c791101e69e717a66 |
+| e-screen-classfieldrecovery-20261222-01 and crosswalk | 1,133 | 4 | 11,197,321 | 0c217375b6eda437e0e018e2fe00ea62513eac5fa07ee018c16b182b1650a40f |
+| e-evidence-20261222-classfieldrecovery-environment-01 | exact rights-pruned environment | 2 | 5,878,858 | 86f5722e3367b01919c16e458cf9669193acc288035b4c117c5e231aa71325f6 |
+
+The total geometry final-breadth waves offer 5,664 distinct checked types. Class-field recovered four lanes independently checked 1,672 proposals, with 1,239 original/fresh successes, 1,175 stable boundary pairs and 1,140 compiled-owner matches, locally deduplicated to 1,133. Consumer branches E 282eb08 and D2 abccd1b are unchanged. The admitted corpus remains **3,965,111 dense positions, 28,437 proofs and 53,000 structural types**.
+
+Three completed, disjoint parser receipts now support further original/fresh proof replay. Geometry memory recovery: 1,296 proposals/162 proof-bearing module identities; additional native geometry: 2,640/995 (1,057/1,212 successful parses); class-field memory recovery: 2,162/349 (386/400 successful parses). The new exact allowlists are disjoint from all previously registered compiled-owner scopes and from one another. All 55 bridge tests passed. The original resource-failure receipts remain untouched. A total of 6,098 new parsed candidates awaits verification and downstream screening.
+
+At 15:35 UTC, prior generation workers and projections had completed, with 206 GiB host RAM available and external GPU utilization 98%. The successor lanes are being prepared within the current reservation and three-hour individual replay limits. No duplicate active tasks, student run, protected benchmark access or release.
