@@ -2,6 +2,7 @@
 
 import json
 import re
+import unicodedata
 
 from ..common import digest
 from . import cold, library, projection
@@ -10,6 +11,10 @@ from .logic import AXIOMS, require
 RENDER = "original-simple-definition-v1"
 START = re.compile(r"(?:(?:public|noncomputable)\s+)*(?:def|abbrev)\s+")
 NAME = re.compile(r"[A-Za-z_][\w'?!]*")
+SPANS = {
+    "start", "stop", "name_start", "name_end", "name", "assignment",
+    "after_assignment", "signature_ranges", "header_ranges", "body_ranges",
+}
 
 
 def _rows(output):
@@ -20,17 +25,36 @@ def _rows(output):
     return rows
 
 
+def _tokens(raw, start, stop, ranges):
+    position = start
+    tokens = []
+    for a, b in sorted(set(map(tuple, ranges))):
+        if a == b:
+            continue
+        require(
+            type(a) is int and type(b) is int and position <= a < b <= stop
+            and not raw[position:a].strip(),
+            "definition token gap",
+        )
+        tokens.append(unicodedata.normalize("NFC", raw[a:b].decode()))
+        position = b
+    require(not raw[position:stop].strip(), "incomplete definition token range")
+    return tokens
+
+
 def spans(raw, output):
     previous = 0
     for row in _rows(output):
-        require(set(row) == {"start", "stop", "name_start", "name_end", "name"}, "invalid span")
+        require(set(row) == SPANS, "invalid span")
         start, stop, a, b = (row[k] for k in ("start", "stop", "name_start", "name_end"))
+        assignment, after = row["assignment"], row["after_assignment"]
         require(
-            all(type(x) is int for x in (start, stop, a, b))
-            and previous <= start <= a < b <= stop <= len(raw)
+            all(type(x) is int for x in (start, stop, a, b, assignment, after))
+            and previous <= start <= a < b <= assignment < after < stop <= len(raw)
             and raw[a:b].decode() == row["name"],
             "definition offset drift",
         )
+        require(raw[assignment:after] == b":=", "definition assignment drift")
         previous = stop
         declaration = raw[start:stop].decode()
         if (
@@ -39,7 +63,21 @@ def spans(raw, output):
             and not library.UNSAFE.search(declaration)
             and stop - start <= 4096
         ):
-            yield dict(row, declaration=library.sha(declaration), prefix=library.sha(raw[:start].decode()))
+            try:
+                signature = _tokens(raw, start, assignment, row["header_ranges"])
+                body = _tokens(raw, after, stop, row["body_ranges"])
+                parameters = _tokens(
+                    raw, b, assignment,
+                    [r for r in row["header_ranges"] if r[0] >= b],
+                )
+                require(signature and body, "empty definition token surface")
+            except ValueError:
+                continue
+            yield dict(
+                row, declaration=library.sha(declaration), prefix=library.sha(raw[:start].decode()),
+                token_profile="lean-parser-token-arrays-v1", signature_tokens=signature,
+                parameter_type_tokens=parameters, body_tokens=body,
+            )
 
 
 def _receipt(output, name):

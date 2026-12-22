@@ -3,6 +3,12 @@ open Lean Lean.Elab
 
 -- INSERT TAGGED ENCODER
 
+private partial def ranges (s : Syntax) : Array (Nat × Nat) := Id.run do
+  if s.isAtom || s.isIdent then
+    let some r := s.getRange? (canonicalOnly := true) | return #[]
+    return #[(r.start.byteIdx, r.stop.byteIdx)]
+  return s.getArgs.foldl (fun acc arg => acc ++ ranges arg) #[]
+
 /- Select simple, named definitions or abbreviations from the actual command node.
    Keep all byte offsets relative to the original Lean source, without the
    offline request line. Equation definitions and generated declarations are held. -/
@@ -86,11 +92,17 @@ unsafe def main : IO Unit := do
     let some stop := cmd.getTailPos? | continue
     let some nameStart := d[1][0].getPos? | continue
     let some nameEnd := d[1][0].getTailPos? | continue
+    let some assignment := d[3][0].getPos? | continue
+    let some afterAssignment := d[3][0].getTailPos? | continue
     let suffix := d[1][0].getId.toString
     if request == "spans" then
       IO.println ("DEFINITION " ++ (Json.mkObj [
         ("start", toJson start.byteIdx), ("stop", toJson stop.byteIdx),
         ("name_start", toJson nameStart.byteIdx), ("name_end", toJson nameEnd.byteIdx),
+        ("assignment", toJson assignment.byteIdx), ("after_assignment", toJson afterAssignment.byteIdx),
+        ("signature_ranges", toJson (ranges d[2])),
+        ("header_ranges", toJson ((ranges cmd).filter (fun r => r.2 <= assignment.byteIdx))),
+        ("body_ranges", toJson (ranges d[3][1])),
         ("name", toJson suffix)]).compress)
     else if targets.contains stop.byteIdx then
       let result ← checkDefinition prev state.commandState.env suffix
