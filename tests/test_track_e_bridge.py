@@ -576,3 +576,13 @@ def test_alphacentauri_native_scope_is_pinned_and_module_mode():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
+
+
+def test_differential_finalbreadth_native_scope_is_pinned():
+    modules = bridge.DIFFERENTIAL_FINALBREADTH_MODULES
+    assert len(modules) == 1531
+    assert digest(sorted(modules)) == "d217f881b25b7860b4a5ef2bb1ee6cfc22ad8bbeea81201b15b2cea6d7750210"
+    assert modules <= bridge.COMPILED_MODULES
+    assert not modules & bridge.DIFFERENTIAL_BREADTH_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
