@@ -84,6 +84,34 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-differentialvolume-20261222-01": (
+        "706a904ddda7b6a9d93a823a2c0b8a1987b454d8f48aab6612e016bc6377e1de",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-privaterecovergeometrynative-20261222-01": (
+        "57c02a5fd735d7ba624587ba2c37f955cab600d9e833125ab045d928fa3e8ec2",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-privaterecovergeometryscale-20261222-01": (
+        "a1295d397f0459825fc4db316ff7ed5f001795b912505029131215ca72ae212b",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-privaterecovergeometryvolume-20261222-01": (
+        "b7311b2f03de6bd42147ab6e42fe678ddf6d93120c3938ea045fa3d847f3e1d2",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
     "e-screen-mathfinvolume-20261222-01": (
         "79533404b447cbaf116dcd30f3d9b304b0731125c67fe3a1330a97228efb7b33",
         "formal-applied-math/mathfinlib",
@@ -272,8 +300,11 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             if apache_review.get("semantic_module_profile") == "approved-original-module-v1":
                 source_evidence["semantic_module_profile"] = apache_review["semantic_module_profile"]
                 source_evidence["original_module"] = pin["module"].removesuffix(".lean").replace("/", ".")
-                source_evidence["recovery_receipt"] = apache_review["recovery_receipt"]
-                source_evidence["prior_hold_selection"] = apache_review["prior_hold_selection"]
+                for field in ("recovery_receipt", "prior_hold_selection",
+                              "recovery_receipts", "prior_hold_selections",
+                              "replay_receipts", "replay_selections"):
+                    if field in apache_review:
+                        source_evidence[field] = apache_review[field]
         parents.append(
             add(
                 "source",
@@ -302,7 +333,9 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             **(
                 dict(
                     semantic_module_profile=apache_review["semantic_module_profile"],
-                    recovery_receipt=apache_review["recovery_receipt"],
+                    **{field: apache_review[field] for field in
+                       ("recovery_receipt", "recovery_receipts", "replay_receipts")
+                       if field in apache_review},
                 )
                 if apache_review is not None and apache_review.get("semantic_module_profile")
                 else {}
@@ -377,6 +410,38 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-differentialvolume-20261222-01": (
+        "084ea7e19d8c1988181d896393401ec3daa523668052a31e27ff721b0d0d7324",
+        "8635680e2b46d4ccdce8d37a7d28216f6b63ce63828b1efa3843a0fbdabe606d",
+        3026,
+        3026,
+        0,
+        417,
+    ),
+    "e-screen-privaterecovergeometrynative-20261222-01": (
+        "5a0d4d259f59784394cabf3fbe37e7b9a31d196592c3c82127e82aa493218163",
+        "193fb2c6575eee5e9a9d5accb90fb4bf1721032f0c5e0cb4a36d15d6f1f3098b",
+        245,
+        245,
+        0,
+        138,
+    ),
+    "e-screen-privaterecovergeometryscale-20261222-01": (
+        "a42b70ae0c4dc45a63c7fdb7fb3058121ca8ae6cd97a7628ad50bda12a3c2ffc",
+        "8308b66836956bbfa791ef97a2f8e0fb78a77db51b5fa372258d843f250f0fac",
+        229,
+        229,
+        0,
+        31,
+    ),
+    "e-screen-privaterecovergeometryvolume-20261222-01": (
+        "4dbc3ebb8e12d21372fb4ba4572b5cefb89e6e518fa0e7a8a7a51968783a5829",
+        "b71402784e3831c1926fa6c94eff3d5ddf1bcceac889c2133542c3ab98ea1bcd",
+        515,
+        515,
+        0,
+        36,
+    ),
     "e-screen-privaterecoverclassfieldpartial-20261222-01": (
         "4ddded651dd4437aacf20f7879f701a2b75b4a4a9212958b05f074093bdeb459",
         "dd655551a85e1435a687f8607b6507b7f2c92a136f05eba728ce0340dd0d43b9",
