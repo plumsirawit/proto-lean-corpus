@@ -613,3 +613,12 @@ def test_additional_native_and_memory_recovery_scopes_are_pinned():
         previous |= modules
         for module in modules:
             assert bridge.query(module, ["sample"]).startswith(f"module\nimport all {module}\n")
+
+
+def test_infogeometry_pilot_exact_legacy_scope():
+    modules = bridge.INFOGEOMETRY_PILOT_MODULES
+    assert len(modules) == 28
+    assert digest(sorted(modules)) == "1c935b7358169e0e5e88e7b8d9f1c05e96bdbd20df5abf76a043a0189d3f5e31"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")

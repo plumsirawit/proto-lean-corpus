@@ -228,3 +228,31 @@ def test_alphacentauri_requires_pinned_provenance_and_excludes_open_problem_mate
         data = raw + b"\n" + added
         with pytest.raises(ValueError):
             source_review.validate(source, dict(file, sha256=library.sha(data.decode())), data, path)
+
+
+
+def test_infogeometry_root_grant_and_upstream_path_are_bound(monkeypatch):
+    path = "InfoGeometry/Algebra/Fixture.lean"
+    raw = b"theorem fixture : True := by trivial\n"
+    sha = library.sha(raw.decode())
+    monkeypatch.setitem(source_review.INFOGEOMETRY_PILOT_SOURCES, path, sha)
+    source = dict(
+        origin=source_review.INFOGEOMETRY_ORIGIN,
+        revision=source_review.INFOGEOMETRY_REVISION,
+        license=source_review.INFOGEOMETRY_GRANT,
+        notice_sha256=source_review.INFOGEOMETRY_NOTICE,
+        source_manifest=source_review.INFOGEOMETRY_SOURCE_MANIFEST,
+        source_inventory=source_review.INFOGEOMETRY_INVENTORY,
+        derived_build_plan=source_review.INFOGEOMETRY_BUILD_PLAN,
+        citation=source_review.INFOGEOMETRY_CITATION,
+        original_configuration=source_review.INFOGEOMETRY_ORIGINAL_CONFIG,
+    )
+    file = dict(sha256=sha, notice="", license="Apache-2.0", review="candidate",
+                upstream_path="lean/" + path, uses=[])
+    source_review.validate(source, file, raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(source, dict(file, upstream_path=path), raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(dict(source, source_inventory="0" * 64), file, raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(source, file, raw + b" ", path)

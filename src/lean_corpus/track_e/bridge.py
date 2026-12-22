@@ -8211,6 +8211,39 @@ DIFFERENTIAL_FINALBREADTH_MODULES = frozenset(
     }
 )
 
+INFOGEOMETRY_PILOT_MODULES = frozenset(
+    {
+        "InfoGeometry.Algebra.FiniteSpinAlgebra",
+        "InfoGeometry.Arithmetic.FinitePrimeGroverOracle",
+        "InfoGeometry.Arithmetic.FiniteRiemannPrimeState",
+        "InfoGeometry.Arithmetic.GenuineBounds",
+        "InfoGeometry.Arithmetic.MajoranaPolyaHilbert.BerryKeating",
+        "InfoGeometry.Arithmetic.PrimeBosonFermionGas",
+        "InfoGeometry.Arithmetic.PrimeWeylDenominatorBridge",
+        "InfoGeometry.Arithmetic.PrimonFinite",
+        "InfoGeometry.Arithmetic.RHQuantumStabilityBridge",
+        "InfoGeometry.Core.JordanAssociatorRing",
+        "InfoGeometry.OperatorAlgebra.SignedBogoliubovCAR",
+        "InfoGeometry.OperatorAlgebra.ThermalBogoliubovCAR",
+        "InfoGeometry.Physics.NuclearInternalExternalParityFactorization",
+        "InfoGeometry.Physics.NuclearOperatorSuperSoloviev",
+        "InfoGeometry.Physics.NuclearParityGradedHamiltonian",
+        "InfoGeometry.Physics.OperatorRPABlock",
+        "InfoGeometry.Projective.BinarySymplecticGeometry",
+        "InfoGeometry.Projective.IncidenceMatroid",
+        "InfoGeometry.Projective.IncidenceRank",
+        "InfoGeometry.Projective.ProjectionIncidence",
+        "InfoGeometry.Projective.ProjectionRankGeometry",
+        "InfoGeometry.Quantum.BinaryWeyl",
+        "InfoGeometry.Quantum.SylvesterWeylBraidBridge",
+        "InfoGeometry.Quantum.TwoQubitPauliGeometry",
+        "InfoGeometry.QuantumContext.AharonovTwoStateSphereTime",
+        "InfoGeometry.SuperGrassmannian.SuperGrassmannianProjectorBridge",
+        "InfoGeometry.SuperGrassmannian.SuperGrassmannianProjectorTransportClosure",
+        "InfoGeometry.Weyl.WeylDisplacement",
+    }
+)
+
 DIFFERENTIAL_MEMORY_RECOVERY_MODULES = frozenset(
     {
         "DifferentialGeometry.Analysis.Calculus.Manifold.InverseGramBounds",
@@ -10121,6 +10154,7 @@ COMPILED_MODULES = (
     | CLASSFIELD_PARTIAL_MODULES
     | CLASSFIELD_VOLUME_MODULES
     | CLASSFIELD_RECOVERY_MODULES
+    | INFOGEOMETRY_PILOT_MODULES
     | DIFFERENTIAL_MEMORY_RECOVERY_MODULES
     | DIFFERENTIAL_ADDITIONAL_MODULES
     | CLASSFIELD_MEMORY_RECOVERY_MODULES
@@ -10180,7 +10214,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES | AXEL_RESEARCH_MODULES | AXEL_OVERLAPS_MODULES | AXEL_RESEARCH_EXPANSION_MODULES | AXEL_OVERLAPS_EXPANSION_MODULES | AXEL_RESEARCH_NEXT_MODULES | AXEL_OVERLAPS_NEXT_MODULES | AXEL_RESEARCH_VOLUME_MODULES | AXEL_OVERLAPS_VOLUME_MODULES | AXEL_RESEARCH_BREADTH_MODULES:
+    if module in INFOGEOMETRY_PILOT_MODULES | TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES | AXEL_RESEARCH_MODULES | AXEL_OVERLAPS_MODULES | AXEL_RESEARCH_EXPANSION_MODULES | AXEL_OVERLAPS_EXPANSION_MODULES | AXEL_RESEARCH_NEXT_MODULES | AXEL_OVERLAPS_NEXT_MODULES | AXEL_RESEARCH_VOLUME_MODULES | AXEL_OVERLAPS_VOLUME_MODULES | AXEL_RESEARCH_BREADTH_MODULES:
         # These pinned libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.

@@ -91,6 +91,47 @@ ALPHACENTAURI_SCOPE = re.compile(
     r"(?!(?:.*/)?(?i:zoo|tests?|eval(?:uation)?)(?:/|\.lean$))"
     r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean"
 )
+INFOGEOMETRY_ORIGIN = "nickgou-nuke/info-geometry-lean"
+INFOGEOMETRY_REVISION = "fe24e350b08fdea04f74c0748ef9fd9417c47529"
+INFOGEOMETRY_GRANT = "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+INFOGEOMETRY_NOTICE = "9267496f1ec467f69089194cb2000a20064306cda2f7bd0a5db7bbca86c5cf56"
+INFOGEOMETRY_SOURCE_MANIFEST = "ceb11ec7ca6c59a1d7787a9bb90a46c8fed69f1b751ee1834ea6a446c92cec98"
+INFOGEOMETRY_INVENTORY = "60b7cd25453c70e3f8e10be01aaf7f29e7269561e9cc38acfb9a8c3df52b9531"
+INFOGEOMETRY_BUILD_PLAN = "5fb3bef38fd0e0dfd5beed3f2eade2d4de707ab2e1ac138541e07cc2d94819b2"
+INFOGEOMETRY_CITATION = "8de8372235a08c18c2b11501004171717d615abd4c345065e5440b4b051eff04"
+INFOGEOMETRY_ORIGINAL_CONFIG = "dadadc57bcd0385ca7f22ece948f85d0ff2ed5d11c542f66be1135f15d3070aa"
+INFOGEOMETRY_PILOT_SOURCES = {
+    "InfoGeometry/Algebra/FiniteSpinAlgebra.lean": "9007f5e058a9662df00bce7cc59df337754013c271ec26ac446e139442de1567",
+    "InfoGeometry/Arithmetic/FinitePrimeGroverOracle.lean": "3de14e0eb4e9915c292288727a363ee87cf5abe6b1f5153b868791f9e5211461",
+    "InfoGeometry/Arithmetic/FiniteRiemannPrimeState.lean": "a0254ad3ed71a7a51d20dd4bdf1e46661b86c0b3102b7594994d29c80fcba0d3",
+    "InfoGeometry/Arithmetic/GenuineBounds.lean": "0142dafa7de597ef2abc4017fb32020834f2cbca1fcfdf531d89526ce16c03a3",
+    "InfoGeometry/Arithmetic/MajoranaPolyaHilbert/BerryKeating.lean": "a50f1559ba6c9c190f18417577f192f9cd9f1ed95c4acf51a271a9b35a2d9f25",
+    "InfoGeometry/Arithmetic/PrimeBosonFermionGas.lean": "7bf0ddb5ac0337ca691a404c81cda833f0feda8930b93a32b1fbc1b3671cc916",
+    "InfoGeometry/Arithmetic/PrimeWeylDenominatorBridge.lean": "82bbec89349c8f50c0a359a1de4914615f0f4fb109412b147df0acfe45b20b79",
+    "InfoGeometry/Arithmetic/PrimonFinite.lean": "8b934df3568453f21d2f1d35da7ca96d17da5e89ee07491197db9f391247a1de",
+    "InfoGeometry/Arithmetic/RHQuantumStabilityBridge.lean": "f37363f0336bb3f0e47e7351219d8118504a3315ab001d5f916009fd3fc49825",
+    "InfoGeometry/Core/JordanAssociatorRing.lean": "120e038c4477fb37e9cf291052a5cdd38b89ad8811bcb311fcc3ecdc7b6eeec0",
+    "InfoGeometry/OperatorAlgebra/SignedBogoliubovCAR.lean": "d764d5c49240fccc4774d6d0d1a595bc9b934ea4badfb5ed59f62a6e0b6d42a8",
+    "InfoGeometry/OperatorAlgebra/ThermalBogoliubovCAR.lean": "6214daf3dd3c7943566958fa6237b08f986bad330a89ed5c3b7b08a51af93dce",
+    "InfoGeometry/Physics/NuclearInternalExternalParityFactorization.lean": "4f1c93c7cb35527db12e9222daf26af854a889b8642e90ca0d17aab2eda90044",
+    "InfoGeometry/Physics/NuclearOperatorSuperSoloviev.lean": "05e9fb3dddde1df3658a98db67dbd7a2f0bd0ff59195d5e0ff2a4550f514478d",
+    "InfoGeometry/Physics/NuclearParityGradedHamiltonian.lean": "286482ff7ae459f3170eafa1a6de2f760da0d58f9af41d95b8d833ded4bd9ede",
+    "InfoGeometry/Physics/OperatorRPABlock.lean": "41b834c435b8b7763ec901ade72b5724480172014bef69aeeb1c7581cf5b9e96",
+    "InfoGeometry/Projective/BinarySymplecticGeometry.lean": "c0904c4c1faa96fd9691a1f7af7f8f4f97714da2b8a6574ec285748636af9812",
+    "InfoGeometry/Projective/IncidenceMatroid.lean": "ae2ffbe53f538f76bae4fc90a5ab035a2c6d8b02b2948a7ece81bb62902aef57",
+    "InfoGeometry/Projective/IncidenceRank.lean": "29b30d83ddf6eb4b7006d7e7fe52868d5217aa91022b43e3f063afa0a6e28ecb",
+    "InfoGeometry/Projective/ProjectionIncidence.lean": "f11cc7df8ef2dbc39098ef8c975c0e75c5118fd08642b408882d9147aedce50a",
+    "InfoGeometry/Projective/ProjectionRankGeometry.lean": "0c995df8bee0ca13bd312960ff09955029a91e73f347f85ab9b4ef6f5bbd01a7",
+    "InfoGeometry/Quantum/BinaryWeyl.lean": "24d93ab12bc07319b2a8763c1bc7115b2a5293630d2ffc8f10bf1a26ae63be2a",
+    "InfoGeometry/Quantum/SylvesterWeylBraidBridge.lean": "68494cef00dea1dab7266a0f74337a80f53e9ee5c0a35387f069dcd46e541f6a",
+    "InfoGeometry/Quantum/TwoQubitPauliGeometry.lean": "119d825ba5c3b12ab944dccbb800e42dd5e32d665f209cf614c921a9adcf6c76",
+    "InfoGeometry/QuantumContext/AharonovTwoStateSphereTime.lean": "78e46f205cc5003e32ca0dec93669d07b62e514e4e15ac295665d450db02f870",
+    "InfoGeometry/SuperGrassmannian/SuperGrassmannianProjectorBridge.lean": "7472b344c51324b83aca05e4e1fd1c42809ef8f67915964474646dcc2b91df14",
+    "InfoGeometry/SuperGrassmannian/SuperGrassmannianProjectorTransportClosure.lean": "2c2c87bbdad187079d6b51c316a5d82db72a202e656ae6ecb19f3eed33ff0873",
+    "InfoGeometry/Weyl/WeylDisplacement.lean": "06b8c475d9c2f5ae2ef7ff3ec2d8d9687ba64cefb5d965acd3893f3165579036",
+}
+INFOGEOMETRY_SCOPE = re.compile(r"lean/InfoGeometry/(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean")
+
 ROOT_APACHE_SCOPES = {
     DIFFERENTIAL_ORIGIN: (
         DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,
@@ -181,6 +222,33 @@ def validate(source, file, raw, path):
                 r"|\b(?:sorry|admit|sorryAx|native_decide|open_problem)\b", text
             ),
             "unreviewed AlphaCentauri source or dependency provenance",
+        )
+        return
+    if source["origin"] == INFOGEOMETRY_ORIGIN:
+        text = raw.decode()
+        explicit = library.screen(text) == "permissive_candidate"
+        require(
+            source["revision"] == INFOGEOMETRY_REVISION
+            and source["license"] == INFOGEOMETRY_GRANT
+            and source["notice_sha256"] == INFOGEOMETRY_NOTICE
+            and source["source_manifest"] == INFOGEOMETRY_SOURCE_MANIFEST
+            and source["source_inventory"] == INFOGEOMETRY_INVENTORY
+            and source["derived_build_plan"] == INFOGEOMETRY_BUILD_PLAN
+            and source["citation"] == INFOGEOMETRY_CITATION
+            and source["original_configuration"] == INFOGEOMETRY_ORIGINAL_CONFIG
+            and file["upstream_path"] == "lean/" + path
+            and INFOGEOMETRY_SCOPE.fullmatch(file["upstream_path"])
+            and INFOGEOMETRY_PILOT_SOURCES.get(path) == file["sha256"]
+            and file["license"] == "Apache-2.0"
+            and file["review"] == "candidate"
+            and (not file["notice"] or explicit)
+            and not library.SIGNALS.search(text)
+            and not EXTRA_RIGHTS.search(text.removeprefix(file["notice"]))
+            and not re.search(
+                r"(?m)^\s*(?:(?:public|private)\s+)*(?:#eval|run_cmd|axiom |unsafe |initialize )"
+                r"|\b(?:sorry|admit|sorryAx|native_decide|open_problem)\b", text
+            ),
+            "unreviewed InfoGeometry native pilot source or provenance",
         )
         return
     root_scope = ROOT_APACHE_SCOPES.get(source["origin"])
