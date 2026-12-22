@@ -105,6 +105,20 @@ _EXTERNAL_APACHE_REVIEWS = {
         "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
         r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
     ),
+    "e-screen-differentialscale-20261222-01": (
+        "110833af5bc6626abc5c55fce33b895307c9234c4b1f5ee552665a63ed5211da",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-classfieldpartial-20261222-01": (
+        "2c8296a6d168f42a6e9d72bf15c6c4cfb3a16b675c19e802ef6a7b8bfd34680f",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
 }
 
 
@@ -337,6 +351,16 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-differentialscale-20261222-01": (
+        "bfbcbcbe1aa546cde0c0e314f99a004122320f75ca78455a9e4d940044adac67",
+        "b2bb883b5c2aa5403faa25f6ff3b5115db242b8bd726ff34edcb88c3f21146dd",
+        1834, 1834, 0, 236,
+    ),
+    "e-screen-classfieldpartial-20261222-01": (
+        "eea433b27bb1281a1a1ce4bc124320d20426442c3d2dd6d1eb49abc477596fc3",
+        "3c0ffa80b350309ea151d47fe8466d8b4b6723563ffaef91445063caacd0ffdc",
+        1361, 1361, 0, 273,
+    ),
     "e-screen-mathfinvolume-20261222-01": (
         "ba4ec9ee17dee0d8524f159a36b42d0d07179fcbafa5d864e0a8532b692c4031",
         "05673c5bb8c1899821cc01fb5ce487bae6928910d382db8f8f77fdbe61474f41",
