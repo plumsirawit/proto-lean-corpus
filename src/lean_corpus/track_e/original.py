@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-foundationpilot-20261222-01": (
+        "652066371bf27d712f28032462ef431bd85264464720d671a5a5597dfce770dd",
+        source_review.FOUNDATION_ORIGIN,
+        source_review.FOUNDATION_REVISION,
+        source_review.FOUNDATION_GRANT,
+        source_review.FOUNDATION_SCOPE,
+    ),
     "e-screen-differentialbreadth-20261222-01": (
         "6101a30415ba27d141c62a620de874cac9ca8234ae9d0a380ce7e81fc1c2f035",
         source_review.DIFFERENTIAL_ORIGIN,
@@ -200,6 +207,34 @@ _EXTERNAL_APACHE_REVIEWS = {
 
 
 _EXTERNAL_MIT_REVIEWS = {
+    "e-screen-axeloverlapswide-20261222-01": (
+        "3f2658271811e2f935613efaaa7e7f6ac29a492467b36a4deb88b01afcdcf3cc",
+        source_review.AXEL_OVERLAPS_ORIGIN,
+        source_review.AXEL_OVERLAPS_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
+    "e-screen-axelresearchvolume-20261222-01": (
+        "e5054f579daa2c8facc979baba6b4a78c560e799db45281a41b6381f5b070192",
+        source_review.AXEL_RESEARCH_ORIGIN,
+        source_review.AXEL_RESEARCH_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
+    "e-screen-axeloverlapsvolume-20261222-01": (
+        "686602f060d3c7ccbc7ee1d5c5ad67d940344988a37afd31e3934750a7a8201f",
+        source_review.AXEL_OVERLAPS_ORIGIN,
+        source_review.AXEL_OVERLAPS_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
+    "e-screen-axelresearchexpansion-20261222-01": (
+        "a96e84eaef6ba4141086e7a5b941098058ed04cfd088969bc1465c50fcf9c883",
+        source_review.AXEL_RESEARCH_ORIGIN,
+        source_review.AXEL_RESEARCH_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
     "e-screen-axeloverlapsexpansion-20261222-01": (
         "87f4f7800aaddd821b17bf935b8e8be928e20192b025f2347a9827f64e69c4e5",
         source_review.AXEL_OVERLAPS_ORIGIN,
@@ -379,7 +414,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                               "dependency_review", "dependency_supplement", "source_supplement",
                               "prior_compiled_hold", "derived_build_plan", "original_source_scope",
                               "library_inventory", "checker_address_space_limit", "source_dir",
-                              "yesmeta_environment", "yesmeta_plan"):
+                              "yesmeta_environment", "yesmeta_plan", "source_metadata",
+                              "contribution_review", "citation", "references", "compiler_options"):
                     if field in native_review:
                         source_evidence[field] = native_review[field]
         parents.append(
@@ -488,6 +524,46 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-axeloverlapswide-20261222-01": (
+        "ef1172235a7981f916798dd2dd959f6d6ba6890922cd71244ed16caa346e193c",
+        "b5131be6605f43c7302b7eafb8fbe22e4cfc958e7c71d040a7697a56901723c2",
+        68,
+        68,
+        0,
+        5,
+    ),
+    "e-screen-foundationpilot-20261222-01": (
+        "5cba5a14ffa2bb4d112708e6447b9c2bb7435bae2507b2816040bd14cebf0672",
+        "8406318f3dc3d61894c699cb16ff52eb4ca57e6c4e55e7ac3e9166420fbe6866",
+        169,
+        169,
+        0,
+        67,
+    ),
+    "e-screen-axelresearchvolume-20261222-01": (
+        "a2cc64bd188e6baefa0835c1ffedc2a05c9c3f6721ae1e6f3af0a33132c0f23f",
+        "095295c0b23bf81c6e3c1f4ac6d9f972b9859b7e70288297b8048a2a08d1edfa",
+        3692,
+        3692,
+        0,
+        367,
+    ),
+    "e-screen-axeloverlapsvolume-20261222-01": (
+        "34693f0d8a205c654b77851684d1509eb151dfaf7783075814781640c87d53c8",
+        "fa3870c599941735dffc3a24980ec3f794878604f7b320043e1f41f8694e34be",
+        411,
+        411,
+        0,
+        51,
+    ),
+    "e-screen-axelresearchexpansion-20261222-01": (
+        "7300800ce7578dc0b0e13f92863e1b0cab16c805c734879817fc91fa457a1210",
+        "a4890951999de537f340d6d0b674bf0526cd322fbe35b94a1c66d217c1be770c",
+        1353,
+        1353,
+        0,
+        130,
+    ),
     "e-screen-axeloverlapsexpansion-20261222-01": (
         "10fcc9e84e891fc70e694135a4fe9271843704fe439e89acfcccea9aa10cc68d",
         "4ab23c622df06e2260bacc08b32fdb09fbdffc1a8e019b87258c3bb7a8b8d8fa",

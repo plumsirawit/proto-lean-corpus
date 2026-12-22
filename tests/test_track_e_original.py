@@ -285,6 +285,7 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-differentialbreadth-20261222-01": 470,
         "e-screen-infinitaryyesmeta-20261222-01": 13,
         "e-screen-yesmetavolume-20261222-01": 3,
+        "e-screen-foundationpilot-20261222-01": 67,
     }
     path = "DifferentialGeometry/Analysis/Fixture.lean"
     file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
@@ -338,6 +339,10 @@ def test_native_mit_lineage_binds_original_formal_directory(monkeypatch):
         batch: 61,
         "e-screen-axeloverlapspilot-20261222-01": 4,
         "e-screen-axeloverlapsexpansion-20261222-01": 140,
+        "e-screen-axelresearchexpansion-20261222-01": 130,
+        "e-screen-axeloverlapsvolume-20261222-01": 51,
+        "e-screen-axelresearchvolume-20261222-01": 367,
+        "e-screen-axeloverlapswide-20261222-01": 5,
     }
     path = "SampleAlgebra/Proof.lean"
     file = dict(license="MIT", sha256="a" * 64, upstream_path="formal/" + path)
@@ -376,3 +381,46 @@ def test_native_mit_lineage_binds_original_formal_directory(monkeypatch):
         original.lineage(manifest, "3" * 64, cohort, dict(sources={
             "s": dict(pin, review=dict(file, upstream_path=path))
         }), "4" * 64)
+
+
+def test_foundation_lineage_retains_source_and_porting_review(monkeypatch):
+    from lean_corpus.track_e import intake, source_review
+
+    batch = "e-screen-foundationpilot-20261222-01"
+    path = "Foundation/Logic/Fixture.lean"
+    file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
+    metadata = dict(
+        source_metadata=source_review.FOUNDATION_METADATA,
+        contribution_review=source_review.FOUNDATION_CONTRIBUTION_REVIEW,
+        citation=source_review.FOUNDATION_CITATION,
+        references=source_review.FOUNDATION_REFERENCES,
+        compiler_options={"autoImplicit": False},
+    )
+    review = dict(
+        metadata, origin=source_review.FOUNDATION_ORIGIN, revision=source_review.FOUNDATION_REVISION,
+        license=source_review.FOUNDATION_GRANT, files={path: file}, teacher=None, uses=[],
+        modification="exact", permission="root grant",
+        dependency_notices={"fixture": dict(license="MIT", revision="1" * 40, notice="2" * 64)},
+        cache_provenance={"fixture": "3" * 64},
+        semantic_module_profile="approved-original-module-v1",
+    )
+    checksum = digest(review)
+    monkeypatch.setitem(original._EXTERNAL_APACHE_REVIEWS, batch, (
+        checksum, review["origin"], review["revision"], review["license"], source_review.FOUNDATION_SCOPE,
+    ))
+    pin = dict(
+        origin=review["origin"], revision=review["revision"], grant=review["license"],
+        module=path, review=file, teacher=None, modification="exact", permission="root grant",
+    )
+    cohort = dict(
+        batch=batch, licenses={review["license"]: "synthetic grant"}, source_reviews={checksum: review},
+        draft="e" * 64, rights="f" * 64, projection="1" * 64, staging="2" * 64,
+    )
+    manifest = dict(
+        render_policy_id=intake.RENDER, producer_commit="b" * 40,
+        batch_id="e-original-fixture", exclusion_digest="c" * 64,
+        files=[dict(path="examples.parquet", sha256="d" * 64)],
+    )
+    result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
+    source, = [node for node in result["nodes"].values() if node["role"] == "source"]
+    assert all(source["evidence"][k] == v for k, v in metadata.items())
