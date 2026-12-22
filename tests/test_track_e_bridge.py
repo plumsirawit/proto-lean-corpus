@@ -390,3 +390,12 @@ def test_native_differential_exact_module_scope():
     assert bridge.DIFFERENTIAL_NATIVE_MODULES <= bridge.COMPILED_MODULES
     for module in bridge.DIFFERENTIAL_NATIVE_MODULES:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_differential_scale_exact_modules():
+    assert len(bridge.DIFFERENTIAL_SCALE_MODULES) == 227
+    assert digest(sorted(bridge.DIFFERENTIAL_SCALE_MODULES)) == "9238804cb9f9078b1e592492fbde62aa996f1e58245e6df25d5b24b05add72d3"
+    assert bridge.DIFFERENTIAL_SCALE_MODULES <= bridge.COMPILED_MODULES
+    assert not bridge.DIFFERENTIAL_SCALE_MODULES & bridge.DIFFERENTIAL_NATIVE_MODULES
+    for module in bridge.DIFFERENTIAL_SCALE_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])
