@@ -26,12 +26,22 @@ INFINITARY_REVISION = "fc2c313e9355eb4aeb876129e1c1f827664c6bab"
 INFINITARY_GRANT = "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
 INFINITARY_NOTICE = "bed85b5e9df506ef7d69bbcb79b94d9d3c743ee3f3093943911a34a6f353f0fe"
 INFINITARY_SCOPE = re.compile(r"InfinitaryCombinatorics(?:/[A-Za-z0-9_]+)*\.lean")
+YESMETA_ORIGIN = "lanxinge/YesMetaZFC"
+YESMETA_REVISION = "fdf328e5e071457225cbe981b98f7091b7e341b5"
+YESMETA_GRANT = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+YESMETA_NOTICE = "5cdc11ac0fb5c12d91a44343c1895e2939af29ab9669c0066ab167946adb1266"
+# Resolve the separately attributed arithmetic material before broadening this
+# native-source scope.
+YESMETA_SCOPE = re.compile(r"YesMetaZFC/(?!.*(?i:arithmetic))(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean")
 ROOT_APACHE_SCOPES = {
     DIFFERENTIAL_ORIGIN: (
         DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,
     ),
     INFINITARY_ORIGIN: (
         INFINITARY_REVISION, INFINITARY_GRANT, INFINITARY_NOTICE, INFINITARY_SCOPE,
+    ),
+    YESMETA_ORIGIN: (
+        YESMETA_REVISION, YESMETA_GRANT, YESMETA_NOTICE, YESMETA_SCOPE,
     ),
 }
 MIT_SCOPES = {
@@ -79,6 +89,11 @@ def validate(source, file, raw, path):
             and (explicit or inherited),
             "unreviewed native root grant or provenance",
         )
+        if source["origin"] == YESMETA_ORIGIN:
+            require(
+                not re.search(r"BMS-Well-Ordering|BMS[- ]specific", text, re.I),
+                "unreviewed arithmetic adaptation",
+            )
         return
     if file["license"] == "Apache-2.0":
         require(library.screen(raw.decode()) == "permissive_candidate", "source drift")

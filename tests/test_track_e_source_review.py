@@ -83,3 +83,29 @@ def test_infinitary_main_library_scope_keeps_third_party_material_held():
     adapted = b"/- copied from a third-party work -/\n" + raw
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)
+
+
+def test_yesmetazfc_scope_holds_arithmetic_adaptation():
+    raw = b"def fixture : Prop := True"
+    source = dict(
+        origin=source_review.YESMETA_ORIGIN,
+        revision=source_review.YESMETA_REVISION,
+        license=source_review.YESMETA_GRANT,
+        notice_sha256=source_review.YESMETA_NOTICE,
+    )
+    path = "YesMetaZFC/SetTheory/Fixture.lean"
+    file = dict(
+        sha256=library.sha(raw.decode()), license="Apache-2.0", review="candidate",
+        upstream_path=path, notice="", uses=[],
+    )
+    source_review.validate(source, file, raw, path)
+    for other in (
+        "YesMetaZFC/Logic/Arithmetic/Fixture.lean",
+        "YesMetaZFC/Model/Arithmetic.lean",
+        "temp/Fixture.lean",
+    ):
+        with pytest.raises(ValueError):
+            source_review.validate(source, dict(file, upstream_path=other), raw, other)
+    adapted = b"/- Material from BMS-Well-Ordering-Lean. -/\n" + raw
+    with pytest.raises(ValueError):
+        source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)
