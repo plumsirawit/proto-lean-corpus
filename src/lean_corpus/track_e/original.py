@@ -90,7 +90,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             "BHPT": "BHPT",
             "ErdosPosa": "ErdosPosa",
             "Pivot": "PivotGray",
-        }.get(pin["module"].split("/")[0])
+        }.get(pin["module"].split("/")[0].removesuffix(".lean"))
         external = (
             cohort["batch"] in _JAMES_BATCHES
             and pin["origin"] == source_review.JAMES_ORIGIN

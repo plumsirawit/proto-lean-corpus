@@ -167,6 +167,10 @@ def test_external_lineage_preserves_mit_grant_and_exact_scope():
     )
     result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
     assert {node["license"] for node in result["nodes"].values()} == {"MIT"}
+    root_pin = dict(pin, module="BHPT.lean",
+                    review=dict(pin["review"], upstream_path="BHPT/BHPT.lean"))
+    result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": root_pin}), "4" * 64)
+    assert {node["license"] for node in result["nodes"].values()} == {"MIT"}
     with pytest.raises(ValueError):
         original.lineage(manifest, "3" * 64, dict(cohort, batch="unreviewed"),
                          dict(sources={"s": pin}), "4" * 64)
