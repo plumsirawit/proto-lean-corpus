@@ -14,6 +14,18 @@ TAUTOLOGY_ORIGIN = "siqiliu-tsinghua/tautology"
 TAUTOLOGY_REVISION = "261012c7540673d59a4015371b7618b7573d43da"
 TAUTOLOGY_GRANT = "03f22eab8d0a57c38d5072228f15101ca36cd57c62975e426771d576c5795b2f"
 TAUTOLOGY_SCOPE = re.compile(r"Tautology(?:/[A-Za-z0-9_]+)*\.lean")
+AXEL_RESEARCH_ORIGIN = "AxelHu/math-research"
+AXEL_RESEARCH_REVISION = "9a368c2e113188b54c3838c9bd1d046d67a0ca92"
+AXEL_OVERLAPS_ORIGIN = "AxelHu/exact-overlaps"
+AXEL_OVERLAPS_REVISION = "1585e00d322f1ed7742d7a585b2e1c9f6f0dcb9f"
+AXEL_GRANT = "9826cc7b61d70e0bad7e938c5d1b049c29ece942368c325abe2d1def1afbdc0a"
+# The pinned catalogues pair manuscripts with independently licensed formal code.
+# Only the formal library code is within this source review.
+AXEL_SCOPE = re.compile(
+    r"formal/(?!.*(?i:mini.?f2f|putnambench|proofnet))"
+    r"(?!(?:.*/)?(?i:benchmarks?|tests?|eval(?:uation)?|fixtures?|challenges?)(?:/|\.lean$))"
+    r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean"
+)
 DIFFERENTIAL_ORIGIN = "qinz1yang/differential-geometry"
 DIFFERENTIAL_REVISION = "260d78bde1734eea2c25ed8b015c254d680f481f"
 DIFFERENTIAL_GRANT = "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
@@ -51,6 +63,8 @@ ROOT_APACHE_SCOPES = {
 MIT_SCOPES = {
     JAMES_ORIGIN: (JAMES_REVISION, JAMES_GRANT, JAMES_SCOPE),
     TAUTOLOGY_ORIGIN: (TAUTOLOGY_REVISION, TAUTOLOGY_GRANT, TAUTOLOGY_SCOPE),
+    AXEL_RESEARCH_ORIGIN: (AXEL_RESEARCH_REVISION, AXEL_GRANT, AXEL_SCOPE),
+    AXEL_OVERLAPS_ORIGIN: (AXEL_OVERLAPS_REVISION, AXEL_GRANT, AXEL_SCOPE),
 }
 EXTRA_RIGHTS = re.compile(
     r"copyright|all rights reserved|licen[sc]e:|adapted from|copied from|"

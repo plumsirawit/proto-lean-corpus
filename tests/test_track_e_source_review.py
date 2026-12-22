@@ -10,6 +10,10 @@ from lean_corpus.track_e import library, source_review
          source_review.JAMES_GRANT, "Pivot/Fixture.lean"),
         (source_review.TAUTOLOGY_ORIGIN, source_review.TAUTOLOGY_REVISION,
          source_review.TAUTOLOGY_GRANT, "Tautology/Fixture.lean"),
+        (source_review.AXEL_RESEARCH_ORIGIN, source_review.AXEL_RESEARCH_REVISION,
+         source_review.AXEL_GRANT, "formal/Example/Construction.lean"),
+        (source_review.AXEL_OVERLAPS_ORIGIN, source_review.AXEL_OVERLAPS_REVISION,
+         source_review.AXEL_GRANT, "formal/Example/Construction.lean"),
     ],
 )
 def test_exact_external_mit_candidate_scope(origin, revision, grant, path):
@@ -35,6 +39,13 @@ def test_exact_external_mit_candidate_scope(origin, revision, grant, path):
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(restricted.decode())),
                                restricted, path)
+
+
+def test_axel_formal_scope_excludes_manuscripts_and_protected_paths():
+    assert source_review.AXEL_SCOPE.fullmatch("formal/Example/Lemma.lean")
+    for path in ("papers/Example.lean", "formal/Example/Benchmark/Hidden.lean",
+                 "formal/Tests.lean", "formal/Example/miniF2F.lean"):
+        assert not source_review.AXEL_SCOPE.fullmatch(path)
 
 
 def test_inherited_native_apache_grant_is_scoped_to_verified_root_notice():

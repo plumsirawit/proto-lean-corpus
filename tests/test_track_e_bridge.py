@@ -453,3 +453,21 @@ def test_yesmeta_native_exact_modules():
     assert modules <= bridge.COMPILED_MODULES
     for module in modules:
         assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_infinitary_yesmeta_modules_exact_scope():
+    modules = bridge.INFINITARY_YESMETA_MODULES
+    assert len(modules) == 11
+    assert digest(sorted(modules)) == "8fb8bcaf1451014826a5b82b9232656fa47c42f69069416d91e2821dd3cd362f"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_yesmeta_volume_modules_exact_scope():
+    modules = bridge.YESMETA_VOLUME_MODULES
+    assert len(modules) == 1
+    assert digest(sorted(modules)) == "6bb415d9c30a8df07fdeacbf9698762df912d70ddf21cde4909dbf4572738e3a"
+    assert modules <= bridge.COMPILED_MODULES
+    for module in modules:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")

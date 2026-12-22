@@ -4219,6 +4219,26 @@ YESMETA_NATIVE_MODULES = frozenset(
         "YesMetaZFC.SetTheory.SetConstruction",
     }
 )
+INFINITARY_YESMETA_MODULES = frozenset(
+    {
+        "InfinitaryCombinatorics.Forcing.Boolean.Cover",
+        "InfinitaryCombinatorics.Forcing.Boolean.Graph",
+        "InfinitaryCombinatorics.Forcing.Boolean.Mixing",
+        "InfinitaryCombinatorics.Forcing.Boolean.Point",
+        "InfinitaryCombinatorics.Forcing.Boolean.Quotient",
+        "InfinitaryCombinatorics.Forcing.Boolean.Reweight",
+        "InfinitaryCombinatorics.Forcing.Boolean.Soundness",
+        "InfinitaryCombinatorics.Forcing.Boolean.Substitution",
+        "InfinitaryCombinatorics.Forcing.Boolean.Transfer",
+        "InfinitaryCombinatorics.Forcing.Boolean.Truth",
+        "InfinitaryCombinatorics.Forcing.Refinement",
+    }
+)
+YESMETA_VOLUME_MODULES = frozenset(
+    {
+        "YesMetaZFC.SetTheory.KP.OrdinalCore",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -4254,6 +4274,8 @@ COMPILED_MODULES = (
     | DIFFERENTIAL_BREADTH_MODULES
     | INFINITARY_NATIVE_MODULES
     | YESMETA_NATIVE_MODULES
+    | YESMETA_VOLUME_MODULES
+    | INFINITARY_YESMETA_MODULES
     | TAUTOLOGY_NESTED2_MODULES
 )
 
@@ -4288,7 +4310,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES | TAUTOLOGY_VOLUME_MODULES | TAUTOLOGY_FINAL_MODULES | TAUTOLOGY_NESTED_MODULES | TAUTOLOGY_NESTED2_MODULES | INFINITARY_NATIVE_MODULES | YESMETA_NATIVE_MODULES | INFINITARY_YESMETA_MODULES | YESMETA_VOLUME_MODULES:
         # These pinned libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
