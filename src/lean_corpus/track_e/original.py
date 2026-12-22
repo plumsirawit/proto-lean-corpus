@@ -84,6 +84,27 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-differentialbreadth-20261222-01": (
+        "6101a30415ba27d141c62a620de874cac9ca8234ae9d0a380ce7e81fc1c2f035",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-infinitaryyesmeta-20261222-01": (
+        "fef6aa2ad52b46e00d1f14501ebb85c3f9200704d61754b6fa294de80d7c9363",
+        source_review.INFINITARY_ORIGIN,
+        source_review.INFINITARY_REVISION,
+        source_review.INFINITARY_GRANT,
+        source_review.INFINITARY_SCOPE,
+    ),
+    "e-screen-yesmetavolume-20261222-01": (
+        "8a6632ff001d61c16b8fcedb32e3da5d3e5d4f5101c8a0f50c6bad9faa9de7d1",
+        source_review.YESMETA_ORIGIN,
+        source_review.YESMETA_REVISION,
+        source_review.YESMETA_GRANT,
+        source_review.YESMETA_SCOPE,
+    ),
     "e-screen-infinitarynative-20261222-01": (
         "91bb0b41aa4c2d9654895fea68e2735aed6dd0832d4c685cb2c92f44867938d0",
         source_review.INFINITARY_ORIGIN,
@@ -178,8 +199,30 @@ _EXTERNAL_APACHE_REVIEWS = {
 }
 
 
-def external_apache_review(cohort):
-    scope = _EXTERNAL_APACHE_REVIEWS.get(cohort["batch"])
+_EXTERNAL_MIT_REVIEWS = {
+    "e-screen-axelresearchpilot-20261222-01": (
+        "18641fe8ba7e2fcfa2b7e7352b353cf824fad3f72dd00ccbad64d5a860dc578f",
+        source_review.AXEL_RESEARCH_ORIGIN,
+        source_review.AXEL_RESEARCH_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
+    "e-screen-axeloverlapspilot-20261222-01": (
+        "2b89415bfee091a6dff733200373e48d40e88fd056179870a1b3fdda9531286a",
+        source_review.AXEL_OVERLAPS_ORIGIN,
+        source_review.AXEL_OVERLAPS_REVISION,
+        source_review.AXEL_GRANT,
+        source_review.AXEL_SCOPE,
+    ),
+}
+
+
+def external_native_scope(batch):
+    return _EXTERNAL_APACHE_REVIEWS.get(batch) or _EXTERNAL_MIT_REVIEWS.get(batch)
+
+
+def external_native_review(cohort):
+    scope = external_native_scope(cohort["batch"])
     if scope is None:
         return None
     checksum, origin, revision, grant, _ = scope
@@ -225,7 +268,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     parents = []
     dependency_notices = None
     economics_review = None
-    apache_review = external_apache_review(cohort)
+    native_review = external_native_review(cohort)
+    native_mit = cohort["batch"] in _EXTERNAL_MIT_REVIEWS
     if cohort["batch"] in _ECON_BATCHES:
         reviews = list(cohort["source_reviews"].values())
         environment = (
@@ -276,23 +320,23 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["upstream_path"] == pin["module"]
             and pin["review"]["license"] == "Apache-2.0"
         )
-        external_apache = (
-            apache_review is not None
+        native = (
+            native_review is not None
             and (pin["origin"], pin["revision"], pin["grant"])
-            == (apache_review["origin"], apache_review["revision"], apache_review["license"])
-            and re.fullmatch(_EXTERNAL_APACHE_REVIEWS[cohort["batch"]][4], pin["module"])
-            and apache_review["files"].get(pin["module"]) == pin["review"]
-            and pin["review"]["upstream_path"] == pin["module"]
-            and pin["review"]["license"] == "Apache-2.0"
-            and pin["permission"] == apache_review["permission"]
-            and pin["modification"] == apache_review["modification"]
+            == (native_review["origin"], native_review["revision"], native_review["license"])
+            and re.fullmatch(external_native_scope(cohort["batch"])[4], pin["review"]["upstream_path"])
+            and native_review["files"].get(pin["module"]) == pin["review"]
+            and pin["review"]["upstream_path"] == ("formal/" if native_mit else "") + pin["module"]
+            and pin["review"]["license"] == ("MIT" if native_mit else "Apache-2.0")
+            and pin["permission"] == native_review["permission"]
+            and pin["modification"] == native_review["modification"]
         )
         require(
             (
                 external
                 or tautology
                 or economics
-                or external_apache
+                or native
                 or (
                     pin["review"]["license"] == "Apache-2.0"
                     and (
@@ -314,21 +358,23 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
         source_evidence = dict(source_id=sid, review=pin, license_key=pin["grant"])
         if economics:
             source_evidence["compiler_dependencies"] = dependency_notices
-        if external_apache:
-            source_evidence["compiler_dependencies"] = apache_review["dependency_notices"]
-            source_evidence["source_review_sha256"] = _EXTERNAL_APACHE_REVIEWS[cohort["batch"]][0]
-            source_evidence["cache_provenance"] = apache_review["cache_provenance"]
-            if apache_review.get("semantic_module_profile") == "approved-original-module-v1":
-                source_evidence["semantic_module_profile"] = apache_review["semantic_module_profile"]
+        if native:
+            source_evidence["compiler_dependencies"] = native_review["dependency_notices"]
+            source_evidence["source_review_sha256"] = external_native_scope(cohort["batch"])[0]
+            source_evidence["cache_provenance"] = native_review["cache_provenance"]
+            if native_review.get("semantic_module_profile") == "approved-original-module-v1":
+                source_evidence["semantic_module_profile"] = native_review["semantic_module_profile"]
                 source_evidence["original_module"] = pin["module"].removesuffix(".lean").replace("/", ".")
                 for field in ("recovery_receipt", "prior_hold_selection",
                               "recovery_receipts", "prior_hold_selections",
                               "replay_receipts", "replay_selections",
                               "postflight_environment_receipt", "native_import_closure",
                               "dependency_review", "dependency_supplement", "source_supplement",
-                              "prior_compiled_hold", "derived_build_plan", "original_source_scope"):
-                    if field in apache_review:
-                        source_evidence[field] = apache_review[field]
+                              "prior_compiled_hold", "derived_build_plan", "original_source_scope",
+                              "library_inventory", "checker_address_space_limit", "source_dir",
+                              "yesmeta_environment", "yesmeta_plan"):
+                    if field in native_review:
+                        source_evidence[field] = native_review[field]
         parents.append(
             add(
                 "source",
@@ -356,13 +402,13 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             staging=cohort["staging"],
             **(
                 dict(
-                    semantic_module_profile=apache_review["semantic_module_profile"],
-                    **{field: apache_review[field] for field in
+                    semantic_module_profile=native_review["semantic_module_profile"],
+                    **{field: native_review[field] for field in
                        ("recovery_receipt", "recovery_receipts", "replay_receipts",
                         "native_import_closure", "postflight_environment_receipt")
-                       if field in apache_review},
+                       if field in native_review},
                 )
-                if apache_review is not None and apache_review.get("semantic_module_profile")
+                if native_review is not None and native_review.get("semantic_module_profile")
                 else {}
             ),
         ),
@@ -1065,19 +1111,19 @@ def build(
         == {q["example_id"]: q["receipt_sha256"] for q in cohort["strict"]},
         "identity drift",
     )
-    apache_review = external_apache_review(cohort)
+    native_review = external_native_review(cohort)
     for source in private["sources"].values():
         require(
             offer["source_revisions"][source["origin"]] == source["revision"],
             "source review",
         )
         source_review.validate(
-            apache_review if apache_review is not None else
+            native_review if native_review is not None else
             dict(origin=source["origin"], revision=source["revision"], license=source["grant"]),
             source["review"], sources[source["module"]], source["module"],
         )
     context = parser_map([q["row"] for q in cohort["strict"]], sources, reports)
-    if apache_review is not None and apache_review.get("semantic_module_profile"):
+    if native_review is not None and native_review.get("semantic_module_profile"):
         require(
             all("semantic_module" in report for report in context.values()),
             "missing original-module parser evidence",

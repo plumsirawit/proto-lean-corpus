@@ -282,6 +282,9 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-classfieldvolume-20261222-01": 140,
         "e-screen-infinitarynative-20261222-01": 30,
         "e-screen-yesmetapilot-20261222-01": 189,
+        "e-screen-differentialbreadth-20261222-01": 470,
+        "e-screen-infinitaryyesmeta-20261222-01": 13,
+        "e-screen-yesmetavolume-20261222-01": 3,
     }
     path = "DifferentialGeometry/Analysis/Fixture.lean"
     file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
@@ -324,4 +327,51 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
     with pytest.raises(ValueError):
         original.lineage(manifest, "3" * 64, cohort, dict(sources={
             "s": dict(pin, module="DifferentialGeometry/External/Fixture.lean")
+        }), "4" * 64)
+
+
+def test_native_mit_lineage_binds_original_formal_directory(monkeypatch):
+    from lean_corpus.track_e import intake, source_review
+
+    batch = "e-screen-axelresearchpilot-20261222-01"
+    assert {name: original._SCOPES[name][5] for name in original._EXTERNAL_MIT_REVIEWS} == {
+        batch: 61,
+        "e-screen-axeloverlapspilot-20261222-01": 4,
+    }
+    path = "SampleAlgebra/Proof.lean"
+    file = dict(license="MIT", sha256="a" * 64, upstream_path="formal/" + path)
+    review = dict(
+        origin=source_review.AXEL_RESEARCH_ORIGIN, revision=source_review.AXEL_RESEARCH_REVISION,
+        license=source_review.AXEL_GRANT, files={path: file}, teacher=None, uses=[],
+        modification="exact", permission="root grant",
+        dependency_notices={"fixture": dict(license="MIT", revision="1" * 40, notice="2" * 64)},
+        cache_provenance={"fixture": "3" * 64},
+        semantic_module_profile="approved-original-module-v1", source_dir="formal",
+        library_inventory="5" * 64,
+    )
+    checksum = digest(review)
+    monkeypatch.setitem(original._EXTERNAL_MIT_REVIEWS, batch, (
+        checksum, review["origin"], review["revision"], review["license"], source_review.AXEL_SCOPE,
+    ))
+    pin = dict(
+        origin=review["origin"], revision=review["revision"], grant=review["license"],
+        module=path, review=file, teacher=None, modification="exact", permission="root grant",
+    )
+    cohort = dict(
+        batch=batch, licenses={review["license"]: "synthetic grant"}, source_reviews={checksum: review},
+        draft="e" * 64, rights="f" * 64, projection="1" * 64, staging="2" * 64,
+    )
+    manifest = dict(
+        render_policy_id=intake.RENDER, producer_commit="b" * 40,
+        batch_id="e-original-fixture", exclusion_digest="c" * 64,
+        files=[dict(path="examples.parquet", sha256="d" * 64)],
+    )
+    result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
+    source, = [node for node in result["nodes"].values() if node["role"] == "source"]
+    assert source["license"] == "MIT"
+    assert source["evidence"]["original_module"] == "SampleAlgebra.Proof"
+    assert source["evidence"]["library_inventory"] == "5" * 64
+    with pytest.raises(ValueError):
+        original.lineage(manifest, "3" * 64, cohort, dict(sources={
+            "s": dict(pin, review=dict(file, upstream_path=path))
         }), "4" * 64)
