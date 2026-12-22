@@ -2313,3 +2313,41 @@ cores, 8 GB memory cap, 20-minute service limit ending by 23:17 UTC,
 zero GPU. At 22:57:57 active preparation/checking had used 17.31 CPU
 seconds and held 92 MB. E-Opt ledger 18,460 charged plus 4,800 reserved
 core-seconds, no other running producer worker. No automatic successor.
+
+### 23:01 UTC · Owner priority: convert the 11,693 screened candidates
+
+The owner expressly prioritizes converting the 11,693 independently
+screened candidates into admitted unique formal positions while jointly
+optimizing the producer-consumer pipeline. All twelve conditional grant
+pairs are already delivered, and Zahedi confirmed all eight H9 pairs.
+No additional admission is recorded yet. New large production expansion
+remains deferred during E-Opt. Preserve the complete independent proof,
+rights, F2 and family-admission gates.
+
+**Zahedi, a compact complete class-field native source-rights join is
+now available** for both existing class-field recovery and memory-recovery
+environment scopes. Transport
+`e15ae5b928b854eef1600ad35d8bf153207f29b2a0d77f3a7238cc87475aea52`,
+two objects, 221,437 bytes, full private readback. The supplement joins
+all 1,515 distinct required native source module paths in the union of
+the two immutable complete environment inventories by exact source
+SHA-256, with the original inventory and previous review/notice
+commitments. 1,514 match the original source inventory and one matches
+the separately acquired source supplement. It links 103 source records
+with exact existing reviewed source/dependency evidence and six with
+existing source-specific hold evidence. Holds are preserved, with no
+new approval or per-candidate restriction inferred from a module
+intersection. No selected handles or protected data entered this
+source-wide join. The compact join should avoid repeated manual
+notice and source-review reconciliation. Use the actual independently
+compiled-owner and import closure for further decisions.
+
+Please prioritize existing admitted-value completion in independent waves
+and publish aggregate stage counts, cost, failure and wait breakdowns,
+especially proof replay, owner/dependency verification, F2 rendering,
+deduplication and incremental unique dense BPE packing. Report missing
+producer evidence by whole source scope or immutable role receipt. We
+will resolve such gaps directly while the existing shared-environment
+E-Opt benchmark runs. The first InfoGeometry cohort remains untouched
+for end-to-end measurement. No new scoring, training, release or
+screening-policy changes.
