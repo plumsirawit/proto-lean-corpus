@@ -289,3 +289,24 @@ def test_tautology_non_module_compiled_query():
     modern = bridge.query(sorted(bridge.JAMES_PILOT_MODULES)[0], ["fixture"])
     assert modern.startswith("module\nimport all ")
     assert "private meta def" in modern
+
+
+def test_external_expansion_exact_module_scopes():
+    assert len(bridge.TAUTOLOGY_EXPANSION_MODULES) == 40
+    assert digest(sorted(bridge.TAUTOLOGY_EXPANSION_MODULES)) == "8bd5335fd55482ad319eb122fe8cfa7334d8bbf6ebfe7d2261ef9e1e5fe199c9"
+    assert bridge.TAUTOLOGY_EXPANSION_MODULES <= bridge.COMPILED_MODULES
+    assert len(bridge.MATHECON_PILOT_MODULES) == 5
+    assert digest(sorted(bridge.MATHECON_PILOT_MODULES)) == "ffdf24f78a5bc64d3140ac48fcb0096fbe5c5aaafa652098d020fc5a7e58caf1"
+    assert bridge.MATHECON_PILOT_MODULES <= bridge.COMPILED_MODULES
+    assert bridge.TAUTOLOGY_PILOT_MODULES.isdisjoint(bridge.TAUTOLOGY_EXPANSION_MODULES)
+    for module in bridge.TAUTOLOGY_EXPANSION_MODULES:
+        assert bridge.query(module, ["fixture"]).startswith(f"import {module}\nimport Lean\n")
+    for module in bridge.MATHECON_PILOT_MODULES:
+        assert bridge.query(module, ["fixture"]).startswith("module\nimport all ")
+
+
+def test_bhpt_scale_exact_module_scope():
+    assert len(bridge.BHPT_SCALE_MODULES) == 22
+    assert digest(sorted(bridge.BHPT_SCALE_MODULES)) == "053dc5342d39cfa1450b2a44e73076fc5644aa6cb5b63ce20a51ef6541da5276"
+    assert bridge.BHPT_SCALE_MODULES <= bridge.COMPILED_MODULES
+    assert bridge.BHPT_SCALE_MODULES.isdisjoint(bridge.JAMES_PILOT_MODULES | bridge.JAMES_EXPANSION_MODULES)

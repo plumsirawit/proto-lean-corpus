@@ -58,6 +58,7 @@ _JAMES_BATCHES = frozenset(
         "jamesexpbhpt", "jamesexperdosposa", "jamesexppivotgray",
     )
 )
+_TAUTOLOGY_BATCH = "e-screen-tautology-20261222-01"
 
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
@@ -101,9 +102,19 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["upstream_path"] == external_project + "/" + pin["module"]
             and pin["review"]["license"] == "MIT"
         )
+        tautology = (
+            cohort["batch"] == _TAUTOLOGY_BATCH
+            and pin["origin"] == source_review.TAUTOLOGY_ORIGIN
+            and pin["revision"] == source_review.TAUTOLOGY_REVISION
+            and pin["grant"] == source_review.TAUTOLOGY_GRANT
+            and source_review.TAUTOLOGY_SCOPE.fullmatch(pin["module"])
+            and pin["review"]["upstream_path"] == pin["module"]
+            and pin["review"]["license"] == "MIT"
+        )
         require(
             (
                 external
+                or tautology
                 or (
                     pin["review"]["license"] == "Apache-2.0"
                     and (
@@ -211,6 +222,11 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    _TAUTOLOGY_BATCH: (
+        "1e10fd63d1928bdaaa5738a0a91c204b6e1d1cdc3dd8a51c9dccf897db44ded8",
+        "4c1644c17753846f260c5727d9ec486c973cc287440253b5e62964f5c68366c2",
+        58, 58, 0, 56,
+    ),
     "e-screen-jamesbhpt-20261222-01": (
         "179828ca48c9a211183d4f604dea6e44407381318139d6f1a11088f537255e67",
         "0713784edd7ea545349e4506b5a942f545934f5c0aef3bf9599e4f486229ea0c",

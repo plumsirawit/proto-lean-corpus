@@ -171,6 +171,22 @@ def test_external_lineage_preserves_mit_grant_and_exact_scope():
                     review=dict(pin["review"], upstream_path="BHPT/BHPT.lean"))
     result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": root_pin}), "4" * 64)
     assert {node["license"] for node in result["nodes"].values()} == {"MIT"}
+    tautology_pin = dict(
+        pin, origin=source_review.TAUTOLOGY_ORIGIN,
+        revision=source_review.TAUTOLOGY_REVISION, grant=source_review.TAUTOLOGY_GRANT,
+        module="Tautology/Fixture.lean",
+        review=dict(pin["review"], upstream_path="Tautology/Fixture.lean"),
+    )
+    tautology_cohort = dict(
+        cohort, batch=original._TAUTOLOGY_BATCH,
+        licenses={source_review.TAUTOLOGY_GRANT: "synthetic test grant"}
+    )
+    result = original.lineage(manifest, "3" * 64, tautology_cohort,
+                              dict(sources={"s": tautology_pin}), "4" * 64)
+    assert {node["license"] for node in result["nodes"].values()} == {"MIT"}
+    with pytest.raises(ValueError):
+        original.lineage(manifest, "3" * 64, cohort,
+                         dict(sources={"s": tautology_pin}), "4" * 64)
     with pytest.raises(ValueError):
         original.lineage(manifest, "3" * 64, dict(cohort, batch="unreviewed"),
                          dict(sources={"s": pin}), "4" * 64)

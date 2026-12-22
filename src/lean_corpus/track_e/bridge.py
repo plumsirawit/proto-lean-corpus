@@ -1087,6 +1087,85 @@ TAUTOLOGY_PILOT_MODULES = frozenset(
         "Tautology.RealTopology.Subspace",
     }
 )
+TAUTOLOGY_EXPANSION_MODULES = frozenset(
+    {
+        "Tautology.Foundation.Cardinal.Arithmetic",
+        "Tautology.Foundation.Cardinal.Cantor",
+        "Tautology.Foundation.Cardinal.CantorBernstein",
+        "Tautology.Foundation.Cardinal.Choice",
+        "Tautology.Foundation.Cardinal.Continuum",
+        "Tautology.Foundation.Cardinal.Pairing",
+        "Tautology.Foundation.Cardinal.Sum",
+        "Tautology.Foundation.Cardinal.Union",
+        "Tautology.Nat.Eventually",
+        "Tautology.Nat.Factorial",
+        "Tautology.Nat.Least",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Add",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.AddGroup",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.AddInv",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.AddOrd",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Inv",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.InvPos",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulAssoc",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulDistrib",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulNeg",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulNonneg",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulNonnegDistrib",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.MulOrd",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.NegOrd",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Order",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.Sign",
+        "Tautology.RealBasic.ModuleBackend.Dedekind.SubOrd",
+        "Tautology.RealBasic.ModuleBackend.Rat",
+        "Tautology.RealBootstrap.Algebra",
+        "Tautology.RealBootstrap.Archimedean",
+        "Tautology.RealBootstrap.InternalNat",
+        "Tautology.RealBootstrap.OrderAlgebra.AbsCore",
+        "Tautology.RealBootstrap.SignAlgebra",
+        "Tautology.RealBootstrap.StrictOrder",
+        "Tautology.RealCardinality.IntervalAvoidance",
+        "Tautology.RealSequence.Algebra",
+        "Tautology.RealSequence.BaseExpansion",
+        "Tautology.RealSequence.Basic",
+        "Tautology.RealSequence.Order",
+        "Tautology.RealTopology.Basic",
+    }
+)
+MATHECON_PILOT_MODULES = frozenset(
+    {
+        "MathEconLib.ForMathlib.Order.Refinement",
+        "MathEconLib.GameTheory.Equilibrium.Problem",
+        "MathEconLib.Preferences.Basic",
+        "MathEconLib.Preferences.Complete",
+        "MathEconLib.Welfare.Pareto",
+    }
+)
+BHPT_SCALE_MODULES = frozenset(
+    {
+        "BHPT.AtomDecompLinks",
+        "BHPT.AtomDecompSkeleton",
+        "BHPT.BinaryModel",
+        "BHPT.CoinMarginals",
+        "BHPT.DegreeLedger",
+        "BHPT.Degrees",
+        "BHPT.PathCaseCrop",
+        "BHPT.PathChestEnergy",
+        "BHPT.PathChestMaskCuts",
+        "BHPT.PathChestPotential",
+        "BHPT.PathChestProbe",
+        "BHPT.PathChestRun",
+        "BHPT.PathChestRuns",
+        "BHPT.PinMergeDynamic",
+        "BHPT.SmallCoreLedger",
+        "BHPT.SmallCoreOwnerCounting",
+        "BHPT.SmallCorePairEstimates",
+        "BHPT.SmallCorePairRowSums",
+        "BHPT.SmallCorePhysicalRoleRows",
+        "BHPT.SmallCoreRoundingAug",
+        "BHPT.SmallCoreRoundingBox",
+        "BHPT.SmallCoreWedge",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1102,6 +1181,9 @@ COMPILED_MODULES = (
     | JAMES_PILOT_MODULES
     | JAMES_EXPANSION_MODULES
     | TAUTOLOGY_PILOT_MODULES
+    | TAUTOLOGY_EXPANSION_MODULES
+    | MATHECON_PILOT_MODULES
+    | BHPT_SCALE_MODULES
 )
 
 
@@ -1135,7 +1217,7 @@ def query(module, names):
         "Batteries.Data.MOD", module
     )
     encoder = ENCODER.read_text()
-    if module in TAUTOLOGY_PILOT_MODULES:
+    if module in TAUTOLOGY_PILOT_MODULES | TAUTOLOGY_EXPANSION_MODULES:
         # These pinned Lean 4.30 libraries use the older non-module syntax.
         # Only adapt the trusted import and metaprogram declarations. The
         # structural encoder, comparison and isolation remain the same.
