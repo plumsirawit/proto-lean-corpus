@@ -399,3 +399,12 @@ def test_differential_scale_exact_modules():
     assert not bridge.DIFFERENTIAL_SCALE_MODULES & bridge.DIFFERENTIAL_NATIVE_MODULES
     for module in bridge.DIFFERENTIAL_SCALE_MODULES:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_classfield_partial_exact_modules():
+    assert len(bridge.CLASSFIELD_PARTIAL_MODULES) == 278
+    assert digest(sorted(bridge.CLASSFIELD_PARTIAL_MODULES)) == "72af6dde45a6c9ee787280647cbf662abd82ed5e119593eae223b92684d7a8b6"
+    assert bridge.CLASSFIELD_PARTIAL_MODULES <= bridge.COMPILED_MODULES
+    assert not bridge.CLASSFIELD_PARTIAL_MODULES & bridge.CLASSFIELD_MODULES
+    for module in bridge.CLASSFIELD_PARTIAL_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])
