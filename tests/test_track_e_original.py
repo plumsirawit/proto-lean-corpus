@@ -126,3 +126,10 @@ def test_order_and_distribution_grants_bind_distinct_screenings():
     assert math in original._MATHLIB_BATCHES
     assert distribution not in original._MATHLIB_BATCHES
     assert "e-screen-frontorder1-20261221-01" not in original._SCOPES
+
+
+def test_horizontal_grant_excludes_all_empty_selections():
+    batch = "e-screen-horizlane1-20261221-01"
+    assert original._SCOPES[batch][2:] == (111, 111, 0, 1)
+    for registry in (original._MATHLIB_BATCHES, original._SCOPES):
+        assert {b for b in registry if b.startswith("e-screen-horizlane")} == {batch}

@@ -44,6 +44,7 @@ _MATHLIB_BATCHES = frozenset(
         "mida",
         "midb",
         "frontorder0",
+        "horizlane1",
     )
 )
 
@@ -176,6 +177,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-horizlane1-20261221-01": (
+        "54103f72f0e56b1392c8a7777c49fa0dfaa1f8e877a658ecd18037978fa36881",
+        "eac1f9af9aa9cf3f18fd06621b803f3a87ee3612107bad49bb2a1f4aa080870a",
+        111,
+        111,
+        0,
+        1,
+    ),
     "e-screen-frontorder0-20261221-01": (
         "b163f05095f6d61bf32e3f1681ff52fc98cbb1896e9bcb4a9a278400efd2bf5a",
         "9a1acfd23087658cec8d1e5a23cd3cfdd904678587ded828c26d1376af322c17",
