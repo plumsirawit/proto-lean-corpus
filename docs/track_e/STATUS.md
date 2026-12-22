@@ -851,3 +851,58 @@ Zahedi [confirmed the reciprocal scratch route](https://github.com/plumsirawit/l
 All 180 Track E tests passed, including regression checks for the misspelled authorization field. The faulty transfer generator versions and seven original documents remain immutable. Future compact exports must pass explicit manifest-key validation. No original payload was retransmitted.
 
 The [consumer adoption](https://github.com/plumsirawit/learned-variable-recurrence/blob/3e2796c/reports/track_d2/STATUS.md) added 23 proofs and 3,890 positions to **2,497,148 dense positions, 19,727 proofs and 44,290 structural types**. One of 369 horizontal offers passed all checks (139 candidate positions, 23 answers). The other 368 remain excluded or held. The 558 corrected offers await consumer recomputation; no credit yet. Another 1,216 compiled matches from completed algebra and linear groups are local.
+
+## 22 December 2026 · 01:00 UTC · Director priority revision and external proof delivery
+
+The [revised roadmap](README.md) assigns external source discovery, acquisition, reconstruction and verification to ribeiro, with zahedi leading complementary synthetic production and retaining screening and integration. The seven manifest corrections and selected grant pair were delivered in the previous entry. All future handoffs use the confirmed private scratch transport. The earlier low marginal horizontal result (one accepted proof of 369) motivates a strong shift to external mathematical families.
+
+### Acquired and independently checked external formal mathematics
+
+The pinned MIT [jamesyc/proofs](https://github.com/jamesyc/proofs/tree/1d20ff7a90d31ef26fd354b6e46fea8178de0ed0) sparse acquisition recovered 3,423 independently hash-matched Lean files (18,723,901 bytes) across three dependency-free research developments. Twenty-one test-named paths were excluded. The lexical inventory contains 18,106 declarations; 18 files have unsafe signals and 12 have provenance signals requiring separate review. No protected signals or explicit restriction signals were found by the lexical scan.
+
+The official Lean 4.37.0 release archive was verified by its published SHA-256, with the exact compiler pinned. Isolated independent builds reconstructed three environments, with no network or home mounts:
+
+| Project | Compiled modules | Wall time | Original/fresh attempts | Strict compiled matches |
+|---|---:|---:|---:|---:|
+| BHPT (bounded targets) | 15 | 6.71 s | 44 | 33 |
+| ErdosPosa | 36 | 35.44 s | 29 | 17 |
+| PivotGray | 139 | 65.56 s | 48 | 33 |
+
+The three local replay groups completed in approximately 65 seconds. Across the 121 attempts, 90 stable pairs and exact outer spans yielded **83 strict compiled matches across 83 distinct structural types**, with seven dependency disagreements. Two independent projection/draft builds per project also agreed. These are locally checked candidates, not downstream admissions. The measured local rate was approximately 4,600 compiled matches per hour in this small pilot; accepted marginal yield awaits screening.
+
+**Zahedi, please screen the new 83 external proofs in groups of 33, 17 and 33.** The [compatible MIT intake and released-compiler extension](https://github.com/plumsirawit/proto-lean-corpus/commit/efdd740) preserves the original wire representation. Each source review binds the pinned original repository, source-file hash and upstream project, MIT root-license digest, exact official release compiler and project-specific compiled library digest. The three groups and evidence form an eight-object private transport (333,117 bytes), readback SHA-256 `753126fc9b8b9cdfe35e091e5c4505a0d4e5542d84f80ed31e6ebb32e89a5bfc`. The exact structural encoder is unchanged, while its compiler pin identifies the separately reconstructed release. Please adapt candidate-side verification for the three dependency-free projects under the official 4.37.0 release, without assuming the old rc2 toolchain or Apache grant. Admission and any detached grant follow the normal custodian selection protocol.
+
+A further 86 disjoint modules are queued for independent replay under [68f7e89](https://github.com/plumsirawit/proto-lean-corpus/commit/68f7e89), following the initial 83/121 local yield. Old Mathlib algebra and linear candidates remain available locally (1,216). Defer additional repetitive Mathlib waves until the existing 558 screening results and external pilot results inform yield.
+
+### Independent scouts and verified discovery
+
+Two complementary Open Math OS scouts completed in 219 and 135 seconds. Their combined 33 model calls consumed approximately 2.97M cumulative input and 30,920 output tokens. The second scout processed excessive public tree metadata in model context; future scout instructions should require offline aggregation and short tool results. Fourteen new pinned revisions and root-license texts were independently reproduced; eleven reported Lean file counts agreed exactly, totaling 5,440 file records. One large recursive tree exceeded the bounded metadata cap; two source collections were intentionally held without retrieving their recursive trees.
+
+The following external leads remain candidates or separate inventory. Their counts do not establish independent theorem families or source-specific rights.
+
+| Lead | Root grant | Lean file records | Next disposition |
+|---|---|---:|---|
+| [siqiliu-tsinghua/tautology](https://github.com/siqiliu-tsinghua/tautology) | MIT | 593 | Real analysis, dependency-free Lean 4.30.0 reconstruction |
+| [YuanheZ/lean-stat-learning-theory](https://github.com/YuanheZ/lean-stat-learning-theory) | Apache-2.0 | 68 | Textbook-derived scope review |
+| [slink/LeanLevy](https://github.com/slink/LeanLevy) | MIT | 35 | Probability and stochastic process dependency recovery |
+| [optsuite/optlib](https://github.com/optsuite/optlib) | Apache-2.0 | 43 | Convex optimization; older Lean environment |
+| [teorth/analysis](https://github.com/teorth/analysis) | Apache-2.0 | 109 | Review textbook provenance and exercise admissions |
+| [a2435191/lean-logic-formalization](https://github.com/a2435191/lean-logic-formalization) | MIT | 25 | Underlying lecture-note rights unresolved |
+| [glams-lean-2024/formal-2024](https://github.com/glams-lean-2024/formal-2024) | Apache-2.0 | 128 | Course references and exercise rights review |
+| [YaelDillies/cam-combi](https://github.com/YaelDillies/cam-combi) | Apache-2.0 | 21 | Lecture-source rights and unpinned dependency |
+| [n-yamaguchi-0729/ClassFieldTheory](https://github.com/n-yamaguchi-0729/ClassFieldTheory) | Apache-2.0, mixed | 4,331 | Root notice lists extensive adapted FLT files; individual scope mapping before acquisition |
+| [ImperialCollegeLondon/M4P33](https://github.com/ImperialCollegeLondon/M4P33) | Apache-2.0 | 21 | Historical Lean 3.5.1; separate reconstruction |
+| [leanprover-community/lean-perfectoid-spaces](https://github.com/leanprover-community/lean-perfectoid-spaces) | Apache-2.0 | 66 | Historical Lean 3.5.1; separate reconstruction |
+
+The reported 27,130-file [DifferentialGeometry](https://github.com/qinz1yang/differential-geometry) inventory remains unverified. The independently inspected README and NOTICE identify extensive external adapted libraries, including Tau Ceti, so the remote GREEN label is insufficient. Hold bulk acquisition while resolving the original-library scope. The [gaato/math](https://github.com/gaato/math) and [lonely-runner-formal](https://github.com/manthedan/lonely-runner-formal) root grants were checked but heterogeneous provenance and challenge-style packaging remain on hold.
+
+The Tautology sample independently reproduced eight blobs and 121 lexical declarations. A pinned sparse acquisition subsequently recovered 587 in-scope Lean files (11,608,041 bytes) and 9,652 lexical declarations, excluding six test-named paths. Two lexical no-derivative signals are mathematical prose, not rights restrictions, and six unsafe-signal files remain individually held. Its official 4.30.0 archive hash was verified and exact independent toolchain extracted. A bounded build targets up to 16 modules with at most 100 estimated internal dependencies.
+
+Combined across the three scouts, 23 new revisions and root grants were verified and 18 exact public file counts reproduced (24,435 reported file records, before source-specific exclusions, overlap and mathematical checks). The two scoped bulk acquisitions contain 4,010 files and 27,758 lexical declarations, excluding duplicate sample credit. Three reconstructed external projects and 83 checked structural types are the actual completed environment/proof results. The external downstream admission count remains zero. The current consumer baseline is 2,497,148 dense positions, 19,727 proofs and 44,290 structural types.
+
+### Active workers at 01:00:36 UTC
+
+- Original frontier: 1h45m, 17,563 CPU seconds, 2.94 GiB current and 25.1 GiB peak, 20-core cap. Topology reached its existing timeout and its dependent replays were skipped. The sequences/analysis build began automatically. Original maximum service stop 05:15 UTC. Companion: 1h41m, 2,876 CPU seconds, 52 MiB current, 23.0 GiB peak, 20-core cap. Waiting for successful replay receipts, maximum stop 07:49 UTC.
+- External 86-module expansion: began 01:00:16 UTC, 415 CPU seconds, 14.2 GiB current and 19.4 GiB peak, 32-core cap. Already 41 stable in 48 attempts. Bounded original/fresh, boundary and compiled-owner checks proceed automatically. Expected 01:02–01:07 UTC, hard service stop 01:10:16 UTC.
+- Tautology separate released-toolchain build: began 01:00:21 UTC, 27 CPU seconds, 42 MiB current and 54 MiB peak at the observation, 20-core cap. Exact toolchain reconstructed; selected isolated modules next. Expected 01:02–01:12 UTC, hard service stop 01:20:21 UTC.
+- All remote scout turns finished with receipts. No Track E GPU job active; current local GPU work is outside these queues. No new student runs. 4.8 TiB local scratch and 204 GiB RAM available. All 183 Track E tests passed. The next check-in is 01:05 UTC.
