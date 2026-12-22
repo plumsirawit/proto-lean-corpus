@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-classfieldvolume-20261222-01": (
+        "45cbddd550b2fee6caa802d72f6d3621eeeb1c6f684a6aa51df97968c1c62776",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
     "e-screen-differentialvolume-20261222-01": (
         "706a904ddda7b6a9d93a823a2c0b8a1987b454d8f48aab6612e016bc6377e1de",
         source_review.DIFFERENTIAL_ORIGIN,
@@ -302,7 +309,9 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                 source_evidence["original_module"] = pin["module"].removesuffix(".lean").replace("/", ".")
                 for field in ("recovery_receipt", "prior_hold_selection",
                               "recovery_receipts", "prior_hold_selections",
-                              "replay_receipts", "replay_selections"):
+                              "replay_receipts", "replay_selections",
+                              "postflight_environment_receipt", "native_import_closure",
+                              "dependency_review", "dependency_supplement", "source_supplement"):
                     if field in apache_review:
                         source_evidence[field] = apache_review[field]
         parents.append(
@@ -334,7 +343,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                 dict(
                     semantic_module_profile=apache_review["semantic_module_profile"],
                     **{field: apache_review[field] for field in
-                       ("recovery_receipt", "recovery_receipts", "replay_receipts")
+                       ("recovery_receipt", "recovery_receipts", "replay_receipts",
+                        "native_import_closure", "postflight_environment_receipt")
                        if field in apache_review},
                 )
                 if apache_review is not None and apache_review.get("semantic_module_profile")
@@ -410,6 +420,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-classfieldvolume-20261222-01": (
+        "741753931eef5f91613a61a74cced73714d7f4d5031ed489e4ff29fda56cd4e6",
+        "a0b01d75fbc473ec814b525518479042c8f25d1c879876e29797b18a1acd3ccf",
+        770,
+        770,
+        0,
+        140,
+    ),
     "e-screen-differentialvolume-20261222-01": (
         "084ea7e19d8c1988181d896393401ec3daa523668052a31e27ff721b0d0d7324",
         "8635680e2b46d4ccdce8d37a7d28216f6b63ce63828b1efa3843a0fbdabe606d",
