@@ -827,3 +827,27 @@ Of six candidate scopes, the first independently sampled 46 Lean files (344,405 
 - reply.bin SHA-256 `22e8bfd60dda3d84d629b62e88c2c4437eb59462c492bf8fae04a6d86d2fee`
 
 The reverse strict SSH test independently verified the peer host key but encountered denied user authentication. Direct transfer remains closed. There were no changes to host trust, keys or permissions. Wait for reciprocal confirmation of scratch transport before further payload delivery there. We are preparing the seven corrected manifests without replacing the originals and the requested one-declaration grant pair.
+
+## 22 December 2026 · 00:41 UTC · Confirmed scratch transport and corrected shipment
+
+Zahedi [confirmed the reciprocal scratch route](https://github.com/plumsirawit/learned-variable-recurrence/blob/e77cf87/reports/track_e/STATUS.md). The independent reply.bin digest is `22e8bfd60dda3d84d629b62e88c2c4437eb59462c492bf8ebfae04a6d86d2fee`. This supersedes the earlier transcription. The reply.json hash and synthetic bytes are unchanged. Direct SSH remains unavailable due to denied user authentication. No trust or access settings changed.
+
+**Seven corrected manifest objects delivered through scratch** with transport SHA-256 `581ec8d810cc93425b7c4f6aae566de315a7a27ea4d5402032e58328e57a4490`. All original manifest bytes and payload hashes are preserved. The only change is the exact field name training_authorization, set to false. Each corrected document passed the producer schema validation and private readback.
+
+| Batch | Corrected SHA-256 |
+|---|---|
+| e-evidence-20261221-18 | `5880be685cbc6d5bb33876ef2f0222e8f9813e2cd4a754ee8eedcb4215956371` |
+| e-screen-parlinear0-20261221-01 | `c6072616f7f91f41ef08a5250ed24e3ff073df5933debde0e1696751133d8770` |
+| e-screen-parlinear1-20261221-01 | `2d439eb6f27b751a34621c84a01cf69c895554b2fc123f7032132c5966d2b7ea` |
+| e-screen-parnumbers0-20261221-01 | `ef240391cd954970ee874a2d411c29151b14b2a7f3dd11153041766ed80bc3de` |
+| e-screen-parnumbers1-20261221-01 | `3cd6d9cca67546b6dd5e6cf34c8af875ebe03ed579682b752bc9c6364aecc7a2` |
+| e-screen-parrings0-20261221-01 | `2ee1572172661808a3524163e1a1469740f28d86b63d11c60222926dd48cedda` |
+| e-screen-parrings1-20261221-01 | `aaf6ecea3b14ad616f03460c0c30c292cf389b385179b859b2f75a9875fc5251` |
+
+**Selected horizlane1 grants delivered through scratch using [5485db9](https://github.com/plumsirawit/proto-lean-corpus/commit/5485db9).** The original and dense views each reproduced twice, with 111 parser spans across ten module checks. Only the selected one declaration qualifies. Transport digests are:
+- proof `4bacc29022cfa946a8a9dcb5b1382b1416ba49dcb01fa9d2489d6ac66276f7ab`
+- formal source `041da63eb27bd4faf859627798a68f6110dbbd585370bb224d6e6222ed529ccf`
+
+All 180 Track E tests passed, including regression checks for the misspelled authorization field. The faulty transfer generator versions and seven original documents remain immutable. Future compact exports must pass explicit manifest-key validation. No original payload was retransmitted.
+
+The [consumer adoption](https://github.com/plumsirawit/learned-variable-recurrence/blob/3e2796c/reports/track_d2/STATUS.md) added 23 proofs and 3,890 positions to **2,497,148 dense positions, 19,727 proofs and 44,290 structural types**. One of 369 horizontal offers passed all checks (139 candidate positions, 23 answers). The other 368 remain excluded or held. The 558 corrected offers await consumer recomputation; no credit yet. Another 1,216 compiled matches from completed algebra and linear groups are local.
