@@ -21,6 +21,19 @@ DIFFERENTIAL_NOTICE = "2966ba1f8cdec6fb2cf08e2dfbb581320c3588ef70f958ecd416361b4
 DIFFERENTIAL_SCOPE = re.compile(
     r"DifferentialGeometry/(?:Analysis|Geometry|Topology)(?:/[A-Za-z0-9_]+)*\.lean"
 )
+INFINITARY_ORIGIN = "EgoFakeFantasy/InfinitaryCombinatorics"
+INFINITARY_REVISION = "fc2c313e9355eb4aeb876129e1c1f827664c6bab"
+INFINITARY_GRANT = "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+INFINITARY_NOTICE = "bed85b5e9df506ef7d69bbcb79b94d9d3c743ee3f3093943911a34a6f353f0fe"
+INFINITARY_SCOPE = re.compile(r"InfinitaryCombinatorics(?:/[A-Za-z0-9_]+)*\.lean")
+ROOT_APACHE_SCOPES = {
+    DIFFERENTIAL_ORIGIN: (
+        DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,
+    ),
+    INFINITARY_ORIGIN: (
+        INFINITARY_REVISION, INFINITARY_GRANT, INFINITARY_NOTICE, INFINITARY_SCOPE,
+    ),
+}
 MIT_SCOPES = {
     JAMES_ORIGIN: (JAMES_REVISION, JAMES_GRANT, JAMES_SCOPE),
     TAUTOLOGY_ORIGIN: (TAUTOLOGY_REVISION, TAUTOLOGY_GRANT, TAUTOLOGY_SCOPE),
@@ -44,7 +57,9 @@ def validate(source, file, raw, path):
         and file["uses"] == [],
         "source drift",
     )
-    if source["origin"] == DIFFERENTIAL_ORIGIN:
+    root_scope = ROOT_APACHE_SCOPES.get(source["origin"])
+    if root_scope is not None:
+        revision, grant, notice, scope = root_scope
         text = raw.decode()
         explicit = library.screen(text) == "permissive_candidate"
         inherited = (
@@ -54,15 +69,15 @@ def validate(source, file, raw, path):
             and not re.search(r"(?m)^\s*(?:#eval|run_cmd|axiom |unsafe |initialize )", text)
         )
         require(
-            source["revision"] == DIFFERENTIAL_REVISION
-            and source["license"] == DIFFERENTIAL_GRANT
-            and source["notice_sha256"] == DIFFERENTIAL_NOTICE
-            and DIFFERENTIAL_SCOPE.fullmatch(path)
+            source["revision"] == revision
+            and source["license"] == grant
+            and source["notice_sha256"] == notice
+            and scope.fullmatch(path)
             and file["upstream_path"] == path
             and file["license"] == "Apache-2.0"
             and file["review"] == "candidate"
             and (explicit or inherited),
-            "unreviewed native differential-geometry grant or provenance",
+            "unreviewed native root grant or provenance",
         )
         return
     if file["license"] == "Apache-2.0":

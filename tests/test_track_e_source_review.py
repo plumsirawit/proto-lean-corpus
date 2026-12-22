@@ -61,3 +61,25 @@ def test_inherited_native_apache_grant_is_scoped_to_verified_root_notice():
         source_review.validate(
             source, dict(file, sha256=library.sha(adapted.decode())), adapted, path
         )
+
+
+def test_infinitary_main_library_scope_keeps_third_party_material_held():
+    raw = b"theorem fixture : True := by trivial"
+    source = dict(
+        origin=source_review.INFINITARY_ORIGIN,
+        revision=source_review.INFINITARY_REVISION,
+        license=source_review.INFINITARY_GRANT,
+        notice_sha256=source_review.INFINITARY_NOTICE,
+    )
+    path = "InfinitaryCombinatorics/PCF/Fixture.lean"
+    file = dict(
+        sha256=library.sha(raw.decode()), license="Apache-2.0", review="candidate",
+        upstream_path=path, notice="", uses=[],
+    )
+    source_review.validate(source, file, raw, path)
+    for other in ("Principles/Suslin/Fixture.lean", "Formalizations/Fixture.lean"):
+        with pytest.raises(ValueError):
+            source_review.validate(source, dict(file, upstream_path=other), raw, other)
+    adapted = b"/- copied from a third-party work -/\n" + raw
+    with pytest.raises(ValueError):
+        source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)
