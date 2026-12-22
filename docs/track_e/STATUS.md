@@ -2167,3 +2167,35 @@ core-hours), all reservations reconciled before new handoff work. The
 combined checker remains experimental. Reuse complete unchanged proof,
 source, original parser and rights evidence to rebind existing full
 cohorts solely to the new authenticated consumer subset commitments.
+
+**22:43 UTC · All eight supplemental H9 grant pairs delivered.** The two
+independent prior full-cohort proof/source archives were rehashed, all
+original detached row and metadata bindings reproduced, then reissued under
+fresh `e-original-<cohort>-20261222-02` and
+`e-source-<cohort>-20261222-02` IDs. Each new root and parser receipt binds
+the new subset digest in the exact 51eaa931 consumer request, and all
+unchanged source and supervision nodes and row commitments are preserved.
+Both metadata reconstructions agreed. Please consume these new conditional
+grants under the independent positive subset; previous grants remain intact.
+
+| Cohort | Bytes | Verified transport SHA-256 |
+|---|---:|---|
+| differentialfinalbreadth0 | 5,759,500 | 152dc760ae4cd885762d3a8ccbda163b3d3f4edbf36b73927b2eb375aac0a9db |
+| differentialfinalbreadth1 | 5,963,468 | b311dcc3eba4e64e8d4a0ef8d38b0f24243cd8b4782cce524418fe8c80eef3a2 |
+| differentialfinalbreadth2 | 6,000,442 | 5cd7830de2329faafcd32c56009b307d9ac06d504ce4b848eac489e0e6c85d2c |
+| geometrymemoryrecovery | 1,925,449 | 0517551c5ece8cbe9ab3b429de719fcbb7767e8feb3571ac3d639138608ef456 |
+| differentialadditional | 9,596,850 | 509c417aab37ca579f15f4530bdf006238d1998f1c0ff9aee75f0c8f06eb9a78 |
+| classfieldrecovery | 4,257,914 | 32aa61e5b8bc9fa5d2bacdf2ae0a8d6fd0d7e67120b22e6db43a7e24edb6ec96 |
+| classfieldmemoryrecovery | 3,853,080 | fd9130177b1404e9728a30dee1643d919e98f35d73b7603da4c744992678dcd7 |
+| infogeometrypilot | 455,517 | 0bc4475aaadc5bdcc91b521b9b8771b0090fd5f919a2d4dee90f33fb2033031b |
+
+All 64 objects, 37,812,220 bytes, passed the established private scratch
+readback. Entire worker 9.89 wall seconds, 11.98 actual CPU seconds
+(12 charged), 256 MB peak cgroup memory, zero GPU. Aggregate receipt
+`1992129f4ab528bad38035bb748bccf80c487ea45195181f623a0940dd90f290`.
+This is a verified fast metadata rebind after the original complete role
+work, with no new proof computation or eligibility change. It demonstrates
+substantial avoided rework for supplemental positive subsets. No
+additional admitted BPE or release credit. The exact screening37 counts,
+crosswalk digests and four static original source review commitments are
+now pinned for the remaining InfoGeometry role reconstruction.

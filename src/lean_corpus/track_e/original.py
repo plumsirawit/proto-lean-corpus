@@ -84,6 +84,26 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-infogeometryexpansion0-20261222-01": (
+        "e174e08230a3dcf90d5fa0265b7aee228e7d9c6b1f571d61f7745dd1f7db524c",
+        source_review.INFOGEOMETRY_ORIGIN, source_review.INFOGEOMETRY_REVISION,
+        source_review.INFOGEOMETRY_GRANT, source_review.INFOGEOMETRY_SCOPE,
+    ),
+    "e-screen-infogeometryexpansion1-20261222-01": (
+        "7e741bccfbd2d265bba43bba1a2c3aff0bbd93b73062f2f4260d0b7cdc8df606",
+        source_review.INFOGEOMETRY_ORIGIN, source_review.INFOGEOMETRY_REVISION,
+        source_review.INFOGEOMETRY_GRANT, source_review.INFOGEOMETRY_SCOPE,
+    ),
+    "e-screen-infogeometryexpansion2-20261222-01": (
+        "e3695aa5fbb970e14ab578bbe57cbf0c6ef94867c5ee07d279b9ce001b4a6f11",
+        source_review.INFOGEOMETRY_ORIGIN, source_review.INFOGEOMETRY_REVISION,
+        source_review.INFOGEOMETRY_GRANT, source_review.INFOGEOMETRY_SCOPE,
+    ),
+    "e-screen-infogeometryexpansion3-20261222-01": (
+        "15ef2b9b61434654d33c8efe291299579b03b51569ee89b1b949d8597a6f5a6f",
+        source_review.INFOGEOMETRY_ORIGIN, source_review.INFOGEOMETRY_REVISION,
+        source_review.INFOGEOMETRY_GRANT, source_review.INFOGEOMETRY_SCOPE,
+    ),
     "e-screen-classfieldmemoryrecovery-20261222-01": (
         "c51585c0e946bb3f08de4d633a235d8e7339ba7eb791071a074515aa47b957fc",
         "n-yamaguchi-0729/ClassFieldTheory",
@@ -614,6 +634,26 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-infogeometryexpansion0-20261222-01": (
+        "87f231b4e6bc6d1dde117dee27ec0a1a62c808796a66b3605d76fe6a9d6f9855",
+        "f21b3787afcbc837cf25ec08c5d5cf95250a2dc3af125a10066d56cfc582d831",
+        1270, 1270, 0, 1216,
+    ),
+    "e-screen-infogeometryexpansion1-20261222-01": (
+        "c296625d8493d51d82ae671aef7ece688c46d2b9445bd442ad998c1977b2f5b8",
+        "6ef26f78a4a5c959c1232368bff6304b0d083484bd1fd7af59d3fd9d9f0d9ea6",
+        1269, 1269, 0, 1206,
+    ),
+    "e-screen-infogeometryexpansion2-20261222-01": (
+        "a7d42b74a60510ba1dd650c6b2fa33e49dbc53c03857f5d5a190744efbe71abc",
+        "240023d22674676cc065a25dbd91e495579ed02703a677929c7cbaa7b1475b3c",
+        1269, 1269, 0, 1204,
+    ),
+    "e-screen-infogeometryexpansion3-20261222-01": (
+        "713e40bc3d3c9211242c168f99883ab0d8b313e926060451aa3964d3542a5b0a",
+        "892580e01d014bd5674ecca3a9bd1d566f847e483eb21fc9d48364e601cc3834",
+        1269, 1269, 0, 1200,
+    ),
     "e-screen-classfieldmemoryrecovery-20261222-01": (
         "476e1514cc70621d41c7050c8689bbbfa769f7ab1684ba564b1736b9a4f3996b",
         "1ad5776acd1b495d9db961a9ab84f17f6b672fd1a729b302d5ee32164b601cf2",

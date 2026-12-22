@@ -296,6 +296,10 @@ def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
         "e-screen-geometrymemoryrecovery-20261222-01": 65,
         "e-screen-differentialadditional-20261222-01": 106,
         "e-screen-infogeometrypilot-20261222-01": 42,
+        "e-screen-infogeometryexpansion0-20261222-01": 1216,
+        "e-screen-infogeometryexpansion1-20261222-01": 1206,
+        "e-screen-infogeometryexpansion2-20261222-01": 1204,
+        "e-screen-infogeometryexpansion3-20261222-01": 1200,
     }
     path = "DifferentialGeometry/Analysis/Fixture.lean"
     file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
