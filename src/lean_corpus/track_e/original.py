@@ -84,6 +84,34 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-differentialfinalbreadth0-20261222-01": (
+        "7694dfbedab11ebe9820648e6aa70c165fd5b10fd0a54c59239aa9c66ca93379",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-differentialfinalbreadth1-20261222-01": (
+        "c322a135ca62fd200b1ac1feedad14739d8745e1b3523583b01dca9ef1224449",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-differentialfinalbreadth2-20261222-01": (
+        "2d0fa8bc7a8d0d564a1b83ee19d8b9826899f0871fd840db51a4c4d407b4cd0b",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-classfieldrecovery-20261222-01": (
+        "b361b3961c7034236f18695fbe727b8763a34b641b58ce1294840e10a9c96114",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
     "e-screen-alphacentauripilot-20261222-01": (
         "a4395f8076ecc82cad78ebc258ba69109d9ac0d961014c65d1e831432f42b76d",
         source_review.ALPHACENTAURI_ORIGIN,
@@ -554,6 +582,38 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-differentialfinalbreadth0-20261222-01": (
+        "ef12998fd2ee5c9b7c6ce717ff641db5a3b0a4e9bb37ba0e7a5ff820e7c027e4",
+        "641d8cf75af071b7c1607f9a9e96584570fd813afeea1f70e2c1a5903413a06c",
+        1814,
+        1814,
+        0,
+        161,
+    ),
+    "e-screen-differentialfinalbreadth1-20261222-01": (
+        "6f0c9ea14a138eece57d3bbb2454fd8ef1547cf9fff17be0a74c3a6693f2e688",
+        "178b87237b5382a83509fb89f64caa4c43dd113fca80b244cb9e3e2817514a59",
+        1926,
+        1926,
+        0,
+        197,
+    ),
+    "e-screen-differentialfinalbreadth2-20261222-01": (
+        "00ba054dd002142f069479e64e22d7bb4096ae817cdc3430467b24e94eadfabe",
+        "2570ecbcaa6c2bfb5e617c8d7b5c408e67d1734aa1024909dbdee9115a51ed9c",
+        1924,
+        1924,
+        0,
+        176,
+    ),
+    "e-screen-classfieldrecovery-20261222-01": (
+        "0eff563c61c157fd58c5bd2b71fb4b60ccc79d482782f1d1e2c6e2f0db3e8ac8",
+        "66a1facc831b97e4a9ae4c87b3f0e21b9e4e4a336937ba0019fc92fe0ff0f4e2",
+        1133,
+        1133,
+        0,
+        194,
+    ),
     "e-screen-alphacentauripilot-20261222-01": (
         "9fb149c8eebac53e28263ca3544fbc87d2ee71da314d6f5392d4423f261d56a5",
         "ec377c78c464295fdf6382b87db9510d480efa53ea6d65d89d57abe849cd76bc",
