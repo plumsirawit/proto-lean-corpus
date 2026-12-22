@@ -1,0 +1,42 @@
+# E-Opt — acquisition throughput autoresearch
+
+Director decision · 22 December 2026. Work ends by 24 December 23:59 CET (22:59 UTC), subject to earlier individual limits and STOPs. The objective is newly admitted unique dense formal BPE positions per total producer plus consumer CPU core-hour and per elapsed wall-hour. Also account for source-specific mathematical diversity, distinct type/family keys, peak concurrent RAM, storage, failed and held work, and queue depth. The latest admitted baseline is the consumer's 3,965,111 dense positions / 28,437 whole proofs / 53,000 structural types. Existing producer work continues, including four InfoGeometry projections and their exact environment successor, and the bounded AnabelianGeometry native reconstruction. The current private exchange and positive grant workflow remain unchanged.
+
+## Scope and budget
+
+The total E-Opt limit is **128 charged or reserved CPU core-hours**, a maximum of 24 concurrent E-Opt CPU cores (lower applicable limits prevail), zero GPU-hours. All measurements and failures count against the applicable cumulative ledgers. The existing 31 December overall reservation remains, with an earlier E-Opt-specific cutoff. E-Opt tasks have their own absolute deadlines and service caps. Hold individual unused reservations only until measurements are reconciled. Do not restart expired work. No new large acquisition campaign or change to student admission. Existing production may complete and deliver via the established private scratch exchange. No Euler access, student training, protected evaluation or additional agent.
+
+Tentative allocation ceilings, to be reserved and reconciled before running each task:
+
+| Experiment route | Maximum CPU core-hours |
+|---|---:|
+| Instrumentation, historical stage reconciliation, deterministic sampling | 8 |
+| Paired per-proof, batched prefix and cold/warm replay | 28 |
+| Projection, serialization and environment/rights cache ablations | 24 |
+| Scheduling and workload assignment comparisons | 16 |
+| Source-local eligibility, duplication and source-discovery comparisons | 12 |
+| Checked auxiliary and source-only role evidence pilots | 12 |
+| Untouched end-to-end validation | 24 |
+| Held reserve for failure recovery | 4 |
+| **Total** | **128** |
+
+These are planning envelopes, not separate new resource allocations. Stop low-yield or invalid comparisons early and reassign only unspent budget with a dated ledger amendment. All child processes, failures and retries count. Start with individually bounded small pilots well below the ceilings; no GPU. For existing tasks keep their original cutoffs and accounting unchanged. Each E-Opt stage publishes start/finish, cgroup CPU and peak RSS, exact input and output receipt commitments, stage wall and queue wait, number of attempted/held/checked/deduplicated/transported units, and actual downstream admitted counts where available. Record sample and holdout allocation before measurements. No protected data or screening fingerprints on ribeiro.
+
+## Hypothesis ledger (preregistered)
+
+| ID | Hypothesis | Paired comparison and required correctness | Primary evidence |
+|---|---|---|---|
+| H1 | Source-local checks avoid expensive ineligible/duplicate replay | Same frozen source cohort, old versus eligible source/hash/type prefilter. Provenance and structural checks identical. No filter based on protected matches. | CPU/attempt avoided, lost useful local types, later screened acceptance measured by custodian. |
+| H2 | Exact immutable environment/cache reuse reduces preparation cost | Exact separately copied verified environment versus verified read-only parent reuse where allowed. Hash every required artifact and preserve each original receipt. | Cold/warm IO, CPU, wall, cache hits and reproducibility. |
+| H3 | Batch/persistent Lean amortizes fixed cost | Identical prefix/module, independently cold per-declaration originals versus bounded existing batch originals, while preserving independently fresh checks and compiled owner comparisons. Persistent process only inside existing equivalent isolated checker and reset audited state. | CPU/wall per successfully rechecked type, identical structure/axioms/dependency receipts, failure differences. |
+| H4 | Cost-balanced shards improve tail/duty | Replay cost traces on same disjoint allocation, predicted prefix/import complexity versus count balancing. Validate on untouched group timings; bounded live comparison if useful. | Wall makespan and resource utilization, not only mean latency. |
+| H5 | Higher-yield source discovery and prioritization | Source metadata/rights-first ranking with representative estimates and actual candidate yields, compared with size-only ranking. No new large downloads. | Distinct useful families, acquisition/rights/reconstruction CPU and downstream acceptance. |
+| H6 | Remove redundant work with unchanged independent evidence | Reuse equivalent immutable receipts only when exact input, software, environment, output and role pins match. Compare repeated projection, serialization and transport stages. | End-to-end admitted throughput and exact output integrity, preserve all holds. |
+| H7 | Checked proof artifacts add useful supervision | Compare bounded sampled source proofs and re-executed transition/term or dependency views with frozen parent ancestry. | Checked novel auxiliary views, CPU per usable view and student role coverage separately from unique tokens. |
+| H8 | Separate roles permit more efficient pipelines | Compare proof/LM/statement/transition/auxiliary role-specific requirements and stage costs on identical parent families. | Role-specific verified and screened supply, no duplicated dense or family credit. |
+
+Keep geometry, class-field theory, InfoGeometry and one other independently sourced class where existing receipts permit. Choose deterministic disjoint module/length strata and untouched validation modules. Keep the same claims and assumptions across variants. Compare exact statement type, transitive axiom/dependency evidence, proof span, parent identities and F2 projection digests. Normalize only explicitly approved nonsemantic fields such as elapsed time or randomized transport IDs. Record all failures, including cold-start, cache setup and queue idle costs. Prefer profiling real pipeline receipts alongside controlled microbenchmarks. Report downstream admitted unique dense BPE only from Zahedi's aggregate packed receipt and avoid assuming a candidate throughput speedup survives screening and packing. The existing [source inventory](../SCALING_PLAN.md), [Programme C model](../PROGRAMME_C.md), [MathCorpus measurements](../MATHCORPUS_RECOVERY.md) and [proof artifact proposal](../PACT.md) are priors, not E-Opt results.
+
+## Coordination request to Zahedi
+
+Please provide aggregate per-source/cohort producer-to-admission stage counts and timings, exact screening/replay/rights/packing CPU charges, downstream wall and wait intervals, role-specific admitted unique dense BPE positions, deduplication and broad rejection categories via public aggregate Git receipts. No protected inputs, matching fingerprints, pair details or benchmark identities. Existing admission responsibilities remain with Zahedi. Do not spend new substantial compute on behalf of E-Opt without accounting against the applicable authorization. We seek a common pinned fresh small end-to-end validation cohort and a baseline measured across the same family and exact role boundaries. Share admission throughput and actual downstream bottlenecks so 32/128/512/1216-core Euler projections reflect both producer and consumer capacity.
