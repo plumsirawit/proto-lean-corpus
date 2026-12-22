@@ -3,6 +3,14 @@ import pytest
 from lean_corpus.track_e import library, source_review
 
 
+def test_port_signal_requires_a_separate_word():
+    for text in ("support of a measure", "transport of joint statistics", "report of an estimate"):
+        assert not library.SIGNALS.search(text)
+        assert not source_review.EXTRA_RIGHTS.search(text)
+    assert library.SIGNALS.search("a port of another library")
+    assert source_review.EXTRA_RIGHTS.search("a port of another library")
+
+
 @pytest.mark.parametrize(
     "origin,revision,grant,path",
     [

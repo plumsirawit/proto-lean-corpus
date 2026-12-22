@@ -68,7 +68,7 @@ MIT_SCOPES = {
 }
 EXTRA_RIGHTS = re.compile(
     r"copyright|all rights reserved|licen[sc]e:|adapted from|copied from|"
-    r"derived from|based on|ported from|port of|permission from|"
+    r"derived from|based on|ported from|\bport of\b|permission from|"
     r"no[-_ ]?(?:ai|ml|training)|do not use[^\n]{0,40}(?:AI|ML|training)|"
     r"not (?:for|permitted|authorized|allowed)[^\n]{0,40}(?:AI|ML|training)|"
     r"non[- ]?commercial|no derivatives|"

@@ -27,7 +27,7 @@ MODULES = """List.Count List.Interleave List.Lemmas List.Pairwise List.Perm List
 Vector.Lemmas Fin.Coding Fin.Fold Fin.Lemmas Array.Lemmas Array.Pairwise Array.Scan
 Nat.Bisect Nat.Digits Nat.Lemmas""".split()
 SIGNALS = re.compile(
-    r"based on|derived from|ported from|port of|copied|adapted from|licen[sc]e:|from mathlib|\b(?:GPL|MIT|non[- ]?commercial|no[-_ ]?(?:ai|ml|training)|do not use|opt[- ]?out|prohibit\w*|forbid\w*|not (?:for|permitted|authorized|allowed)|all training rights reserved)\b|miniF2F|putnam|proofnet",
+    r"based on|derived from|ported from|\bport of\b|copied|adapted from|licen[sc]e:|from mathlib|\b(?:GPL|MIT|non[- ]?commercial|no[-_ ]?(?:ai|ml|training)|do not use|opt[- ]?out|prohibit\w*|forbid\w*|not (?:for|permitted|authorized|allowed)|all training rights reserved)\b|miniF2F|putnam|proofnet",
     re.I,
 )
 START = re.compile(
