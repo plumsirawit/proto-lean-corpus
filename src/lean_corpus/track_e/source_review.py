@@ -32,7 +32,11 @@ YESMETA_GRANT = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d3
 YESMETA_NOTICE = "5cdc11ac0fb5c12d91a44343c1895e2939af29ab9669c0066ab167946adb1266"
 # Resolve the separately attributed arithmetic material before broadening this
 # native-source scope.
-YESMETA_SCOPE = re.compile(r"YesMetaZFC/(?!.*(?i:arithmetic))(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean")
+YESMETA_SCOPE = re.compile(
+    r"YesMetaZFC/(?:"
+    r"SetTheory/(?:Ord|Card)/Arithmetic(?:/[A-Za-z0-9_]+)*\.lean"
+    r"|(?!.*(?i:arithmetic))(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean)"
+)
 ROOT_APACHE_SCOPES = {
     DIFFERENTIAL_ORIGIN: (
         DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,

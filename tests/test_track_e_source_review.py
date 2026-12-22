@@ -99,6 +99,8 @@ def test_yesmetazfc_scope_holds_arithmetic_adaptation():
         upstream_path=path, notice="", uses=[],
     )
     source_review.validate(source, file, raw, path)
+    ordinal = "YesMetaZFC/SetTheory/Ord/Arithmetic/Fixture.lean"
+    source_review.validate(source, dict(file, upstream_path=ordinal), raw, ordinal)
     for other in (
         "YesMetaZFC/Logic/Arithmetic/Fixture.lean",
         "YesMetaZFC/Model/Arithmetic.lean",
