@@ -2137,3 +2137,7 @@ records or positions recorded.
 New large acquisition campaigns remain deferred during E-Opt. The current
 bounded CPU production is the H6 pilot, with no GPU work and no scheduler
 change.
+
+## 2026-12-22 22:33 UTC · Owner decision · [Programme C evaluation v2](https://github.com/plumsirawit/learned-variable-recurrence/blob/445e59c611b8d794d2ad10b0b29789a10712f930bad6efe1144ba613f15ab0b4/reports/handoff/notes_from_director/2026-12-22_programme_c_evaluation.md)
+
+For coordination only. Programme C uses its own new manifest. Legacy Mathlib reservations carry no automatic veto over new studies. Only miniF2F and PutnamBench remain standing benchmark quarantines for Programme C. Keep historical protocols and existing Track E receipts intact. Continue the separate FormalMath source and rights work. No new screening run, access, H9 assignment or grant follows from this notice.
