@@ -33,7 +33,7 @@ def run(
 ) -> tuple[str, dict]:
     if observation is not None:
         if (
-            observation not in ("prefix", "candidate")
+            observation not in ("prefix", "candidate", "definitions")
             or structural
             or boundaries
             or legacy_module is not None
@@ -113,9 +113,11 @@ def run(
             )
             if observation == "prefix":
                 driver = Path(__file__).with_name("Prefix.lean").resolve(strict=True)
-            if observation == "candidate":
+            if observation in ("candidate", "definitions"):
                 base = Path(__file__).resolve().parent
-                template = (base / "Candidate.lean").read_text()
+                template = (
+                    base / ("Candidate.lean" if observation == "candidate" else "Definitions.lean")
+                ).read_text()
                 encoder = (
                     (base / "Tagged.lean.inc")
                     .read_text()
