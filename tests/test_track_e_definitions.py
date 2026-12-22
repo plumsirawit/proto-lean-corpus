@@ -53,3 +53,24 @@ def test_definition_replay_keeps_original_module(monkeypatch):
     info = definitions.inspect(None, raw, row, semantic_module="Fixture.Scope")
     assert checked == ["Fixture.Scope", "Fixture.Scope"]
     assert info["semantic_module"] == "Fixture.Scope"
+
+
+def test_definition_parser_ranges_are_canonicalized_without_hiding_overlaps():
+    raw = b"def fixture : Nat := (1 + 2)"
+    assignment = raw.index(b":=")
+    after = assignment + 2
+    header = [[0, 3], [4, 11], [12, 13], [14, 17]]
+    body = [[21, 22], [22, 23], [24, 25], [26, 27], [27, 28]]
+    row = dict(
+        start=0, stop=len(raw), name_start=4, name_end=11, name="fixture",
+        assignment=assignment, after_assignment=after, signature_ranges=header[2:],
+        header_ranges=[header[2], *header, header[2]],
+        body_ranges=[body[-1], *body, body[1]],
+    )
+    [span] = definitions.spans(raw, "DEFINITION " + json.dumps(row))
+    assert span["header_ranges"] == header
+    assert span["body_ranges"] == body
+    assert span["signature_tokens"] == ["def", "fixture", ":", "Nat"]
+    assert span["body_tokens"] == ["(", "1", "+", "2", ")"]
+    row["body_ranges"].append([21, 23])
+    assert list(definitions.spans(raw, "DEFINITION " + json.dumps(row))) == []

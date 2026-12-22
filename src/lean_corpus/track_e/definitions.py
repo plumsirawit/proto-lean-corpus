@@ -25,15 +25,25 @@ def _rows(output):
     return rows
 
 
+def canonical_ranges(ranges, start, stop):
+    """Sort and collapse identical source ranges from Lean's syntax traversal."""
+    unique = set()
+    for a, b in ranges:
+        require(
+            type(a) is int and type(b) is int and start <= a <= b <= stop,
+            "invalid definition token range",
+        )
+        if a < b:
+            unique.add((a, b))
+    return [list(pair) for pair in sorted(unique)]
+
+
 def _tokens(raw, start, stop, ranges):
     position = start
     tokens = []
-    for a, b in sorted(set(map(tuple, ranges))):
-        if a == b:
-            continue
+    for a, b in canonical_ranges(ranges, start, stop):
         require(
-            type(a) is int and type(b) is int and position <= a < b <= stop
-            and not raw[position:a].strip(),
+            position <= a and not raw[position:a].strip(),
             "definition token gap",
         )
         tokens.append(unicodedata.normalize("NFC", raw[a:b].decode()))
@@ -64,17 +74,20 @@ def spans(raw, output):
             and stop - start <= 4096
         ):
             try:
-                signature = _tokens(raw, start, assignment, row["header_ranges"])
-                body = _tokens(raw, after, stop, row["body_ranges"])
+                header_ranges = canonical_ranges(row["header_ranges"], start, assignment)
+                body_ranges = canonical_ranges(row["body_ranges"], after, stop)
+                signature = _tokens(raw, start, assignment, header_ranges)
+                body = _tokens(raw, after, stop, body_ranges)
                 parameters = _tokens(
                     raw, b, assignment,
-                    [r for r in row["header_ranges"] if r[0] >= b],
+                    [r for r in header_ranges if r[0] >= b],
                 )
                 require(signature and body, "empty definition token surface")
             except ValueError:
                 continue
             yield dict(
                 row, declaration=library.sha(declaration), prefix=library.sha(raw[:start].decode()),
+                header_ranges=header_ranges, body_ranges=body_ranges,
                 token_profile="lean-parser-token-arrays-v1", signature_tokens=signature,
                 parameter_type_tokens=parameters, body_tokens=body,
             )
