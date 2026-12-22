@@ -262,3 +262,11 @@ def test_james_external_module_scope():
     assert digest(sorted(modules)) == "8ecf8144f59e4dca1a2c7b5d9592ae5ea3376c4bb4e621a97e060ac6be869da5"
     assert all(m.startswith(("Pivot.", "BHPT.", "ErdosPosa.")) for m in modules)
     assert modules <= bridge.COMPILED_MODULES
+
+
+def test_james_expansion_is_disjoint_from_the_pilot():
+    modules = bridge.JAMES_EXPANSION_MODULES
+    assert len(modules) == 86
+    assert digest(sorted(modules)) == "4357d9eba609ac1169b4d5c1ff07a26f982ebe5956cf3e698c1773d1110bb889"
+    assert modules.isdisjoint(bridge.JAMES_PILOT_MODULES)
+    assert modules <= bridge.COMPILED_MODULES
