@@ -31,11 +31,21 @@ CHILDREN = {
 }
 
 
-def pins():
+def pins(compiler=None):
     base = Path(__file__).parent
+    serializer = bridge.pins()
+    if compiler is not None:
+        require(
+            set(compiler) == {"release", "lean", "lake", "version", "uses"}
+            and all(HEX.fullmatch(compiler[k]) for k in ("release", "lean", "lake"))
+            and isinstance(compiler["version"], str)
+            and compiler["uses"] == [],
+            "invalid released compiler pin",
+        )
+        serializer["tools"] = compiler
     return dict(
         profile=PROFILE,
-        serializer=bridge.pins(),
+        serializer=serializer,
         driver=file_hash(base / "Candidate.lean"),
         renderer=file_hash(Path(__file__)),
         normalization=unicodedata.unidata_version,
@@ -116,7 +126,7 @@ def features(raw, row, obs, expected_type):
     )
 
 
-def assemble(stage, staging_hash, handles, observations, sources):
+def assemble(stage, staging_hash, handles, observations, sources, *, compiler=None):
     """Bind roles and all private evidence. Handles must be independently random."""
     rows = stage["rows"]
     keys = {r["local_receipt"]["key"] for r in rows}
@@ -167,7 +177,16 @@ def assemble(stage, staging_hash, handles, observations, sources):
     members = []
     views = []
     private = {}
-    software = pins()
+    if compiler is not None:
+        require(
+            all(
+                isinstance(source["environment"], list)
+                and source["environment"][0] == compiler
+                for source in stage["source_reviews"].values()
+            ),
+            "released compiler and source environment mismatch",
+        )
+    software = pins(compiler)
     for row in rows:
         x = row["local_receipt"]
         source = stage["source_reviews"][row["parent"]]

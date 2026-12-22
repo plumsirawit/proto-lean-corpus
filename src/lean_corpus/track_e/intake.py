@@ -9,7 +9,7 @@ import pyarrow.parquet as pq
 
 from ..common import canonical, digest, file_hash, identity, write_json
 from ..schema import write_tables, read_tables
-from . import fixture, library, projection
+from . import fixture, library, projection, source_review
 from .logic import AXIOMS, require
 
 RENDER = "original-declaration-byte-spans-v1"
@@ -69,12 +69,7 @@ def prepare(stage, crosswalk, sources, acquired):
         file = src["files"][path]
         file_key = (row["parent"], path)
         if file_key not in reviewed:
-            require(
-                file["sha256"] == fixture.sha(raw.decode())
-                and raw.startswith(file["notice"].encode())
-                and library.screen(raw.decode()) == "permissive_candidate",
-                "source drift",
-            )
+            source_review.validate(src, file, raw, path)
             reviewed.add(file_key)
         keys = row["compiled_keys"]
         require(
@@ -88,7 +83,7 @@ def prepare(stage, crosswalk, sources, acquired):
             and x["paired"]
             and set(x["axioms"]) <= set(AXIOMS)
             and not file["uses"]
-            and file["license"] == "Apache-2.0"
+            and file["license"] in {"Apache-2.0", "MIT"}
             and x["revision"] == src["revision"]
             and x["environment"] == digest(src["environment"]),
             "source or replay mismatch",
@@ -200,7 +195,7 @@ def prepare(stage, crosswalk, sources, acquired):
                 source_id=sid,
                 source_revision=x["revision"],
                 location=loc,
-                rights="Apache-2.0 candidate",
+                rights=file["license"] + " candidate",
                 permitted_use="none",
                 split="quarantine",
                 exclusion="pending",
