@@ -1351,6 +1351,32 @@ TAUTOLOGY_VOLUME_MODULES = frozenset(
         "Tautology.RealTrigonometric.Route.Geometry.Arcsin",
     }
 )
+MATHECON_VOLUME_MODULES = frozenset(
+    {
+        "MathEconLib.Choice.Conditions",
+        "MathEconLib.Choice.FiniteOption",
+        "MathEconLib.Choice.Map",
+        "MathEconLib.Choice.Maximizers",
+        "MathEconLib.Choice.WeakPreferences",
+        "MathEconLib.ComparativeStatics.Topkis",
+        "MathEconLib.ForMathlib.Data.PartialMatching",
+        "MathEconLib.Matching.Classical.Marriage.Basic",
+        "MathEconLib.Matching.Classical.Marriage.DeferredAcceptance",
+        "MathEconLib.Matching.Classical.Marriage.DeferredAcceptanceComputable",
+        "MathEconLib.Matching.Classical.Marriage.DeferredAcceptanceFixedPoints",
+        "MathEconLib.Matching.Classical.Marriage.FixedPointConvergence",
+        "MathEconLib.Matching.Classical.Marriage.Optimality",
+        "MathEconLib.Matching.Classical.Marriage.Preferences",
+        "MathEconLib.Matching.Classical.Marriage.ToContracts",
+        "MathEconLib.Matching.Contracts.StableOrder",
+        "MathEconLib.Mechanism.Choice",
+        "MathEconLib.Mechanism.Core.Environment",
+        "MathEconLib.Mechanism.Core.SolutionConcepts",
+        "MathEconLib.Preferences.Refinement",
+        "MathEconLib.Preferences.Representation.Basic",
+        "MathEconLib.Welfare.Representation",
+    }
+)
 COMPILED_MODULES = (
     MATHLIB_SAMPLE
     | STD_SAMPLE
@@ -1368,6 +1394,7 @@ COMPILED_MODULES = (
     | TAUTOLOGY_PILOT_MODULES
     | TAUTOLOGY_EXPANSION_MODULES
     | MATHECON_PILOT_MODULES
+    | MATHECON_VOLUME_MODULES
     | BHPT_SCALE_MODULES
     | TAUTOLOGY_VOLUME_MODULES
 )

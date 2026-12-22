@@ -319,3 +319,12 @@ def test_tautology_volume_exact_modules():
     assert bridge.TAUTOLOGY_VOLUME_MODULES.isdisjoint(bridge.TAUTOLOGY_PILOT_MODULES | bridge.TAUTOLOGY_EXPANSION_MODULES)
     for module in bridge.TAUTOLOGY_VOLUME_MODULES:
         assert bridge.query(module, ["fixture"]).startswith(f"import {module}\nimport Lean\n")
+
+
+def test_mathecon_volume_exact_modules():
+    assert len(bridge.MATHECON_VOLUME_MODULES) == 22
+    assert digest(sorted(bridge.MATHECON_VOLUME_MODULES)) == "4d91b19ae52ea93938fd75118120e3c5f78a485f74027f81250532306afaa695"
+    assert bridge.MATHECON_VOLUME_MODULES <= bridge.COMPILED_MODULES
+    assert bridge.MATHECON_VOLUME_MODULES.isdisjoint(bridge.MATHECON_PILOT_MODULES)
+    for module in bridge.MATHECON_VOLUME_MODULES:
+        assert bridge.query(module, ["fixture"]).startswith("module\nimport all ")
