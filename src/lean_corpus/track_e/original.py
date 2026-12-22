@@ -57,16 +57,20 @@ _JAMES_BATCHES = frozenset(
         "jamesbhpt", "jameserdosposa", "jamespivotgray",
         "jamesexpbhpt", "jamesexperdosposa", "jamesexppivotgray",
         "bhptscalebhpt",
+        "jamesvolumebhpt", "jamesvolumeerdosposa", "jamesvolumepivotgray",
+        "nestedjamesbhpt", "nestedjameserdosposa", "nestedjamespivotgray",
     )
 )
 _TAUTOLOGY_BATCH = "e-screen-tautology-20261222-01"
 _TAUTOLOGY_BATCHES = frozenset({
     _TAUTOLOGY_BATCH, "e-screen-tautexp-20261222-01",
     "e-screen-tautvolume-20261222-01",
+    "e-screen-tautfinal-20261222-01", "e-screen-nestedtaut-20261222-01",
 })
 _ECON_BATCH = "e-screen-mathecon-20261222-01"
 _ECON_VOLUME_BATCH = "e-screen-mateconvolume-20261222-01"
-_ECON_BATCHES = frozenset({_ECON_BATCH, _ECON_VOLUME_BATCH})
+_ECON_NESTED_BATCH = "e-screen-nestedmathecon-20261222-01"
+_ECON_BATCHES = frozenset({_ECON_BATCH, _ECON_VOLUME_BATCH, _ECON_NESTED_BATCH})
 _ECON_DEPENDENCIES = "e9af9ad929094423ddc93fc00ab0e764ceb9cce6e95e5bacd2213ffb3587a3ff"
 _ECON_ENVIRONMENT = "4ce6a6d7e4253567fa038cac86f93e9536ec4021e6619f62adc6172414b16362"
 _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f1326082782f7bb"
@@ -264,6 +268,52 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-jamesvolumebhpt-20261222-01": (
+        "3ba96ad9e926ba34aad78acaca4c52d615959175d09425d8f29a5c676617098a",
+        "677015d0d92417ba4e4204728308cc6f425351c86150d33eb7b5aa8fbb97bb0c",
+        255, 255, 0, 236,
+    ),
+    "e-screen-jamesvolumeerdosposa-20261222-01": (
+        "3380aeff35130da250edf0bf6f72cd9941ac310768d3eb102c97746ef8323156",
+        "677015d0d92417ba4e4204728308cc6f425351c86150d33eb7b5aa8fbb97bb0c",
+        19, 19, 0, 19,
+    ),
+    "e-screen-jamesvolumepivotgray-20261222-01": (
+        "117e70782356b80581a6d368eec850644fb991fb073d81263d3e2b5d18048e00",
+        "677015d0d92417ba4e4204728308cc6f425351c86150d33eb7b5aa8fbb97bb0c",
+        88, 88, 0, 44,
+    ),
+    "e-screen-tautfinal-20261222-01": (
+        "779f2273219da1673142e9e2e8dd1b10ad78e979f058c51e23446ec4f88dde4e",
+        "dc953490541d9828ca66d4d9733869e0c903a3eb708112b507e4189710438396",
+        292, 292, 0, 268,
+    ),
+    "e-screen-nestedtaut-20261222-01": (
+        "7f5570bd84b760e69b7409c28fd1bfac0d53e793cb5b9ee3c59db16ba8b140fc",
+        "c433f6e0117358bd3328467ced500eac1e1c50c7d2a57d6dcdddb7fbcd05734a",
+        920, 920, 0, 845,
+    ),
+    "e-screen-nestedjamesbhpt-20261222-01": (
+        "dcce06201fe449cd73bef5a26659a972edd4d4830fd70da2ba07fe992e15af2d",
+        "f7e0e11cf13e56dc39726b92e8095ff0c188da87ff4891a4346d54faa39ba607",
+        270, 270, 0, 240,
+    ),
+    "e-screen-nestedjameserdosposa-20261222-01": (
+        "356ae6744340c22ee8984e2031e90c26c9238a537e9d0a68cc519f77ce44d8fd",
+        "f7e0e11cf13e56dc39726b92e8095ff0c188da87ff4891a4346d54faa39ba607",
+        46, 46, 0, 38,
+    ),
+    "e-screen-nestedjamespivotgray-20261222-01": (
+        "d0dd16eb49d276a09e85ad6dfb4e4885b9cbed6e8379d8f3776d1c44e4d8e4cf",
+        "f7e0e11cf13e56dc39726b92e8095ff0c188da87ff4891a4346d54faa39ba607",
+        275, 275, 0, 109,
+    ),
+    "e-screen-nestedmathecon-20261222-01": (
+        "c0da8feb456cc39debcb27a7a0bf56462352e537897de1b10c2bdfebcfb4b5c0",
+        "6066c54d0507a51f1eabb53535220853d55d8a3fade021006bcf08b67e19d4d1",
+        107, 107, 0, 75,
+    ),
+
     "e-screen-tautvolume-20261222-01": (
         "9af10dede5e15c17c10ed95c66acef7104320916c8aceeaeaf38540ce2d84619",
         "55a5406c807049427cacffbaf01d23c4fc9320822255388f88d4f5e5dd789847",
