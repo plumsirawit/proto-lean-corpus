@@ -80,6 +80,53 @@ _ECON_DEPENDENCIES = "e9af9ad929094423ddc93fc00ab0e764ceb9cce6e95e5bacd2213ffb35
 _ECON_ENVIRONMENT = "4ce6a6d7e4253567fa038cac86f93e9536ec4021e6619f62adc6172414b16362"
 _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f1326082782f7bb"
 
+# Exact reviewed corpus scopes, including source-specific notices and compiler
+# dependency lineage. These are consumer-screened candidates, not an unrestricted
+# grant for the repositories.
+_EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-mathfinvolume-20261222-01": (
+        "79533404b447cbaf116dcd30f3d9b304b0731125c67fe3a1330a97228efb7b33",
+        "formal-applied-math/mathfinlib",
+        "93491b7b6d0d2c5f4996d8c6b03c188d418cccfc",
+        "1b0a8b5c5ffab53b86ee05ce1d3c09ae61bdc50549ceb28766c1d71abee14af8",
+        r"MathFinLib(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
+    "e-screen-differentialnative-20261222-01": (
+        "fd6a1003aa9de0eee21aa8a03381e67692e313f5d34f02d5969b46bc485c0ef5",
+        source_review.DIFFERENTIAL_ORIGIN,
+        source_review.DIFFERENTIAL_REVISION,
+        source_review.DIFFERENTIAL_GRANT,
+        source_review.DIFFERENTIAL_SCOPE,
+    ),
+    "e-screen-classfieldclean-20261222-01": (
+        "b285907fd8ff22470783cb43dc62f5e5aa7fdd56b3b74cbfd64225e5707bd1a1",
+        "n-yamaguchi-0729/ClassFieldTheory",
+        "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+        "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        r"Nyll(?:/[A-Za-z0-9_]+)*\.lean",
+    ),
+}
+
+
+def external_apache_review(cohort):
+    scope = _EXTERNAL_APACHE_REVIEWS.get(cohort["batch"])
+    if scope is None:
+        return None
+    checksum, origin, revision, grant, _ = scope
+    reviews = cohort["source_reviews"]
+    require(set(reviews) == {checksum}, "unreviewed external source scope")
+    review = reviews[checksum]
+    require(
+        digest(review) == checksum
+        and (review["origin"], review["revision"], review["license"]) == (origin, revision, grant)
+        and review["uses"] == []
+        and review["teacher"] is None
+        and review["dependency_notices"]
+        and review["cache_provenance"],
+        "unreviewed external compiler or rights lineage",
+    )
+    return review
+
 
 def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     source = manifest["render_policy_id"] == dense.RENDER
@@ -108,6 +155,7 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
     parents = []
     dependency_notices = None
     economics_review = None
+    apache_review = external_apache_review(cohort)
     if cohort["batch"] in _ECON_BATCHES:
         reviews = list(cohort["source_reviews"].values())
         environment = (
@@ -158,11 +206,23 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
             and pin["review"]["upstream_path"] == pin["module"]
             and pin["review"]["license"] == "Apache-2.0"
         )
+        external_apache = (
+            apache_review is not None
+            and (pin["origin"], pin["revision"], pin["grant"])
+            == (apache_review["origin"], apache_review["revision"], apache_review["license"])
+            and re.fullmatch(_EXTERNAL_APACHE_REVIEWS[cohort["batch"]][4], pin["module"])
+            and apache_review["files"].get(pin["module"]) == pin["review"]
+            and pin["review"]["upstream_path"] == pin["module"]
+            and pin["review"]["license"] == "Apache-2.0"
+            and pin["permission"] == apache_review["permission"]
+            and pin["modification"] == apache_review["modification"]
+        )
         require(
             (
                 external
                 or tautology
                 or economics
+                or external_apache
                 or (
                     pin["review"]["license"] == "Apache-2.0"
                     and (
@@ -184,6 +244,10 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
         source_evidence = dict(source_id=sid, review=pin, license_key=pin["grant"])
         if economics:
             source_evidence["compiler_dependencies"] = dependency_notices
+        if external_apache:
+            source_evidence["compiler_dependencies"] = apache_review["dependency_notices"]
+            source_evidence["source_review_sha256"] = _EXTERNAL_APACHE_REVIEWS[cohort["batch"]][0]
+            source_evidence["cache_provenance"] = apache_review["cache_provenance"]
         parents.append(
             add(
                 "source",
@@ -273,6 +337,21 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-mathfinvolume-20261222-01": (
+        "ba4ec9ee17dee0d8524f159a36b42d0d07179fcbafa5d864e0a8532b692c4031",
+        "05673c5bb8c1899821cc01fb5ce487bae6928910d382db8f8f77fdbe61474f41",
+        1570, 1570, 0, 144,
+    ),
+    "e-screen-differentialnative-20261222-01": (
+        "777ed74ef0e36775f90c306b90122748370ceb1fd40769ecf7d86b5426e67f4c",
+        "fac9b679e636ce0921a7e677d2b828a561b876183e887b765464164cc5fcfe42",
+        906, 906, 0, 122,
+    ),
+    "e-screen-classfieldclean-20261222-01": (
+        "554e11934c28e8b8bf473a9c819342fc23bae62edee033852bf33f07424cd0ab",
+        "07a8b2963a80af1d93f34fe912b199752edd1b219d67104ce66e8b15fe22a4a1",
+        2067, 2067, 0, 632,
+    ),
     "e-screen-jamesvolumebhpt-20261222-01": (
         "3ba96ad9e926ba34aad78acaca4c52d615959175d09425d8f29a5c676617098a",
         "677015d0d92417ba4e4204728308cc6f425351c86150d33eb7b5aa8fbb97bb0c",
@@ -777,12 +856,14 @@ def build(
         == {q["example_id"]: q["receipt_sha256"] for q in cohort["strict"]},
         "identity drift",
     )
+    apache_review = external_apache_review(cohort)
     for source in private["sources"].values():
         require(
             offer["source_revisions"][source["origin"]] == source["revision"],
             "source review",
         )
         source_review.validate(
+            apache_review if apache_review is not None else
             dict(origin=source["origin"], revision=source["revision"], license=source["grant"]),
             source["review"], sources[source["module"]], source["module"],
         )

@@ -408,3 +408,12 @@ def test_classfield_partial_exact_modules():
     assert not bridge.CLASSFIELD_PARTIAL_MODULES & bridge.CLASSFIELD_MODULES
     for module in bridge.CLASSFIELD_PARTIAL_MODULES:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
+
+
+def test_differential_volume_exact_modules():
+    assert len(bridge.DIFFERENTIAL_VOLUME_MODULES) == 426
+    assert digest(sorted(bridge.DIFFERENTIAL_VOLUME_MODULES)) == "78c2a5f3d3f0f9d6686abc54be35bbce4679505f5a66a26c12853219359c92bd"
+    assert bridge.DIFFERENTIAL_VOLUME_MODULES <= bridge.COMPILED_MODULES
+    assert not bridge.DIFFERENTIAL_VOLUME_MODULES & (bridge.DIFFERENTIAL_NATIVE_MODULES | bridge.DIFFERENTIAL_SCALE_MODULES)
+    for module in bridge.DIFFERENTIAL_VOLUME_MODULES:
+        assert f"import all {module}\n" in bridge.query(module, ["sample"])

@@ -245,3 +245,56 @@ def test_screen19_pinned_positive_scope():
             else original._ECON_BATCHES
         )
         assert name in registry
+
+
+def test_external_apache_lineage_requires_exact_review_and_file(monkeypatch):
+    from lean_corpus.track_e import intake, source_review
+
+    batch = "e-screen-differentialnative-20261222-01"
+    assert {name: original._SCOPES[name][5] for name in original._EXTERNAL_APACHE_REVIEWS} == {
+        "e-screen-mathfinvolume-20261222-01": 144,
+        batch: 122,
+        "e-screen-classfieldclean-20261222-01": 632,
+    }
+    path = "DifferentialGeometry/Analysis/Fixture.lean"
+    file = dict(license="Apache-2.0", sha256="a" * 64, upstream_path=path)
+    dependencies = {"fixture": dict(license="MIT", revision="1" * 40, notice="2" * 64)}
+    review = dict(
+        origin=source_review.DIFFERENTIAL_ORIGIN,
+        revision=source_review.DIFFERENTIAL_REVISION,
+        license=source_review.DIFFERENTIAL_GRANT,
+        files={path: file}, teacher=None, uses=[],
+        modification="exact", permission="root grant",
+        dependency_notices=dependencies, cache_provenance={"fixture": "3" * 64},
+    )
+    checksum = digest(review)
+    monkeypatch.setitem(original._EXTERNAL_APACHE_REVIEWS, batch, (
+        checksum, review["origin"], review["revision"], review["license"],
+        source_review.DIFFERENTIAL_SCOPE,
+    ))
+    pin = dict(
+        origin=review["origin"], revision=review["revision"], grant=review["license"],
+        module=path, review=file, teacher=None, modification="exact", permission="root grant",
+    )
+    cohort = dict(
+        batch=batch, licenses={review["license"]: "synthetic grant"},
+        source_reviews={checksum: review}, draft="e" * 64, rights="f" * 64,
+        projection="1" * 64, staging="2" * 64,
+    )
+    manifest = dict(
+        render_policy_id=intake.RENDER, producer_commit="b" * 40,
+        batch_id="e-original-fixture", exclusion_digest="c" * 64,
+        files=[dict(path="examples.parquet", sha256="d" * 64)],
+    )
+    result = original.lineage(manifest, "3" * 64, cohort, dict(sources={"s": pin}), "4" * 64)
+    source, = [node for node in result["nodes"].values() if node["role"] == "source"]
+    assert source["evidence"]["compiler_dependencies"] == dependencies
+    assert source["evidence"]["source_review_sha256"] == checksum
+    with pytest.raises(ValueError):
+        original.lineage(manifest, "3" * 64, dict(
+            cohort, source_reviews={checksum: dict(review, cache_provenance={})}
+        ), dict(sources={"s": pin}), "4" * 64)
+    with pytest.raises(ValueError):
+        original.lineage(manifest, "3" * 64, cohort, dict(sources={
+            "s": dict(pin, module="DifferentialGeometry/External/Fixture.lean")
+        }), "4" * 64)
