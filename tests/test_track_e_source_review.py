@@ -143,3 +143,31 @@ def test_yesmetazfc_scope_holds_arithmetic_adaptation():
     adapted = b"/- Material from BMS-Well-Ordering-Lean. -/\n" + raw
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)
+
+
+def test_foundation_non_arithmetic_scope_requires_exact_porting_and_citation_evidence():
+    path = "Foundation/Logic/Fixture.lean"
+    raw = b"theorem fixture : True := by trivial"
+    source = dict(
+        origin=source_review.FOUNDATION_ORIGIN,
+        revision=source_review.FOUNDATION_REVISION,
+        license=source_review.FOUNDATION_GRANT,
+        source_metadata=source_review.FOUNDATION_METADATA,
+        contribution_review=source_review.FOUNDATION_CONTRIBUTION_REVIEW,
+        citation=source_review.FOUNDATION_CITATION,
+        references=source_review.FOUNDATION_REFERENCES,
+    )
+    file = dict(
+        sha256=library.sha(raw.decode()), license="Apache-2.0", review="candidate",
+        upstream_path=path, notice="", uses=[],
+    )
+    source_review.validate(source, file, raw, path)
+    for other in ("Foundation/FirstOrder/Arithmetic/Fixture.lean",
+                  "Foundation/Vorspiel/Arithmetic.lean", "Foundation/Benchmark/Fixture.lean"):
+        with pytest.raises(ValueError):
+            source_review.validate(source, dict(file, upstream_path=other), raw, other)
+    with pytest.raises(ValueError):
+        source_review.validate(dict(source, contribution_review="wrong"), file, raw, path)
+    adapted = b"/- Ported from AlphaCentauri. -/\n" + raw
+    with pytest.raises(ValueError):
+        source_review.validate(source, dict(file, sha256=library.sha(adapted.decode())), adapted, path)

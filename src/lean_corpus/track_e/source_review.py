@@ -49,6 +49,20 @@ YESMETA_SCOPE = re.compile(
     r"SetTheory/(?:Ord|Card)/Arithmetic(?:/[A-Za-z0-9_]+)*\.lean"
     r"|(?!.*(?i:arithmetic))(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean)"
 )
+FOUNDATION_ORIGIN = "FormalizedFormalLogic/Foundation"
+FOUNDATION_REVISION = "9167f2d0e383d5ab6bd2ff4af6d00a4eca893de5"
+FOUNDATION_GRANT = "37823cdb626011c7f658442954b53cfca18c34c589c5326d4fe307f1158b1145"
+FOUNDATION_METADATA = "8e373e93db1ce823929f5542b5c7d95f28fb27ce9016e8c44d763201b60c5b45"
+FOUNDATION_CONTRIBUTION_REVIEW = "eda0ee3cf8ffce433da67f941e4556e4b010a6a4e135590a29d53185e8011bdb"
+FOUNDATION_CITATION = "7f3eba1aba0eb922833285c7ae6315507a9d777d97eddb15fc5b1d0b250b1584"
+FOUNDATION_REFERENCES = "67b482365fe8a822bc8d81a237a31726f4a96c1ac5f44043dab7b43d177a0bfc"
+# The contribution guide identifies the arithmetic library as a port from
+# AlphaCentauri. Leave that source scope held pending its separate rights review.
+FOUNDATION_SCOPE = re.compile(
+    r"Foundation/(?!.*(?i:mini.?f2f|putnambench|proofnet|benchmark))"
+    r"(?!(?:.*/)?(?i:arithmetic|tests?|eval(?:uation)?)(?:/|\.lean$))"
+    r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.lean"
+)
 ROOT_APACHE_SCOPES = {
     DIFFERENTIAL_ORIGIN: (
         DIFFERENTIAL_REVISION, DIFFERENTIAL_GRANT, DIFFERENTIAL_NOTICE, DIFFERENTIAL_SCOPE,
@@ -85,6 +99,27 @@ def validate(source, file, raw, path):
         and file["uses"] == [],
         "source drift",
     )
+    if source["origin"] == FOUNDATION_ORIGIN:
+        text = raw.decode()
+        require(
+            source["revision"] == FOUNDATION_REVISION
+            and source["license"] == FOUNDATION_GRANT
+            and source["source_metadata"] == FOUNDATION_METADATA
+            and source["contribution_review"] == FOUNDATION_CONTRIBUTION_REVIEW
+            and source["citation"] == FOUNDATION_CITATION
+            and source["references"] == FOUNDATION_REFERENCES
+            and FOUNDATION_SCOPE.fullmatch(path)
+            and file["upstream_path"] == path
+            and file["license"] == "Apache-2.0"
+            and file["review"] == "candidate"
+            and not file["notice"]
+            and not EXTRA_RIGHTS.search(text)
+            and not library.SIGNALS.search(text)
+            and not re.search(r"Alpha.?Centauri", text, re.I)
+            and not re.search(r"(?m)^\s*(?:#eval|run_cmd|axiom |unsafe |initialize )", text),
+            "unreviewed Foundation source or dependency provenance",
+        )
+        return
     root_scope = ROOT_APACHE_SCOPES.get(source["origin"])
     if root_scope is not None:
         revision, grant, notice, scope = root_scope
