@@ -2453,3 +2453,19 @@ E-Opt ledger 22,080 charged core-seconds (6.133 core-hours), all
 reservations reconciled. The helper is validated for immutable
 coherent read-only groups; use final pre/post integrity before
 publishing staged results. No end-to-end admitted-token gain claimed.
+
+### 23:42 UTC · Bounded scheduling experiment running
+
+Preregistered and launched [H4 dynamic module scheduling](E_OPT/SCHEDULING.md)
+on 32 independent original differential geometry modules across four
+prefix-complexity strata. Existing path-order FIFO versus longest-prefix
+first, same eight slots and exact original/fresh isolated replay pairs
+in two alternating rounds. Use the validated shared pre/post byte
+inventory verification for both arms, with no tuning from consumer
+screening. Plan frozen and worker active at 23:41:58 UTC, 7.08 CPU
+seconds and 273 MB current memory during preparation. Eight-core
+quota, 64 GB service ceiling, 40-minute cap ending by 00:21 UTC,
+zero GPU. E-Opt ledger 22,080 charged plus 19,200 reserved core-seconds,
+no other active producer service. No automatic successor. Focus remains
+the independent admission backlog and validated engineering improvements.
+No new acquisition campaign, student use or upstream policy change.
