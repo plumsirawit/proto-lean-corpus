@@ -18,7 +18,10 @@ def pins():
     )
 
 
-def inspect(tools, source, name, libs=(), *, native_binary=None, legacy_module=None):
+def inspect(
+    tools, source, name, libs=(), *, native_binary=None, legacy_module=None,
+    semantic_module=None,
+):
     require(
         re.fullmatch(r"[\w'?!]+(?:\.[\w'?!]+)*", name) and "\0" not in source,
         "invalid request",
@@ -31,6 +34,7 @@ def inspect(tools, source, name, libs=(), *, native_binary=None, legacy_module=N
         structural=True,
         native_binary=native_binary,
         legacy_module=legacy_module,
+        **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
     )
     require(
         output.startswith("TRACK_E ")
@@ -60,6 +64,7 @@ def inspect(tools, source, name, libs=(), *, native_binary=None, legacy_module=N
             if legacy_module
             else {}
         ),
+        **(dict(semantic_module=semantic_module) if semantic_module is not None else {}),
         source=sha(source),
         output=sha(output),
         cost=cost,
@@ -74,7 +79,8 @@ def inspect(tools, source, name, libs=(), *, native_binary=None, legacy_module=N
 
 def paired(original, fresh):
     return (
-        original["source"] != fresh["source"]
+        original.get("semantic_module") == fresh.get("semantic_module")
+        and original["source"] != fresh["source"]
         and original["qualified"] != fresh["qualified"]
         and all(original[k] == fresh[k] for k in ("axioms", "type_sha256", "type_refs"))
     )

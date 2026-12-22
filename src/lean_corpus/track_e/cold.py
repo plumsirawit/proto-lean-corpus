@@ -30,6 +30,7 @@ def run(
     project_module: str | None = None,
     stdin: bool = False,
     legacy_module: str | None = None,
+    semantic_module: str | None = None,
 ) -> tuple[str, dict]:
     if observation is not None:
         if (
@@ -58,6 +59,21 @@ def run(
             raise ValueError("invalid project module")
     elif stdin:
         raise ValueError("stdin requires a project comparison")
+    if semantic_module is not None:
+        from .bridge import COMPILED_MODULES
+
+        if (
+            not structural
+            or native_binary is not None
+            or legacy_module is not None
+            or project_module is not None
+            or semantic_module not in COMPILED_MODULES
+            or not re.fullmatch(
+                r"[A-Za-z_][A-Za-z_0-9]*(?:\.[A-Za-z_][A-Za-z_0-9]*)*",
+                semantic_module,
+            )
+        ):
+            raise ValueError("invalid structural main module")
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
         task = Path(directory) / "Task.lean"
@@ -130,6 +146,19 @@ def run(
 
                 driver = Path(directory) / "Inspect.lean"
                 driver.write_text(expand(toolchain, legacy_module))
+            if semantic_module is not None:
+                # Keep the actual module identity for private declarations.
+                # Only the trusted driver is generated, using the exact
+                # allowlisted module name. The source mount and isolation
+                # policy remain identical to the ordinary structural check.
+                text = driver.read_text()
+                marker = "(mainModule := `Task)"
+                if text.count(marker) != 1:
+                    raise ValueError("main module driver mismatch")
+                driver = Path(directory) / "ModuleInspect.lean"
+                driver.write_text(
+                    text.replace(marker, f"(mainModule := `{semantic_module})", 1)
+                )
             bindings.extend(["--ro-bind", str(driver), "/Inspect.lean"])
         if paths:
             bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])

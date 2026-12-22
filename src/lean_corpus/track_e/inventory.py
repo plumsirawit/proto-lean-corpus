@@ -27,6 +27,12 @@ def observation(raw, row, calls, compiled, *, revision, path, environment):
         qualified = call["qualified"]
         require(qualified == name or qualified.endswith("." + name), "name mismatch")
     original, renamed = calls
+    if original.get("semantic_module") is not None or renamed.get("semantic_module") is not None:
+        require(
+            original.get("semantic_module") == renamed.get("semantic_module")
+            == path.removesuffix(".lean").replace("/", "."),
+            "main module drift",
+        )
     require(
         renamed["qualified"] == original["qualified"].removesuffix(row["name"]) + name,
         "scope changed",

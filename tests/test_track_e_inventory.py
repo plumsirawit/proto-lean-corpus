@@ -28,6 +28,12 @@ def test_profile_evidence_is_separate():
 
     item = join()
     assert item["stable"] and not item["compiled"] and not item["uses"]
+    calls[0]["semantic_module"] = "Other.Module"
+    calls[1]["semantic_module"] = "Other.Module"
+    with pytest.raises(ValueError, match="main module drift"):
+        join()
+    calls[0].pop("semantic_module")
+    calls[1].pop("semantic_module")
     assert inventory.summarize([item])["source_bytes"] == len(raw)
     with pytest.raises(ValueError, match="duplicate span"):
         inventory.summarize([item, item])

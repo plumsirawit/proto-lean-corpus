@@ -1,4 +1,6 @@
 import json
+from pathlib import Path
+from types import SimpleNamespace
 import pytest
 from lean_corpus.track_e import cold, internal, native
 from lean_corpus.common import file_hash
@@ -65,6 +67,29 @@ def test_native_pin_fails_before_execution(tmp_path, monkeypatch):
         cold.run(
             tmp_path, "test", native_binary=binary, structural=True, compact_stack=True
         )
+
+
+def test_structural_main_module_keeps_isolated_driver(tmp_path, monkeypatch):
+    module = "Mathlib.Algebra.Field.Basic"
+    calls = []
+
+    def run(command, **kwargs):
+        calls.append(command)
+        assert "--unshare-net" in command and "--remount-ro" in command
+        driver = Path(command[command.index("/Inspect.lean") - 1])
+        assert "(mainModule := `" + module + ")" in driver.read_text()
+        kwargs["stdout"].write(b"fixture\nRESOURCE 0.01 0.00 100\n")
+        return SimpleNamespace(returncode=0)
+
+    monkeypatch.setattr(cold.subprocess, "run", run)
+    output, _ = cold.run(tmp_path, "fixture", structural=True, semantic_module=module)
+    assert output == "fixture\n" and len(calls) == 1
+    for bad in ("Other.Module", module + "\n#eval"):
+        with pytest.raises(ValueError, match="invalid structural main module"):
+            cold.run(tmp_path, "fixture", structural=True, semantic_module=bad)
+    with pytest.raises(ValueError, match="invalid structural main module"):
+        cold.run(tmp_path, "fixture", semantic_module=module)
+    assert len(calls) == 1
 
 
 def test_legacy_driver_binds_tool_and_module(tmp_path, monkeypatch):
