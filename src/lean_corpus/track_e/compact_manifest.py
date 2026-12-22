@@ -45,3 +45,50 @@ def validate(manifest):
     for key in file_keys & {"bytes", "uncompressed_bytes", "rows"}:
         if type(entry[key]) is not int or entry[key] <= 0:
             raise ValueError("invalid file size or row count")
+
+
+def validate_detached_source(manifest, payload):
+    """Bind a detached source-only manifest to the actual immutable grant bytes."""
+    import hashlib
+    import json
+
+    grant = json.loads(payload)
+    fields = ("batch_id", "original_manifest", "supplement_manifest", "positive_return", "role")
+    if (
+        manifest.get("schema") != "track-e/source-definition-detached-manifest-1"
+        or grant.get("schema") != "track-e/source-definition-detached-grant-1"
+        or any(manifest.get(key) != grant.get(key) for key in fields)
+        or manifest.get("role") != "source_lm"
+        or grant.get("consumer_admission_required") is not True
+        or any(
+            obj.get("training_authorization") is not False
+            or obj.get("release") is not False
+            or obj.get("uses") != []
+            for obj in (manifest, grant)
+        )
+    ):
+        raise ValueError("detached source grant identity or authorization mismatch")
+    records = grant.get("records")
+    if (
+        not isinstance(records, list)
+        or not records
+        or any(
+            r.get("role") != "source_lm"
+            or r.get("kind") != "source"
+            or r.get("problem_id") is not None
+            or r.get("proof_id") is not None
+            or r.get("consumer_admission_required") is not True
+            or r.get("uses") != []
+            or not isinstance(r.get("id"), str)
+            for r in records
+        )
+        or len({r["id"] for r in records}) != len(records)
+    ):
+        raise ValueError("invalid detached source-only records")
+    count = len(records)
+    if manifest.get("counts") != dict(source=count, statement=0, proof=0, segment=0, transition=0):
+        raise ValueError("detached source count mismatch")
+    if manifest.get("file") != dict(
+        path="grant.json", bytes=len(payload), sha256=hashlib.sha256(payload).hexdigest(), rows=count
+    ):
+        raise ValueError("detached source file descriptor mismatch")
