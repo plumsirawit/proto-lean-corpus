@@ -433,4 +433,14 @@ def test_infinitary_native_exact_modules():
     assert digest(sorted(bridge.INFINITARY_NATIVE_MODULES)) == "177ff09a3a51d6dd5c389034a522aeea4797e78f87d7700b5ddbcc1e5eb6adc8"
     assert bridge.INFINITARY_NATIVE_MODULES <= bridge.COMPILED_MODULES
     for module in bridge.INFINITARY_NATIVE_MODULES:
+        assert bridge.query(module, ["sample"]).startswith(f"import {module}\n")
+
+
+def test_differential_breadth_exact_modules():
+    modules = bridge.DIFFERENTIAL_BREADTH_MODULES
+    assert len(modules) == 704
+    assert digest(sorted(modules)) == "11a3dcdb8ca16e2ab488b6d0d22b4d97918b16b6c7cf2bb691819ec066e274d3"
+    assert modules <= bridge.COMPILED_MODULES
+    assert modules.isdisjoint(bridge.DIFFERENTIAL_NATIVE_MODULES | bridge.DIFFERENTIAL_SCALE_MODULES | bridge.DIFFERENTIAL_VOLUME_MODULES)
+    for module in modules:
         assert f"import all {module}\n" in bridge.query(module, ["sample"])
