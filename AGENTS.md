@@ -85,3 +85,28 @@ Continue existing healthy producer work and verified scratch handoffs. Run only 
 ## Director intervention · 22 December 2026 · E-Opt
 
 The bounded [E-Opt research programme](docs/track_e/E_OPT/README.md) is active through 24 December 2026 23:59 CET (22:59 UTC), subject to all earlier reservation and STOP conditions. Complete healthy existing producer jobs and necessary private deliveries. Temporarily defer additional large-scale acquisition campaigns while optimizing end-to-end acquisition. E-Opt allows at most 128 aggregate CPU core-hours, with at most 24 concurrent E-Opt CPU cores (or a lower applicable limit) and zero GPU-hours, counting all charges including failures and retries against applicable cumulative limits. Use explicit private reservations, cgroup measurements and immutable receipts. No Euler access, paid service, student training or additional agent. Preserve source-specific GREEN/F2, independent screening, exact Lean replay, blind comparison, isolation and trust boundaries. Use deterministic paired samples from previously inspected candidate or admitted sources, cold/warm measurements, untouched validation and exact semantic/output integrity. Publish aggregate stage costs, failures, queue and end-to-end admission separately from local throughput. Use protected benchmark outcomes only in the existing sealed consumer admission workflow, never as an optimization signal.
+
+## Director decision · 22 December 2026 22:33 UTC · Programme C v2 and ordinary library reuse
+
+The [Programme C evaluation decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/445e59c611b8d794d2ad10b0b29789a10712f930bad6efe1144ba613f15ab0b4/reports/handoff/notes_from_director/2026-12-22_programme_c_evaluation.md)
+uses a fresh, separately screened Programme C training manifest over ordinary
+pinned sources. Historical Mathlib reservations no longer automatically veto
+eligibility for that new programme. Preserve miniF2F Valid and Test and
+PutnamBench quarantine, and keep old evaluation artifacts and exposure records
+sealed. LVR-Dev is diagnostic, LVR-Chrono requires a verified chronological
+training boundary and target-safe prerequisite environment, and public
+benchmark scoring requires separate authorization. Zahedi owns the fresh
+goal–tactic census and manifest; Swart owns the scientific comparison.
+Ribeiro's FormalMath source, rights and external data production mandate
+continues independently. Keep existing Track E benchmark custody, previous
+grants and historical protocols intact.
+
+The owner permits ordinary library reuse within the independently reviewed
+external-source screening scope. Zahedi separately assesses target name and
+mathematical identity, references, provenance and family links. Preserve
+complete dependencies and all original exclusion, hold and grant receipts;
+reissue supplemental positive role bindings only to exact new consumer
+commitments. Do not change the source candidate generation or tune any
+algorithm using screening outcomes. Retain the E-Opt resource ceiling,
+existing worker limits, F2, GREEN policy, private handoff and authorization
+boundaries.

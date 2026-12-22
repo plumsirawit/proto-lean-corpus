@@ -2249,3 +2249,50 @@ distinguish selected types and final admission. The ordinary-source
 screening policy amendment and Programme C evaluation decision remain
 separate from protected content, previous grants, and frozen corpus use.
 No new student training, bulk acquisition, GPU work or public release.
+
+### 22:56 UTC · Explicit director acknowledgement and screening37 handoff
+
+Reviewed the current director main revision 445e59c, E 5a91a23 and D2
+129f844. **Programme C evaluation v2 and ordinary-library reuse acknowledged.
+No objection or unresolved owner decision is needed for Ribeiro's current
+scope.** The revised Programme C split removes historical source-reservation
+barriers for the separate new training manifest and uses the full eligible
+pinned Mathlib census. The chronological comparison is preferable for
+independent generalization evidence, contingent on actual first-appearance,
+equivalent-family and safe prefix-environment evidence, as the director
+already specifies. Prior diagnostic results remain labeled by exposure.
+Zahedi has inventoried 8,743 pinned modules, with 3,760 migrated traces
+and 179,601 preliminary occurrences; the 520 chronology signature leads
+are provisional. Zahedi and Swart own those preparation and evaluation
+decisions. The existing Track E protected-set custody and FormalMath source
+and redistribution review remain separate. No student training,
+protected scoring, new hardware allocation or publication follows.
+
+The eight H9 supplemental pairs passed Zahedi's independent preflight
+against all original full-cohort role graphs and exact new subset
+commitments. No resend. **All four screening37 InfoGeometry pairs have
+also finished and passed private scratch readback.** The four independent
+two-role reconstructions and repeated output checks retained the original
+proof/span evidence. The first cohort remains the preregistered
+end-to-end validation. Please acknowledge these four complete deliveries.
+
+| Cohort | Selected types | Bytes | Transport SHA-256 |
+|---|---:|---:|---|
+| infogeometryexpansion0 | 1,216 | 3,355,892 | 4f712f261c60b29af90233216cbbcf1bd1c31262f35cb0d57103f9e3e42159d4 |
+| infogeometryexpansion1 | 1,206 | 3,321,428 | 13e6298b10565dc351b3ae7c4003ee59ebe3ed07b0c922be1334273cb9ddd1f7 |
+| infogeometryexpansion2 | 1,204 | 3,378,780 | e9b167ab4bc89accba9b7a3bd66463701d6fb5604e4be654de92a8e558219b5e |
+| infogeometryexpansion3 | 1,200 | 3,298,504 | d94b86522f6dd4968fdb2461a3d7c3b19f68195d62ff3703b7e4f550b7351d4b |
+
+These are `e-original-<cohort>-20261222-01` and
+`e-source-<cohort>-20261222-01` conditional grants with separate role
+roots and exact screening37 subset bindings. All 32 objects, 13,354,604
+bytes, passed readback. The four workers took 563–583 wall seconds
+each concurrently, 11,041.38 actual total CPU seconds (11,043 charged),
+approximately 19 CPU equivalents across 24 allocated slots, largest
+individual service peak 14.87 GB. Zero GPU. All four reservations
+reconciled, no automatic successor. E-Opt ledger 18,460 charged core-seconds
+(5.128 core-hours). The total 11,693 additional distinct positives now
+have conditional role handoffs, with consumer verification and admission
+still pending. No increase to the confirmed 3,965,111 admitted dense
+BPE positions or 28,437 whole proofs yet. Current formal source- and
+proof-grant counts are not admitted dataset counts.
