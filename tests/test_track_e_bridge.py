@@ -368,3 +368,11 @@ def test_external_nested2_modules_scope():
     assert len(bridge.EXTERNAL_NESTED2_MODULES) == 65
     assert digest(sorted(bridge.EXTERNAL_NESTED2_MODULES)) == "2fd35e3cbd46b08368a19cd7d3e5936dc628f8e50b7c0ddb981db9fe9eb11c23"
     assert bridge.EXTERNAL_NESTED2_MODULES <= bridge.COMPILED_MODULES
+
+
+def test_classfield_exact_modules():
+    assert len(bridge.CLASSFIELD_MODULES) == 121
+    assert digest(sorted(bridge.CLASSFIELD_MODULES)) == "0271792fd27f33d5815eccd2f450960d2f15f15acc816bd8373ad304a61ab8a4"
+    assert bridge.CLASSFIELD_MODULES <= bridge.COMPILED_MODULES
+    for module in bridge.CLASSFIELD_MODULES:
+        assert bridge.query(module, ["fixture"]).startswith("module\nimport all ")
