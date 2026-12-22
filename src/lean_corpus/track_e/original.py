@@ -84,6 +84,13 @@ _ECON_VOLUME_ENVIRONMENT = "d9c1469511c106ae8a5e5efbeeb2cb04d27c649585e1652d1f13
 # dependency lineage. These are consumer-screened candidates, not an unrestricted
 # grant for the repositories.
 _EXTERNAL_APACHE_REVIEWS = {
+    "e-screen-alphacentauripilot-20261222-01": (
+        "a4395f8076ecc82cad78ebc258ba69109d9ac0d961014c65d1e831432f42b76d",
+        source_review.ALPHACENTAURI_ORIGIN,
+        source_review.ALPHACENTAURI_REVISION,
+        source_review.ALPHACENTAURI_GRANT,
+        source_review.ALPHACENTAURI_SCOPE,
+    ),
     "e-screen-foundationexpansion-20261222-01": (
         "aed18affee1842d9c4753788f80927eb856450c1916c5a19736a3ad0560ea09b",
         source_review.FOUNDATION_ORIGIN,
@@ -437,7 +444,8 @@ def lineage(manifest, manifest_hash, cohort, private, crosswalk_hash):
                               "library_inventory", "checker_address_space_limit", "source_dir",
                               "yesmeta_environment", "yesmeta_plan", "source_metadata",
                               "contribution_review", "citation", "references", "compiler_options",
-                              "source_signal_review", "metamath_fv3_receipt"):
+                              "source_signal_review", "metamath_fv3_receipt",
+                              "source_inventory", "source_manifest"):
                     if field in native_review:
                         source_evidence[field] = native_review[field]
         parents.append(
@@ -546,6 +554,14 @@ def parser_map(rows, sources, reports):
 # Pin consumer receipts individually. No producer-chosen subset or count fallback.
 _FIRST = "0d673a934d0eff1fe10fbf72f948700eeda5251123f09f4501d4993ce0e72e9d"
 _SCOPES = {
+    "e-screen-alphacentauripilot-20261222-01": (
+        "9fb149c8eebac53e28263ca3544fbc87d2ee71da314d6f5392d4423f261d56a5",
+        "ec377c78c464295fdf6382b87db9510d480efa53ea6d65d89d57abe849cd76bc",
+        221,
+        221,
+        0,
+        48,
+    ),
     "e-screen-axelresearchbreadth-20261222-01": (
         "33bd567025eeb699233ceb4b000962af5a91dc8c8ead48979249dfda36d0e7ce",
         "b96da63b72130062574930352e60a7426c9958309c6de58280757666aa1a9812",
