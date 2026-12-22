@@ -42,9 +42,9 @@ Advance acquisition, local proof inference, constructive generation and neural t
 
 Each GitHub checkpoint must distinguish actual production from status collection and autonomous reasoning. Report the UTC observation time, live CPU and GPU work, elapsed time, completed units, resource use, estimated finish and automatic successors or exhaustion. Report confirmed D2 growth separately from attempted, locally checked and pending material. Name blockers, remaining independent work, service lifetime and restart behavior. Keep operational details private. Prefer bounded checkpointed generation and acquisition on ribeiro. Zahedi owns screening, admission and integration and prioritizes teacher capacity. No automatic admission, new agents or training.
 
-## Active reservation · owner reconfirmed 21 December 2026
+## Active reservation · owner extended 22 December 2026
 
-Ribeiro production is authorized through **2026-12-30 22:50 UTC**. End all activity by **2026-12-30 22:59:59 UTC** (end of 30 December in Zurich). The earlier 21 December and 22 December reservation dates are superseded. This is a single dated cutoff. There is no daily 22:50 UTC shutdown. Keep the existing check-in schedule unchanged.
+Ribeiro production is authorized through **2026-12-31 22:50 UTC**. End all activity by **2026-12-31 22:59:59 UTC** (end of 31 December in Zurich). The prior 30 December reservation cutoff is superseded. This is a single dated cutoff. Keep the existing half-hour check-in cadence, same-thread scheduler and original service limits; the final scheduled opportunity is 31 December at 22:35 UTC. Preserve cumulative compute budgets, research permissions and all existing STOP conditions.
 
 New bounded production queues may cross midnight within this reservation. Bind each to an explicit absolute UTC end and a shorter service runtime limit. Preserve every existing job's own cutoff, STOP markers and resource ceilings. Never replay expired jobs automatically. Keep the advance discussion rule for workloads that could exceed 24 hours. Check actual worker progress and replenish independent work as appropriate, even when a reporting timer is active. Use the host's cooperative GPU yield mechanism for useful workloads. Never terminate another user's processes directly.
 
