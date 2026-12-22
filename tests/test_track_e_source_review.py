@@ -35,3 +35,29 @@ def test_exact_external_mit_candidate_scope(origin, revision, grant, path):
     with pytest.raises(ValueError):
         source_review.validate(source, dict(file, sha256=library.sha(restricted.decode())),
                                restricted, path)
+
+
+def test_inherited_native_apache_grant_is_scoped_to_verified_root_notice():
+    path = "DifferentialGeometry/Geometry/Fixture.lean"
+    raw = b"theorem fixture : True := by trivial"
+    source = dict(
+        origin=source_review.DIFFERENTIAL_ORIGIN,
+        revision=source_review.DIFFERENTIAL_REVISION,
+        license=source_review.DIFFERENTIAL_GRANT,
+        notice_sha256=source_review.DIFFERENTIAL_NOTICE,
+    )
+    file = dict(
+        sha256=library.sha(raw.decode()), license="Apache-2.0", review="candidate",
+        upstream_path=path, notice="", uses=[],
+    )
+    source_review.validate(source, file, raw, path)
+    with pytest.raises(ValueError):
+        source_review.validate(dict(source, notice_sha256="wrong"), file, raw, path)
+    with pytest.raises(ValueError):
+        external = "DifferentialGeometry/External/Fixture.lean"
+        source_review.validate(source, dict(file, upstream_path=external), raw, external)
+    adapted = b"/- adapted from a third party -/\n" + raw
+    with pytest.raises(ValueError):
+        source_review.validate(
+            source, dict(file, sha256=library.sha(adapted.decode())), adapted, path
+        )
