@@ -105,7 +105,7 @@ def _receipt(output, name):
     return row
 
 
-def inspect(tools, raw, row, libraries=()):
+def inspect(tools, raw, row, libraries=(), *, semantic_module=None):
     """Re-elaborate the exact rendered declaration and its independent fresh name."""
     start, stop, a, b = (row[k] for k in ("start", "stop", "name_start", "name_end"))
     declaration = raw[start:stop]
@@ -123,6 +123,7 @@ def inspect(tools, raw, row, libraries=()):
         output, cost = cold.run(
             tools, str(len(source)) + "\n" + source.decode(), libraries,
             compact_stack=True, observation="definitions",
+            semantic_module=semantic_module,
         )
         checks.append(dict(receipt=_receipt(output, name), cost=cost))
     original, renamed = (x["receipt"] for x in checks)
@@ -132,7 +133,7 @@ def inspect(tools, raw, row, libraries=()):
         "definition replay changed type, value or dependencies",
     )
     formal = declaration.decode()
-    return dict(
+    result = dict(
         span=row,
         rendered_sha256=library.sha(formal),
         family=digest([RENDER, original["type"], original["value"]]),
@@ -142,3 +143,6 @@ def inspect(tools, raw, row, libraries=()):
         checks=checks,
         uses=[],
     )
+    if semantic_module is not None:
+        result["semantic_module"] = semantic_module
+    return result

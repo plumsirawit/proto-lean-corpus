@@ -4,6 +4,7 @@ import re
 import pytest
 
 from lean_corpus.track_e import definitions
+from lean_corpus.track_e.library import sha
 
 
 def test_definition_spans_require_exact_bytes_and_formal_surface():
@@ -28,3 +29,27 @@ def test_definition_spans_require_exact_bytes_and_formal_surface():
     assert result[0]["body_tokens"] == ["x"]
     with pytest.raises(ValueError):
         list(definitions.spans(raw, output.replace('"name_start": 4', '"name_start": 5')))
+
+
+def test_definition_replay_keeps_original_module(monkeypatch):
+    raw = b"def fixture : Nat := 1"
+    row = dict(
+        start=0, stop=len(raw), name_start=4, name_end=11, name="fixture",
+        declaration=sha(raw.decode()), prefix=sha(""),
+    )
+    checked = []
+
+    def run(tools, source, libraries, **options):
+        checked.append(options["semantic_module"])
+        name = "fixture" if len(checked) == 1 else "teDefinition_" + row["declaration"][:24]
+        receipt = dict(
+            qualified="Fixture." + name,
+            type=[0, ["const", "Nat", []]], value=[0, ["n", 1]],
+            type_refs=["Nat"], value_refs=[], dependencies=["Nat"], axioms=[],
+        )
+        return "DEFINITION " + json.dumps(receipt), {}
+
+    monkeypatch.setattr(definitions.cold, "run", run)
+    info = definitions.inspect(None, raw, row, semantic_module="Fixture.Scope")
+    assert checked == ["Fixture.Scope", "Fixture.Scope"]
+    assert info["semantic_module"] == "Fixture.Scope"
