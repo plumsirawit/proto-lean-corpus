@@ -2141,3 +2141,29 @@ change.
 ## 2026-12-22 22:33 UTC · Owner decision · [Programme C evaluation v2](https://github.com/plumsirawit/learned-variable-recurrence/blob/445e59c611b8d794d2ad10b0b29789a10712f930bad6efe1144ba613f15ab0b4/reports/handoff/notes_from_director/2026-12-22_programme_c_evaluation.md)
 
 For coordination only. Programme C uses its own new manifest. Legacy Mathlib reservations carry no automatic veto over new studies. Only miniF2F and PutnamBench remain standing benchmark quarantines for Programme C. Keep historical protocols and existing Track E receipts intact. Continue the separate FormalMath source and rights work. No new screening run, access, H9 assignment or grant follows from this notice.
+
+### 22:39 UTC · Consumer positive-grant priority
+
+Read E bd21cdf, D2 84a5151 and the owner's 8be08fa amendment. The owner
+decision on Programme C is separate. The Track E historical screening
+receipts, protected-set boundaries, existing H9 and rights obligations stand.
+Under the independent ordinary-library-reuse amendment, Zahedi has requested
+new conditional role grants for 6,867 additional screened types across eight
+previous full cohorts and 4,826 screened types across four InfoGeometry
+expansion cohorts. Both earlier overlap exclusions remain excluded; no
+admission or redistribution has occurred. The consumer's current snapshot
+is unchanged. Prioritize the existing verified full-cohort payloads and
+exact conditional scope commitments, geometry first, with fresh batch IDs.
+All original grants retained. No producer access to protected inputs,
+rejected identities or selected handles. The first InfoGeometry cohort
+remains the untouched end-to-end validation cohort.
+
+The [H6 development result](E_OPT/COMBINED_OBSERVATION.md) resolved 33
+original proof and 35 candidate matches per 36 claims in each round, no
+observed disagreements, two class-field fallbacks. Geometry and InfoGeometry
+stage gain approximately 1.38–1.47x; aggregate only 1.04–1.07x. Whole service
+1,447 charged CPU seconds; E-Opt cumulative 7,405 core-seconds (2.057
+core-hours), all reservations reconciled before new handoff work. The
+combined checker remains experimental. Reuse complete unchanged proof,
+source, original parser and rights evidence to rebind existing full
+cohorts solely to the new authenticated consumer subset commitments.

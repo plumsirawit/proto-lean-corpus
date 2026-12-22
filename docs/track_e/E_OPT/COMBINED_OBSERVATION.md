@@ -45,3 +45,30 @@ The new experiment has a distinct checker file hash. Existing receipts
 retain the exact earlier checker and original collector pins. No production
 manifest with the joint observer will be offered before the paired validation
 and explicit consumer verifier compatibility check.
+
+## Development result · 22:35 UTC reconciliation
+
+Both synthetic toolchains reproduced the original proof and candidate output.
+All nine frozen development groups completed. The table reports sums of
+module-arm wall times (seconds), including fallback.
+
+| Source | Proof matches / unresolved each round | Candidate matches / unresolved each round | Separate wall R0 / R1 | Joint wall R0 / R1 | Joint fallbacks per round |
+|---|---:|---:|---:|---:|---:|
+| Geometry | 12 / 0 | 12 / 0 | 59.06 / 54.22 | 40.70 / 39.23 | 0 |
+| Class-field | 9 / 3 | 11 / 1 | 220.04 / 215.78 | 234.49 / 233.93 | 2 |
+| InfoGeometry | 12 / 0 | 12 / 0 | 60.33 / 56.75 | 41.11 / 40.87 | 0 |
+| All | 33 / 3 | 35 / 1 | 339.43 / 326.75 | 316.30 / 314.02 | 2 |
+
+Zero observed disagreements. Across all claims, 29 had preexisting compiled
+type evidence. The joint route improves geometry and InfoGeometry stage wall
+time about 1.38–1.47x, but class-field fallback worsens wall time. All-source
+improvement is only 1.07x and 1.04x. There were respectively eight and ten
+unpriced per-call CPU costs per round, so the reported partial per-arm CPU
+totals cannot establish a CPU speed ratio. The full service used 1,446.81 CPU
+seconds (1,447 charged), 159.59 seconds preparation wall and 641.24 experiment
+wall, 7.35 GB peak memory and zero GPU. Receipt
+`0542ac74aad21ec472f2a45f6bf0f3b29c2cd54a80e32d4570cc5155d05fd3cd`.
+Further validation would be required before adoption. Given modest aggregate
+gain and the new large positive-grant backlog, prioritize verified metadata
+reuse and completion of downstream handoffs under the existing checker
+policy. No end-to-end optimization or admission credit.
