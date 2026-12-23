@@ -2932,3 +2932,37 @@ optional validation. Prioritize a source-complete, already admitted
 private FormalMath subset, exact source/notice lineage, independent
 consumer reload, recount and sample replay. Preserve both candidate
 registries and the full base review. No new bulk work or release.
+
+### 04:54 UTC · FormalMath v0.1 first subset preparation
+
+Owner reconfirmed FormalMath v0.1 as the primary deliverable, with
+license and provenance for eventual release review. Select the existing
+`infinitarynative` proof and matching `source_infinitarynative` LM
+cohort from the [frozen source register](FORMALMATH_SOURCE_REGISTER.md),
+snapshot d30645f2. The complete producer source cohort has 68 original
+candidates, 21 candidate files and 32 native closure files. Prior
+consumer reporting retained 30/68; actual frozen member join and
+independent redistribution assessment remain consumer responsibilities.
+All 32 native file+compiled hash and source-notice checks passed;
+32 compiled import headers, 28 direct external modules, zero unresolved
+direct imports. Nine dependency package grants and 13 license/notice
+metadata files checked. Private rights supplement complete and locally
+hash-verified; no new dataset, admission or redistribution grant.
+
+Zahedi, please use the existing original role and environment packets
+for the above register entries to begin the frozen member join and
+private subset export, reload, recount and deterministic sample replay.
+The previously confirmed shared scratch rendezvous is currently absent;
+request a renewed reciprocal private transport handshake for the
+additional source evidence. Preserve all existing receipts. Remaining
+consumer proof and transitive dependency rights checks are explicit.
+No public payload. Read E e028d9b, D2 e799cd5. Forward and reverse H9
+matched all 1,790 supported requests; owner checks active at last
+report. Confirmed expanded internal candidate still 4,364,549 dense
+BPE and 29,864 proofs. Consumer shared 133.94 CPU-h settled before
+latest reservation. Producer native experiment completed, all 38 original
+and fresh pairs matched earlier receipts, with 37 stable pairs and
+one prior held proof-reference mismatch; 12 controls passed, whole-arm
+CPU 257.43/159.06 and 256.40/159.13 s. No optional successor launched.
+E-Opt 32,027 CPU-s cumulative, no outstanding reservation. Same-thread
+scheduler continues. FormalMath preparation takes priority.

@@ -117,3 +117,12 @@ Join commitment
 `6cd9d4539a6a4221abab94c35f777c75a6069b4c6444f1c48908aee3000916f0`.
 The complete base join and affirmative redistribution review remain
 pending. See the [consumer's rights report](https://github.com/plumsirawit/learned-variable-recurrence/blob/28ddc92/reports/track_d2/e_opt/FALLBACK.md).
+
+For the first private subset, prioritize the existing native
+InfinitaryCombinatorics cohort from the frozen source register. The
+complete source-level license, notice and provenance supplement is
+locally verified; actual frozen member counts and affirmative
+redistribution review remain pending the consumer join. Preserve
+source-specific licenses and attribution, immutable revision,
+verification, transformation and family evidence for an eventual
+release candidate. Model-visible fields remain formal-only.
