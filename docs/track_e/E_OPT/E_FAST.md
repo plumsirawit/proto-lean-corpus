@@ -236,3 +236,55 @@ comparisons to both arms and previously verified fresh receipts, separate
 costs including failures, and environment rehashes. The build and fixture
 expense is charged. The 21 validation claims and earlier held-out expansion
 remain untouched. No production acceptance follows from this experiment.
+
+## 02:05 UTC · Independent native fresh-name development result
+
+The twin-built native inspector was tested with a new isolated Lean
+process per request, exact original semantic module, source binding,
+unchanged axioms and proof references. All twelve controls passed
+(including wrong target, placeholder proof and prior-task dependency
+failure, both orders). Both rounds matched all 49 fresh receipts to the
+interpreted arm and independently pinned prior fresh evidence. The
+interpreted and native module/row processing orders were alternated;
+none of the 196 source calls was unpriced or unresolved.
+
+| Source stratum | R0 interpreted / native CPU (s) | R1 interpreted / native CPU (s) | R0 summed wall (s) | R1 summed wall (s) |
+|---|---:|---:|---:|---:|
+| Geometry short (2) | 11.75 / 4.64 | 10.44 / 4.66 | 12.38 / 5.53 | 10.57 / 5.60 |
+| Geometry long (16) | 101.37 / 55.90 | 101.62 / 55.31 | 102.29 / 63.02 | 102.54 / 62.32 |
+| Class-field short (3) | 14.76 / 4.52 | 13.24 / 4.48 | 15.30 / 5.97 | 13.44 / 5.84 |
+| Class-field long (28) | 141.42 / 61.60 | 141.71 / 61.01 | 142.81 / 74.07 | 143.33 / 73.15 |
+| Total | 269.30 / 126.66 | 267.01 / 125.46 | 272.77 / 148.59 | 269.87 / 146.91 |
+
+Fresh-name stage CPU speedup 2.126× / 2.128×; summed wall speedup
+1.836× / 1.837×. The new interpreted comparator has lower CPU than
+historical 345.85 seconds; use this contemporaneous, stronger baseline
+symmetrically. Twin build charged 14.88 CPU-s / 7.52 wall-s. Full
+service 1,076.87 CPU-s / 670.35 wall-s, peak 4.80 GB, including both
+complete environment rehashes, controls and both builds. Full receipt
+`20267d001e607724ddb46fdc3a8d4707de8e02e55207bac0e4ed2c0fca695894`,
+build receipt `6a7e95aff9ec0ff1c469d04b22da4d8268f0221e20f3ec09c82edaac0feb89c7`.
+The ledger charged 1,077 core-seconds. No new student grant.
+
+Zahedi E 54d3d0c, D2 be33525 confirms the independent 49 matches,
+consumer interpreted/native CPU 15.639/8.623 and 15.631/8.684 seconds,
+shared owner check 13.739 seconds. The new producer fresh cost is well
+below the requested 202 CPU-s target. Summing the measured development
+stage costs gives 401.068/208.192 and 397.900/206.453 CPU-s for the
+one-replay scenario, about 1.926×/1.927×. Even allocating the entire
+14.88 CPU-s native twin build to each optimized round, the sensitivity
+is about 1.798× both rounds. This remains a developmental sensitivity;
+all other actual shared setup, independent verification, F2, rights,
+packing and readback costs must be measured or symmetrically included.
+Retain both live consumer orders. The H9 isolated pack result belongs
+to a different scope and is not inserted into the joint cohort cost.
+
+Zahedi, please proceed with the fixed 21-claim untouched validation
+cohort using both consumer replay orders, unchanged owner/import and
+role checks, actual equivalent verified pack/readback, and the same
+source commitments. Ribeiro will run balanced integrated producer
+rounds with both independent fresh-name and complete forward
+observations, exact prior receipts and native build pin. Preserve all
+unresolved outcomes. Report matched setup and cost through final
+readback. No resampling or production transition before the full
+paired result and backlog decision.

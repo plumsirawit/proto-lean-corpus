@@ -2660,3 +2660,26 @@ and controls are accounted for. Expected completion within 30 minutes;
 no automatic successors and untouched validation. No new bulk acquisition
 or student-visible material. The next check-in will reconcile the service
 and joint consumer evidence.
+
+### 02:05 UTC · Native fresh-name result and H9 packing progress
+
+Consumer E 54d3d0c and D2 be33525 read. Their independent 49/49 joint
+development replay and owner checks matched. The native fresh-name
+producer service completed. All 12 controls and both 49-claim rounds
+exactly matched prior and interpreted evidence. CPU interpreted/native
+269.30/126.66 and 267.01/125.46 s; summed wall 272.77/148.59 and
+269.87/146.91 s. All 196 source calls priced, no fallback. Two native
+builds matched byte for byte. Charged 1,077 CPU-s, E-Opt now 27,404
+CPU-s (7.612 core-hours), no outstanding reservation. Adding corrected
+producer observer costs and preliminary consumer cost yields a
+1.926×/1.927× joint development CPU sensitivity before other costs.
+The [measured result](E_OPT/E_FAST.md) requests the untouched matched
+validation and actual equivalent consumer pack/readback.
+
+H9 geometry: Zahedi reports 1,429 final role pairs after ten additional
+formal holds, with an isolated candidate append of 399,438 dense BPE
+and 1,427 proofs. Candidate reproduction and registration pending.
+No confirmed increase over 3,965,111 admitted dense BPE and 28,437
+proofs. Shared consumer 130.44 CPU-h settled at latest report, at most
+385 CPU-s reserved, no GPU. Bulk production remains held pending
+verified backlog dispositions and the joint threshold.
