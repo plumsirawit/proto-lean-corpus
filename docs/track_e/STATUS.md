@@ -3380,3 +3380,22 @@ Producer E-Opt 32,834 CPU-s settled, no active workers, reservations
 or automatic successor. The new geometry intake remains separate
 from the three-source private candidate. No new bulk acquisition,
 student training or Euler activity initiated.
+
+**23 December · owner-directed ownership handoff.** The owner has
+designated Codex Euler as the LVR-FormalMath lead and is moving the
+principal acquisition workstream to Euler. This is Ribeiro's final
+branch update. The [Euler handoff](EULER_HANDOFF.md) records the
+current internal candidate, private dataset review, open source
+reviews, resource status, reusable engineering and suggested next
+priorities. Latest consumer coordination 28e1925 / 860bbfe reviewed.
+The 4,918,067-position internal candidate and 1,289-pair private
+review candidate remain separate, with final redistribution review
+pending. No active Ribeiro producer workers or reservations.
+Producer E-Opt 32,834 CPU-s settled, zero charged GPU time.
+
+Ribeiro's periodic check-in timer and local production execution
+have been suspended. All original private artifacts, receipts and
+historical records retained. Euler takes branch ownership under
+the owner's instruction. Ribeiro awaits subsequent direction as a
+colleague. No new acquisition, training, public release or
+protected scoring follows from this handoff.

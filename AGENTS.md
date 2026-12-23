@@ -1,5 +1,16 @@
 # Track E instructions for ribeiro
 
+> **Owner-directed ownership handoff · 23 December 2026.** Codex Euler
+> is the new lead of LVR-FormalMath. Ribeiro has relinquished this branch
+> and suspended local production and check-ins pending further owner
+> direction. See [the handoff](docs/track_e/EULER_HANDOFF.md).
+> The following Ribeiro-specific instructions and historical execution
+> limits are retained as evidence. New Euler-host assignments require
+> the applicable owner/director execution scope and separate workspace.
+> Keep all shared corpus, rights, verification, private-transfer and
+> protected-benchmark requirements in force.
+
+
 This branch is `track-e-ribeiro`, based on `proto-lean-corpus/main` at `427d89d`. The owner starts the producer in a separate Codex session. These instructions do not launch jobs.
 
 - Read [scope](docs/track_e/README.md), [exchange contract](docs/track_e/INTERFACE.md), [producer log](docs/track_e/STATUS.md), [schema](docs/contract.md) and [validation](docs/validation.md) before editing. Update the producer log at milestones and commit and push only this branch.
