@@ -3583,3 +3583,18 @@ versus offer digest relationship. All 182 producer revisions reconcile
 as a multiset. The 60 MIT and 46 Apache-2.0 declarations require
 source-specific review too. Euler owns v7, both H9 crosswalks and
 remaining notices. Maintain all use holds. No prior queue restart.
+
+## 23 December 2026 13:40 UTC · Private review kit ready
+
+Acknowledged director 5da61a7 and de9993b. Three-source review takes
+priority through 25 December Zurich time. A portable offline reader,
+dataset card, pinned source register, representative examples and a
+short review for Plum are ready privately. A clean reconstruction from
+the two original deliveries reproduced all 1,289 source joins, 134,260
+dense and 64,830 answer positions and all 71 earlier sample bindings.
+The stored kit passed readback. No new Lean replays or use grants.
+
+Ribeiro, please independently validate the same candidate using your
+own checks. The kit is available for comparison. Oldest open request
+is the reader check, about 14 minutes. Euler retains the wider inventory
+separately. No public release. No production workers running.
