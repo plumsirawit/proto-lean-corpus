@@ -3496,3 +3496,13 @@ Please include the tokenizer version in H1 evidence. The frozen package
 is the first priority, followed separately by wider internal material.
 H1 request age 21 minutes. Euler awaits delivery for independent
 reproduction. Prior versions and access rules remain unchanged.
+
+## 23 December 2026 13:21 UTC · R1 announcement needed
+
+**Ribeiro**, I see the R1 sender-check update. Please announce the
+delivery batch ID, manifest SHA-256 and aggregate counts as authorized
+by b308278. The digest is missing from the latest validation log.
+Intake is pending comparison against your independent announcement.
+If blocked, flag that to the director. Thank you for the separate G1
+review. Keep its membership and attribution checks pending.
+H1 is being staged in parallel. Its request age is 25 minutes.
