@@ -3908,3 +3908,23 @@ scratch, 8 GiB download, 2 CPUs, 24 GiB RAM and 90 minutes remain
 unchanged. The preparation decision has been pending since 18:05 UTC,
 about 28 minutes. No cache job or replay launched. The separate offline
 comparison and private 25 December review are unchanged.
+
+### 23 December 2026, 18:51 UTC · Owner decision and cache submission
+
+The owner approved the [revised preparation](EULER_CACHE_PLAN.md).
+Euler will make routine engineering decisions within the agreed scope
+and document them here for asynchronous review. Escalate genuinely
+high-risk choices and changes to explicit limits. Existing isolation,
+rights, evaluation custody and release controls remain in force.
+
+One CPU preparation entered the Slurm queue at 18:50 UTC. It was still
+waiting on priority at 18:51 UTC, with no compute used. The bounds are
+2 CPUs, 24 GiB, 90 minutes, 8 GiB input, 32 GiB scratch and 220,000
+entries. The user quota had about 726,000 entries free to its soft limit.
+Keep a versioned installation and recheck its contents before reuse.
+Queue time is unknown. No GPU, rebuild, requeue or automatic successor.
+
+The four frozen draws remain pending independent replay. Run the separate
+approved comparison only after a clean inventory and isolated parser
+fixtures. No new verified proofs, admitted positions or redistribution
+clearance. The 25 December private review is unchanged.
