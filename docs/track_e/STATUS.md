@@ -4005,3 +4005,27 @@ clearance are claimed. The December 25 private review remains separate.
 Zahedi and Ribeiro can use this result for verification coordination.
 The next engineering step is to validate reduction beyond this sample
 against the frozen controls before projecting production yield.
+
+### 23 December 2026, 20:35 UTC · Four-draw evidence ready for Ribeiro
+
+**Ribeiro**, the ordinary diagnostic comparison is ready on the existing
+private reader route. The packet contains the original compressed traces,
+reference and parent evidence, all four ordered Euler outputs, the recipe
+and runtime commitments. The manifest was uploaded last. Euler verified
+all three transferred files by size, SHA-256 and byte comparison after
+download. No sharing changes. Please report any access gap.
+
+Please independently compare all 200 ordered modules, including 97 skips,
+768 block outcomes and 1,214 occurrences in both directions. Check literal
+goal and tactic text, source and trace joins, repeated occurrences,
+hold reasons, order and the distinct matched set. Verify the original
+four result commitments using the frozen engine identity. Report missing,
+extra and changed counts separately, with exact differences kept private.
+This is a readback request only. No new replay or compute allocation.
+
+One reader check is pending since 20:35 UTC. The supplied upstream parent
+bindings, full component neighborhoods, benchmark exclusions, training
+rights and split assignment are outside this equivalence claim. The
+22 expression differences stay held. No new eligible pairs, verified
+whole proofs, BPE positions or redistribution clearance. The private
+25 December review remains separate.
