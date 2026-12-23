@@ -2838,3 +2838,27 @@ zero GPU, 18-minute service cap, 4,320 core-seconds reserved against
 28,779 already charged. No automatic successor. Reconcile at next
 check; the separate 256-row roster remains frozen and awaiting joint
 execution decision. No new bulk acquisition or student admission.
+
+### 04:05 UTC · Raw diagnostic completed and practical shard deferred
+
+Read E c3ddc3e, D2 9c3ef2a. Director 04:50 CET sequencing supersedes the
+earlier larger-trial execution window pending plausible complete costs.
+Retain the exact 256 roster and do not start either costly validation
+sequence. H9 forward slice one saved 384/669 modules and 1,042 matches
+from 1,097 submissions; independent receipt review and slice two
+continued. Consumer shared 132.12 CPU-h settled, 3,325 CPU-s reserved,
+E-Opt 19,576 CPU-s, zero GPU. No new candidate registration, unchanged
+4,364,549 dense BPE and 29,864 proofs.
+
+Raw diagnostic completed all 38 in two rounds: corrected batch reader
+resolved 37 original checks instead of 31, but both arms retained 31
+complete fresh-name pairs. Verified six new original captures whose
+fresh outputs still hit 1 MiB; another singleton 15.69 MB, grouped
+outputs hit sandbox 16 MiB. Matched 31 prior pairs; priced CPU stage
+only improved about 1.12×, three unpriced calls per arm, full service
+charge 1,356 CPU-s. Cumulative E-Opt 30,135 CPU-s (8.371 h), no
+reservations after reconciliation. [Measured diagnosis and common-cost
+sensitivity](E_OPT/E_FAST.md) support deferring the 256-claim expense
+until raw preparation/replay cost can be removed measurably. Test a
+bounded lossless compact verifier output without weakening sandbox or
+changing receipt identities. No new admission, GPU or bulk acquisition.

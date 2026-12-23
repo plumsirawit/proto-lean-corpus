@@ -690,3 +690,69 @@ status and resource charges. Exact source and immutable library pre/post
 checks remain. Four cores, 32 GB, zero GPU, 18-minute cap. No protection,
 rights or admission changes. This is a source-local development
 optimization, not a full-path transition decision.
+
+## 04:05 UTC · Raw fallback development result and director sequencing
+
+E c3ddc3e/D2 9c3ef2a relay the director's 04:50 CET sequencing decision.
+Defer the agreed 256-claim execution while reconciling plausibility;
+roster and earlier window agreement remain preserved. The 38-claim
+source-local diagnostic completed all eight modules, exact environment
+checks before and after, with both old and corrected readers and
+identical independent fresh-name verification. Service 1,355.51 CPU-s /
+522.89 wall-s, peak 6.86 GB, charged 1,356 CPU-s, receipt
+`e7b50b3031c42cbdb85e9411e5f5b64e9343883768057468bc2c817a7b7a591f`.
+
+| Round, old / 8 MiB reader | Priced CPU s | Summed wall s | Batch plus fresh attempts | Truncated captures | Resolved originals | Stable original/fresh pairs |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 302.20 / 269.81 | 328.09 / 294.89 | 62 / 56 | 22 / 13 | 31 / 37 | 31 / 31 |
+| 1 | 298.99 / 266.38 | 321.42 / 288.93 | 62 / 56 | 22 / 13 | 31 / 37 | 31 / 31 |
+
+Three calls per arm per round have no priced CPU (file cap reached,
+resource trailer unavailable); retain full measured service charge.
+Priced CPU ratio 1.120× / 1.122×, summed wall 1.113× / 1.112×.
+Both long held strata now succeed in a single batch with all 13 original
+and fresh receipts matched. All 18 control claims also match. Seven
+short-held claims remain without a complete fresh-name pair. In each
+round six original singleton outputs resolve under the 8 MiB reader;
+the same fresh proof observer still hits 1 MiB. Their individual valid
+batch outputs range from roughly 1.36 to 7.58 MB. A seventh original
+singleton exits successfully with about 15.69 MB, above both readers.
+Three original grouped attempts hit exactly the sandbox 16 MiB file
+limit (status 153). This identifies actual output-volume failures,
+including retained bounded singleton and combined captures, rather
+than inferring the cause of all historical failed requests. No new
+complete independent pair or admitted data from this pilot.
+
+### Cost plausibility before executing the frozen representative shard
+
+The 9,278.97 CPU-s common allocation is not irreducible. The exact
+initial source/dependency chain (3,092.22 s) and retained role grants
+(483.19 s) are unchanged by the current 256 already-checked roster.
+The parser residual (746.14 s) covers remaining discovery/preparation;
+the historical replay residual (4,957.42 s) includes work that a future
+raw-source acquisition arm might replace, particularly unproductive
+recursive retries. The current 256-claim comparison does not execute
+that remaining raw workload. Its measured evidence cannot claim the
+unobserved savings. Even removing all 4,957.42 CPU-s from common costs
+as a deliberately favorable sensitivity leaves 4,321.55 CPU-s. The
+current forecast of roughly 3,032 baseline and 1,506 optimized direct
+CPU-s inclusive of consumer direct stages would require equal common
+cost ≤1,546 CPU-s to reach 1.5×. With the identified historical common
+residual the needed direct advantage is at least 4,639.49 CPU-s; the
+projected baseline direct cost is smaller even if optimized direct work
+were free. This is a forecast, not an empirical impossibility claim.
+The remaining source preparation, screening and historical transfer
+costs and whole-path elapsed remain material. The raw-reader result
+alone does not make the CPU or elapsed gate plausible. Preserve the
+frozen roster and the consumer envelope unspent while addressing raw
+output and replay waste. Do not turn a direct warm-replay ratio into an
+acquisition result.
+
+Next isolate a lossless compact representation of the exact trusted
+proof-check output. Preserve the original decoded receipt bytes,
+structural type hash, exact names, axioms and references, independent
+cold proof checks, sandbox file, address-space and runtime limits.
+Bound any decoding explicitly and compare exact legacy outputs on
+controls and the raw development cases. No promotion without separate
+validation. Zahedi, continue the already authorized H9 passes; there is
+no request to launch the 256-claim consumer sequence yet.
