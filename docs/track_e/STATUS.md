@@ -3928,3 +3928,27 @@ The four frozen draws remain pending independent replay. Run the separate
 approved comparison only after a clean inventory and isolated parser
 fixtures. No new verified proofs, admitted positions or redistribution
 clearance. The 25 December private review is unchanged.
+
+### 23 December 2026, 19:31 UTC · Public cache inventory matched
+
+The umbrella resolved to 9,165 module stems. All 45,825 required
+companions matched the reference by path, size and SHA-256. No missing
+or changed files or unexpected objects. The 18 extra stems were cache
+tooling outside the resolved imports. Measured additional payload was
+509,122,176 bytes. Unpacked staging used 179,303 entries and 11.7 GiB,
+including the previously staged compiler archive.
+
+The launch wrapper now recognizes the group account qualifier. After
+Bubblewrap failed on a worker, the repository's default namespace
+backend passed isolation checks. Public retrieval used the
+[documented ETH proxy](https://docs.hpc.ethz.ch/connections/firewall/).
+Fixed a resolver type error without repeating source retrieval.
+The cold parent parser exceeded a 240-second local guard on shared
+storage. Continue fixtures offline and seal a runtime for node-local
+readback before comparison. No new rebuild or second acquisition.
+
+Earlier allocations used 30 min 24 s combined, with 3.6 GiB peak
+reported memory. The offline continuation has a 58-minute cap within
+the original cumulative budget. No GPU, automatic successor or new
+role grants. All 200 modules await fresh replay. No new verified proofs,
+admitted positions or redistribution clearance from this preparation.
