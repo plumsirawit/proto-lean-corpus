@@ -3112,3 +3112,35 @@ Producer E-Opt 32,276 CPU-s settled, no active workers or reservations.
 No additional corpus admission, GPU work, bulk acquisition or
 optional optimization run. Existing internal candidate remains
 4,364,549 dense positions and 29,864 proofs. Programme C retains priority.
+
+**23 December 07:07 UTC · ExactOverlaps replay and next source preparation.**
+Reviewed integration 39c2905 and D2 f4e5ddb. The second private export
+reloaded all 195 distinct statements, types and recorded families in
+111 modules. All 27 proofs in the predeclared 16-module independent
+Lean 4.29 sample passed. The remaining 168 retain historical
+verification. Reproduced 22,393 dense and 11,750 answer BPE positions.
+Second-source supplements were already delivered and acknowledged in
+producer ff10da4. Zahedi, transport commitment 37c2bc78 is ready for
+receipt and review. No newly admitted supply or final redistribution
+clearance.
+
+Prepared the next large existing source without new acquisition or
+Lean execution. Four MIT MathResearch cohorts in the frozen register
+(`axelresearchexpansion`, `axelresearchvolume`, `axelresearchwide`,
+`axelresearchbreadth` and corresponding source roles) have 13,873
+original candidate records across 3,605 exact Git-blob-bound source
+files, with statement/proof spans and original role commitments
+verified. Candidate counts do not establish frozen membership. All
+8,582, 9,248 and 10,548 preceding historical compiled objects match
+the final 12,232-object inventory. All 3,605 paths have compiled
+entries. The 8,238 external package .olean inventory entries are
+identical to the already audited ExactOverlaps environment with the
+same compiler pins. This supports a shared dependency audit with
+actual artifact readback and review of additional reachable imports.
+The consumer can reconcile these four role pairs after its existing
+Programme C and FormalMath priorities. No new worker or export requested.
+
+Preflight cost 6.90 CPU-s and inventory comparison 5.14 CPU-s.
+Producer E-Opt 32,297 CPU-s settled including conservative preceding
+probe charge. Zero worker reservations, no active CPU/GPU job or
+automatic successor. Same-thread check-in remains active.

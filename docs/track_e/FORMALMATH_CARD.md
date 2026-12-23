@@ -194,3 +194,13 @@ separately. Both source and graph supplements have been transferred
 privately for consumer reconciliation. Counts remain provisional for
 a release-oriented private candidate until fresh replay and independent
 rights review are completed.
+
+The [second-source private export and replay report](https://github.com/plumsirawit/learned-variable-recurrence/blob/f4e5ddb/reports/track_d2/e_opt/FALLBACK.md)
+independently reproduced 195 statements, proofs and recorded families
+in 111 modules. All 27 proofs in the predeclared sample of 16 modules
+passed fresh Lean 4.29 prefix replay. The other 168 retain historical
+verification. The sum of the two source-specific counts is 218 existing proofs
+and 24,780 dense positions. The cross-source unique count remains
+unmeasured. Only
+the first projection has completed internal GREEN engineering review.
+Final rights review remains pending, with zero publicly cleared examples.
