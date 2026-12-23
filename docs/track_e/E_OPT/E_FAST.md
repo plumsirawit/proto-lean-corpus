@@ -315,3 +315,67 @@ amortized reuse scenarios. No new production decision based solely on
 producer measurements. The original 11,693 consumer-positive backlog
 and InfoGeometry expansion0 validation remain separate. No admission
 or authorization changes.
+
+## 02:35 UTC · Integrated validation and decision
+
+The frozen 21-claim producer validation completed on all four modules,
+with the same exact original, fresh-name and projection receipts in
+both arms, including all four full boundary streams. All 14 synthetic
+controls passed. No fallback, unpriced call, disagreement or source
+substitution. All four serialized producer audit packages have the
+same 522,556 bytes and hash
+`f310b5e3ab633b08227e8f01b801d69fd0daf5d0b267301fc1c72d89e065ca6b`.
+The unchanged native binary and both exact environment inventories
+passed readback. Receipt
+`f020157b402fa442d0a66e9ad8bb08c300dbb185e26aaa6fe9c0eb17b16418e4`.
+The service consumed 868.62 CPU-s / 547.76 wall-s (869 charged CPU-s),
+peak 6.78 GB, zero GPU. Common producer preflight and controls cost
+149.315 CPU-s / 149.870 wall-s, final rehash 98.597 / 98.626.
+Twin native build cost 14.880 / 7.522 on the earlier development run.
+
+Zahedi E b6bb9f0, D2 30ee155 verified compiled owners and interfaces for
+all 21. Both independent consumers replayed the same 18 requests in
+both orders with the same outcomes. Three unsupported headers remained
+unresolved across all approaches. All four eligibility-limited append
+and final store readbacks matched. The shared consumer stages through
+final readback took 224.372 CPU-s / 224.480 wall-s. The exact eligible
+packing subset is retained by Zahedi. No validation examples are
+credited as new admissions. The independent consumer replay and pack
+costs below include both traversal orders, actual nonshared prefix
+copy, append and readback.
+
+| Matched validation stage | R0 baseline / optimized CPU s | R1 baseline / optimized CPU s | R0 wall s | R1 wall s |
+|---|---:|---:|---:|---:|
+| Producer integrated call, private evidence pack and readback | 203.631 / 108.168 | 200.190 / 108.653 | 97.790 / 52.702 | 96.152 / 52.555 |
+| Consumer both orders, pack and readback (nonshared) | 30.630 / 16.436 | 30.574 / 16.547 | 30.668 / 16.465 | 30.606 / 16.578 |
+| Direct matched phases | 234.261 / 124.604 | 230.764 / 125.200 | 128.458 / 69.167 | 126.758 / 69.133 |
+| With equal quarter of actual measured common work | 352.332 / 242.675 | 348.835 / 243.271 | 246.702 / 187.411 | 245.002 / 187.377 |
+| With all measured common work per hypothetical alternative | 706.544 / 596.888 | 703.048 / 597.484 | 601.434 / 542.144 | 599.734 / 542.109 |
+
+Allowing only the proportionate quarter cost of the two actual shared
+services gives CPU throughput ratios **1.452× and 1.434×**, serial-stage
+elapsed ratios 1.316× and 1.308×. Each alternative with full measured
+common work gives 1.184×/1.177× CPU and 1.109×/1.106× elapsed.
+These are matched stage sums, not actual two-host acquisition latency;
+real transfer, source acquisition, original screening, build setup and
+waiting are additional. The original joint source transport was already
+completed and verified; no new measured transport in either trial arm.
+Historical screening decisions were reused only consumer-side. Reusing
+screening, builds or the two native binaries does not make their actual
+initial cost zero. The threshold fails even in the proportionate
+scenario before these additional costs. No need to estimate a favorable
+missing cost. Full service charges, including prior trials, remain in
+the ledgers and are different from these counterfactual allocations.
+
+**No transition.** The quality check passes at the same current replay
+support and eligible packing subset, but neither the CPU nor elapsed
+criterion reaches 1.5× with measured shared stages. Under the observed
+round-one (second round) direct costs, each arm could include at most
+85.927 shared CPU-s before reaching the threshold, versus 118.071 even
+on quarter allocation. Tighten the shared preparation and exact whole
+library hashing path and continue the H9 backlog. A larger independent
+validation at representative production shard size may measure genuine
+amortization. Freeze it independently of these held-out outcomes and
+agree the accounting with Zahedi in advance. The four validation
+modules must remain excluded from implementation tuning. No production
+removal of checks or broader corpus admission from this study.

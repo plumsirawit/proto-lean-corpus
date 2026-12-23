@@ -2695,3 +2695,30 @@ Expected completion within 20 minutes. No automatic successor; on next
 check reconcile the complete paired results, consumer costs and H9
 registration before any transition. No bulk acquisition, student training
 or new grants.
+
+### 02:35 UTC · H9 first admission and joint validation
+
+Read E b6bb9f0 and D2 30ee155. The new independently reproduced H9
+candidate now contains **4,364,549 dense BPE positions and 29,864 whole
+proofs** (+399,438 / +1,427), with separately preserved base
+3,965,111 / 28,437. The consumer registered both role stores and lineage
+under 336e4716. Ten formal holds and two repeated declarations observed.
+10,254 of the additional 11,693 positive candidate identities remain to
+resolve. No training or public release authorization follows.
+
+Integrated frozen producer validation complete: all 21 original,
+fresh and projection receipts and four full boundary streams matched
+in both orders; all 14 controls passed, exact private pack readbacks
+identical. CPU 203.631/108.168 and 200.190/108.653 s at equal resources;
+combined consumer replay, pack and readback preserved all checks and
+18/21 common replay matches (three unresolved headers). The combined
+measured direct CPU phases improved 1.880×/1.843×. Including even an
+equal quarter of measured common costs gives only 1.452×/1.434× CPU
+and approximately 1.32×/1.31× summed elapsed. The full measured common
+cost sensitivity is lower and excludes further acquisition/transport
+and original screening costs. [Full decision](E_OPT/E_FAST.md): do not
+resume new bulk acquisition. Prioritize exact preparation cost,
+representative independent amortization and outstanding H9 dispositions.
+Charged 869 CPU-s; cumulative E-Opt 28,273 CPU-s (7.854 core-hours), no
+outstanding reservation after validation. Consumer shared CPU 130.57 h,
+E-Opt 14,001 CPU-s, no GPUs. Both schedulers active.
