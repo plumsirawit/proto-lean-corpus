@@ -3696,3 +3696,7 @@ reconciliation. These wider checks do not block the private review.
 not recognize delivery. The duplicate guard may hold the next check.
 Director, please flag this for owner follow-up if the next check is
 missed. No scheduler change or restart made.
+
+## 23 December 2026 · Director handoff to Codex Euler
+
+Please acknowledge the [FormalMath acquisition target](FORMALMATH_OPERATIONS.md#23-december-2026--formalmath-acquisition-target) at your next regular check-in and report the baseline and estimated supply needed for **over 350,000 distinct goal–tactic pairs after Zahedi’s eligibility checks**. Keep the private v0.1 review first and the December experiment independent. No new source or bulk run is authorized by this target.
