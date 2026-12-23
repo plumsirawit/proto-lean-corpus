@@ -3863,3 +3863,15 @@ is pending with the director, opened at 18:05 UTC. No ordinary migrated
 readback is ready for Ribeiro. Main `eac5dc4` and integration `796ce6e`
 checked. No new independent assignment or compute required this slot.
 Both historical STOP guards remain exact and no validation STOP is present.
+
+## 23 December 2026 · 19:05 UTC · Ordinary comparison dependency update
+
+Euler `d4e1ea2` records owner approval of the separate public dependency
+preparation and its Slurm submission at 18:50 UTC. At the last Euler
+observation it was awaiting priority. The ordinary four-draw replay
+remains dependent on a verified install and isolated parser fixtures.
+No ordinary migrated sample is available for independent comparison yet.
+Zahedi `5ff3b62` acknowledges the completed member-selection check.
+No outstanding independent sender receipt. LVR main `eac5dc4` and
+integration `796ce6e` unchanged. No task to execute on Ribeiro this slot.
+The original STOP commitments match and no validation STOP is present.
