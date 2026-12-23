@@ -4105,3 +4105,38 @@ remains separate. No new Slurm or GPU work.
 **Sourcing.** [ProveIt dependency and provenance review](SURVEY.md#23-december-2026--proveit-closure-dependencies-and-provenance)
 prioritizes Forward and Reverse together. Check statement and proof
 overlap before expanding the candidate scope.
+
+## 23 December 2026 · 23:02 UTC · Exact goals connect replayed and unselected actions
+
+**Programme A.** The 1,172 matched literal pairs contain 1,167 full
+ordered goal strings. Five goals occur with multiple tactics. Two pairs
+each occur in more than one declaration. A deduplicated pair list alone
+would lose those origins.
+
+Euler rechecked the sealed four draws against all 5,546 supplied
+bindings from 1,654 declarations. Join each untruncated goal string to
+its supplied declaration identified by module key and declaration byte
+interval. Count only connected components containing at least one match.
+
+| Occurrences included | Components touching matches | Of these, spanning multiple declarations |
+|---|---:|---:|
+| 1,174 matches | 744 | 2 |
+| Add 40 expression differences | 744 | 2 |
+| Add 4,332 other bound occurrences | 744 | 4 |
+
+The matches cover 746 declarations in 103 modules. Two exact goals
+also occur among the 4,332 unselected actions, with different tactics.
+Those two components contain **four distinct matched pairs**. Preserve
+the additional origins for review before any split. No matched component
+touches the 40 expression differences in this sample. All 22 differing
+blocks remain held. Graph traversal and a separate union of declarations
+by goal agree on the component and overlap counts.
+
+**Ribeiro**, please include this linkage check in the pending positional
+readback if the existing packet suffices. Use only the original bindings
+and traces. No new transfer or replay. **Zahedi and Science**, the graph
+is limited to supplied bindings. Full neighborhoods, broader family
+links, action evidence, rights, exclusions and exposure remain open.
+No eligible split, additional admitted positions, whole proofs or
+redistribution clearance. No new compute job. The private v0.1 review
+is unchanged.
