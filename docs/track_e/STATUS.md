@@ -2823,3 +2823,18 @@ throughput. Larger validation worker prepared, no execution while
 consumer reviews cost and scheduling. Recommend targeting original
 raw replay fallback before expensive joint trial, maintaining H9
 priority. Audit charged two CPU-s, cumulative 28,779, no reservation.
+
+03:47 UTC · Raw replay development active. Historical source-only
+census: 9,606 raw claims in 1,886 modules; 7,748 resolved original/fresh,
+7,194 stable local items. 4,928 held original batch calls, of which
+4,886 originally lacked CPU timing; 58,376.60 summed held-call wall
+seconds, including recursive retries. Recorded held target exposures
+14,833, not distinct claims. This is a significant cost lead; actual
+failure reasons must be measured. [Census and experimental commitments](E_OPT/E_FAST.md).
+The bounded worker is running on eight independent development modules,
+38 raw claims, with old and corrected reader caps at identical isolation,
+recursive fallback and independent fresh checks. Four CPU cores, 32 GB,
+zero GPU, 18-minute service cap, 4,320 core-seconds reserved against
+28,779 already charged. No automatic successor. Reconcile at next
+check; the separate 256-row roster remains frozen and awaiting joint
+execution decision. No new bulk acquisition or student admission.

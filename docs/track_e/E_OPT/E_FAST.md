@@ -649,3 +649,44 @@ using previously processed source-local proposals, independent of this
 frozen shard or consumer screening. This assesses why historical replay
 had expensive recursive batch fallback, including unresolved cases.
 No change to the quality gate or new bulk authorization.
+
+### 03:47 UTC · Historical raw fallback census and active diagnostic
+
+Census all 16 original replay lanes, source-local only. The 9,606 raw
+proposals were checked before any consumer result entered this process.
+Historical counters (batch exposures include recursive repeats):
+
+| Source | Raw proposals / modules | Original resolved | Fresh resolved | Stable local items | Successful batch calls | Held batch calls | Held calls without CPU timing | Summed priced held wall s |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Geometry | 7,934 / 1,531 | 6,509 | 6,509 | 6,019 | 2,520 | 3,837 | 3,828 | 43,877.66 |
+| Class-field | 1,672 / 355 | 1,239 | 1,239 | 1,175 | 582 | 1,091 | 1,058 | 14,498.94 |
+| Total | 9,606 / 1,886 | 7,748 | 7,748 | 7,194 | 3,102 | 4,928 | 4,886 | 58,376.60 |
+
+Historical held batch target exposures total 14,833, including repeated
+split requests. The held-call wall sum measures individual calls and is
+not a full service wall interval. Only 42 held calls have measured CPU,
+summing 2,021.29 seconds; 15 lacked wall metrics. This identifies a very
+large unpriced retry category in the original acquisition accounting.
+It does not yet demonstrate that read-cap truncation explains those
+historical failures. Prior experiment directly proved truncation for
+two larger module requests; diagnose raw source scopes independently.
+Source-local census commitment
+`a08f71f1e40113122922137eae10bc2096ab219e51d10feb9d0ad12496f97dd6`.
+
+Freeze eight development modules (38 raw proposals), all prior producer
+experiment and frozen full-shard paths excluded. Within each source use
+one short and one long source-prefix module from previously held,
+CPU-unpriced batch history and one from source-local no-held controls.
+Use deterministic path digest ordering within the prefix quartiles and
+all original 2–8 raw proposals per chosen module, including locally
+unresolved rows. No consumer eligibility or protected feedback used.
+Plan commitment `e984c1a94cd506ca42611736ef62d0f2271d0ef7b0706b7eb17f77d8b89fe362`.
+Compare prior 1 MiB and the corrected 8 MiB bounded batch output reader
+with identical original recursive split and single fallback, fresh-name
+proof checks for every resolved original through the unchanged isolated
+inspector, original receipt equivalence, alternate order and full cost.
+Preserve all unresolved outcomes, detect actual output bytes, exit
+status and resource charges. Exact source and immutable library pre/post
+checks remain. Four cores, 32 GB, zero GPU, 18-minute cap. No protection,
+rights or admission changes. This is a source-local development
+optimization, not a full-path transition decision.
