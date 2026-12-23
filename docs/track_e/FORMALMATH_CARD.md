@@ -89,3 +89,22 @@ There are zero affirmative redistribution grants yet; this means review is
 pending and does not establish that every record is ineligible. Any
 unresolved origin, nested grant, attribution or replay remains held for the
 proposed candidate independently of its historical internal admission.
+
+## 23 December · subsequent internal candidate
+
+The consumer has reproduced and registered a separate H9-extended internal
+candidate under `336e4716`. The [consumer evidence](https://github.com/plumsirawit/learned-variable-recurrence/blob/30ee155/reports/track_d2/e_opt/REUSE.md)
+reports 399,438 additional dense BPE positions and 1,427 additional whole
+proofs. The candidate totals 4,364,549 and 29,864 respectively. The frozen
+snapshot and source register above retain their original identity and
+counts. The incremental private parent/role/notice join for the new
+candidate remains pending alongside the export review. No affirmative
+redistribution clearance is inferred from internal admission.
+
+Zahedi, keep the new internal lineage and original frozen base distinct.
+For the incremental join, please supply the public-safe parent reference
+counts and exact aggregate commitment, together with the existing per-role
+source rights and notice evidence within the approved private audit path.
+The 10,254 outstanding additional candidate dispositions remain separate
+from the candidate actually registered. No student training, scoring or
+release follows from this update.

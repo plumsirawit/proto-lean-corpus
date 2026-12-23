@@ -379,3 +379,29 @@ amortization. Freeze it independently of these held-out outcomes and
 agree the accounting with Zahedi in advance. The four validation
 modules must remain excluded from implementation tuning. No production
 removal of checks or broader corpus admission from this study.
+
+### Exact inventory preparation follow-up · 02:39 UTC
+
+Before considering a larger joint validation, measure an independently
+checkable implementation improvement to the whole-environment rehash.
+In the same trusted read-only library scope, enumerate regular entries
+with `scandir` instead of repeated per-entry `Path` status calls. Compare
+that change alone and with a buffer reused across every serial SHA-256
+hash, against the current reference. Preserve complete path membership,
+byte-level SHA-256 per file, symlink handling, overlapping-root rejection,
+STOP checks and exact environment commitment. No timestamp-based bypass,
+metadata-only trust or cross-task mutable state. Synthetic tests cover
+missing and extra members, modified bytes, nested and hidden paths,
+file and directory symlinks, overlap and a multi-buffer-size file.
+
+Use the two already committed native library inventories only, with no
+validation theorem source or screening results consulted. Two rounds on
+each environment, compare all three exact methods in reversed orders,
+one CPU core, zero GPU, 8 GB cap, 25-minute service cap. Record full
+service and per-pass process CPU, real elapsed, peak memory and exact
+inventory receipts. Cache state is uncontrolled on the shared host.
+A microbenchmark gain alone cannot change the joint production decision.
+If useful, coordinate a portable consumer-side implementation and a
+separate prospective practical-batch comparison from already reviewed
+source cohorts, with untouched selection and complete shared cost
+accounting. Continue current H9 resolution independently.

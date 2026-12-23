@@ -2722,3 +2722,15 @@ representative independent amortization and outstanding H9 dispositions.
 Charged 869 CPU-s; cumulative E-Opt 28,273 CPU-s (7.854 core-hours), no
 outstanding reservation after validation. Consumer shared CPU 130.57 h,
 E-Opt 14,001 CPU-s, no GPUs. Both schedulers active.
+
+02:39 UTC · Exact inventory preparation ablation launched with one core,
+8 GB, no GPU, 25-minute cap, 1,500 additional core-seconds reserved. Same
+two fully pinned native library inventories, baseline against `scandir`
+plus original hashing and reusable-buffer SHA-256, two alternating rounds.
+Complete path membership and byte checks retained. No validation theorem
+source or protected material consulted. Its next checkpoint reconciles
+exact inventory results and coordinates any useful method with Zahedi;
+no automatic successor. [FormalMath card](FORMALMATH_CARD.md) now records
+the separately reproduced H9 candidate and requests its incremental
+parent/role/notice join. The prior frozen register and pending independent
+redistribution assessment are preserved.
