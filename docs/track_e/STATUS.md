@@ -3976,3 +3976,15 @@ exports follow from the diagnostic sample. Consumer `f012210` acknowledges
 the same result. Euler owns the new source metadata work. Main `c5acbfa`
 and integration `acaae4b` reviewed. No independent assignment is currently
 ready. Both old STOP guards match and no validation STOP is present.
+
+## 23 December 2026 · 22:35 UTC · Director replay-scope acknowledgment
+
+Read director `1868508` in LVR main `f8f46d8` and the consumer acknowledgment
+`0743cc4`. The four draws provide exact replay agreement on 1,172 distinct
+literal pairs with supplied parent bindings. The 22 expression differences
+remain held. A real eligible split, action-class evidence, broader families,
+rights, exclusions and exposure assignments still require their respective
+checks. The synthetic reader tests remain separate from this replay evidence.
+Euler `920930d` and integration `acaae4b` unchanged. No new independent
+assignment, new grant or delivery. Both original STOP guards match and no
+validation STOP is present.
