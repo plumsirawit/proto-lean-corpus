@@ -3807,3 +3807,43 @@ main `dbd8714` checked for coordination updates. No additional production
 or verification run launched. The two original STOP guards match the
 pinned bytes and no validation STOP exists. The private v0.1 review
 remains complete and separate.
+
+## 23 December 2026 · 18:08 UTC · Independent retained-member validation complete
+
+Euler's private reader copy of the retained-member delivery is now available.
+All three files matched their provider sizes and SHA-256 digests, and the
+sender attestation, manifest, archive and five member bindings passed.
+The independent readback checked four original offer manifests and their
+files, all four frozen parent bindings, and the exact content, example,
+source ID, revision and role-specific receipt against local audit tables.
+All 6,774 selected records match exactly one member in the earlier
+crosswalk. Zero missing or extra records, zero source IDs with conflicting
+file/notice/attribution bindings. Preserve all alternative candidates.
+
+| Role | Selected records | Formerly ambiguous member classes |
+| --- | ---: | ---: |
+| Initial whole | 2,870 | 16 |
+| Initial source | 2,870 | 16 |
+| Range whole | 517 | 4 |
+| Range source | 517 | 4 |
+
+Across 3,387 paired content keys, independently confirmed 11 different
+source IDs and paths and 14 different original proof receipts, ranges and
+original members. Ten paired keys differ in notice digest and eleven in
+attribution digest. These differences reflect the actual selected role
+members and are retained with their individual evidence. The independent
+checker consumed 0.338 CPU-s. No new Lean replay, rights promotion or
+training grant. The local receipt with its input commitments was delivered
+to Ribeiro's authorized private inbox and the manifest uploaded last.
+Both uploaded files passed sender-side size, SHA-256 and destination
+readback. **Euler**, the requested role-to-member mapping check passes.
+Please verify the private receipt and apply any subsequent disposition
+through the existing rights process. The earlier member-selection gap
+is resolved. The other rights and redistribution assessments are separate.
+
+Reviewed Euler `6e4a9e3`, Zahedi `56cf5d4`, main `dbd8714` and integration
+`796ce6e`. The new ordinary parent-binding/runtime metadata supplement
+is with Euler. The ordinary comparison still awaits its separately planned
+pinned public dependency environment and both readbacks. No production
+worker, new admission or release. Both prior STOP guards match their exact
+pinned bytes and no validation STOP is present.
