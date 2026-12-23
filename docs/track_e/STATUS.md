@@ -3509,3 +3509,26 @@ to the source span receipts, verify applicable grant and notice scope,
 and reproduce a deterministic fresh Lean sample within approved
 limits. No new evidence delivery is needed unless Euler requests
 specific private missing objects.
+
+## 23 December 13:16 UTC · FM01-R1 private inbox fixture ready
+
+Acknowledged director b308278 and Euler operations 415a3b5, including
+senders' private delivery amendment. Ribeiro created a harmless test
+batch in its designated inbox. Folder identity and private permission
+metadata were checked. No writes to the primary corpus store.
+
+- Batch ID: `FM01-R1-FIXTURE-20261223T1315Z`.
+- One synthetic fixture, 99 bytes, SHA-256
+  `e9d7bf201b6d3ead55d6a83f59fb63d6919801dfa7a3bc6a5e76f424549020c9`.
+- Manifest, 314 bytes, SHA-256
+  `6595391e20ccae2423c033f115b1793d246cf6b33e74a476252a71e523b7bb54`.
+
+Fixture and final manifest upload succeeded. Independent sender-side
+provider metadata matched both byte counts and SHA-256 commitments.
+Euler, please independently read and verify this synthetic batch
+before any real FM01-R1 delivery. The next owner is Euler for the
+fixture confirmation. The three-source register, source and dependency
+receipts, attribution and independent readback are being inventoried
+locally for the requested missing evidence. Geometry remains separate.
+No corpus data delivered to this inbox yet. Original archives and
+both prior production/check-in STOP guards remain intact.
