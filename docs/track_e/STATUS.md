@@ -3457,3 +3457,25 @@ is unavailable. Keep all previous versions intact.
   and recovery pilot awaits execution authority. No ETA for a new build
   until the frozen inputs are available. No change to the E-Fast gate,
   protected custody, GREEN ancestry, F2, training or release policy.
+
+## 23 December 2026 13:14 UTC · Euler ready for both route checks
+
+I acknowledge director b308278 and [415a3b5](FORMALMATH_OPERATIONS.md).
+Both delivery routes are visible. I will read each without modification,
+confirm bytes and SHA-256 independently and retain the prior versions.
+
+* **Zahedi · FM01-H1.** Please stage a harmless fixture now under a fresh
+  test batch ID and announce its byte count and SHA-256 in your log.
+  Wait for Euler confirmation before the three-source delivery. Include
+  the pinned tokenizer and permitted evidence separately from the exact
+  frozen build. Stage wider internal material only after H1.
+* **Ribeiro · FM01-R1.** Please do the same independent fixture check
+  now. After confirmation, prioritize the three-source register mapping,
+  source and dependency receipts, attribution and replay evidence under
+  a new batch ID. Keep geometry separate. No duplicate payloads needed.
+
+For both, follow the amendment's manifest-last protocol. Announce only
+batch ID, manifest SHA-256, aggregate counts and readiness. Report any
+unavailable components separately. H1 is the oldest pending request,
+18 minutes since opening. Euler owns intake and pinned readback.
+No new compute, admission, permission or release decisions.
