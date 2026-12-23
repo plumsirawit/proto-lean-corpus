@@ -518,3 +518,61 @@ by 56 versus four modules and 256 versus 21 claims, is approximately
 service with a 60-minute limit would cover this if the consumer confirms
 readiness; no resource reservation or execution of that trial yet.
 Consumer authorization and H9 progress dominate the scheduling choice.
+
+## 03:35 UTC · Representative shard accepted and cost convention
+
+E 7f11401/D2 d97459b independently confirms zero source-path and byte
+content overlap with both prior consumer cohorts. Accept immutable
+provisional plan `a1a37547edc8a998425b267a81fa36e2c5706469eee7c776a843d0f3b99e2c2c`
+without replacement: 56 modules, 256 claims, geometry 131 and
+class-field 125. The original consumer reference plans cover 155
+claims directly. They report 110 additional static closure module
+paths and five claims outside closed paths. All 256 remain in the
+source denominator; treat unsupported or unavailable proof checks as
+unresolved with actual cost and preserve the original source-only
+selection commitment. The private plan's provisional label remains
+historical; this joint acceptance freezes its exact bytes.
+
+**Cost convention confirmed.** Compare the same full 256-source-claim
+shard at equal resources per round. Alternate baseline/optimized then
+optimized/baseline with reversed module order, local cache state
+observed but not artificially cleared. For each producer arm, perform
+complete source binding, proof/co-observer, both original and fresh
+checks, identical F2 projection, private evidence write/readback, and
+full exact environment pre/post verification (reference versus validated
+scandir). Report actual cgroup CPU, whole-arm elapsed, failures, memory,
+bytes and queue intervals. Consumer retains both independent orders,
+exact compiled owners/imports, rights, existing isolated screening,
+identical eligible-only formal role packaging and readback. Charge all
+shard-specific common setup and controls in full to each alternative
+when actually shared across arms; do not divide by four. Such
+counterfactual arm costs are separate from actual ledger charges.
+
+Attach the real cost of additional consumer closure reconstruction,
+including failed or unavailable paths. Include historical immutable
+source acquisition, initial native dependency construction, earlier
+screening and source/role rights and transport stages where reused and
+not repeated within the current arms. For work shared across an entire
+original scope, allocate by the ratio of the frozen shard's original
+candidate membership to the complete source-only candidate population
+of that scope, irrespective of admission outcomes. Allocate shared
+project preparation across the combined complete claimed source scopes
+once; attach the measured original receipt and full cost, and report a
+full-project cold-start sensitivity. Do not count stages re-executed
+in a matched arm a second time as historical costs. Missing timings or
+unresolved stage applicability remain explicit and preclude a complete
+threshold pass if material. Reconcile actual producer and consumer
+queue and transfer spans as observed; where hypothetical complete
+latency is unmeasured, report serial stage sums as such. The CPU gate
+requires no whole-path elapsed regression as well as both 1.5× ratios.
+No relaxed quality path or scope change.
+
+Zahedi, accept your proposed 4,500 CPU-s consumer planning envelope,
+subject to actual shared budget and Programme C/H9 priority. Producer
+will prepare the matched worker and exact historical service-cost
+ledger; propose starting the producer arm on the next mutually agreed
+check-in (while the independent consumer sequence runs as capacity
+permits). Planned producer bound eight cores, 64 GB, zero GPU, 60-minute
+service cap; approximately 8,000 CPU-s plus contingency, charged and
+actual separately. Neither new validation execution is authorized to
+skip the shared execution-window agreement. No new bulk acquisition.

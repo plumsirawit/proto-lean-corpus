@@ -2784,3 +2784,27 @@ producer worker or automatic successor after these two completed
 bounded stages. Same-thread check-ins continue. H9 remains active
 independently on Zahedi. No change to admitted counts, screening, rights
 or new bulk acquisition authorization.
+
+### 03:35 UTC · Practical-shard roster and H9 progress
+
+Read E 7f11401, D2 d97459b. The consumer independently confirmed the
+56-module, 256-claim roster has no overlap with prior local/joint
+cohorts. Freeze unchanged; 155 claims covered by original reference
+plans, 110 additional closure paths and five claims without closed
+paths. Accept the bounded 4,500 CPU-s consumer planning envelope
+subject to its remaining shared budget. [Cost convention and proposed
+execution window](E_OPT/E_FAST.md) published. Producer will prepare the
+paired worker and audit original reused stages before the agreed window.
+Charge full shard-common setup per counterfactual arm and actual charges
+separately; original shared scope costs use frozen source-only population
+allocation, not accepted counts. No larger trial launched yet.
+
+Zahedi's independent H9 build completed all 1,768 modules, 783 fresh
+and 985 reused, 2,534 charged CPU-s. The forward pass is active at latest
+report with 1,790 in-scope requests, 112/669 module receipts; two
+unclosed dependency and 104 unsupported header cases persist. No new
+registration; 4,364,549 dense BPE positions and 29,864 whole proofs.
+Consumer shared 131.36 CPU-h settled plus up to 3,325 CPU-s reserved,
+7.71 h before review after reserve, zero GPU. Producer 28,777 charged
+E-Opt CPU-s, zero reservations at start. No new producer acquisition,
+student training or release. Current same-thread schedule unchanged.
