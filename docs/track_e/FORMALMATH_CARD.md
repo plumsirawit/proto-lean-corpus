@@ -215,7 +215,7 @@ also credits assistance from Dot. Individual contributions are
 unspecified. Retain Axel Hu's original copyright notice and project-level
 AI attribution in the source-specific audit metadata. The historical
 teacher field describes direct generation by Track E and is empty for
-these original proof replays. It does not measure upstream AI assistance.
+these original proof replays. Upstream AI assistance is recorded separately in project-level attribution.
 
 Both source-review receipts are preserved. The code-only scope and
 original MIT terms must be retained in any candidate, with manuscript
@@ -227,3 +227,22 @@ NOTICE, original main-library attribution and dependency-specific
 notices. In both cases, the current private candidate excludes
 dependency code, binaries and informal prose. Public redistribution
 still requires final review and authorization.
+
+## 23 December · MathResearch dependency evidence
+
+Four MathResearch role pairs in the frozen source register have
+13,873 original candidate records across 3,605 exact source files.
+The superset of four immutable historical compiled inventories
+has a 3,994-module native closure and 10,281 reachable external
+modules. All 4,935 external modules previously inspected for
+ExactOverlaps have identical compiled and source evidence. The
+5,346 additional external modules and all native roots have fresh
+compiled-header checks. Producer-side final local readback verified
+14,275 compiled and source identities. The separate historical
+inventories, root MIT grant and project-level AI attribution remain
+bound to the private evidence packets.
+
+The consumer's frozen membership, proof replay sample, cross-source
+deduplication, and final rights review are pending for MathResearch.
+Candidate counts do not contribute to the private package or
+admitted dense token total.

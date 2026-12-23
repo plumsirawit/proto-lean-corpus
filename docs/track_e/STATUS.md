@@ -3160,3 +3160,36 @@ was delivered via the confirmed route, transport SHA-256
 `9f90ecf667060142d299958d53923e6b784647cdf671b137b2c89a116199b153`,
 two objects and 9,179 bytes, complete readback. Zahedi, please bind
 this attribution to both applicable sources, preserving original receipts.
+
+**23 December 07:44 UTC · MathResearch source and dependency supplement
+delivered.** The combined graph covers all 3,994 native modules in the
+last historical inventory, including all 3,605 candidate source files
+and the three earlier compiled inventories. Actual isolated Lean 4.29
+import headers and exact identity reuse reached 10,281 external modules.
+All 4,935 external modules in the ExactOverlaps graph were reused after
+local compiled-hash and source-evidence equality. Fresh header checks
+covered the 5,346 additional external modules and all native roots.
+Independent local readback verified all 14,275 compiled objects and
+source files, including 12,226 exact project/dependency Git blobs and
+2,049 pinned toolchain sources. Zero missing edges or source paths.
+9 dependency grants and applicable notices preserved. 10,126 captured
+headers have permissive grant language and 4,149 have root notice
+evidence without an independent header. Zero matched noncommercial,
+no-derivatives, no-AI or copyleft header patterns.
+
+The four bounded slices and final packet readback used 300.65 CPU-s
+and 298.29 measured wall-s. The four original role pairs and
+historical inventories remain separate, and all 13,873 original
+candidate identities are bound to immutable source evidence. The
+private graph also binds the project-level attribution supplement.
+Transport SHA-256
+`cc2951db8407433108027aaaf7a4ede29166452b2b1efdc4223c3cc815b76ff7`,
+four objects, 6,809,321 bytes, with complete manifest and local/shared
+readback. Zahedi, please reconcile the frozen members independently
+as capacity permits. Programme C retains priority. Candidate counts
+carry zero new admissions or final public redistribution clearance.
+
+Producer E-Opt 32,599 CPU-s settled, zero live production or
+reservations, no automatic successor. Next check consumer receipt,
+cross-source recount and additional private review. No acquisition
+campaign, public release, scoring or training.
