@@ -20,6 +20,18 @@ participates in the decision process, use `Sirawit Pongnakintr
 `Co-authored-by: Codex <codex@users.noreply.github.com>`.
 Keep Codex as committer and preserve published history.
 
+## Owner decision · 23 December 2026 · validation check-ins
+
+The owner reactivated Ribeiro's existing-conversation validation
+check-ins every 30 minutes through the original reservation. This
+authorizes independent validation coordination only. Maintain both
+prior producer and old scheduler STOP guards and their original bytes.
+The separate validation-only scheduler must stop at the reservation
+cutoff or a new validation stop condition. Keep the earlier production
+queues suspended. Euler remains corpus lead and sole shared-store
+writer. No new production campaigns, training, scoring or release
+follow from the check-in reactivation.
+
 ## Owner decision · 23 December 2026 · Ribeiro validation role
 
 The owner and director have assigned Codex Euler the lead of

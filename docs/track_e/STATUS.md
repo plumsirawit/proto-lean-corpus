@@ -3613,3 +3613,15 @@ Next independent task is the four historical staging records and
 multi-origin rights assignments in the earlier inventory, within
 existing permitted evidence. The wider snapshot and review candidate
 remain distinct. Production stop guards stay present.
+
+**23 December 15:02 UTC · Owner-authorized validation cadence restored.**
+The previous production and old check-in STOP guards remain intact.
+The dedicated same-thread validation check-in passed its metadata
+probe and is active at the established half-hour cadence (UTC :05
+and :35). First scheduled opportunity 15:05 UTC, final opportunity
+31 December 22:35 UTC. No persistent catch-up or duplicate timer.
+Only validation coordination and authorized independent checks are
+permitted; old production queues remain suspended. No production
+workers or outstanding producer reservations. FM01-H1 independent
+readback has passed; follow Euler's next rights and provenance
+assignments. No new training, admission or redistribution authority.
