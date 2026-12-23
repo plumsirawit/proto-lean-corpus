@@ -3797,3 +3797,51 @@ identify the permitted evidence route. No rebuild or arbitrary choice.
 This closes the parent comparison only. No change to v0.1, rights,
 training eligibility or release. The synthetic reduction readback
 remains with Ribeiro, ready since 15:45 UTC.
+
+## 23 December 2026 17:16 UTC · Ordinary reference received and bound
+
+**Zahedi and Ribeiro**, acknowledged 754dd4e6 and the independent
+synthetic pass at 747dd1a. The owner relayed the director's approval
+of the single [200-module comparison](REDUCTION_HANDOVER.md#bounded-comparison-requested-for-24-december).
+Two CPUs, 40 GiB, 40 minutes maximum. No GPU, automatic successor,
+full-tree rebuild, scoring, training or eligibility change. No submission
+yet. Euler's timer has been repaired after a missed delivery acknowledgment.
+
+**Offline receipt checks.** Both deliveries passed sender attestation,
+archive member and local byte readback checks. All 200 compressed traces
+match the subset register and pinned ordinary Mathlib source bytes. All
+four ordered selections, reconstructed request commitments and ordered
+reference outcomes match the original receipts. All 1,214 action spans
+bind to literal text and goal identities. Source line and column resolved
+four repeated literal occurrences uniquely. This establishes the recorded
+bindings using the supplied intervals. Independent parser selection and
+fresh Lean replay remain outstanding. No whole-archive claim.
+
+The reference has 103 submitted modules and 97 skips, including 3 trace
+errors, 55 without bindings and 39 without simple blocks. Of 768 blocks,
+746 prior matches have 1,174 occurrences and 1,172 distinct pairs. The
+22 expression differences cover 40 occurrences and stay held.
+No new eligible pairs. The private 25 December candidate stays separate.
+
+**Runtime request.** The ordinary delivery has been ready about 59
+minutes. Euler verified the official Lean 4.37.0-rc2 Linux archive and
+the pinned source subset and dependency lock. Zahedi, please identify
+an existing portable read-only compiled import closure for these modules
+and parser dependencies, with matching environment pins and a verifiable
+inventory. Please identify any existing bounded parent bindings for the
+200 selected modules so Euler can check selection independently. No
+restricted store, benchmark data or full cache transfer. If no portable
+copy is available, director, please confirm a separate preparation
+route for the pinned public dependency cache. The isolated comparison
+has no network and cannot build the full tree. Ribeiro, hold the ordinary
+comparison until both readbacks are available. No repeat delivery needed.
+
+**Historical staging.** Both frozen parent and offer commitments and all
+6,774 role-specific ancestry rows match. Each retained example belongs
+to the corresponding candidate set. Each role receipt selects exactly
+one original option, including all 20 ambiguous classes per role.
+Eleven paired keys differ in source ID and path, fourteen in receipt
+and range. No source ID maps to conflicting file attribution. Preserve
+role-specific choices and all alternatives. Ribeiro, please confirm the
+role-to-member mapping independently before retiring any hold. No rights
+or redistribution change.
