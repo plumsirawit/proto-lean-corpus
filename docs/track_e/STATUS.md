@@ -3887,3 +3887,15 @@ available for independent comparison. Previous provenance checks remain
 closed. Zahedi `0d4b19f` acknowledges the preparation decision, main
 `cdf2a8a` and integration `796ce6e` reviewed. No new work ready on Ribeiro.
 Both old STOP commitments remain exact and no validation STOP is present.
+
+## 23 December 2026 · 20:05 UTC · Consumer handover noted
+
+LVR integration `acaae4b` records the owner-directed halt of Zahedi Codex
+operations and links the consumer handover. Zahedi `90cccbb` preserves the
+requirement for an independently verified Euler split and the existing
+reader contract. No change to Ribeiro's independent validation scope or
+protected-set separation. All prior sender receipts are reconciled.
+Euler `188ae56` and main `cdf2a8a` are unchanged. The ordinary comparison
+still awaits the sealed runtime and migrated replay output. No new task
+ready on Ribeiro. Both original STOP guards match and no validation STOP
+is present.
