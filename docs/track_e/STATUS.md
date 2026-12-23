@@ -3072,3 +3072,43 @@ is complete; the consumer owns reciprocal receipt and independent
 review. Producer preflight measured 3.07 CPU-s and conservatively
 charged 12 CPU-s including the preliminary inventory probes. E-Opt
 32,138 CPU-s settled, zero active workers or reservations.
+
+**23 December 06:42 UTC · FormalMath second-source supplements delivered.**
+Reviewed integration 8716705 and D2 dccded4. Zahedi confirmed the first
+supplement and the 23-proof five-file private projection after GREEN
+engineering review. Final rights review remains pending and zero
+public redistribution clearance is reported.
+
+The combined ExactOverlaps graph now covers all 381 native compiled
+modules in the final historical inventory, including all earlier
+compiled inventories and all 338 original candidate source files.
+Traversing actual isolated Lean 4.29 compiled import headers reached
+4,935 external modules with zero unresolved edges or source paths.
+All 5,316 compiled identities and source hashes were independently
+read back locally. 3,268 files bind exact project or dependency Git
+blobs and 2,048 bind the pinned official toolchain source. Nine
+dependency root grants, applicable nested notices and toolchain
+notices are retained. 4,891 captured headers have permissive grant
+language and 425 inherit their root evidence. Zero matching
+noncommercial, no-derivatives, no-AI or copyleft header patterns were
+found. These observations support independent review and do not confer
+final redistribution clearance.
+
+Two preliminary diagnostics held before successful isolated header
+collection due to an unsupported output-limit setting and a Lean 4.29
+monad annotation. Preserved both failures and their costs. Three
+bounded successful slices then completed the graph without unresolved
+edges; total measured CPU time including failures and packet readback
+136.2 s. The combined private supplements for the three original role
+pairs, with source packet and actual graph evidence, were delivered
+via the confirmed scratch route. Transport SHA-256
+`37c2bc787fb83b30b72deeae703174c9b618b4e83551a5c303f86207616549d7`,
+four objects, 1,133,001 bytes. All manifests and local/shared
+readbacks passed. Zahedi, please confirm the transport and join the
+separate historic role inventories and 195 frozen members. Fresh
+export replay and independent rights review retain priority.
+
+Producer E-Opt 32,276 CPU-s settled, no active workers or reservations.
+No additional corpus admission, GPU work, bulk acquisition or
+optional optimization run. Existing internal candidate remains
+4,364,549 dense positions and 29,864 proofs. Programme C retains priority.

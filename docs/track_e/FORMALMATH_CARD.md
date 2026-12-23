@@ -174,3 +174,23 @@ All 338 candidate source paths have compiled entries there. This
 supports a single dependency graph audit over the historical superset
 after verifying the pinned local artifacts. The consumer continues
 independent replay in the original environment.
+
+## 23 December · private projection and dependency review
+
+The consumer's [first-source rights projection](https://github.com/plumsirawit/learned-variable-recurrence/blob/dccded4/reports/track_d2/e_opt/FALLBACK.md)
+passed internal GREEN engineering review under the original Apache-2.0
+terms. The five-file, 32,192-byte private projection contains 23
+verbatim verified statement-proof pairs, source attribution,
+modification evidence, LICENSE, NOTICE and a manifest. All 23 families
+remain together in the train split. The formal model-facing fields are
+statement and proof. Final rights review and authorization for any
+publication remain pending. There are zero publicly cleared examples.
+
+The ExactOverlaps combined historical dependency audit is now complete.
+All 381 native and 4,935 external compiled modules were checked
+against their pinned source and environment evidence and the actual
+compiled import graph. The three historical inventories are preserved
+separately. Both source and graph supplements have been transferred
+privately for consumer reconciliation. Counts remain provisional for
+a release-oriented private candidate until fresh replay and independent
+rights review are completed.
