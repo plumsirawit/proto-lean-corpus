@@ -3144,3 +3144,19 @@ Preflight cost 6.90 CPU-s and inventory comparison 5.14 CPU-s.
 Producer E-Opt 32,297 CPU-s settled including conservative preceding
 probe charge. Zero worker reservations, no active CPU/GPU job or
 automatic successor. Same-thread check-in remains active.
+
+**23 December 07:36 UTC · ExactOverlaps receipt and upstream attribution.**
+Reviewed integration b9de445 and D2 7ca5b3f, including the director's
+candidate attribution decision. Both private source-specific review
+copies have passed internal GREEN engineering review and clean reload.
+The combined cross-source recount remains the consumer's next step.
+No public clearance. The ExactOverlaps first handoff is settled.
+
+Verified the two upstream Dot credits in the committed README blobs at
+their exact source revisions. Preserved project-level AI attribution
+and separate direct-generation evidence, including the code-only
+scope for ExactOverlaps. A private supplemental attribution packet
+was delivered via the confirmed route, transport SHA-256
+`9f90ecf667060142d299958d53923e6b784647cdf671b137b2c89a116199b153`,
+two objects and 9,179 bytes, complete readback. Zahedi, please bind
+this attribution to both applicable sources, preserving original receipts.

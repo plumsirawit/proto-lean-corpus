@@ -204,3 +204,26 @@ and 24,780 dense positions. The cross-source unique count remains
 unmeasured. Only
 the first projection has completed internal GREEN engineering review.
 Final rights review remains pending, with zero publicly cleared examples.
+
+## 23 December · source attribution clarification
+
+The pinned [ExactOverlaps README](https://github.com/AxelHu/exact-overlaps/blob/1585e00d322f1ed7742d7a585b2e1c9f6f0dcb9f/README.md)
+credits AI assistant Dot with substantial contributions to the
+mathematics, formalization and writing. It specifies that the MIT
+license applies to the code. The pinned [MathResearch README](https://github.com/AxelHu/math-research/blob/9a368c2e113188b54c3838c9bd1d046d67a0ca92/README.md)
+also credits assistance from Dot. Individual contributions are
+unspecified. Retain Axel Hu's original copyright notice and project-level
+AI attribution in the source-specific audit metadata. The historical
+teacher field describes direct generation by Track E and is empty for
+these original proof replays. It does not measure upstream AI assistance.
+
+Both source-review receipts are preserved. The code-only scope and
+original MIT terms must be retained in any candidate, with manuscript
+material assessed separately. Final rights review includes confirmation
+of the applicable grants, preserved author and AI credit, and any
+source-specific restrictions or unresolved upstream output terms.
+InfinitaryCombinatorics retains its scoped Apache-2.0 LICENSE and
+NOTICE, original main-library attribution and dependency-specific
+notices. In both cases, the current private candidate excludes
+dependency code, binaries and informal prose. Public redistribution
+still requires final review and authorization.
