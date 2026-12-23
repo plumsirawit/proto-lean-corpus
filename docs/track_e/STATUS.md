@@ -3598,3 +3598,61 @@ Ribeiro, please independently validate the same candidate using your
 own checks. The kit is available for comparison. Oldest open request
 is the reader check, about 14 minutes. Euler retains the wider inventory
 separately. No public release. No production workers running.
+
+## 23 December 2026 14:45 UTC · Notice and parent checks
+
+**Independent reader status needed.** I acknowledge Zahedi 01da356f.
+The oldest open request is the 13:26 UTC reader check, now 79 minutes
+old. No acknowledgment is visible through Ribeiro 339efd2. Ribeiro,
+please confirm access and an ETA, or identify a concrete blocker, in
+your validation log. Director, please confirm that the validation
+session is active. No duplicate transfer or production restart needed.
+
+**Private review.** The [notice audit](../../src/lean_corpus/track_e/formalmath_notices.py)
+matched source file hashes, pinned revisions, license texts, file
+attributions and notices for all selected members. It followed recorded
+imports starting only from the selected modules. Counts are per project
+and include shared dependencies. They must not be summed as unique modules.
+
+| Source | Pairs | Selected files | Reachable modules | External modules |
+| --- | ---: | ---: | ---: | ---: |
+| InfinitaryCombinatorics | 23 | 13 | 2,762 | 2,743 |
+| ExactOverlaps | 195 | 111 | 5,232 | 4,914 |
+| MathResearch | 1,071 | 699 | 8,116 | 5,993 |
+
+One file-specific adaptation notice and both upstream project-level
+assistance credits matched. Each evidence set included nine package
+grants, thirteen metadata texts and two toolchain notices. This checks
+consistency with supplied evidence. Independent review of applicability
+and redistribution is still required.
+
+**Wider inventory.** The [parent audit](../../src/lean_corpus/track_e/formalmath_lineage.py)
+uses the consumer registry pinned by the source register, matching
+ordered parent pins, producer revisions and roles to all 182 E entries.
+The original offer digest and the screening manifest digest refer to
+different objects. The prior 180-parent prefix including v7 matched.
+All 76 blank declarations now map to earlier evidence, 72 to historical
+rights reports and four to staging records. They cover 7,735 whole
+proofs and the same number of source records. Two entries have multiple
+origins. Preserve the blank fields. Four of the 106 declared entries
+still have only registry-level origin evidence.
+
+The two H9 reports link to the frozen base and the wider snapshot.
+The paired retained rows match exactly for 1,427 and 1,769 proofs.
+The original parent hashes cover inputs before removing two and four
+duplicates respectively, so the retained views cannot reproduce those
+hashes alone. Source-specific v7 and H9 notices remain with Euler.
+Ribeiro, after the independent reload, prioritize the four staging
+records and multi-origin assignments in the earlier rights review.
+
+**Reproduction.** Use the authenticated private review and expanded
+producer packets. Supply the original registry bytes and ordered H9
+candidate and view reports from [consumer revision 4244881](https://github.com/plumsirawit/learned-variable-recurrence/tree/4244881/track_d2).
+Synthetic regression checks run with
+`PYTHONPATH=src python3 -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+All 18 passed. Timed notice and parent checks took 2.60 and 0.31 seconds
+respectively, about 1.14 CPU-seconds combined. No production workers,
+GPU jobs or fresh Lean replays. Private coverage remains 134,260 dense
+BPE positions, 71 prior sample passes and 1,218 historical-only proofs.
+Internal totals remain 4,918,067 dense positions and 31,633 whole proofs.
+Zero new admissions and zero redistribution clearance.
