@@ -119,3 +119,38 @@ to assess than the nested Cardinals package. Separate audit and entry
 modules from proof candidates. Check exact overlap against existing
 sources before considering a larger batch. Discuss any new upstream
 with Sirawit before production. No build, acquisition or admission.
+
+## 23 December 2026 · ProveIt closure dependencies and provenance
+
+At the [same pin](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/ClosureAxiomatization/Lean),
+the entry module imports three implementation modules. Audit imports
+the entry module and inspects declarations and axioms. Exclude both
+from the count below.
+
+| Implementation | Theorem or lemma line markers | Explicit imports |
+|---|---:|---|
+| Forward | 26 | None |
+| Reverse | 35 | None |
+| Equivalence | 50 | FirstOrder.Completeness, ZF.Zf |
+
+[FirstOrder.Completeness](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92/Logic/FirstOrder/Lean/FirstOrder)
+and [ZF.Zf](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/ZF/Lean/ZF/Zf.lean)
+both import FirstOrder.Calculus, which imports FirstOrder.Fol. Fol
+has no explicit imports. Zf is already in the 89-file inventory.
+None of the nine inspected files explicitly imports Mathlib. The
+package pin and implicit Lean dependencies still apply.
+
+The seven implementation and dependency files describe ports from
+Rocq/Coq. The creation time and repository revision in the Forward
+and Reverse headers agree with the corresponding [Coq headers](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/ClosureAxiomatization/Coq).
+That corroborates the stated lineage only. Keep attribution, rights
+and source equivalence open.
+
+Review Forward and Reverse together first. Their small import surface
+makes this the cheapest next check. Across all three modules, the 111
+line markers give 93 distinct unqualified names. Forward shares five
+with Reverse and 13 with Equivalence. Reverse shares two with
+Equivalence. Shared names flag related material for statement and
+proof comparison. They establish neither duplicates nor eligible
+pairs. Keep the three modules together for family review pending
+stronger evidence. No build, production intake or rights clearance.

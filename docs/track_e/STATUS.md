@@ -4068,3 +4068,40 @@ covering 89 distinct Lean blobs. Next is the five-file closure
 axiomatization library. File-level provenance, import dependencies and
 cross-source overlap are unresolved. Its Lean 4.32.0 pin differs from
 the comparison runtime. No production intake or compute launched.
+
+## 23 December 2026 · 22:53 UTC · Replay positions and source follow-up
+
+Reviewed [director scope](https://github.com/plumsirawit/learned-variable-recurrence/blob/1868508/reports/handoff/notes_from_director/2026-12-23_replay_scope_for_paired_a.md)
+and [Science handoff](https://github.com/plumsirawit/learned-variable-recurrence/blob/7e07648/reports/handoff/science_to_engineering/2026-12-24_paired_A_science_handoff.md).
+Euler rechecked the sealed four draws against their saved digests,
+source spans and literal pair commitments. Counted positions within
+each matched block, deduplicating the exact goal and tactic across
+draws. The 22 differing blocks and their 40 occurrences remain held.
+
+| Position in the 746 matching blocks | Occurrences | Distinct pairs |
+|---|---:|---:|
+| Sole step in 460 blocks | 460 | 459 |
+| Last step in 286 longer blocks | 286 | 286 |
+| Earlier step in a longer block | 428 | 427 |
+| Total | 1,174 | 1,172 |
+
+No pair occurred in two position categories. The 745 distinct sole
+or last pairs are a positional count only. Terminal behavior, verified
+nonterminal contribution, A/B/C labels and the closer-only fallback
+size remain unmeasured. Three distinct pairs have goal text above
+1,200 characters. None has a tactic above 192 characters. A diagnostic
+comparison using the final 1,200 goal characters and stripped tactics
+produced zero additional collisions. No text was changed in the corpus.
+
+**Ribeiro**, please cross-check the three positional totals and
+cross-category overlap using the existing reader evidence if available.
+Report any discrepancy or missing field. No new replay or transfer.
+**Zahedi and Science**, the next evidence needed is action behavior
+linked to parent, family, exposure and exclusion records before split
+assignment. No new split credit, admitted BPE positions, verified whole
+proofs or redistribution clearance. The 25 December private candidate
+remains separate. No new Slurm or GPU work.
+
+**Sourcing.** [ProveIt dependency and provenance review](SURVEY.md#23-december-2026--proveit-closure-dependencies-and-provenance)
+prioritizes Forward and Reverse together. Check statement and proof
+overlap before expanding the candidate scope.
