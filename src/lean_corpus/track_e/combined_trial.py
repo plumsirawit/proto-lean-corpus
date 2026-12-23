@@ -11,7 +11,8 @@ from .init_audit import source
 
 
 def compare_module(tools, raw, rows, libraries, module, expected_types, guard, reverse=False,
-                   include_boundaries=False, observer_output_limit=cold.DEFAULT_OUTPUT_LIMIT):
+                   include_boundaries=False, observer_output_limit=cold.DEFAULT_OUTPUT_LIMIT,
+                   single_arm=None):
     """Compare one original batch plus two candidate checks with two joint checks.
 
     Both use independent cold invocations and the existing fallback policy.
@@ -166,22 +167,32 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
                     fallback=fallback, proof=proof_results, candidate=candidate_results, boundaries=boundary_result,
                     **e_opt.measured_call_costs([a["cost"] for a in attempts if a["kind"] != "combined_fallback"]))
 
+    if single_arm is not None:
+        if single_arm not in ("separate", "combined"):
+            raise ValueError("unknown observer arm")
+        return arm(single_arm)
+
     rounds = []
     order = ["combined", "separate"] if reverse else ["separate", "combined"]
     for _ in range(2):
         arms = {variant: arm(variant) for variant in order}
-        a, b = arms["separate"], arms["combined"]
-        proof = [e_opt.same_replay(p, q) for p, q in zip(a["proof"], b["proof"], strict=True)]
-        candidate = [
-            "unresolved" if "error" in p or "error" in q else "match" if p == q else "disagree"
-            for p, q in zip(a["candidate"], b["candidate"], strict=True)
-        ]
-        boundary_comparison = None
-        if include_boundaries:
-            x, y = a["boundaries"], b["boundaries"]
-            boundary_comparison = (
-                "unresolved" if "error" in x or "error" in y else "match" if x == y else "disagree"
-            )
-        rounds.append(dict(arms=arms, proof=proof, candidate=candidate, boundaries=boundary_comparison))
+        rounds.append(dict(arms=arms, **compare_arms(arms["separate"], arms["combined"], include_boundaries)))
         order.reverse()
     return rounds
+
+
+def compare_arms(a, b, include_boundaries=False):
+    """Compare independently scheduled observer arms at the same receipt boundary."""
+    proof = [e_opt.same_replay(p, q) for p, q in zip(a["proof"], b["proof"], strict=True)]
+    candidate = [
+        "unresolved" if "error" in p or "error" in q else "match" if p == q else "disagree"
+        for p, q in zip(a["candidate"], b["candidate"], strict=True)
+    ]
+    boundary_comparison = None
+    if include_boundaries:
+        x, y = a["boundaries"], b["boundaries"]
+        boundary_comparison = (
+            "unresolved" if not x or not y or "error" in x or "error" in y
+            else "match" if x == y else "disagree"
+        )
+    return dict(proof=proof, candidate=candidate, boundaries=boundary_comparison)
