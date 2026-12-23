@@ -11,7 +11,7 @@ from .init_audit import source
 
 
 def compare_module(tools, raw, rows, libraries, module, expected_types, guard, reverse=False,
-                   include_boundaries=False):
+                   include_boundaries=False, observer_output_limit=cold.DEFAULT_OUTPUT_LIMIT):
     """Compare one original batch plus two candidate checks with two joint checks.
 
     Both use independent cold invocations and the existing fallback policy.
@@ -31,6 +31,8 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
             started = time.monotonic()
             try:
                 mode = dict(boundaries=True) if kind == "boundaries" else dict(observation=kind)
+                if kind in ("batch", "combined", "combined_full", "candidate"):
+                    mode["output_limit"] = observer_output_limit
                 output, cost = cold.run(tools, request, libraries, compact_stack=True, **mode, **opts)
                 attempts.append(dict(kind=kind, cost=cost, output=sha(output)))
                 return output, cost

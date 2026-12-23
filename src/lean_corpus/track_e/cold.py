@@ -10,6 +10,8 @@ import time
 
 DEFAULT_ADDRESS_SPACE = 8 * 1024**3
 MAX_ADDRESS_SPACE = 32 * 1024**3
+DEFAULT_OUTPUT_LIMIT = 1024**2
+MAX_BATCH_OUTPUT_LIMIT = 8 * 1024**2
 
 
 class CheckFailure(RuntimeError):
@@ -36,12 +38,22 @@ def run(
     legacy_module: str | None = None,
     semantic_module: str | None = None,
     address_space_limit: int = DEFAULT_ADDRESS_SPACE,
+    output_limit: int = DEFAULT_OUTPUT_LIMIT,
 ) -> tuple[str, dict]:
     if (
         type(address_space_limit) is not int
         or not DEFAULT_ADDRESS_SPACE <= address_space_limit <= MAX_ADDRESS_SPACE
     ):
         raise ValueError("invalid checker address-space limit")
+    if (
+        type(output_limit) is not int
+        or not DEFAULT_OUTPUT_LIMIT <= output_limit <= MAX_BATCH_OUTPUT_LIMIT
+        or (
+            output_limit != DEFAULT_OUTPUT_LIMIT
+            and observation not in ("batch", "combined", "combined_full", "candidate")
+        )
+    ):
+        raise ValueError("invalid checker output limit")
     if observation is not None:
         if (
             observation not in ("prefix", "candidate", "definitions", "batch", "combined", "combined_full")
@@ -260,12 +272,27 @@ def run(
         result = subprocess.run(
             command, env={}, input=payload, stdout=log, stderr=log, timeout=60
         )
+        output_size = os.fstat(log.fileno()).st_size
         log.seek(0)
-        output = log.read(1024**2).decode()
-        text, marker, usage = output.rpartition("RESOURCE ")
         cost = dict(wall_s=time.monotonic() - start, cpu_s=None, peak_rss_kib=None)
         if address_space_limit != DEFAULT_ADDRESS_SPACE:
             cost["address_space_limit"] = address_space_limit
+        if output_size > output_limit:
+            # The process file-size and time limits remain unchanged. Preserve
+            # the measured cost of a truncated observer without parsing it.
+            prefix = log.read(500).decode(errors="replace")
+            log.seek(max(0, output_size - 4096))
+            tail = log.read(4096).decode(errors="replace")
+            _, marker, usage = tail.rpartition("RESOURCE ")
+            if marker and re.fullmatch(r"\d+(?:\.\d+)? \d+(?:\.\d+)? \d+\s*", usage):
+                user, system, rss = usage.split()
+                cost.update(cpu_s=float(user) + float(system), peak_rss_kib=int(rss))
+            cost.update(output_bytes=output_size, output_limit=output_limit, output_truncated=True)
+            raise CheckFailure(result.returncode, prefix, cost)
+        output = log.read(output_limit).decode()
+        text, marker, usage = output.rpartition("RESOURCE ")
+        if output_limit != DEFAULT_OUTPUT_LIMIT:
+            cost.update(output_bytes=output_size, output_limit=output_limit)
         if not marker or log.read(1):
             raise CheckFailure(result.returncode, output, cost)
         user, system, rss = usage.split()

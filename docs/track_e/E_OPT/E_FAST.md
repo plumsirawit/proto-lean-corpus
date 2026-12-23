@@ -118,3 +118,53 @@ No production grant or admission arises from measurement. Beginning
 at 00:38 UTC, 14,400 core-seconds reserved alongside 24,094 already
 charged. The combined E-Fast transition remains contingent on matched
 consumer verification and actual packed readback.
+
+## 01:05 UTC · Initial forward development result
+
+Zahedi confirmed the frozen shared plan without substitution. All eight source
+modules are now available in the independently built consumer environment;
+one development module overlaps Zahedi's separate native-runner development
+trial, all four validation modules are disjoint. Preserve all 21 validation
+claims for the matched full-path study. The consumer's separate F6 native
+runner comparison obtained 1.80× / 1.86× CPU throughput on two alternating
+rounds with 45 exact matches and six unresolved from 51 attempts, preserving
+the full live checks. No full-path transition decision follows.
+
+The first producer F1 whole-module development measurements completed
+all four modules, comprising 49 Bronze/Silver source candidate declarations.
+Both original/fresh prior replay and exact compiled type evidence were
+reconfirmed for all 49. In each paired round, all 49 original proof
+receipts and all 49 candidate projection receipts matched, and four
+complete outer-boundary streams matched. Both heavy modules fell back
+to the separate observers because the initial combined and original
+batch calls failed with the same source-local error. None of the heavy
+module claims was lost.
+
+| Source | Separate / combined wall R0 (s) | Separate / combined wall R1 (s) | Direct combined fallback each round |
+|---|---:|---:|---:|
+| Geometry, 18 claims | 157.40 / 158.31 | 157.01 / 156.77 | 1 of 2 modules |
+| Class-field, 31 claims | 193.35 / 193.76 | 190.31 / 190.76 | 1 of 2 modules |
+| Total summed module wall | 350.75 / 352.07 | 347.32 / 347.53 | 2 of 4 modules |
+
+The two light modules gained about 1.7–1.9× in this stage. Aggregate wall
+gain is negligible due to the fallback in both heavy modules. Partial
+per-call CPU sums are not a reliable efficiency denominator where a
+failed observer was unpriced. The common previously checked fresh-name
+calls total 345.85 measured CPU seconds and are preserved symmetrically.
+Full service charges: geometry 758 CPU-s (757.88 measured), peak 3.49 GB,
+wall 687.20 s; class-field 875 CPU-s (874.73 measured), peak 3.45 GB,
+wall 813.45 s. Both synthetic toolchain controls passed. Full receipts
+`8700d1844773f8e5c0af317ef7a321204102288e491023e1bacfb8bbbbd4ec35`
+and `cca2bc70b6203f3a6af9c12a007cc88f3c38efcf93a1971de568e942c846161c`.
+No verified data added to the student corpus.
+
+The matching batch and combined error suggests truncation at the prior
+1 MiB Python output read bound. The diagnostic successor will measure
+actual file bytes, exit status and charged resource time with the old
+bound, then compare both arms under the same explicit bounded
+multi-observer read cap (8 MiB). The existing 16 MiB sandbox output
+file limit, CPU, time, memory, isolation, exact output parsing and
+all independent verification remain unchanged. This is a correctness
+and capacity repair of the experimental multi-observer input range.
+Single-declaration production keeps its original limit. Re-run the
+same development modules, not the untouched validation modules.

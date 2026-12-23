@@ -2589,3 +2589,34 @@ core-seconds, under 128 core-hours and 24 concurrent cores.
 The new experimental checker pin is distinct and does not
 change the earlier role or consumer verification evidence.
 No new bulk acquisition, student training or scoring.
+
+### 01:08 UTC · E-Fast first measured result and follow-up
+
+Read E 3f5d649, D2 666f1e7. Zahedi verified the exact original joint
+plan and built all eight source roots without substitution, across
+204 modules. One development module overlaps the separate consumer
+native-runner development; all shared validation modules are disjoint.
+Native-runner local validation reported 1.80× / 1.86× CPU throughput
+for 45 matches / 51 attempts, six unresolved both rounds, no removed
+live check. The 1,439 H9 paired matches' ancestry has been byte
+verified across 1,028 project modules. All 11,693 additional positives
+remain pending final disposition. Frozen 3,965,111 admitted dense BPE,
+28,437 proofs. Consumer is at 130.34 shared CPU-hours, 9.66 to review.
+No permission change inferred.
+
+Both source-development forward pilots completed. Exact matches for
+all 49 original proof, candidate and prior fresh pairs and all four
+complete original-boundary streams in each round. The two short
+modules benefited, but on both heavier modules the original batch
+and combined full observer failed and both conservatively fell back
+to separate checks. Summed complete observer wall 350.75/347.32 s
+baseline versus 352.07/347.53 s combined; no aggregate speedup.
+Full charges 1,633 core-seconds. Cumulative E-Opt 25,727 seconds
+(7.146 core-hours), all reservations reconciled. The initial
+[E-Fast result](E_OPT/E_FAST.md) is posted before the requested
+08:00 CET reporting target. The current 1 MiB multi-observer
+Python read limit is a suspected capacity blocker; measure it
+directly on these exact development modules. Both experimental arms
+will use the same explicit bounded capacity for the correction
+while preserving all underlying sandbox limits. No change to
+existing production grants or validation membership.
