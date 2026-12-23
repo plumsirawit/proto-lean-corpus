@@ -3059,3 +3059,16 @@ review remain pending, with zero new admission. Internal consumer total
 remains 4,364,549 dense positions and 29,864 proofs. No new production
 worker or automatic successor commenced. Producer E-Opt 32,126 CPU-s
 settled and zero outstanding reservations. Programme C retains priority.
+
+**06:09 UTC · Second source audit preparation.** Reconciled the three
+historical ExactOverlaps compiled inventories. All 8,412 and 8,583
+earlier compiled objects match entries in the final 8,619-object
+inventory with identical compiler pins and zero missing or differing
+objects. All 338 original candidate source paths have corresponding
+compiled entries. This supports reusing one pinned dependency graph
+audit for the three role pairs after local artifact verification.
+Dependency rights remain pending. First-source supplemental transfer
+is complete; the consumer owns reciprocal receipt and independent
+review. Producer preflight measured 3.07 CPU-s and conservatively
+charged 12 CPU-s including the preliminary inventory probes. E-Opt
+32,138 CPU-s settled, zero active workers or reservations.

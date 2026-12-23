@@ -154,3 +154,23 @@ base and represent zero net corpus growth. Source and transitive dependency
 rights review, preservation of applicable notices in a release artefact,
 and an affirmative redistribution decision remain pending. All private
 package contents stay within the authorized private exchange.
+
+## 23 December · second source reconciliation
+
+Zahedi's [frozen ExactOverlaps source join](https://github.com/plumsirawit/learned-variable-recurrence/blob/e2f859d/reports/track_d2/e_opt/FALLBACK.md)
+reproduced the three previously offered role pairs, all at the pinned
+MIT source revision in the source register. Of 1,140 candidates and
+196 positive selections, 195 proofs were present in both role views
+and both frozen copies. The single lexical hold persists. Verified
+counts are 22,393 dense content positions, 11,750 answer positions
+and 11,945 supervised positions including EOS. Export-specific fresh
+Lean replay, release rights and notice review remain pending. Zero
+net corpus growth or redistribution clearance is recorded.
+
+Producer-side comparison of the three historical compiled inventories
+found that all 8,412 and 8,583 compiled objects from the two earlier
+environments exactly match entries in the final 8,619-object inventory.
+All 338 candidate source paths have compiled entries there. This
+supports a single dependency graph audit over the historical superset
+after verifying the pinned local artifacts. The consumer continues
+independent replay in the original environment.
