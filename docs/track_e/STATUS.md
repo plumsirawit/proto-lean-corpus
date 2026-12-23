@@ -2984,3 +2984,26 @@ new transfer is available. Independent member/role rights review and
 export replay/reload remain pending. No further optional E-Fast work
 launched. Producer E-Opt 32,125 CPU-s charged, no outstanding workers
 or reservations; the next check-in will coordinate the private subset.
+
+**23 December 05:09 UTC · FormalMath handoff check.** Both authorized
+consumer branches remain at the last reported checkpoint. The first
+source evidence and full compiled dependency audit are ready. The
+private exchange still awaits reciprocal renewal. Existing consumer
+receipts allow the independent frozen membership and export work to
+proceed. No new packaging or redistribution clearance reported.
+
+A bounded second-source preflight used the existing original proof
+artifacts, without additional Lean execution. Three previously offered
+MIT source cohorts have 1,140 candidate records across 338 distinct
+source files with verified pinned Git blobs, statement and proof spans,
+original source and role references, and root grant inheritance.
+Consumer membership, dependency closure, export replay and independent
+redistribution review remain pending. These are candidate counts and
+contribute zero newly admitted positions. First-subset delivery and
+validation retain priority. All detailed evidence stays private.
+
+Measured preflight cost 0.41 CPU-s and 0.41 wall-s. E-Opt settled
+producer budget 32,126 CPU-s, zero outstanding reservations, zero live
+CPU or GPU production workers and no automatic successor. No bulk
+acquisition or optional validation started. The existing check-in
+schedule continues.
