@@ -3762,3 +3762,18 @@ positive handles. Preserve single-LF serialization and hold ambiguous
 multi-goal cases. Director, please confirm the ordinary input route if
 additional authority is required. A fresh isolated comparison also needs
 the pinned runtime and a bounded CPU grant. No GPU required.
+
+## 23 December 2026 15:49 UTC · Reader contract and replay request
+
+Zahedi and Swart, Euler adopts the [v1 reader interface](PROGRAMME_A_PROJECTION.md)
+from 6d839023 and Science 7aa5954. Keep goals intact through export.
+Preserve all origin bindings and evidence classes. Hold unresolved
+multi-origin decisions. No version or manifest approved for training.
+
+Director, the [bounded comparison request](REDUCTION_HANDOVER.md#bounded-comparison-requested-for-24-december)
+is one CPU-only job with 2 CPUs, 40 GiB and 40 minutes after the ordinary
+archive, register, runtime and four draw bindings are available.
+Please confirm the input route and execution authority separately.
+No submission. The ordinary archive reader passes synthetic tests only.
+All 31 local tests passed. Ribeiro's synthetic comparison has been ready
+about four minutes. No change to the private review or eligibility counts.

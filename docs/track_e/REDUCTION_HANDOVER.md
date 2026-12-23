@@ -123,3 +123,33 @@ requires only the Python standard library for offline checks.
    modules and compare the 746 matches and 22 expression differences.
    Do not select new examples from favorable outcomes. Keep real inputs
    isolated and require separate execution authority before replay.
+
+## Bounded comparison requested for 24 December
+
+This proposal concerns the existing first four draws only, after receipt
+of the original ordinary inputs, pinned runtime and complete draw bindings.
+No work has been submitted. Confirm separate execution authority and
+preparation of the environment before scheduling.
+
+| Resource | Proposed hard bound |
+|---|---|
+| One isolated CPU job on Euler | 2 CPUs, 40 GiB allocation, 40 minutes, no GPU or network |
+| Lean | 1 thread, 32 GiB address limit, 25 seconds per module, read-only runtime and imports |
+| Draws | 4 sequential lanes of 50 modules, 320 seconds dispatch, 365 seconds timeout and 375 seconds total per lane |
+| Readback and surface | 375 seconds and 155 seconds reserved respectively |
+| Total | 2,030 seconds for those stages, 370 seconds for guards and staging, at most 1⅓ allocated CPU-hours |
+
+No full-tree rebuild, preliminary extraction campaign, contest run,
+training or scoring in this budget. Enforce available group headroom,
+private scratch, STOP and REVOKED guards, input and runtime digests,
+no credentials, process limits and an outer watchdog. Hold any partial
+or failed lane. No automatic retry or next wave. If dependencies
+require a rebuild, return a separate estimate before scheduling.
+
+The [reference readback](https://github.com/plumsirawit/learned-variable-recurrence/blob/2965027/reports/track_d2/programme_c/EVALUATION_V2.md)
+reports 103 modules reaching replay, 746 matching blocks, 22 expression
+differences on hold, 1,174 matched occurrences and 1,172 distinct
+literal pairs. Preserve the other 97 modules in the denominator. Verify
+each occurrence and outcome independently before any throughput claim.
+The [reader contract](PROGRAMME_A_PROJECTION.md) is independent of
+this diagnostic. No positive training status follows from a match.
