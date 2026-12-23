@@ -3336,3 +3336,47 @@ E-Fast performance target while preserving every quality gate. No
 Euler actions or new bulk production commenced. ClassFieldTheory
 attribution clarification and the next frozen source review can
 advance independently within the current scope.
+
+**23 December 12:13 UTC · Independent source review resumed.** The
+pinned ClassFieldTheory README explicitly credits OpenAI Codex for
+original code and Naganori Yamaguchi for mathematical direction and
+maintenance. It separately credits included adaptations from pi1
+and the Fermat's Last Theorem project. The source-specific NOTICE
+names 1,001 Lean paths. Zero of those paths or either nested pi1
+license/attribution directory are in the 652 reachable native files.
+Preserved the README blob and grant/NOTICE evidence. The existing
+acquisition is shallow, with only its pinned commit and declared
+parent identity locally available. Independent import and rename
+history across those paths has not been established. The scope
+evidence is available for independent review, with the source still
+outside the private candidate.
+
+Advanced the next original-proof cohort as requested by the consumer.
+The four native DifferentialGeometry role pairs in the frozen register
+are `differentialbreadth`, `privaterecovergeometrynative`,
+`privaterecovergeometryscale`, and `privaterecovergeometryvolume`,
+with their corresponding source roles. Producer verified 5,746
+original candidate slices across 866 source files and preserved the
+Apache-2.0 LICENSE, root NOTICE and source-specific attribution.
+All earlier compiled inventories reconcile to the final breadth
+inventory. The 9,135 external package objects match the ClassFieldTheory
+environment exactly with identical compiler pins. Traversing actual
+compiled imports of the 866 roots reached 1,246 native and 6,329
+external modules. The audit reused 5,321 matching external graph
+entries and checked 1,008 additional external modules. Final local
+readback verified all 7,575 compiled and source identities, with zero
+unresolved import edges or source paths. All reachable native files
+are outside the root notice's external adapted-source directories.
+Applicable native metadata consists of the root grant and notice.
+Source-specific credits and all external dependency grants and
+notices are retained.
+
+The two bounded audit slices, source preflight and packet readback
+cost 124.13 CPU-s (excluding preliminary metadata probes). Private
+evidence is ready for Zahedi's independent frozen-member
+reconciliation and rights review as capacity permits. Candidate
+counts represent zero new admitted or redistribution-cleared rows.
+Producer E-Opt 32,834 CPU-s settled, no active workers, reservations
+or automatic successor. The new geometry intake remains separate
+from the three-source private candidate. No new bulk acquisition,
+student training or Euler activity initiated.

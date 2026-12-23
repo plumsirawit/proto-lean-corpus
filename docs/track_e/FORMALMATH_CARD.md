@@ -325,3 +325,34 @@ archived source inventory's notice-listed paths. The audit verified
 repository's other third-party attribution questions are preserved,
 and independent scope and rights disposition remain required before
 any source-specific export. The producer has completed this evidence review while preserving the hold.
+
+## 23 December · subsequent internal admission and source evidence
+
+The second [H9 geometry intake](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cc03c2/reports/track_d2/e_opt/REUSE.md)
+registered 1,769 additional internal proofs and 553,518 dense positions.
+The separately registered internal candidate now contains 4,918,067
+dense positions and 31,633 proofs. The three-source private review
+candidate remains frozen at 1,289 pairs. Its final redistribution
+review is pending.
+
+For ClassFieldTheory the pinned README declares original-code authorship
+by OpenAI Codex, with Naganori Yamaguchi directing and maintaining the
+library, and identifies its credited upstream adaptations. None of the
+652 reachable native paths intersect the 1,001 explicitly listed
+third-party paths or the nested pi1 license scope. The local history is
+shallow and import/rename history has yet to be independently
+established. The source remains held pending independent scope and
+rights review.
+
+Four original-proof DifferentialGeometry cohorts have producer-side
+source provenance for 5,746 candidate records. The 866 candidate
+source modules' dependency graph covers 1,246 native and 6,329
+external modules. All 7,575 identities and source evidence match on
+local readback, with no unresolved import edges or source paths.
+The original root NOTICE records several adapted external libraries.
+The audited reachable native paths are exclusively outside those
+external directories. Preserve the original root and applicable
+dependency notices, authors, revisions and attribution metadata.
+Independent frozen membership, fresh export replay and rights review
+remain pending, and no geometry candidate has been added to the
+three-source private review package.
