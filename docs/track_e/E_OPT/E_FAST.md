@@ -850,3 +850,44 @@ the unchanged 16 MiB file safety limit, retaining exact original
 receipt bytes, output expanded bounds, and all existing proof checks.
 The earlier native module artifact remains unchanged. No new role
 or proof admission through this development comparison.
+
+### 04:40 UTC · Native compact development and independent raw holdout
+
+The opt-in encoded reader now permits a 12 MiB wire bound, still below
+exactly the same 16 MiB sandbox file limit and with the same 16 MiB
+per-decoded-record / 64 MiB whole-decoded-response bounds. Compare 8
+and 12 MiB on the one previously held packed batch, with exact old
+receipt equivalence required. The matched current development arms
+both use the same 12 MiB packed batch collector. For original single
+fallback and independent fresh-name checks, compare interpreted and
+new twin-built compact native runners at identical bounds. Build
+records pin the exact trusted source, encoder, compiler and twin
+binary hashes; the earlier unencoded native artifact retains its own
+implementation. Every request remains in a fresh isolated sandbox.
+Twenty focused Python tests passed. Run twelve synthetic independent
+name/module/negative controls before the two alternating complete
+38-claim rounds. Measure actual whole-arm cgroup CPU and elapsed,
+complete byte-exact prior receipts, all unresolved cases, decoder cost,
+common build, fixture and pre/post environment work. Four CPU cores,
+32 GB, 18-minute cap, zero GPU. This is development only.
+
+While the native development service runs, froze a separate source-only
+raw validation workload, before seeing new native results. All prior
+producer development/validation paths, the original shared 21-claim
+holdout, the 256-claim practical roster and these 8 raw development
+modules are excluded. Within geometry and class-field, use all four
+prefix-length quartiles of previously held and no-held source-local
+batch history, one whole module (1–32 original proposals) per cell by
+fixed salted path digest. Membership depends solely on that old local
+history, not on any new compact proof success, screening or protected
+results. No Lean request executed in planning. The frozen independent
+16 modules have 92 raw proposals, geometry 56 (38 held-stratum / 18
+control), class-field 36 (28 / 8). Include every original proposal in
+each selected module, including unresolved cases. Plan commitment
+`92f3572b70352bbdf307309b2dca244039eb1be69f5c86b1d113d0ae666e0c3e`,
+metadata-only planning receipt
+`7e97338d83efb9d639533088c20ba7e5750c695bcdf4844d65737730f5b02ab5`.
+Measured 3.305 CPU-s / 3.308 wall-s, four charged core-seconds.
+Keep this cohort untouched until the implementation and paired
+comparison have been fixed using the development results. The separate
+256-claim practical-shard hold remains in force.

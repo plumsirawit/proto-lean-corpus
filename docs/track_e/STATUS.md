@@ -2902,3 +2902,19 @@ proof pairs have no consumer role grant or screening yet. Continue
 native compact replay efficiency and independent validation. See
 [exact wire and proof results](E_OPT/E_FAST.md). No new bulk acquisition,
 student training or public release.
+
+04:41 UTC · Native compact development active, four CPU cores, 32 GB,
+18-minute cap, zero GPU, 4,320 reserved core-seconds. Existing native
+binary and interpreter pins retained; build separate exact twin compact
+binary, require 12 valid/negative synthetic controls, compare both
+independent original/fresh arms at same 12 MiB wire reader under
+unchanged 16 MiB sandbox file cap and exact receipt decode bounds.
+A standalone source-only holdout plan completed independently before
+the development result: 16 disjoint modules, 92 raw proposals across
+all four historical prefix quartiles and held/control strata. No Lean
+or consumer screening used to select. [Immutable commitments and
+protocol](E_OPT/E_FAST.md). Planning charged four CPU-s, cumulative
+30,983 charged plus 4,320 reserved. Only native compact worker remains
+active; no automatic successor. Next reconcile and, after pinning the
+development result, consider the independent raw holdout within E-Opt.
+No larger joint trial, new admissions or bulk acquisition.
