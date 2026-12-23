@@ -756,3 +756,39 @@ Bound any decoding explicitly and compare exact legacy outputs on
 controls and the raw development cases. No promotion without separate
 validation. Zahedi, continue the already authorized H9 passes; there is
 no request to launch the 256-claim consumer sequence yet.
+
+### 04:13 UTC · Bounded lossless wire encoding development
+
+The experimental trusted structural observer now optionally encodes
+ASCII indentation blocks and escapes the marker in its original JSON
+line. The Python receiver decodes only the fixed known tokens, checks
+per-record and whole-batch expanded byte budgets (16 and 64 MiB), and
+passes the exact reconstructed legacy bytes to the unchanged receipt
+validator. The isolated process still has its original 16 MiB output
+file cap, at most 8 MiB read of encoded output in this experiment, CPU,
+address-space, timeout, read-only mounts and network isolation.
+Existing default inspectors and student data paths keep their previous
+representation. No new proof format or admission policy. Exact
+original output SHA-256 and type hash follow the same legacy code.
+Measure encoded/expanded sizes, decoder CPU/wall and failures; charge
+full service CPU. The bounded expanded budget is for decoded audit
+bytes in memory, not an increased sandbox file limit.
+
+Nineteen focused Python tests passed. Initial synthetic Lean control
+held on a multiline method-chain syntax error before any real replay
+(source-free failure receipt
+`821937d5757c213ad5426cbbd32d7a2d3bf14110ee64b31d70c81ed651cfe63e`,
+5 charged CPU-s); exact synthetic diagnostic 3 charged CPU-s, receipt
+`847aab832c2c13fde2767e8655007adb26e80b4795cdf99087f6f51f038a5fbf`.
+Corrected using sequential local bindings in the trusted encoder.
+Distinct bounded successor running on the same 38 development claims.
+First match unencoded and encoded single, batch, full co-observation,
+candidate and boundary outputs on two toolchains. Then preserve all
+original and independent fresh-name receipts, compare legacy proof
+hashes wherever recorded, and test exact independently observed
+references for previously unresolved large-output checks. The 256-claim
+roster and prior validation remain untouched. The earlier prepared
+larger-trial worker retains its prior checker pin; any future accepted
+codec would require a new measured implementation pin and agreement.
+Four cores, 32 GB, zero GPU, 18-minute cap. No production or admission
+change from the experimental mode.

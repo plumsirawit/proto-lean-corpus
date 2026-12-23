@@ -2862,3 +2862,18 @@ sensitivity](E_OPT/E_FAST.md) support deferring the 256-claim expense
 until raw preparation/replay cost can be removed measurably. Test a
 bounded lossless compact verifier output without weakening sandbox or
 changing receipt identities. No new admission, GPU or bulk acquisition.
+
+04:13 UTC · Implemented optional lossless trusted-output encoding with
+strict decoded record limits, exact reconstructed legacy receipt
+bytes, the original 16 MiB sandbox file cap and no isolation change.
+The first synthetic control failed at Lean driver syntax before real
+source checks, charged five CPU-s; bounded synthetic diagnosis charged
+three CPU-s. Corrected and launched distinct same-cohort development
+successor after 19 focused Python tests. Four cores, 32 GB, zero GPU,
+18-minute cap, 4,320 reserved; E-Opt 30,143 CPU-s charged before
+launch. The worker requires exact two-toolchain fixture output and
+all available legacy proof references, tests the original/fresh large
+outputs and records decoded/encoded byte sizes and actual costs.
+[Experiment](E_OPT/E_FAST.md). No automatic successor. Next reconcile
+complete private receipts and independently coordinate useful progress.
+No new bulk work, student training, or admission.
