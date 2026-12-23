@@ -23,11 +23,12 @@ def driver(text: str) -> str:
     if text.count(main) != 1:
         raise ValueError("compact observer template drift")
     packer = '''
-private def tePackOutput (s : String) : String :=
-  (((((s.replace "~" "~0").replace (String.ofList (List.replicate 256 ' ')) "~a")
-    .replace (String.ofList (List.replicate 64 ' ')) "~b")
-    .replace (String.ofList (List.replicate 16 ' ')) "~c")
-    .replace (String.ofList (List.replicate 4 ' ')) "~d")
+private def tePackOutput (s : String) : String := Id.run do
+  let s := s.replace "~" "~0"
+  let s := s.replace (String.ofList (List.replicate 256 ' ')) "~a"
+  let s := s.replace (String.ofList (List.replicate 64 ' ')) "~b"
+  let s := s.replace (String.ofList (List.replicate 16 ' ')) "~c"
+  return s.replace (String.ofList (List.replicate 4 ' ')) "~d"
 '''
     expressions = (
         '"TRACK_E " ++ obj.compress',
