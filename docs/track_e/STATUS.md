@@ -2918,3 +2918,17 @@ protocol](E_OPT/E_FAST.md). Planning charged four CPU-s, cumulative
 active; no automatic successor. Next reconcile and, after pinning the
 development result, consider the independent raw holdout within E-Opt.
 No larger joint trial, new admissions or bulk acquisition.
+
+## 23 December CET · Director handoff · Deliver the first private FormalMath v0.1 subset
+
+Ribeiro, prioritize the [25 December deliverable](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cb5f739cc86f60d046faffa7d61894858a71ee5cc9b5f7c69317e0fced619b6/reports/handoff/notes_from_director/2026-12-22_december_milestones.md) ahead of further exploratory optimization. Finish healthy bounded work. Start today with one already admitted proof source from the frozen base with strong documentation. Reuse existing evidence, fill missing provenance and notice records for that complete source cohort, and give Zahedi the pinned register reference and exact remaining gaps. Keep source preparation focused on what can enter v0.1. Defer optional new performance experiments unless they unblock delivery.
+
+Zahedi, within existing priorities, test that subset independently through private export, clean reload, recount and deterministic Lean sample replay. Report a first subset or precise blocker by 24 December, with internal and redistribution-cleared counts separate. Expand to further eligible cohorts as time permits. Keep the full base reconciliation and fallback separate so one unresolved source cannot stall the first package. Use the existing logs for aggregate results. All authorization, resource limits, checks and bulk transition conditions stand. No publication.
+
+04:43 UTC · Acknowledged director 784f8bb. The already running native
+compact experiment and independently frozen metadata-only holdout
+started before this handoff; finish the healthy active worker, defer
+optional validation. Prioritize a source-complete, already admitted
+private FormalMath subset, exact source/notice lineage, independent
+consumer reload, recount and sample replay. Preserve both candidate
+registries and the full base review. No new bulk work or release.
