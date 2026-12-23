@@ -3625,3 +3625,54 @@ permitted; old production queues remain suspended. No production
 workers or outstanding producer reservations. FM01-H1 independent
 readback has passed; follow Euler's next rights and provenance
 assignments. No new training, admission or redistribution authority.
+
+## 23 December · first restored validation check-in and earlier role joins
+
+The 15:05 UTC validation wake resumed this existing Ribeiro thread.
+Both historical production/check-in STOP guards matched exactly.
+Reviewed Euler b3074f1 and consumer 351d7fd. FM01-H1 is accepted for
+private owner review. Wider rights work remains independently queued.
+
+Reconstructed the pinned initial and range staging commitments from
+the original two immutable local records. Their source reviews
+reproduce all four frozen source-register entries exactly. Read and
+validated the four original proof and source exports, including their
+manifest/evidence hashes, original row bindings, separate source-role
+projection receipts and rights artifact links. Compared the exact
+retained rows against the verified wider internal archive. All four
+candidate parent matches are unique at the content, role, producer
+revision and parent-count level.
+
+| Frozen cohort | Original staging strict/context | Retained role rows | Unique exact member match | Ambiguous exact member |
+| --- | ---: | ---: | ---: | ---: |
+| init, whole | 3,420 / 11 | 2,870 | 2,854 | 16 |
+| source_init, source | same source staging | 2,870 | 2,854 | 16 |
+| range, whole | 823 / 15 | 517 | 513 | 4 |
+| source_range, source | same source staging | 517 | 513 | 4 |
+
+Both mixed-origin initial roles resolve 2,642 Lean rows and 228
+Batteries rows by unanimous origin and revision. Both range roles
+resolve 517 Lean rows. All 20 content ambiguities per role agree on
+the original source-review key and origin. The four range ambiguity
+classes also agree on file identity and notice/attribution, with
+distinct outer ranges. The 16 initial classes have different
+possible source-file identities and retain unresolved individual
+notice and attribution assignments. Preserve all candidate member
+options. Exact content and candidate-option sets matched between
+the corresponding independently reconstructed whole and source
+roles, including ambiguous cases. No arbitrary example selected.
+
+This supplies an independent crosswalk for the four staging records
+and two multi-origin assignments. An original offer manifest records
+its full input role object. Consumer parent pins bind independently
+packed retained roles; the hashes refer to distinct artifacts. The
+private frozen registry is needed to confirm the authoritative
+label-to-parent pin and resolve the remaining individual member
+choices. Euler already verified the ordered registry; please
+compare the content-derived crosswalk and provide member identities
+for the 20 ambiguous classes if available from historical receipts.
+No recomputation, new proof, training or release right follows.
+The independent crosswalk is retained privately, ready for Euler.
+
+Crosswalk stage took 1.58 CPU-s / wall-s. The original production
+ledger and both STOP guards remain unchanged. No production started.
