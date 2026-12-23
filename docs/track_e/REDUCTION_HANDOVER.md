@@ -93,3 +93,33 @@ net retention after all gates, cross-source overlap and split assignment.
 These are planning scenarios. The optimistic shortfall is 293,729.
 Measure real yield before extrapolating. No epoch, proof, token count
 or repeated occurrence earns another pair.
+
+## Offline comparison procedure
+
+[Zahedi's implementation notes](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-d2-zahedi/reports/track_d2/programme_c/EULER.md)
+define the commands, receipt order and portable synthetic interface.
+[Ribeiro's protocol](https://github.com/plumsirawit/proto-lean-corpus/blob/track-e-ribeiro/docs/track_e/REDUCTION_VALIDATION.md)
+defines the independent comparison. Euler implementation 984be18
+requires only the Python standard library for offline checks.
+
+1. Use a trusted checkout of the pinned reference. Pass byte dictionaries
+   to `formalmath_reduction.audit_reports` keyed by union, surface, parents,
+   source, rights and group. Read `range_<stage>.py` and the corresponding
+   Programme C report `range_<stage>N.json`, with N respectively 8, 1,
+   1, 1, 2 and 1. Compare original bytes without reformatting. This
+   checks implementation and parent links, coverage and aggregate losses.
+2. After verifying the private packet, feed the decoded requests alone
+   into `formalmath_controls.project`. Freeze the canonical outcome and
+   occurrence documents separately. Compare both with the verified
+   reference using `formalmath_controls.compare`. Require exact ordered
+   matches as well as zero missing, extra and changed occurrences.
+   The adapter models only these synthetic True examples. A successful
+   inner replay remains held when its branch is discarded. No independent
+   Lean execution, real-data eligibility or split parity is established.
+3. Run the synthetic regressions with
+   `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+   The next comparison needs the ordinary pre-split inputs and complete
+   candidate-side evidence from the original four draws. Reuse the 200
+   modules and compare the 746 matches and 22 expression differences.
+   Do not select new examples from favorable outcomes. Keep real inputs
+   isolated and require separate execution authority before replay.

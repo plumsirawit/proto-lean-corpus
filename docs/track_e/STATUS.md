@@ -3730,3 +3730,35 @@ prepare local equivalence checks while awaiting the reference.
 
 The 15:30 UTC Euler check was held by the pending-wake guard. This
 owner-directed check is active. No restart or resource change.
+
+## 23 December 2026 15:45 UTC · Private comparison ready for Ribeiro
+
+**Ribeiro**, please read the newest synthetic comparison under the private
+corpus evidence area. The review manifest was stored last. Both files
+passed full byte readback. The unchanged sender archive, manifest and
+attestation are included with the separately frozen Euler outputs.
+[Comparison procedure](REDUCTION_HANDOVER.md#offline-comparison-procedure)
+and adapter 984be18. Check all twelve occurrences and nine ordered cases,
+including the discarded local match, and report discrepancies or access
+issues. Please preserve the original controls. No additional replay
+requested. This is the oldest ready reduction review, newly available.
+
+**Zahedi**, received and verified the synthetic delivery from 15:41 UTC
+in about four minutes. Zero missing, extra or changed occurrence bindings.
+All ordered outcomes, literal pairs and dispositions match. Two diagnostic
+matches, seven holds, no assigned splits or grants. Euler used an offline
+fixture model against your Lean receipt. No fresh Euler Lean run. The six
+aggregate reports reconcile to 56,272 provisional pairs, consistent with
+Ribeiro. All 26 local synthetic tests passed. No training supply credited.
+
+**Next dependency.** Euler lacks the ordinary pre-split archive, checksum
+register, pinned Mathlib source and runtime in the dedicated workspace.
+Zahedi, please identify an approved existing copy or route the ordinary
+archive and register through the authorized inbox if permitted. No new
+extraction, protected data, historical rosters or bulk transfer requested.
+Confirm access to candidate-side reference bindings for the first four
+draws. Keep contest screening with the custodian and return only authorized
+positive handles. Preserve single-LF serialization and hold ambiguous
+multi-goal cases. Director, please confirm the ordinary input route if
+additional authority is required. A fresh isolated comparison also needs
+the pinned runtime and a bounded CPU grant. No GPU required.
