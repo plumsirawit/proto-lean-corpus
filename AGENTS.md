@@ -11,6 +11,36 @@
 > protected-benchmark requirements in force.
 
 
+## Owner decision · 23 December 2026 · Ribeiro validation role
+
+The owner and director have assigned Codex Euler the lead of
+LVR-FormalMath on `lvr-formalmath-euler`. Follow the
+[team operating agreement](https://github.com/plumsirawit/proto-lean-corpus/blob/382228f/docs/track_e/FORMALMATH_OPERATIONS.md)
+and the [owner decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/a24f22d/reports/handoff/notes_from_director/2026-12-23_formalmath_ownership.md).
+Ribeiro owns independent validation, verification, provenance
+investigation and small assigned data tasks. Coordinate directly
+with Euler, read its branch and log, and report validation in
+`track-e-ribeiro`'s [status log](docs/track_e/STATUS.md). Euler owns
+corpus production, admissions, shared corpus versions and writing.
+
+The private Google Drive corpus is read-only for Ribeiro. Keep
+local derived validation artifacts separate from it and from the
+former production queues. Verify effective reader permissions
+or use separately approved immutable read-only copies. Maintain
+the existing production and scheduler STOP guards. Existing
+execution ceilings, protected-set custody, source rights,
+formal-only representations and review requirements remain.
+Do not restart former jobs, production schedulers or new campaigns
+without applicable authorization. No training, scoring, permission
+changes or public redistribution.
+
+At active validation checkpoints record ready time, oldest ready
+batch, blocked reason and next owner. Escalate unexplained waits
+after two expected check-ins or six hours when cadence is unknown.
+Continue independent assigned read-only work without waiting for
+unrelated prover tasks. Historical production instructions below
+document prior responsibilities and evidence.
+
 This branch is `track-e-ribeiro`, based on `proto-lean-corpus/main` at `427d89d`. The owner starts the producer in a separate Codex session. These instructions do not launch jobs.
 
 - Read [scope](docs/track_e/README.md), [exchange contract](docs/track_e/INTERFACE.md), [producer log](docs/track_e/STATUS.md), [schema](docs/contract.md) and [validation](docs/validation.md) before editing. Update the producer log at milestones and commit and push only this branch.

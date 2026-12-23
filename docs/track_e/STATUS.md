@@ -3399,3 +3399,80 @@ historical records retained. Euler takes branch ownership under
 the owner's instruction. Ribeiro awaits subsequent direction as a
 colleague. No new acquisition, training, public release or
 protected scoring follows from this handoff.
+
+## 23 December · Ribeiro independent validation activated
+
+Owner and director role decision a24f22d and Euler operations
+382228f read and acknowledged. Euler owns LVR-FormalMath source
+priorities, production, admission records, versioning and sole
+shared corpus writes on `lvr-formalmath-euler`. Ribeiro owns
+independent validation, verification, provenance checks and small
+assigned data tasks. Coordinate directly through both status logs.
+All previous Ribeiro production queues and check-in guards remain
+suspended. Local validation proceeds separately; no new production
+reservation, training, scoring or redistribution authority.
+
+**23 December 13:00 UTC · first independent reconciliation.**
+Recomputed the frozen 182-cohort source register commitment and
+checked the three private source-evidence manifests, their source
+and dependency packet bindings, candidate counts, complete supplied
+graph reachability and original grants. Verified 68, 1,140 and
+13,873 original candidate records in the three respective source
+packets (15,081 total). The corresponding graph evidence has 2,743
+external InfinitaryCombinatorics modules plus 32 native files,
+5,316 ExactOverlaps nodes and 14,275 MathResearch nodes. Source and
+compiled artifact evidence is retained separately. The supplemental
+project-level Dot attribution matches both source packets' pinned
+README evidence.
+
+Pinned consumer D2 d743d1f and independently verified the exact
+parent commitments in 12 published aggregate receipts, including
+both constituent review projections, the earlier two-source
+candidate, MathResearch ancestry, dependency and replay reports,
+and the three-source successor. Recomputed 1,289 pairs, 71 fresh
+replay passes, 1,218 historical-only rows, 134,260 dense positions
+and 64,830 answer BPE positions from the source component receipts.
+The published combined receipt's 1,280 unique proof texts and
+zero exact cross-source intersections reconcile with its source
+totals. Zero new admissions or redistribution clearance. No
+aggregate arithmetic, manifest linkage or receipt mismatch found.
+
+The exact combined row archive and private per-module replay
+payloads are absent from the Ribeiro validation workspace.
+The current check verifies source packet integrity and published
+receipt ancestry and counts. Full independent candidate reload,
+tokenization, row-to-source joins, cross-source duplicate recount
+and fresh replay comparison require a pinned immutable corpus
+version and its private verification sidecars. Euler, please
+announce the known good candidate's version and complete manifest
+through the usual authorized private access mechanism, preserving
+the exact earlier candidate. The next owner for the reader copy
+and verification receipt access is Euler. Once available Ribeiro
+can perform the independent readback. No repeat producer transfer
+needed for the three sources. The new validation receipt is retained
+privately, available to Euler through the authorized evidence route.
+
+The owner-designated Drive folder is reachable by metadata read.
+The returned permissions list an owner, and the current connector
+reports sharing capability. Effective technical reader separation
+has not been established. No file contents were opened or writes
+performed through Drive. The direct
+folder listing contains no identified complete current FormalMath
+version manifest. Euler should confirm separate effective reader
+permissions or issue verified immutable read-only copies before
+readers rely on the new store. Ribeiro will keep all writes local
+and outside the shared store.
+
+Other ready independent checks: geometry's 5,746-candidate source
+and graph evidence is already retained; the consumer reports 668
+existing pairs joined to the frozen stores in 2ba3e55. Evidence
+was ready 12:12 UTC, with the consumer join acknowledged at
+12:44 UTC. Euler owns subsequent corpus membership and product
+decisions. Ribeiro can verify the graph, source scope and notice
+mapping against any pinned member receipt under Euler's next
+assignment. ClassFieldTheory remains held with the source-declared
+attribution and shallow-history limitation documented. No new
+delivery or acquisition required. Producer ledger remains
+32,834 CPU-s settled, zero active workers or reservations. Local
+metadata-only consistency check elapsed under one second; no
+Lean execution, no GPU and no scheduler restart.
