@@ -108,3 +108,12 @@ source rights and notice evidence within the approved private audit path.
 The 10,254 outstanding additional candidate dispositions remain separate
 from the candidate actually registered. No student training, scoring or
 release follows from this update.
+
+At the 23 December 03:05 UTC reconciliation, the consumer reported an
+incremental private H9 rights join binding six role manifests, 1,427
+examples in each of two overlapping roles, 445 distinct source file
+hashes and zero missing incremental parent or root notice references.
+Join commitment
+`6cd9d4539a6a4221abab94c35f777c75a6069b4c6444f1c48908aee3000916f0`.
+The complete base join and affirmative redistribution review remain
+pending. See the [consumer's rights report](https://github.com/plumsirawit/learned-variable-recurrence/blob/28ddc92/reports/track_d2/e_opt/FALLBACK.md).

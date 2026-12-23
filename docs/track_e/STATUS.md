@@ -2743,3 +2743,27 @@ charged; preserved failure receipt
 Distinct corrected worker active at the same one-core, 8 GB, 25-minute
 bounds and identical frozen input. Cumulative E-Opt 28,274 CPU-s plus
 1,500 reserved. No other new job, no GPU or bulk corpus launch.
+
+### 03:05 UTC · Inventory result and incremental rights join
+
+E 3ebaa76, D2 28ddc92 confirm the joint hold decision. The corrected
+inventory comparison matched the complete frozen geometry (164,515)
+and class-field (130,443) file maps across each of 12 measurements.
+Total CPU 171.316 s reference, 103.178 s scandir with original hash,
+123.936 s scandir with reusable buffer. Select the faster original-hash
+variant, retain all byte and path checks, and cross-check a separate
+InfoGeometry library. See [development result](E_OPT/E_FAST.md).
+Successful study 399.17 CPU-s, 399.37 wall-s, 233 MB peak, 400 charged.
+Cumulative E-Opt 28,674 CPU-s (7.965 core-hours), no reservation after
+reconciliation. No new bulk production or admission from the result.
+
+The [candidate rights join](FORMALMATH_CARD.md) accounts for six role
+manifests and 445 distinct file hashes, zero missing incremental parent
+or root notice references. H9 candidate remains 4,364,549 dense BPE
+and 29,864 proofs; 10,254 additional positives still unresolved. Zahedi
+is reconstructing the remaining geometry coverage: 985 reusable
+modules, 783 to compile, 2 unresolved dependency paths among 1,896
+build-held examples. Consumer shared 130.61 CPU-h settled at last
+update, 3,325 CPU-s reserved, 8.46 CPU-h before shared review after
+reserve. No GPU. Coordinate independent representative-shard validation
+and measured common preparation costs without delaying H9 admission.

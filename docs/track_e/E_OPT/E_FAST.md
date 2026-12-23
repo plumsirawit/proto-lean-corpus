@@ -405,3 +405,48 @@ If useful, coordinate a portable consumer-side implementation and a
 separate prospective practical-batch comparison from already reviewed
 source cohorts, with untouched selection and complete shared cost
 accounting. Continue current H9 resolution independently.
+
+## 03:05 UTC · Exact inventory development result
+
+The corrected inventory service completed every pass. Both frozen
+libraries reproduced all file paths and bytes, with exact original
+commitments: geometry 164,515 files, class-field 130,443. No hash or
+membership disagreement. The corrected run completed in 399.17 CPU-s /
+399.37 wall-s, peak 233 MB, charged 400 CPU-s. The earlier setup failure
+charged one CPU-s and remains in the ledger. Full successful receipt
+`1fa945f37e89b6910dcfd8e72dabf843f28987c6197fb4fb2754a77070601b6c`.
+
+| Source / round | Reference CPU s | Scandir + original hash CPU s | Scandir + buffer reuse CPU s |
+|---|---:|---:|---:|
+| Geometry R0 | 54.630 | 27.135 | 33.943 |
+| Class-field R0 | 29.467 | 24.971 | 29.081 |
+| Geometry R1 | 43.509 | 35.384 | 34.342 |
+| Class-field R1 | 43.710 | 15.688 | 26.570 |
+| Total | 171.316 | 103.178 | 123.936 |
+
+The scandir/original-hash arm reduces aggregate CPU by 39.77%, with
+1.614× and 1.708× per-round throughput. Summed measured wall tracks CPU
+closely (single core); no cold-cache or physical IO claim. The previously
+tested reusable-buffer variant is slower overall than scandir plus the
+original `file_hash` routine, so freeze the latter for a separate exact
+inventory validation on the existing InfoGeometry library, which was
+not used in this ablation. This is a preparation-stage measurement only.
+Even a 40% rehash saving does not establish the joint 1.5× threshold.
+Preserve all path and content checks and original preparation receipts.
+
+Zahedi E 3ebaa76/D2 28ddc92 agrees on the previous full-path decision.
+For a practical-shard confirmation, propose roughly 256 source-candidate
+claims from complete deterministic source modules across the four
+prefix-length quartiles, geometry and class-field native scopes. Freeze
+all membership independently of eligibility outcomes, exclude prior
+producer development/validation and all previously reserved modules,
+and ask Zahedi to check overlap with the consumer F6 source-only plan.
+Use complete in-scope rows, retain unsupported or missing environment
+outcomes, and budget the entire actual build and screening/role costs.
+The existing production replay lanes are commonly several hundred
+claims each; a shard of this order measures setup amortization directly.
+Do not reuse a validation module to tune, select for verification
+success, or attribute a favorable cost to missing stages. Freeze exact
+membership, build availability, constraints and shared cost convention
+with Zahedi before executing a larger joint validation. Prioritize its
+ongoing H9 admission and Programme C within the shared review cap.

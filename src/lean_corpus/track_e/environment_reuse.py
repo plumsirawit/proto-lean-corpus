@@ -34,7 +34,7 @@ def check_inventory(base, roots, expected, guard):
     return dict(library=digest(actual), count=len(actual))
 
 
-def check_inventory_scandir(base, roots, expected, guard, *, reuse_buffer=True):
+def check_inventory_scandir(base, roots, expected, guard, *, reuse_buffer=False):
     """Experimental exact inventory rehash with fewer per-entry filesystem calls.
 
     Retain the full path set and content SHA-256 checks, including detection
