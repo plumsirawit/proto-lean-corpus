@@ -2683,3 +2683,15 @@ No confirmed increase over 3,965,111 admitted dense BPE and 28,437
 proofs. Shared consumer 130.44 CPU-h settled at latest report, at most
 385 CPU-s reserved, no GPU. Bulk production remains held pending
 verified backlog dispositions and the joint threshold.
+
+02:09 UTC · The integrated frozen joint producer validation is running.
+Four CPU cores, 32 GB, zero GPU, 20-minute service limit and 4,800
+core-seconds reserved (27,404 charged prior). Both complete arms over
+all 21 claims, both orders, exact prior bindings, all fresh-name checks,
+unchanged driver/Lean pins and joint source scope. Record actual whole-arm
+CPU/elapsed time, common setup/rehashes and equivalent private evidence
+serialization/readback. Independent role packing remains Zahedi's stage.
+Expected completion within 20 minutes. No automatic successor; on next
+check reconcile the complete paired results, consumer costs and H9
+registration before any transition. No bulk acquisition, student training
+or new grants.

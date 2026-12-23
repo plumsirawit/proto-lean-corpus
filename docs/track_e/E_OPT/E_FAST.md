@@ -288,3 +288,30 @@ observations, exact prior receipts and native build pin. Preserve all
 unresolved outcomes. Report matched setup and cost through final
 readback. No resampling or production transition before the full
 paired result and backlog decision.
+
+### Integrated producer validation launch · 02:09 UTC
+
+Pin the exact prior source-only joint plan and the twin-built native
+artifact from the successful development pilot. No new tuning on the
+four validation modules (21 source claims). Each round schedules all
+four independent modules at equal four-core limits, with complete
+baseline versus optimized arms serially timed at the service cgroup
+boundary. Reverse arm order and module/row order in round two. Run the
+same separate boundary, original batch and two candidate checks versus
+complete dual co-observation, and all independent fresh-name replays
+in both arms. Preserve fallback costs. Check exact previous original,
+fresh-name and compiled-type commitments and compare all semantic fields
+and whole boundary streams. Reproduce the producer's complete private
+semantic evidence package and digest after serialization and readback
+in each arm. This is producer audit evidence only; the actual role
+packing and readback is Zahedi's separately measured stage.
+
+Measure service CPU and real elapsed time per arm, common setup and
+final immutable environment rehash, synthetic controls, serialization
+and readback, and the previously measured twin-build expense separately.
+Report common costs explicitly and apply the same accounting convention
+in both arms; use the conservative full setup sensitivity alongside
+amortized reuse scenarios. No new production decision based solely on
+producer measurements. The original 11,693 consumer-positive backlog
+and InfoGeometry expansion0 validation remain separate. No admission
+or authorization changes.
