@@ -43,3 +43,16 @@ A meaningful reproducible improvement with unchanged proof evidence merits
 a separate-source validation. Conditional source and role admission,
 actual distinct dense positions, and end-to-end producer plus consumer
 cost remain independently measured.
+
+### 23 December 00:06 UTC · Failed start reconciled
+
+The first development worker froze the sample and completed its initial
+environment inventory but stopped before any Lean replay because the
+private driver omitted the module qualifier on `order_modules`. Preserve
+the held receipt `5f724f7daf8507533f000f49984832f9c05fdff3314371f7672a1de244a51652`.
+56.46 actual CPU seconds (57 charged), 56.48 wall, 335 MB peak memory,
+zero GPU, no completed arms. The corrected separately bounded worker
+uses the exact same immutable sample plan
+`59effbbf9e784f449c5ec22f80d8c87b07b5babd0e169f754d91dcf2a98ce826`.
+Static name analysis passed. No expired workload was replayed and no
+comparison semantics, policy or sample changed.

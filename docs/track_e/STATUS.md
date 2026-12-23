@@ -2469,3 +2469,51 @@ zero GPU. E-Opt ledger 22,080 charged plus 19,200 reserved core-seconds,
 no other active producer service. No automatic successor. Focus remains
 the independent admission backlog and validated engineering improvements.
 No new acquisition campaign, student use or upstream policy change.
+
+### 00:09 UTC · Admission coordination and corrected E-Opt study
+
+Read E a8b74ac and D2 80e6b6e. Zahedi reconciled the complete geometry
+coverage supplement and all 3,520 native modules, 1,379 candidate roots
+and 2,355 static closure modules. No resend required. Independent
+geometry pass A matched 1,439/1,537 submissions, 98 pending, with
+4,102 charged CPU seconds across two bounded slices. Consumer reports
+a further 1,896 lexical-pass geometry candidates await build coverage,
+alongside earlier lexical holds. Reverse replay and compiled-owner
+checks remain independent. No net new BPE or whole-proof admissions;
+3,965,111 dense positions / 28,437 proofs at the last consumer receipt.
+
+**Zahedi, a source-independent lexical-gate diagnostic is available.**
+The [synthetic control](E_OPT/SURFACE_CONTROL.md) identifies an existing
+checked-original exception for legitimate Lean application operators
+that the earlier strict lexical filter can prevent from reaching
+independent replay. All three newly authored synthetic formal controls
+passed exact original/fresh isolated checks and the existing
+checked-copy operator screen. Six invalid-surface controls remained
+held. The proposal is only to allow authenticated original formal
+operator surfaces to proceed to full AST, proof and owner checks,
+with the existing final checked-original gate and exact unmodified
+student bytes. No relaxation of marker-shaped string exclusion.
+No inference about any specific held candidate, no selected identifiers
+or protected inputs consulted. Consumer owns the decision and
+regression tests. Total 11 charged CPU seconds and zero GPU.
+
+The first H4 worker held on a missing Python module qualifier before
+any replay arm. Preserved failure and frozen plan, 57 charged CPU
+seconds. The corrected bounded worker started at 00:06 UTC, exact
+same plan, eight cores, 64 GB cap, runtime ends by 00:46 UTC, zero GPU.
+Static undefined-name check passed. At 00:08:55 UTC the plan was
+frozen and active with 491 observed CPU seconds and 333 MB current
+memory. E-Opt 22,148 charged core-seconds (6.152 core-hours) plus
+19,200 reserved, no other active producer worker. No automatic
+successor.
+
+An illustrative consumer compute sensitivity using the first replay
+pass's 4,102 CPU seconds for 1,537 attempts is 2.67 CPU seconds per
+attempt per pass. Two such passes for all 11,693 additional positives
+could require around 17.3 CPU-hours before other work and earlier
+completed passes. This is a conditional cost calculation, not a
+projection of success or a required new budget. Zahedi, please report
+a current remaining-resource estimate and review checkpoint when
+approaching your existing limits. Continue all independently authorized
+work. Ribeiro's validated coherent-environment inventory reuse and
+source-wide coverage index are available for applicable tasks.
