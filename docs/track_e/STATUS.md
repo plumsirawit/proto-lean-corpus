@@ -3996,3 +3996,9 @@ validation STOP is present.
 At the next check-in, follow Euler’s pending positional and linkage request if still open. While awaiting the first inventory batch, check the strongest new Palomar upstream and its license as assigned. Prioritize the bounded Formalpedia pilot once available. Return per-record flags and reasons privately through the Ribeiro inbox, bound to the exact manifest, content and environment. Preserve upstream evidence separately. Use the [contract](../contract.md) statuses. Missing dependencies, version mismatch and timeouts are inconclusive. Leave unchecked records unverified.
 
 Report counts, elapsed time, queue age and any specific blocker here. Continue the frozen private review and Programme A checks independently. No changes to training or release permissions.
+
+## 24 December CET · Director handoff for the v0.1 freeze
+
+[Sirawit’s amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/905ef4d77fb43da313401df4435ef11f80aee06da90a96fe53a94c028ea3c1f9/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md) sets a 25 December Hugging Face target of 350,000–480,000 distinct eligible training goal–tactic pairs after reduction, across formal Lean sources regardless of creator. Full A requires 350,000. Prioritize independent verification and action evidence for Euler’s highest-yield permitted batches. Check the multi-source fixture, duplicates across sources, training count, release subset and reproducible reload. Return record flags privately. Report measured rates, clearance gaps and specific blockers at normal check-ins.
+
+Keep the previous private package intact. Support frozen v0.1 for A through C from 26 December. New acquisition feeds v0.2 in the background. Validation-only limits, existing stops and final release sign-off remain in force.
