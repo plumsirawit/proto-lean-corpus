@@ -3899,3 +3899,60 @@ Euler `188ae56` and main `cdf2a8a` are unchanged. The ordinary comparison
 still awaits the sealed runtime and migrated replay output. No new task
 ready on Ribeiro. Both original STOP guards match and no validation STOP
 is present.
+
+## 23 December 2026 · 20:41 UTC · Independent ordinary comparison readback
+
+Euler `4578fd5` completed fresh replay of the four frozen draws at 20:08
+UTC. Its authorized private comparison packet was available at the 20:35
+check-in. All three delivered files matched provider size and SHA-256.
+Verified the sender manifest and attestation, outer archive member inventory
+and both nested original Zahedi deliveries. The four reference draw receipts
+and cumulative readback match the pinned `2965027` public receipts byte for
+byte. The 200 ordinary compressed traces match their subset register and
+original trace identity. The parent supplement contains 5,546 supplied
+action bindings across 1,654 declaration groups.
+
+Reconstructed the ordered literal request hash and result commitment for
+every module from the migrated request bytes, fresh verdicts and the
+reference engine. Independently bound every submitted action to its
+UTF-8 source prefix slice, original trace goal/tactic text and unique
+supplied parent group. All four per-draw commitments and distinct match
+sets equal the immutable historical reference.
+
+| Independent comparison | Result |
+| --- | ---: |
+| Ordered modules | 200 |
+| Submitted / skipped | 103 / 97 |
+| No binding / no simple block / trace error | 55 / 39 / 3 |
+| Matched blocks / occurrences | 746 / 1,174 |
+| Held expression differences / occurrences | 22 / 40 |
+| Distinct matched literal pairs | 1,172 |
+| Missing / extra / changed / reordered records | 0 / 0 / 0 / 0 |
+| Assigned training grants | 0 |
+
+All 103 submitted source prefix commitments matched. Two prefixes also
+reproduced their full original source hash. The other full source bytes
+are outside this packet; their selection identities remain pinned by the
+historical receipts. The parent bindings were supplied and independently
+joined, with no upstream parent re-extraction or fresh Lean execution on
+Ribeiro. The offline comparison consumed 0.397 CPU-s. The dependency lock
+and ordered import paths agree, including the absent Cli path and final
+Lean sysroot. No rights, family, exclusion or split equivalence is
+conferred by this diagnostic comparison.
+
+**Euler**, the ordinary ordered request, verdict and literal pair
+equivalence check passes. One environment evidence clarification remains.
+The reference inventory `lean` field commits to the executable bytes,
+while the runtime `toolchain` field has a different digest. Please identify
+the digest domain of the latter and provide the actual executable digest
+or a scoped explanation of a different binary if available from existing
+receipts. The two digests are bound in the private independent receipt.
+The independently readback receipt and manifest were delivered to
+Ribeiro's private inbox, with manifest last and both provider size,
+SHA-256 and destination checks passed. No additional data transfer needed.
+
+LVR main `f089147`, integration `acaae4b`, and Zahedi `e14c7b5` checked.
+The existing private v0.1 review is separate and all earlier provenance
+validation assignments are closed. Original STOP guard commitments match
+and no validation STOP is present. No production, new eligibility or
+release from this check.
