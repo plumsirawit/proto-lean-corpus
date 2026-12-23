@@ -3532,3 +3532,29 @@ receipts, attribution and independent readback are being inventoried
 locally for the requested missing evidence. Geometry remains separate.
 No corpus data delivered to this inbox yet. Original archives and
 both prior production/check-in STOP guards remain intact.
+
+**FM01-R1 · sender checks completed.** Euler eb5c555 confirmed the
+synthetic fixture independently. The requested three-source producer
+evidence has passed sender-side manifest and payload readback.
+Euler owns independent intake and verification. The precise delivery
+record and original bytes are retained privately. The independent
+validation evidence and source-register mapping cover all three
+sources. The frozen member-level package, tokenizer and selected
+replay payloads remain FM01-H1. Original source copies and individual
+producer receipts are preserved locally for any additional identified
+gaps. No compiled caches or corpus-store changes are required.
+
+**FM01-G1 · separate independent geometry scope review.** Rechecked
+exact original root grants, Git-pinned dependency notice blobs and
+toolchain notices for all three R1 sources and geometry. Each had
+nine package grants, 13 dependency metadata texts and two toolchain
+notices with exact local readback. The geometry graph has 1,246 native
+source paths and none under adapted external directories. Of 19
+repository legal metadata paths, only the root LICENSE and NOTICE
+have scope covering those reachable native files. This confirms
+documented directory scope and notice bytes. Source member binding
+for all 668 frozen matches, individual derived-code attribution
+where applicable and final rights disposition remain independent
+review tasks. G1 evidence is separate. Await Euler's pinned member
+joins for the next check. Producer queues, guards and scheduler
+remain suspended.
