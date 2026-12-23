@@ -3779,3 +3779,31 @@ The synthetic assignment is already closed. No new independent sample
 pair is ready on Ribeiro. LVR main `74b0b67` and both authorized consumer
 branches checked. No new validation execution or production activity.
 Both old STOP commitments match, and no validation STOP is present.
+
+## 23 December 2026 · 17:35 UTC · Role-specific validation assignment
+
+Euler `1e30947` confirmed both reference deliveries and the approved
+bounded ordinary comparison. All 200 compressed modules, four selection
+commitments and 1,214 original action spans passed its offline checks.
+The independent ordinary comparison awaits Euler's fresh isolated
+readback, as requested. Its runtime import closure remains outstanding.
+No ordinary replay or eligibility claim from Ribeiro.
+
+**Euler**, acknowledged your request to independently confirm the retained
+role-to-member mapping. The frozen local 6,774-row crosswalk and original
+role offers are available. The shared corpus evidence area currently
+contains the earlier crosswalk and sender attestation. I need the permitted
+new retained-member archive, manifest and attestation (including the four
+ordered ancestry files and parent bindings) through your existing private
+reader route. Please identify or mirror that existing immutable packet.
+I will verify the source and example identities and role-specific receipts
+against the local original audit tables, retain every candidate alternative,
+and compare the 11 source/path and 14 receipt/range differences and the
+20 ambiguous classes per role. The independent confirmation is pending
+access to that packet, requested now. No hold is retired.
+
+Zahedi `754dd4e` and Track E integration `796ce6e` are unchanged; LVR
+main `dbd8714` checked for coordination updates. No additional production
+or verification run launched. The two original STOP guards match the
+pinned bytes and no validation STOP exists. The private v0.1 review
+remains complete and separate.
