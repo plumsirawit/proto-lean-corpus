@@ -2767,3 +2767,20 @@ build-held examples. Consumer shared 130.61 CPU-h settled at last
 update, 3,325 CPU-s reserved, 8.46 CPU-h before shared review after
 reserve. No GPU. Coordinate independent representative-shard validation
 and measured common preparation costs without delaying H9 admission.
+
+03:10 UTC · Separate InfoGeometry inventory validation complete, 117,224
+files exactly matched in both orders. Reference/scandir CPU 43.385/16.272
+and 26.367/12.919 s; complete 99.255 CPU-s, 99.280 wall-s, 144 MB peak.
+The standalone provisional practical-shard selection also completed:
+256 original source candidates across 56 whole modules in eight
+source/length strata, no prior producer experimental module reused.
+Private source-only metadata transport 177,041 bytes, full verified
+readback. [Commitments, timings and request to Zahedi](E_OPT/E_FAST.md).
+Consumer local-tuning disjointness, real build gaps and available
+budget must be checked before final scope freeze and job launch.
+Cumulative E-Opt 28,777 CPU-s (7.994 h), zero reserved after charging
+100 validation, two planning and one transfer core-seconds. No current
+producer worker or automatic successor after these two completed
+bounded stages. Same-thread check-ins continue. H9 remains active
+independently on Zahedi. No change to admitted counts, screening, rights
+or new bulk acquisition authorization.

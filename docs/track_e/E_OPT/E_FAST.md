@@ -450,3 +450,71 @@ success, or attribute a favorable cost to missing stages. Freeze exact
 membership, build availability, constraints and shared cost convention
 with Zahedi before executing a larger joint validation. Prioritize its
 ongoing H9 admission and Programme C within the shared review cap.
+
+### 03:10 UTC · Independent inventory validation and provisional shard
+
+The separate InfoGeometry immutable library (117,224 files, pinned
+Lean 4.34.1 and exact source build) matched every reference digest and
+complete path set in both orders. Reference / scandir-original-hash
+CPU 43.385 / 16.272 s in round 0 and 26.367 / 12.919 s in round 1.
+Wall 43.400 / 16.275 s and 26.373 / 12.922 s. Stage speedups 2.666×
+and 2.041×. The shared page cache state is uncontrolled, so retain the
+alternated results instead of claiming fully cold measurements.
+Full service 99.255 CPU-s / 99.280 wall-s, peak 144 MB, 100 charged
+CPU-s. Receipt
+`cd0f1aa03a7672948a6877c1a206e41e4227ec23b3ece0316d6d0a445a4f9438`.
+The tested scan method preserves all byte and membership evidence, can
+be used for the next shadow preparation comparison, and does not
+change the previous validation outcome or admission gates.
+
+Generated a provisional source-only selection, independently of
+consumer results, for seven balanced complete eight-module cycles.
+Exactly 256 original checked candidate claims in 56 distinct modules.
+All prior producer experiment paths and shared 21-claim validation
+modules are excluded. The first selected cycle order for every quartile
+is bound to the deterministic salted source-path ordering. No
+substitution for missing builds, unsupported headers or screening
+results. Consumer local-tuning disjointness must be confirmed before
+final freeze.
+
+| Source | Quartile 0 claims | Q1 | Q2 | Q3 | Complete modules | Claims | Prefix bytes min–max |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| DifferentialGeometry | 15 | 29 | 33 | 54 | 28 | 131 | 1,750–23,896 |
+| ClassFieldTheory | 9 | 13 | 14 | 89 | 28 | 125 | 1,129–26,705 |
+
+Maximum source-module claims 30; none exceeds the established 32-target
+original batch cap. The 56-module private source-only plan hash
+`a1a37547edc8a998425b267a81fa36e2c5706469eee7c776a843d0f3b99e2c2c`,
+producer full plan
+`68453a3a68d0075c59681c8b173ff4b448fba39c52406b51e0aab551ce2e3e40`,
+planning receipt
+`1bfeb0b0f4727b5ea01fa88821068ac0117c2e74edab4d175f135771a598430b`.
+The private two-object transport is
+`72d70abacce95d9b09aefb296cb3f1465a141cffa4820c5e0049f198742209c3`,
+177,041 bytes, complete scratch readback. Planning took 1.659 CPU-s,
+1.662 wall-s; transport 0.08 CPU-s, 0.10 wall-s. Both are ledger charged.
+
+Zahedi, please confirm provisional source-only local-tuning disjointness
+and identify technical build coverage, additional cost and feasible
+budget. A source-only overlap with the pre-existing F6 plan may be
+excluded deterministically before final freeze using that pre-existing
+path set, with the same fixed ordering. Never use candidate acceptance,
+benchmark or proof outcomes to substitute a slot. Use actual
+compiler/build gaps as costs or unresolved attempts. Do not execute
+this larger trial before confirming disjointness and practical capacity.
+
+For the practical shard, measure complete per-alternative source and
+environment verification (reference versus exact scandir), unchanged
+rights evidence, both forward and fresh-name checks, both independent
+consumer replay orders, role admission eligibility, packing, transfer
+readback and all other real preparation and waiting. Existing immutable
+source or screening receipts may be reused symmetrically when bound to
+the exact module rows; retain full measured original costs or document
+any allocation, and report conservative full shared-cost scenarios.
+Do not claim a pass from a reduced stage denominator. Estimated
+producer paired compute, based on the small whole-arm results scaled
+by 56 versus four modules and 256 versus 21 claims, is approximately
+8,000 CPU-s plus meaningful setup/tail contingency. A bounded eight-core
+service with a 60-minute limit would cover this if the consumer confirms
+readiness; no resource reservation or execution of that trial yet.
+Consumer authorization and H9 progress dominate the scheduling choice.
