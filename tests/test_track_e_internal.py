@@ -92,6 +92,42 @@ def test_structural_main_module_keeps_isolated_driver(tmp_path, monkeypatch):
     assert len(calls) == 1
 
 
+def test_experimental_native_module_pin_and_request(tmp_path, monkeypatch):
+    tools = tmp_path / "tools"
+    (tools / "bin").mkdir(parents=True)
+    lean = tools / "bin/lean"
+    lean.write_bytes(b"fixture compiler")
+
+    def compile_fixture(toolchain, destination):
+        assert toolchain == tools
+        binary = destination / "Inspect"
+        binary.write_bytes(b"fixture native driver")
+        return binary
+
+    monkeypatch.setattr(native, "_compile", compile_fixture)
+    binary = native.build_module_pair(tools, tmp_path / "build", file_hash(lean))
+    module = "Mathlib.Algebra.Field.Basic"
+
+    def run(command, **kwargs):
+        assert "--unshare-net" in command and "--remount-ro" in command
+        assert command[-1] == "/Inspect"
+        source = Path(command[command.index("/Task.lean") - 1])
+        assert source.read_text() == module + "\nfixture"
+        kwargs["stdout"].write(b"result\nRESOURCE 0.01 0.00 100\n")
+        return SimpleNamespace(returncode=0)
+
+    monkeypatch.setattr(cold.subprocess, "run", run)
+    output, _ = cold.run(tools, "fixture", structural=True, semantic_module=module,
+                         experimental_module_native=binary)
+    assert output == "result\n"
+    with pytest.raises(ValueError, match="invalid experimental module inspector"):
+        cold.run(tools, "fixture", structural=True, experimental_module_native=binary)
+    (binary.parent.parent / "second/Inspect").write_bytes(b"mutated fixture")
+    with pytest.raises(ValueError, match="native module inspector drift"):
+        cold.run(tools, "fixture", structural=True, semantic_module=module,
+                 experimental_module_native=binary)
+
+
 def test_legacy_driver_binds_tool_and_module(tmp_path, monkeypatch):
     from lean_corpus.track_e import legacy
 

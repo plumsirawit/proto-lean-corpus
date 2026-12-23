@@ -7,7 +7,7 @@ trees, home directory, credentials or network in the compiler namespace.
 from pathlib import Path
 import subprocess
 
-from ..common import file_hash, write_json
+from ..common import file_hash, read_json, write_json
 from .fixture import PINS
 from .logic import require
 
@@ -32,6 +32,25 @@ def build(tools: Path, dest: Path):
         )
     )
     require(file_hash(main) == MAIN, "expanded source drift")
+    binary = _compile(tools, dest)
+    require(
+        file_hash(main) == MAIN and file_hash(binary) == BINARY, "native binary drift"
+    )
+    write_json(
+        dest / "build.json",
+        dict(
+            toolchain=PINS,
+            driver=DRIVER,
+            main=MAIN,
+            binary=BINARY,
+            implementation=file_hash(Path(__file__)),
+        ),
+    )
+    return binary
+
+
+def _compile(tools: Path, dest: Path):
+    """Isolate the build of an exclusively producer-owned driver."""
     cmd = [
         "/usr/bin/prlimit",
         "--as=8589934592",
@@ -100,18 +119,64 @@ def build(tools: Path, dest: Path):
         "/lean/bin/lean -j1 -s65536 -c Inspect.c Inspect.lean && /lean/bin/leanc -O2 -rdynamic -o Inspect Inspect.c",
     ]
     subprocess.run(cmd, env={}, timeout=120, check=True)
-    binary = dest / "Inspect"
+    return dest / "Inspect"
+
+
+def module_driver():
+    """Compiled experiment with the original, explicitly supplied module name."""
+    source = Path(__file__).with_name("Inspect.lean")
+    require(file_hash(source) == DRIVER, "inspector source drift")
+    text = source.read_text()
+    main = "unsafe def main : IO Unit := do\n"
+    split = '  let name :: lines := text.splitOn "\\n" | throw (IO.userError "invalid request")\n'
+    module = "(mainModule := `Task)"
+    require(all(text.count(marker) == 1 for marker in (main, split, module)), "inspector template drift")
+    return (
+        text.replace(main, main + '  Lean.initSearchPath "/lean"\n')
+        .replace(split, '  let moduleName :: name :: lines := text.splitOn "\\n" | throw (IO.userError "invalid request")\n'
+                        '  let mainModule := (moduleName.splitOn ".").foldl Name.str Name.anonymous\n')
+        .replace(module, "(mainModule := mainModule)")
+    )
+
+
+def build_module_pair(tools: Path, dest: Path, lean_sha256: str, guard=None):
+    """Build twice independently and bind a reproducible experimental binary."""
+    require(file_hash(tools / "bin/lean") == lean_sha256, "compiler drift")
+    dest.mkdir(mode=0o700, exist_ok=False)
+    binaries = []
+    for variant in ("first", "second"):
+        if guard is not None:
+            guard()
+        folder = dest / variant
+        folder.mkdir(mode=0o700)
+        (folder / "Inspect.lean").write_text(module_driver())
+        binaries.append(_compile(tools, folder))
+    if guard is not None:
+        guard()
+    sha = file_hash(binaries[0])
+    require(sha == file_hash(binaries[1]), "native module build disagreement")
+    write_json(dest / "build.json", dict(
+        schema="track-e/native-module-experiment-1", lean_sha256=lean_sha256,
+        driver=DRIVER, main=file_hash(dest / "first/Inspect.lean"),
+        binary=sha, implementation=file_hash(Path(__file__)), uses=[],
+    ))
+    return binaries[0]
+
+
+def validate_module_binary(tools: Path, binary: Path):
+    """Admit only the exact twin-built local experimental artifact to the sandbox."""
+    from .fixture import sha
+
+    base = binary.parent.parent
+    receipt = read_json(base / "build.json")
+    expected = dict(
+        schema="track-e/native-module-experiment-1", lean_sha256=file_hash(tools / "bin/lean"),
+        driver=DRIVER, main=sha(module_driver()), binary=file_hash(binary),
+        implementation=file_hash(Path(__file__)), uses=[],
+    )
     require(
-        file_hash(main) == MAIN and file_hash(binary) == BINARY, "native binary drift"
+        binary == base / "first/Inspect" and not binary.is_symlink()
+        and receipt == expected and file_hash(base / "second/Inspect") == expected["binary"]
+        and all(file_hash(base / part / "Inspect.lean") == expected["main"] for part in ("first", "second")),
+        "native module inspector drift",
     )
-    write_json(
-        dest / "build.json",
-        dict(
-            toolchain=PINS,
-            driver=DRIVER,
-            main=MAIN,
-            binary=BINARY,
-            implementation=file_hash(Path(__file__)),
-        ),
-    )
-    return binary

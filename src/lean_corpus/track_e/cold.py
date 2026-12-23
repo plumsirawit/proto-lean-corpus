@@ -33,6 +33,7 @@ def run(
     boundaries: bool = False,
     observation: str | None = None,
     native_binary: Path | None = None,
+    experimental_module_native: Path | None = None,
     project_module: str | None = None,
     stdin: bool = False,
     legacy_module: str | None = None,
@@ -96,6 +97,17 @@ def run(
             )
         ):
             raise ValueError("invalid structural main module")
+    if experimental_module_native is not None:
+        from .native import validate_module_binary
+
+        if (
+            not structural or semantic_module is None or compact_stack
+            or native_binary is not None or observation is not None
+            or boundaries or legacy_module is not None or project_module is not None
+        ):
+            raise ValueError("invalid experimental module inspector")
+        validate_module_binary(toolchain, experimental_module_native)
+        source = semantic_module + "\n" + source
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
         task = Path(directory) / "Task.lean"
@@ -143,6 +155,12 @@ def run(
                     "/Inspect",
                 ]
             )
+        elif experimental_module_native is not None:
+            bindings.extend([
+                "--setenv", "LEAN_SYSROOT", "/lean",
+                "--setenv", "LEAN_NUM_THREADS", "1",
+                "--ro-bind", str(experimental_module_native.resolve(strict=True)), "/Inspect",
+            ])
         elif structural:
             driver = (
                 Path(__file__)
@@ -266,7 +284,7 @@ def run(
                 else ["--stdin" if stdin else target]
             ),
         ]
-        if native_binary is not None:
+        if native_binary is not None or experimental_module_native is not None:
             command = command[: command.index("/lean/bin/lean")] + ["/Inspect"]
         start = time.monotonic()
         result = subprocess.run(
