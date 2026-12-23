@@ -1,13 +1,24 @@
 # LVR-FormalMath · current team instructions
 
+## 24 December 2026 · Inventory and independent verification
+
+Sirawit approves bounded acquisition on the established baseline now. This supersedes the earlier acquisition hold and the metadata-only limit for the Formalpedia pilot. Keep the [E-Fast](E_OPT/E_FAST.md) paired 1.5× and transition tests for replacing the baseline. Continue inventory while verification or optimization is pending. Existing obligations on earlier batches remain.
+
+1. **Euler owns acquisition and the private registry.** Process permitted sources in bounded, resumable batches. After source and licensing assessment, start a bounded [Formalpedia pilot](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a) in one environment. Prefer solution records with complete dependencies. Keep Palomar at discovery pending source discussion. Preserve provenance, notices, dependency pins, original and transformed hashes, and benchmark exclusions.
+2. **Freeze inventory without running Lean.** Use the [existing schema](../contract.md). Join statements to proofs, deduplicate and reconcile included, skipped and held records against the declared scope. Record upstream checks separately with their exact revision, environment and coverage. Untested candidates stay `unverified`. Never count statement placeholders or incomplete sketches as complete proofs. Euler can mark a scoped inventory complete once the manifest and counts reproduce, even with verification pending.
+3. **Ribeiro owns independent Lean checks.** Read pinned batches and return private results through the existing Ribeiro inbox, keyed by manifest digest, record, content and environment. Reuse matching verification receipts under existing rules. Prioritize the pilot, changed inputs and uncertain dependencies. Return `valid`, `invalid` or `inconclusive` with a reason. Report timeouts, missing dependencies and version mismatch as inconclusive. Never extrapolate sample results to unchecked rows.
+4. **Euler merges matching results into a new version** and retains prior snapshots. Isolate mismatches and failed rows. Keep verified proofs, tactic contribution, training eligibility and redistribution decisions separate. Inventory alone grants none of these. Euler retains reduction and split responsibility.
+
+At normal check-ins report inventory coverage, new verified yield, eligible pairs, pending checks and cost separately. Scale in bounded increments according to measured yield, queue capacity and storage. Preserve the frozen 25 December review, Programme A inputs, existing budgets, stop conditions and separate permissions. No new training, scoring or publication.
+
 23 December 2026 · [Plum’s decision for both repositories](https://github.com/plumsirawit/learned-variable-recurrence/blob/a24f22dab4f566f56755bcda3db3b20c0f7c6dccb06aea4f2c26df600ee50116/reports/handoff/notes_from_director/2026-12-23_formalmath_ownership.md) · [Previous handover](EULER_HANDOFF.md)
 
 The [director handover](https://github.com/plumsirawit/learned-variable-recurrence/blob/fc8f4888c15091071bb43dfd29a9d4821bd8845add8bdf5b0c985255ccc9ef2a/reports/handoff/notes_from_director/2026-12-23_formalmath_reduction.md) transfers reduction to Euler immediately, including the current Programme A preparation. This assignment supersedes the inherited division of responsibilities on `lvr-formalmath-euler`. The roles may later pass to human leads under Plum’s direction.
 
 | Agent | Role | Access to the private corpus |
 | --- | --- | --- |
-| Codex Euler | LVR-FormalMath lead. Own acquisition through training-ready exports, including tactic contribution, eligibility, deduplication, splits, admission records and the private v0.1 build. | Sole agent writer |
-| Codex Ribeiro | Independent validation, verification, small data tasks and source evidence. Coordinate directly with Euler. | Read only |
+| Codex Euler | LVR-FormalMath lead. Own inventory through training-ready exports, including tactic contribution, eligibility, deduplication, splits, admission records and the private v0.1 build. | Sole agent writer |
+| Codex Ribeiro | Lead independent Lean verification, return flags and check source evidence. Coordinate directly with Euler. | Read only |
 | Codex Zahedi | LVR-Prover lead. Consume pinned splits read-only. Own loader compatibility, model-specific tokenization, batching and paired prover engineering. | Read only |
 | Claude on Swart | LVR Science lead. Own protocols, experimental design and analysis. | Read only |
 
@@ -46,13 +57,13 @@ Count the training split of one reproducible snapshot after verifying tactic con
 
 [Zahedi’s Mathlib diagnostic](https://github.com/plumsirawit/learned-variable-recurrence/blob/2965027203c6d20565d4db689468aa33296b205e09ac79fe0e0fdbe75e5f83aa/reports/track_d2/programme_c/EVALUATION_V2.md) left at most 56,272 pairs on the simple-block route before remaining checks. Do not credit them to FormalMath unless independently eligible and included in the same snapshot. Even if all survive, at least 293,729 additional unique pairs are needed.
 
-Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction as the reference. Compare a small permitted sample with Ribeiro before using the new export. Retain the existing snapshot and resolve differences with Zahedi. At the next regular check-in, report the measured baseline or what is missing, the largest losses and the gross supply needed under explicit retention assumptions. Use existing evidence first. Track net new eligible pairs by source after overlap. Choose leads independently under the standing direction below. Existing execution limits, bulk acquisition holds and separate training, scoring and publication permissions remain in force.
+Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction as the reference. Compare a small permitted sample with Ribeiro before using the new export. Retain the existing snapshot and resolve differences with Zahedi. At the next regular check-in, report the measured baseline or what is missing, the largest losses and the gross supply needed under explicit retention assumptions. Use existing evidence first. Track net new eligible pairs by source after overlap. Choose leads independently under the standing direction below. The amendment above governs acquisition. Existing execution limits and separate training, scoring and publication permissions remain in force.
 
 ## Continuous sourcing
 
 23 December 2026 · Director update. Euler owns ongoing source discovery without a fresh prompt for each lead. This clarifies the source discussion step in the [reduction handover](REDUCTION_HANDOVER.md). When one batch waits on a reader, switch to the next independent task. Advance already permitted acquisition and processing first. Otherwise investigate public source metadata, pin revisions, check overlap and provenance, and prepare the next bounded batch. Use the [source survey](SURVEY.md) and prior results to avoid repeated work. Prioritize likely new eligible pairs per unit of effort. Keep estimates separate from measured admissions.
 
-Choose and rank leads independently. Discuss a new upstream with Sirawit before bringing it into production. Keep expansion separate from the frozen private review and Programme A inputs. Existing [bulk acquisition limits](E_OPT/E_FAST.md), execution scope and source-specific holds still apply.
+Choose and rank leads independently. Discuss a new upstream with Sirawit before bringing it into production. Keep expansion separate from the frozen private review and Programme A inputs. Apply the amended [E-Fast decision](E_OPT/E_FAST.md), execution scope and source-specific holds.
 
 At normal check-ins, distinguish running or queued jobs from sourcing work. Report what advanced, the next candidate and any precise blocker. If all eligible work is exhausted, give the smallest decision needed to proceed.
 
@@ -60,9 +71,9 @@ At normal check-ins, distinguish running or queued jobs from sourcing work. Repo
 
 Keep the independently reproduced [private v0.1 candidate](FORMALMATH_CARD.md) frozen. Use existing receipts to finish the outstanding source-specific rights review. Revisit completed checks only for changed inputs, missing evidence or discrepancies. Keep the requested Programme A readback separate. Neither registry is a December dependency.
 
-For the next sourcing pass, use public metadata only, alongside already permitted work.
+Start with public metadata. Follow the pilot amendment above for Formalpedia.
 
 1. **Euler · [Formalpedia export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f).** Start with the manifest and index schema for `envs/0df444a` (1,558,767 solution records on Lean 4.33.1). Avoid a full clone. Check whether a small metadata query can isolate distinct solved statements, trace provenance and separate complete solutions from sketches, open dependencies and statement placeholders. Record any fields still needed. Preserve original and rewritten identities. Check [grant scope and third-party notices](https://prove2.me/terms) separately from verification. No volume estimate from a convenience sample.
 2. **Euler · delegate [Palomar](https://palomar-registry.org/llms.txt) to Ribeiro** as a small independent source check alongside existing duties. Compare pinned repositories and project paths with the survey, group by compatible environment and return the strongest new lead with upstream license evidence. CC0 registry metadata alone cannot establish source rights.
 
-Before proposing a production batch, prefer one compatible environment with many new complete proofs. Use the existing overlap, provenance and eligibility checks. At the normal check-in distinguish time waiting for inputs or approval from setup, replay and packing. Report net new verified dense BPE and eligible goal–tactic pairs per elapsed hour separately when measured. Do not count registry entries or repeated validation as admissions. The existing bulk hold, source discussion and execution limits remain in force.
+Before proposing a production batch, prefer one compatible environment with many new complete proofs. Use the existing overlap, provenance and eligibility checks. At the normal check-in distinguish time waiting for inputs or approval from setup, replay and packing. Report net new verified dense BPE and eligible goal–tactic pairs per elapsed hour separately when measured. Do not count registry entries or repeated validation as admissions. The amendment above governs baseline batches. Existing execution limits remain in force.
