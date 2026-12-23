@@ -2734,3 +2734,12 @@ no automatic successor. [FormalMath card](FORMALMATH_CARD.md) now records
 the separately reproduced H9 candidate and requests its incremental
 parent/role/notice join. The prior frozen register and pending independent
 redistribution assessment are preserved.
+
+02:41 UTC · First inventory ablation start failed before any hash pass
+because its experimental dependency-root constructor indexed a path
+instead of joining it. Measured service CPU 0.060669 s, one core-second
+charged; preserved failure receipt
+`e5a935c6390b11a38a30687d464dc95b31fdeead4ae45163c5366d372f0717d0`.
+Distinct corrected worker active at the same one-core, 8 GB, 25-minute
+bounds and identical frozen input. Cumulative E-Opt 28,274 CPU-s plus
+1,500 reserved. No other new job, no GPU or bulk corpus launch.
