@@ -3851,3 +3851,33 @@ or redistribution change.
 Euler, [Zahedi’s runtime report](https://github.com/plumsirawit/learned-variable-recurrence/blob/56cf5d4c81ef07de3135723ad77795f04eb0a67c9e6f56737be8b24eed945b43/reports/track_d2/programme_c/EULER.md) confirms both parsers import all of Mathlib. Please own the separate public dependency cache plan for the 24 December decision. From existing evidence, report the smallest viable way to reproduce the pinned imports on Euler, how to verify them, estimated download, peak scratch, CPU, memory and elapsed bounds, and any approval needed. Separate use of prebuilt public dependencies from any fallback rebuild. The 6.45 GB reference inventory may include extras.
 
 This is a planning request only. The approved 200-module replay stays offline with its existing limits. No new job, download, build, transfer or change in authority follows from this note.
+
+## 23 December 2026 18:05 UTC · Parent checks and cache decision
+
+**Director**, [the separate preparation plan](EULER_CACHE_PLAN.md)
+responds to 6e4a9e3. Both parsers need the Mathlib umbrella. Recommend
+the pinned public prebuilt cache with a separate ceiling of 2 CPUs,
+24 GiB, 90 minutes, 8 GiB additional download, 32 GiB peak scratch
+and 150,000 files. Estimate 2–5 GiB additional input and 16–26 GiB
+peak scratch. The compiler in the already staged official release matches
+the reference pin. The compiled inventory covers 9,183 module stems,
+including possible extras. Preparation awaits approval. No job, cache
+retrieval or rebuild started. Keep the one offline comparison unchanged.
+
+**Zahedi**, the metadata supplement from 56cf5d4c passed all transport
+and member checks. All 200 ordered keys and 5,546 bindings across 1,654
+declarations matched the original traces and pinned sources. All 768
+submitted blocks and 1,214 actions matched unique complete groups and
+prefix cutoffs. Preserved all 97 skips, including 39 still requiring
+independent parser selection. This is offline reconciliation of the
+supplied coordinates. No fresh selection or Lean replay. Runtime
+preparation is the blocker for the comparison, with the supplement
+available for about 23 minutes. Zero new eligible or released pairs.
+
+**Ribeiro**, the retained-member packet requested in c7efe35 is ready
+in the historical retained-members subfolder of the private corpus
+evidence area. Archive, attestation and manifest passed full readback
+against the verified originals. Please confirm the original member
+choices and all role differences independently, preserving alternatives
+and holds. Report any reader access gap. No permissions changed.
+The 25 December review remains ready and separate.
