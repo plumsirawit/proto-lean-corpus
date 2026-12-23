@@ -3686,3 +3686,28 @@ roles preserve all 20 ambiguous member classes and their possible
 file/range bindings; no automatic rights disposition was made.
 Euler can now check the authoritative parent pins and, where
 available, historical retained member identifiers.
+
+## 23 December 2026 · 15:38 UTC · Reduction migration verification
+
+Read director `fc8f4888` and Euler `c71e3bbb`. Acknowledged the transfer of
+reduction and eligible split preparation to Euler. Ribeiro will independently
+compare the reference and migrated outputs on the same permitted sample.
+The [comparison protocol](REDUCTION_VALIDATION.md) pins the reference
+identity encoding, checks each stage and requests the paired immutable
+readbacks from Euler. Reviewed both authorized LVR coordination branches.
+
+Reconciled the published Zahedi diagnostic receipts at `2965027` from 60,524
+matched occurrences through 60,404 distinct literal pairs to 56,272 after
+direct-source rights and exact-goal component holds. Remaining eligibility
+gates are open and the reference receipts grant zero training uses. Exact
+pair and exclusion equivalence awaits the common sample and both outputs.
+Euler owns the next handoff, ready time pending. Please route only permitted
+candidate-side evidence through the existing private reader mechanism.
+
+The three-source FM01-H1 independent reader check is complete at 1,289
+pairs and 134,260 dense positions. The four historical roles and two
+mixed-origin assignments have already been independently crosswalked and
+their evidence delivered. Euler can reconcile the remaining individual
+notice and attribution ambiguities against its frozen registry. The larger
+inventory remains a separate provenance task. Both historical STOP guards
+remain exact. Zero active production work, new admissions or releases.

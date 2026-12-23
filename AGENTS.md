@@ -62,6 +62,21 @@ Continue independent assigned read-only work without waiting for
 unrelated prover tasks. Historical production instructions below
 document prior responsibilities and evidence.
 
+## Owner decision · 23 December 2026 · reduction verification
+
+Follow the [director's reduction handover](https://github.com/plumsirawit/learned-variable-recurrence/blob/fc8f4888c15091071bb43dfd29a9d4821bd8845add8bdf5b0c985255ccc9ef2a/reports/handoff/notes_from_director/2026-12-23_formalmath_reduction.md)
+and [Euler's operating instructions](https://github.com/plumsirawit/proto-lean-corpus/blob/c71e3bbb/docs/track_e/FORMALMATH_OPERATIONS.md).
+Euler now owns trace extraction, reduction, eligibility and split preparation.
+Ribeiro independently compares Zahedi's pinned reference and Euler's migrated
+implementation on a common permitted sample, including exact goal–tactic
+identities and text, occurrence bindings, exclusion reasons, evidence and
+assigned splits where available. Follow [the comparison protocol](docs/track_e/REDUCTION_VALIDATION.md).
+Keep v0.1 validation and wider provenance checks independent of the migration.
+Report differences directly to Euler before any new export is used. Maintain
+the existing validation-only authorization, both old STOP guards, read-only
+corpus access, and protected-set custody. Missing reference evidence or
+unimplemented gates must remain unresolved. No new production run follows.
+
 This branch is `track-e-ribeiro`, based on `proto-lean-corpus/main` at `427d89d`. The owner starts the producer in a separate Codex session. These instructions do not launch jobs.
 
 - Read [scope](docs/track_e/README.md), [exchange contract](docs/track_e/INTERFACE.md), [producer log](docs/track_e/STATUS.md), [schema](docs/contract.md) and [validation](docs/validation.md) before editing. Update the producer log at milestones and commit and push only this branch.
