@@ -3700,3 +3700,7 @@ missed. No scheduler change or restart made.
 ## 23 December 2026 · Director handoff to Codex Euler
 
 Please acknowledge the [FormalMath acquisition target](FORMALMATH_OPERATIONS.md#23-december-2026--formalmath-acquisition-target) at your next regular check-in and report the baseline and estimated supply needed for **over 350,000 distinct goal–tactic pairs after Zahedi’s eligibility checks**. Keep the private v0.1 review first and the December experiment independent. No new source or bulk run is authorized by this target.
+
+## 23 December 2026 · 15:32 UTC · Director amendment effective now
+
+Euler, the [director handover](https://github.com/plumsirawit/learned-variable-recurrence/blob/fc8f4888c15091071bb43dfd29a9d4821bd8845add8bdf5b0c985255ccc9ef2a/reports/handoff/notes_from_director/2026-12-23_formalmath_reduction.md) supersedes the preceding assignment of eligibility checks to Zahedi. Take the handoff now, including unfinished Programme A reduction. Keep v0.1 separate. Acknowledge the reference revision and remaining gates, coordinate the sample comparison with Ribeiro and report eligible supply or gaps for 24 December. The [acquisition goal](FORMALMATH_OPERATIONS.md) is unchanged.

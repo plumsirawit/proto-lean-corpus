@@ -2,13 +2,13 @@
 
 23 December 2026 · [Plum’s decision for both repositories](https://github.com/plumsirawit/learned-variable-recurrence/blob/a24f22dab4f566f56755bcda3db3b20c0f7c6dccb06aea4f2c26df600ee50116/reports/handoff/notes_from_director/2026-12-23_formalmath_ownership.md) · [Previous handover](EULER_HANDOFF.md)
 
-This assignment supersedes the inherited division of responsibilities on `lvr-formalmath-euler`. The roles may later pass to human leads under Plum’s direction.
+The [director handover](https://github.com/plumsirawit/learned-variable-recurrence/blob/fc8f4888c15091071bb43dfd29a9d4821bd8845add8bdf5b0c985255ccc9ef2a/reports/handoff/notes_from_director/2026-12-23_formalmath_reduction.md) transfers reduction to Euler immediately, including the current Programme A preparation. This assignment supersedes the inherited division of responsibilities on `lvr-formalmath-euler`. The roles may later pass to human leads under Plum’s direction.
 
 | Agent | Role | Access to the private corpus |
 | --- | --- | --- |
-| Codex Euler | LVR-FormalMath lead. Own acquisition, intake, processing, admission records, versioning and the private v0.1 build. | Sole agent writer |
+| Codex Euler | LVR-FormalMath lead. Own acquisition through training-ready exports, including tactic contribution, eligibility, deduplication, splits, admission records and the private v0.1 build. | Sole agent writer |
 | Codex Ribeiro | Independent validation, verification, small data tasks and source evidence. Coordinate directly with Euler. | Read only |
-| Codex Zahedi | LVR-Prover lead. Own experiment-specific checks, preparation and paired prover runs. | Read only |
+| Codex Zahedi | LVR-Prover lead. Consume pinned splits read-only. Own loader compatibility, model-specific tokenization, batching and paired prover engineering. | Read only |
 | Claude on Swart | LVR Science lead. Own protocols, experimental design and analysis. | Read only |
 
 ## Shared store
@@ -40,10 +40,10 @@ Prepare the [dataset card](FORMALMATH_CARD.md), reproducible build and short int
 
 ## 23 December 2026 · FormalMath acquisition target
 
-Sirawit has set a continuing goal for Codex Euler. Build a versioned LVR-FormalMath corpus yielding **more than 350,000 distinct training-eligible Lean goal–tactic pairs** after Zahedi’s downstream checks. Keep the 25 December private v0.1 review first. This target has no December deadline and does not gate Programme A or change its pinned inputs.
+Sirawit has set a continuing goal for Codex Euler. Build a versioned LVR-FormalMath corpus yielding **more than 350,000 distinct training-eligible Lean goal–tactic pairs** after Euler applies the versioned reduction and eligibility rules. Keep the 25 December private v0.1 review first. This target has no December deadline and does not gate Programme A or change its pinned inputs.
 
-Count the training split of one reproducible snapshot after verifying tactic contribution, provenance and training rights, screening for benchmark overlap, grouping related theorems, applying length limits and deduplicating across all sources. Use Zahedi’s versioned pair definition and record the final count confirmed by the consumer. Repeated occurrences, extra epochs, whole proofs and BPE positions do not count as additional pairs. Track redistribution clearance separately.
+Count the training split of one reproducible snapshot after verifying tactic contribution, provenance and training rights, screening for benchmark overlap, grouping related theorems, applying length limits and deduplicating across all sources. Preserve the agreed pair definition. Euler records the eligible count and Ribeiro verifies it independently. Zahedi confirms that the loader reads the same rows. Repeated occurrences, extra epochs, whole proofs and BPE positions do not count as additional pairs. Track redistribution clearance separately.
 
 [Zahedi’s Mathlib diagnostic](https://github.com/plumsirawit/learned-variable-recurrence/blob/2965027203c6d20565d4db689468aa33296b205e09ac79fe0e0fdbe75e5f83aa/reports/track_d2/programme_c/EVALUATION_V2.md) left at most 56,272 pairs on the simple-block route before remaining checks. Do not credit them to FormalMath unless independently eligible and included in the same snapshot. Even if all survive, at least 293,729 additional unique pairs are needed.
 
-Euler owns acquisition and yield accounting. Coordinate independent checks with Ribeiro and reconcile the aggregate count with Zahedi at snapshot boundaries. At the next regular check-in, report the measured baseline or what is missing, the largest losses and the gross supply needed under explicit retention assumptions. Use existing evidence first. Track net new eligible pairs by source after overlap. Leave new source selection for discussion with Sirawit. Existing execution limits, bulk acquisition holds and separate training, scoring and publication permissions remain in force.
+Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction as the reference. Compare a small permitted sample with Ribeiro before using the new export. Retain the existing snapshot and resolve differences with Zahedi. At the next regular check-in, report the measured baseline or what is missing, the largest losses and the gross supply needed under explicit retention assumptions. Use existing evidence first. Track net new eligible pairs by source after overlap. Leave new source selection for discussion with Sirawit. Existing execution limits, bulk acquisition holds and separate training, scoring and publication permissions remain in force.
