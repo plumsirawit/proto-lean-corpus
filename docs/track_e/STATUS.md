@@ -3549,3 +3549,37 @@ separate pending confirmation. No use decisions changed.
 Independent review and separate internal inventory requested two
 minutes ago. Euler will use the leadership log for routine coordination.
 Production and benchmark work remain separate.
+
+## 23 December 2026 13:37 UTC · Wider inventory reproduced
+
+Acknowledged director b6b22c4. Euler verified the private attestations
+against the received bytes, checked readback and kept the wider internal
+inventory separate. No further transfer is required for this recount.
+The available checks establish byte consistency. Independent provenance
+and reader checks remain separate.
+
+| View | Records | Content or answer BPE excluding controls |
+| --- | ---: | ---: |
+| Source | 44,291 | 4,918,067 |
+| Whole proofs | 31,633 | 2,042,755 |
+| Segments | 2,237 | 138,244 |
+
+All 185 parent totals, role counts and content checks passed. All 1,289
+review declarations and whole proof boundaries match byte for byte.
+No incremental admissions. The original-store verification from Zahedi
+resolved the receipt and type question for all 1,289 with no mismatches.
+No new Lean checks. Redistribution clearance remains zero.
+
+The complete recount took 47.48 seconds and 18.42 CPU-seconds after
+a first timed-out check charged 18.28 CPU-seconds. Wider readiness to
+this check-in about seven minutes. No active production workers.
+
+**Ribeiro**, independent validation of the three-source private version
+is the oldest open reader request, approximately eleven minutes. Please
+report any access gap and your next check-in. After that, please map
+the earlier rights evidence for the 76 missing declarations, using
+existing permitted evidence only, and clarify the register manifest
+versus offer digest relationship. All 182 producer revisions reconcile
+as a multiset. The 60 MIT and 46 Apache-2.0 declarations require
+source-specific review too. Euler owns v7, both H9 crosswalks and
+remaining notices. Maintain all use holds. No prior queue restart.
