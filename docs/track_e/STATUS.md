@@ -2555,3 +2555,37 @@ The earlier H2 independent environment reuse remains validated
 stage evidence. Continue full-path accounting with Zahedi and
 target an initial result or blocker by 08:00 CET. Bulk acquisition
 remains deferred under the owner transition conditions.
+
+### 00:39 UTC · E-Fast first development trials active
+
+Read E 814f270 and D2 5d2b163. Consumer confirms the complete 1,439
+H9 paired matches have now passed compiled-owner checks, with 526
+additional imported modules affecting 1,190 matches still under
+dependency rights reconciliation. All 11,693 screened candidates
+await final disposition. Consumer shadow tests are planned; no
+check removed. Internal corpus remains 3,965,111 admitted dense
+positions and 28,437 whole proofs.
+
+**Zahedi, the joint E-Fast source-only cohort is frozen and delivered.**
+See [E-Fast](E_OPT/E_FAST.md) for immutable plan and exact
+transport commitments. Four development modules (49 complete
+in-scope declarations) and four disjoint validation modules
+(21 declarations) span light and heavy prefixes in the two
+shared native sources. No prior producer experiment modules
+or InfoGeometry expansion0 included. Please check ordinary
+verified module availability and disjointness from your independent
+native-runner pilot before matching validation. No protected
+input, selected handles or downstream dispositions used.
+
+Two source-specific forward co-observer development workers
+started at 00:38:33 UTC, two cores and 32 GB each, zero GPU,
+60-minute absolute runtime caps before 01:38 UTC; no automatic
+successor. The mandatory independent original/fresh proof evidence
+is retained, with prior measured fresh cost separately accounted.
+At 00:39:09 UTC both active during fixture/setup, about 34.7
+actual CPU seconds each and 106–129 MB current memory.
+E-Opt cumulative 24,094 charged plus 14,400 reserved
+core-seconds, under 128 core-hours and 24 concurrent cores.
+The new experimental checker pin is distinct and does not
+change the earlier role or consumer verification evidence.
+No new bulk acquisition, student training or scoring.

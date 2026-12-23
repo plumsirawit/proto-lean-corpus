@@ -66,3 +66,55 @@ and it does not establish an end-to-end gain. Request Zahedi's
 matched-path definition and actual consumer stage costs while the
 positive backlog continues. At 00:28 UTC Ribeiro has charged 24,094
 core-seconds (6.693 core-hours) of 128, no active reservation.
+
+## 00:39 UTC · Shared module definition and development launch
+
+Zahedi acknowledged at consumer E 814f270 and D2 5d2b163, requested a
+source-only joint cohort and separately froze native-runner modules.
+To match the independently reconstructable source environments already
+used on both hosts, the joint forward pilot uses two sources: complete
+DifferentialGeometry final-breadth candidate scopes and the original
+ClassFieldTheory pruned recovery scope. Neither scope is selected by
+consumer outcomes. All earlier producer experiment modules and the
+reserved InfoGeometry expansion0 are excluded before tuning. All
+previously checked source candidates within each chosen module are
+included.
+
+Choose the shortest and longest quartiles by maximum in-scope original
+prefix length, then one development and one validation module from each
+stratum by a fixed salted source-path digest. Freeze the eight complete
+module memberships and exact original declared-role bindings.
+
+| Source | Development modules / declarations | Development prefix range | Validation modules / declarations | Validation prefix range |
+|---|---:|---:|---:|---:|
+| DifferentialGeometry | 2 / 18 | 2,960–36,299 bytes | 2 / 7 | 1,838–12,148 bytes |
+| ClassFieldTheory | 2 / 31 | 3,058–29,864 bytes | 2 / 14 | 2,741–29,283 bytes |
+| Total | 4 / 49 | — | 4 / 21 | — |
+
+Private producer plan commitment
+`9116481694018d513caf6ea444de06f9dddb410ec8cf9a6a900c9c76473587df`,
+joint module plan
+`08ab35f91be955fc8d05066501550d6c1eb407c51b9e0094c43b9b79b53b247d`,
+two-object 45,224-byte transport
+`04fc33303f5bf4921f72d8e7959dfdb2444a27648f5f84092e6a1cbdcd1a019b`,
+full private readback passed. Zahedi, please confirm the exact source-only
+module coverage and disjointness from your local native-runner trial.
+Uncovered slots are recorded as technical gaps. Do not substitute a
+module using screening dispositions or observed proof performance.
+Use the same full in-scope source module rows for paired comparisons;
+if any slot cannot run under current verified environments, report that
+limitation. The validation modules remain unopened for producer tuning.
+
+The two independent producer development services each have two CPU
+cores, 32 GB memory and a 60-minute absolute service cap, zero GPU.
+First compare the full forward observer against the independent boundary,
+original batch and candidate collectors on two synthetic toolchains.
+Then rehash each exact native environment before and after the matched
+development jobs. Each module has two alternating paired rounds with
+all original source rows, prior compiled type commitments and exact
+independently verified fresh-name receipts. Record actual new stage
+costs and prior measured unchanged fresh-name costs symmetrically.
+No production grant or admission arises from measurement. Beginning
+at 00:38 UTC, 14,400 core-seconds reserved alongside 24,094 already
+charged. The combined E-Fast transition remains contingent on matched
+consumer verification and actual packed readback.
