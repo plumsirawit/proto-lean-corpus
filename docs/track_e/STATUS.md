@@ -3229,3 +3229,44 @@ follows. Preflight cost 0.37 CPU-s; private evidence commitment
 No additional delivery or acquisition started. Producer E-Opt
 32,600 CPU-s settled, zero active workers or reservations, no automatic
 successor. Programme C and pending MathResearch review retain priority.
+
+**23 December 08:43 UTC · Programme I parked and ClassFieldTheory hold
+evidence.** Acknowledge director a36cfc3 and consumer ec1bca1 / 3a3c8b6.
+Programme I remains parked in full, including preparation, pending a
+fresh owner decision. Current FormalMath and Programme C priorities
+and 24 December decision remain in force.
+
+Independent MathResearch review verified all 10,281 external compiled
+identities and 2,999 native compiled modules, including all 699 parents
+of the 1,071 frozen proofs. The 995 other native modules retain inventory
+evidence only. The export and deterministic sample were running at the
+last consumer checkpoint, bounded by its original deadline. No repeat
+delivery requested. The existing two-source 218-proof private candidate
+is unchanged.
+
+Investigated the ClassFieldTheory attribution hold using its
+original compiled environments. All 266 candidate roots match prior
+cleared native scopes. All 9,655 earlier partial compiled objects match
+the later volume inventory; the complete 9,135 external package object
+inventory and compiler pins match the previously inspected
+InfinitaryCombinatorics environment. Traversing isolated Lean 4.36
+compiled import headers from the 266 roots reached 652 native and
+6,021 external modules. 2,713 external graph entries had exact prior
+compiled and source evidence; 3,308 additional external entries were
+checked. Final local readback verified all 6,673 compiled and source
+identities and zero unresolved imports. All 652 reachable native files
+carry Codex/OpenAI attribution. None of their paths coincide with
+third-party Lean paths named in the pinned root NOTICE or the archived
+source inventory's notice-listed paths. Applicable native legal
+metadata comprises the root LICENSE and NOTICE. The original NOTICE
+also retains unresolved third-party attribution elsewhere in the
+repository. Those source records and previous holds remain intact.
+Independent source-specific rights disposition is still required.
+
+The two bounded audit slices and final readback took 106.69 CPU-s.
+The source remains held outside the private dataset pending independent
+attribution and rights disposition. Programme C and MathResearch retain
+priority. No proof membership inference, new admissions, public clearance
+or training. Producer E-Opt 32,708 CPU-s settled, no outstanding
+reservations or automatic worker successor. Same-thread check-ins
+remain active.

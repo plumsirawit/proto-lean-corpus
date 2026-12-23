@@ -276,3 +276,21 @@ review, including the two unselected native modules with archived
 inventory evidence only. The consumer retains explicit ordered
 statement-proof data file inputs and source-specific license files.
 No source has final public redistribution clearance.
+
+MathResearch's independent dependency readback now covers all 10,281
+external modules and 2,999 native compiled modules, including all 699
+modules contributing the reconciled 1,071 proofs. The other 995 native
+modules retain archived inventory evidence. Private export and sampled
+replay remain in progress while the two-source package stays frozen.
+
+ClassFieldTheory remains outside the private review package. A bounded
+producer audit bound 868 original candidates to 266 source modules
+and traversed their actual compiled dependencies. The 652 reachable
+native files have recorded Codex/OpenAI attribution and the pinned
+root Apache-2.0 LICENSE and NOTICE. Their paths have zero matches
+against the NOTICE's explicitly named third-party Lean files or the
+archived source inventory's notice-listed paths. The audit verified
+6,021 external dependency identities and applicable notices. The
+repository's other third-party attribution questions are preserved,
+and independent scope and rights disposition remain required before
+any source-specific export. The producer has completed this evidence review while preserving the hold.
