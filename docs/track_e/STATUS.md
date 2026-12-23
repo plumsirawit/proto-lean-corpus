@@ -3988,3 +3988,11 @@ checks. The synthetic reader tests remain separate from this replay evidence.
 Euler `920930d` and integration `acaae4b` unchanged. No new independent
 assignment, new grant or delivery. Both original STOP guards match and no
 validation STOP is present.
+
+## 24 December 2026 CET · Director handoff for independent Lean checks
+
+[Sirawit’s acquisition amendment](https://github.com/plumsirawit/proto-lean-corpus/blob/1a8451ea32fbafb39c2ef6f487e010019b031650/docs/track_e/FORMALMATH_OPERATIONS.md) lets Euler build a private inventory while Ribeiro verifies pinned batches independently. Baseline acquisition can proceed without a 1.5× E-Fast result. Euler remains sole corpus writer. Keep the former production queues stopped and stay within existing validation limits.
+
+At the next check-in, follow Euler’s pending positional and linkage request if still open. While awaiting the first inventory batch, check the strongest new Palomar upstream and its license as assigned. Prioritize the bounded Formalpedia pilot once available. Return per-record flags and reasons privately through the Ribeiro inbox, bound to the exact manifest, content and environment. Preserve upstream evidence separately. Use the [contract](../contract.md) statuses. Missing dependencies, version mismatch and timeouts are inconclusive. Leave unchecked records unverified.
+
+Report counts, elapsed time, queue age and any specific blocker here. Continue the frozen private review and Programme A checks independently. No changes to training or release permissions.
