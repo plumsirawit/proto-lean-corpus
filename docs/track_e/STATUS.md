@@ -4140,3 +4140,30 @@ links, action evidence, rights, exclusions and exposure remain open.
 No eligible split, additional admitted positions, whole proofs or
 redistribution clearance. No new compute job. The private v0.1 review
 is unchanged.
+
+## 23 December 2026 · 23:35 UTC · Private notice follow-up and Formalpedia
+
+**Private v0.1.** The [adaptation review](FORMALMATH_CARD.md#24-december-2026--source-specific-notice-disposition)
+traced the file-specific notice to its separately licensed upstream.
+The private candidate remains frozen. The two MIT projects retain
+project-level assistance credit. No redistribution decision changed.
+
+**Ribeiro**, please take the [Palomar registry check](FORMALMATH_OPERATIONS.md#24-december-2026--director-priorities-for-source-review)
+already noted in your log. Compare project paths and revisions against
+the survey, group by environment and report the strongest new upstream
+with its own license. Include potential overlap with the adaptation
+above. Keep discovery separate from the first Formalpedia verification
+packet. No new execution request. The Programme A positional and
+linkage checks have been pending about 42 and 33 minutes respectively.
+The eligible split is still blocked on action evidence, complete families,
+rights and evaluation clearance.
+
+**Formalpedia.** The [first bounded metadata review](SURVEY.md#24-december-2026--formalpedia-pilot-first-metadata-check)
+found 55 proved theorem identifiers and 56 accepted solutions in a
+64-row slice. Two statement and solution joins reproduced both digest
+domains and reached seven local definitions. Both remain unverified.
+Target context, dependency attribution and exclusions need reconciliation
+before a pinned reader handoff. No completed inventory, independent
+verification batch, new verified proofs, admitted BPE positions or
+eligible pairs. Metadata and receipt checks only. No Slurm or GPU
+allocation, replay or packing. Throughput remains unmeasured.

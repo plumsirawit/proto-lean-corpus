@@ -154,3 +154,52 @@ Equivalence. Shared names flag related material for statement and
 proof comparison. They establish neither duplicates nor eligible
 pairs. Keep the three modules together for family review pending
 stronger evidence. No build, production intake or rights clearance.
+
+## 24 December 2026 · Formalpedia pilot, first metadata check
+
+The [pinned manifest](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/MANIFEST.json)
+uses format 2. Restrict the pilot to its default environment, Lean
+4.33.1 and the exact Mathlib revision in the manifest. The reported
+1,558,767 solutions are submissions. Several can belong to one theorem.
+The [export description](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/README.md)
+distinguishes statement placeholders, definitions, proofs and sketches.
+
+The [platform terms](https://prove2.me/terms) apply from 24 September
+2026 at 15:55 UTC to authorized public contributions. Earlier material
+requires evidence of an applicable grant. The exporter declares an
+Apache-only filter and accepts two receipt versions. Retain its
+[license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE),
+snapshot, per-file credits, URLs and dependency history. The inspected
+index rows do not establish individual historical opt-ins, third-party
+rights, human-only authorship, evaluation clearance or Lean validity.
+
+**Observed scope.** A six-row schema probe contained only definitions.
+A separate contiguous 64-row convenience sample had nine definitions
+and 55 distinct theorem identifiers marked proved, with 56 accepted
+solutions. One theorem had two solutions. Preserve both submissions.
+No estimate of unique statements, usable proofs or corpus yield follows.
+Require explicit proof status, complete imports and a statement join.
+Hold sketches, missing imports and dependencies on open statements.
+
+**Two preliminary joins.** Select the two proved records in the latter
+sample with a single solution and exactly one identical import rewrite
+in both lists. Each statement and solution header matched its respective
+author and URL. Each statement file contains a placeholder. Both proof
+files have separate target declarations. One target is qualified and
+one proof file also has helper theorems. Use a structural target and
+context check before extracting a term.
+
+- Preserve the full file, including its credit header. In both examples
+  the exported digest matched the body after five provenance comment
+  lines and one blank line. The whole-file digest differed. Reversing
+  only the recorded import line recovered the original digest in both
+  cases. Validate the header per file before applying any transformation.
+- Following explicit local imports from each statement and solution
+  reached identical definition sets within each pair, of sizes six and
+  one. This covers seven distinct definition files. The scan stopped
+  at Mathlib. It does not prove elaboration or transitive axiom safety.
+- Both records remain unverified. The private receipt preserves the
+  file, body and original commitments. Next reconcile the definition
+  attribution, dependency and notice records, check exclusions and
+  overlap, and bind the exact target and helper context in the inventory.
+  No reader batch is ready yet.

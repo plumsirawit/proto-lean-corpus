@@ -369,3 +369,27 @@ dependency notices, authors, revisions and attribution metadata.
 Independent frozen membership, fresh export replay and rights review
 remain pending, and no geometry candidate has been added to the
 three-source private review package.
+
+## 24 December 2026 · Source-specific notice disposition
+
+The frozen 1,289-pair review stays unchanged. For the 23
+InfinitaryCombinatorics pairs, the [main-library notice](https://github.com/EgoFakeFantasy/InfinitaryCombinatorics/blob/fc2c313e9355eb4aeb876129e1c1f827664c6bab/NOTICE)
+excludes third-party material from its original-code grant. One selected
+pair carries a specific adaptation notice. Its recorded source bytes,
+slice and header match the pinned file. The [adaptation documentation](https://github.com/EgoFakeFantasy/InfinitaryCombinatorics/blob/fc2c313e9355eb4aeb876129e1c1f827664c6bab/docs/Partition.md)
+identifies [Cameron Freer's upstream](https://github.com/cameronfreer/vaught-conjecture-palomar/blob/c69ad137438e2f656dc057db7ec29c30d481f7b4/InfinitaryLogic/Combinatorics/PairErdosRadoGeneral.lean).
+Keep his copyright, author credit and the adaptation description together.
+The [upstream license](https://github.com/cameronfreer/vaught-conjecture-palomar/blob/c69ad137438e2f656dc057db7ec29c30d481f7b4/LICENSE)
+and [project license](https://github.com/EgoFakeFantasy/InfinitaryCombinatorics/blob/fc2c313e9355eb4aeb876129e1c1f827664c6bab/LICENSE)
+match through the end of the Apache terms. The appendix uses different
+placeholder brackets in two lines. Retain separate identities for both.
+No additional license or notice file was listed on the upstream path
+from its project root to the containing directory.
+
+For the 195 ExactOverlaps and 1,071 MathResearch pairs, retain each
+project's MIT text, Axel Hu's copyright and the respective Dot credit.
+The project-level credits do not identify human contributions per
+declaration or resolve any applicable output restrictions. Keep these
+questions open. No manuscript or dependency code is included. Preserve
+the dependency notices with the existing audit evidence. No new training
+role, redistribution clearance or change to the frozen package follows.
