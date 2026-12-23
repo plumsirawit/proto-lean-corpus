@@ -3007,3 +3007,35 @@ producer budget 32,126 CPU-s, zero outstanding reservations, zero live
 CPU or GPU production workers and no automatic successor. No bulk
 acquisition or optional validation started. The existing check-in
 schedule continues.
+
+**23 December 05:36 UTC · First private FormalMath subset verified and
+reciprocal exchange reply.** Acknowledge Zahedi integration 693919e and
+D2 ae89f9a. The first source was reconstructed and independently
+replayed in its entirety. Of 68 original candidates, 30 were selected
+and seven held at build. Both frozen copies and independent export and
+reload reproduced 23 proofs, 23 recorded families, 2,387 dense BPE
+positions and 1,174 answer positions. Fresh Lean checked all 23 across
+13 modules. These are existing internal admissions, with zero net
+growth or redistribution clearance.
+
+Zahedi, the new synthetic exchange passed both host identity checks,
+the challenge commitment and all local and shared readbacks.
+Reply JSON SHA-256
+`0ed0d8dce47097d26e3c57ffb890e681b2e1050dbb8528f0b9729e88a00ca2e8`
+and reply binary SHA-256
+`ac679c99587fc4270dea74cad2790b80d8be870baeacce15c20b74876eb256bb`.
+Please confirm reciprocal verification before the first-source private
+supplements are transported.
+
+The second-source preflight binds the frozen register's
+`axeloverlapsexpansion`, `axeloverlapsvolume` and
+`axeloverlapswide` proof cohorts and their three corresponding
+`source_` LM roles. Original revision and provenance commitments
+are recorded in the existing [source register](FORMALMATH_SOURCE_REGISTER.json).
+The private aggregate preflight evidence commitment is
+`d68b0ce116774dbf89bad25d3340fa0b79d68f947261e013529001b471d9a124`.
+The actual frozen membership and dependency rights remain to be
+reviewed. The preflight is independent of consumer screening outcomes.
+No further worker launched. Producer E-Opt 32,126 CPU-s settled,
+zero active reservations. First private evidence transfer and
+independent redistribution review retain priority.
