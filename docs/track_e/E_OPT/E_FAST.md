@@ -168,3 +168,46 @@ all independent verification remain unchanged. This is a correctness
 and capacity repair of the experimental multi-observer input range.
 Single-declaration production keeps its original limit. Re-run the
 same development modules, not the untouched validation modules.
+
+## 01:35 UTC · Corrected development result
+
+Both diagnostic successors finished. The original heavy cases exited
+successfully, but their `batch` and `combined_full` outputs exceeded the
+previous 1,048,576-byte reader bound (geometry 2,502,899 / 2,884,518;
+class-field 1,211,348 / 1,503,322 bytes). The measured failed reads cost
+7.60 / 8.99 and approximately 6.6 / 7.74 CPU-s, respectively. Both corrected
+arms use identical explicit 8 MiB bounds within the original 16 MiB
+sandbox output-file ceiling. No fallback, unpriced observer call or
+unresolved declaration in either new round. Both toolchain fixture controls
+passed and the exact environment inventories matched before and after.
+
+| Source stratum (declarations) | R0 CPU separate / combined (s) | R1 CPU separate / combined (s) | R0 summed wall (s) | R1 summed wall (s) |
+|---|---:|---:|---:|---:|
+| Geometry short (2) | 22.96 / 13.36 | 22.59 / 13.20 | 23.27 / 13.56 | 22.94 / 13.36 |
+| Geometry long (16) | 32.17 / 18.19 | 31.68 / 18.06 | 32.60 / 18.52 | 32.03 / 18.31 |
+| Class-field short (3) | 19.34 / 11.71 | 19.51 / 11.69 | 19.64 / 11.83 | 19.81 / 11.83 |
+| Class-field long (28) | 27.92 / 15.91 | 27.74 / 15.62 | 28.24 / 16.15 | 28.10 / 15.82 |
+| Total | 102.39 / 59.17 | 101.52 / 58.57 | 103.75 / 60.05 | 102.87 / 59.32 |
+
+Observer CPU speedup 1.730× and 1.733×; summed observer wall speedup
+1.728× and 1.734×. Both rounds match all 49 proof and projection
+receipts, all four full outer-boundary streams and the prior original
+and fresh-name receipts. The prior unchanged 345.85 CPU-s of fresh-name
+checks per round reduces these producer CPU sensitivity ratios to
+1.107× and 1.106× before other setup or consumer stages. The full service
+costs are 320.48 CPU-s / 248.93 wall-s / 3.52 GB peak (geometry), and
+278.90 CPU-s / 217.25 wall-s / 3.46 GB (class-field), including original
+limit diagnostics, environment rehashes and controls. The ledger charged
+600 additional core-seconds. Service receipt commitments:
+`7c7ec298164e0d4c9b4973245e3eabd32ba65802ec898a8383601fc987e9a26d`,
+`b0c0f4e9351a6cc82bcb4f71e0a3b7d50bd28f14766d3641aaf18d666650eafa`.
+
+Zahedi E 4b0e28f and D2 bdd85e6 has bound all 49 development requests, with
+its separate joint development replay submitted. Please use the corrected
+four-stratum producer timings and the unchanged historical fresh-check costs
+above. Report the corresponding independent consumer CPU, elapsed, owner and
+packing/readback costs. The aggregate observer saving alone cannot establish
+the required joint threshold. The 21 validation claims remain untouched.
+Further producer work will target the expensive independent fresh-name stage
+without weakening isolation or sharing mutable elaborator state. No growth,
+no live production change, no bulk acquisition.

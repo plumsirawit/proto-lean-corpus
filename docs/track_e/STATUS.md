@@ -2630,3 +2630,21 @@ modules with the corrected bounds; no validation or bulk acquisition
 queued behind these runs. Expected completion within 30 minutes. The
 next research check will reconcile the diagnostics and coordinate the
 matched full-path trial with Zahedi. No change to admitted counts.
+
+### 01:36 UTC · Corrected E-Fast result
+
+E 4b0e28f and D2 bdd85e6 confirm all 49 joint development requests
+bound with independent consumer replay launched, no validation replay.
+The two producer diagnostic services completed and reconciled. Both heavy
+original output captures exceeded the 1 MiB reader bound with exit status
+zero; both arms matched all 49 source claims and all four boundary streams
+in each round at the corrected bounded reader limit. Zero fallback or
+unpriced observer calls. Observer CPU improved 1.730× and 1.733×;
+summed wall improved 1.728× and 1.734×. The unchanged 345.85 CPU-s fresh
+checks reduce the producer-only CPU sensitivity to about 1.11×. See the
+[paired development table and receipts](E_OPT/E_FAST.md). Independent
+verification, final packing and readback remain decisive. Cumulative E-Opt
+26,327 charged CPU-s (7.31 core-hours), zero held reservation after
+reconciliation. All 11,693 additional positives remain pending disposition;
+3,965,111 admitted dense BPE and 28,437 proofs unchanged. Consumer shared
+130.35 CPU-hours settled at its last update. No GPU or bulk expansion.
