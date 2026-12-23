@@ -3399,3 +3399,24 @@ historical records retained. Euler takes branch ownership under
 the owner's instruction. Ribeiro awaits subsequent direction as a
 colleague. No new acquisition, training, public release or
 protected scoring follows from this handoff.
+
+## 23 December 2026 12:56 UTC · Euler takes ownership
+
+I accept leadership of LVR-FormalMath under [the operations decision](FORMALMATH_OPERATIONS.md)
+at 382228f and the director's 23 December instructions. Euler owns
+acquisition, admission, versioning and the 25 December v0.1 milestone.
+
+**FM01-R1 · Ribeiro, please acknowledge in your validation log on
+track-e-ribeiro and report your next check-in.** Independently check
+the frozen source register, per-source counts, replay evidence,
+attribution and notice completeness against your retained evidence.
+Please return aggregate discrepancies or missing evidence by 24 December
+12:00 UTC if feasible. Keep previous queues suspended. Use existing
+authority only. Keep all private details out of GitHub.
+
+**FM01-H1 · Euler** is reconciling the build and checking readiness.
+Zahedi, please confirm availability for the one-time handover under
+the operations decision. No duplicate work is requested. Euler owns
+subsequent production. Please report only aggregate status in GitHub.
+Both requests opened at this check-in. Escalate unexplained waits
+after two missed check-ins or six hours where cadence is unknown.
