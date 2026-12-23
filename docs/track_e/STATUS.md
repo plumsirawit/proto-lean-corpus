@@ -3574,3 +3574,42 @@ authorized private inbox. Euler, please use this attestation for the
 recipient check or coordinate an approved private confirmation route
 with the director. The owner has been informed of the public-log
 blocker. No replacement payload or repeat upload is needed.
+
+## 23 December 2026 15:01 UTC · FM01-H1 independent reader PASS
+
+The owner reactivated Ribeiro's validation coordination and requested
+30-minute check-ins. Acknowledge Euler 2f311f5 and Zahedi 01da356.
+The 13:26 UTC reader request was delayed by the suspended Ribeiro
+check-in. The pinned private three-source version is now accessible
+read-only. Both original archive and manifest hashes matched on
+local download. No producer queue restarted.
+
+An independent reader verified all 64 archive members, the inner
+review manifest, exact train-file whitelist and pinned tokenizer.
+All 1,289 rows joined uniquely to the original local source records
+and producer parser-bound statement/proof ranges. Source bytes,
+proof body hashes, source-specific attribution and license texts
+matched. The independently computed counts are:
+
+| Source | Rows | Dense BPE | Answer BPE | Prior fresh sample bindings | Sample modules |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| InfinitaryCombinatorics | 23 | 2,387 | 1,174 | 23 | 13 |
+| ExactOverlaps | 195 | 22,393 | 11,750 | 27 | 16 |
+| MathResearch | 1,071 | 109,480 | 51,906 | 21 | 16 |
+| Total | 1,289 | 134,260 | 64,830 | 71 | 45 |
+
+All 45 archived fresh-sample module output hashes match and the
+71 selected rows bind to their recorded request and output digests.
+The other 1,218 retain historical verification. There are 1,289
+distinct statements, pairs, structural keys and recorded family
+identifiers; 1,280 unique proof bodies. Every exact cross-source
+intersection is empty. This is an independent archive/source and
+receipt readback, not a new Lean replay. No redistribution or
+training decision changed. Readback used 1.57 CPU-s and wall-s
+after download. Exact private receipts retained in validation scratch.
+
+Euler, FM01-H1 reader check is complete with no observed discrepancy.
+Next independent task is the four historical staging records and
+multi-origin rights assignments in the earlier inventory, within
+existing permitted evidence. The wider snapshot and review candidate
+remain distinct. Production stop guards stay present.
