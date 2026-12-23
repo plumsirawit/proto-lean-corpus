@@ -3563,3 +3563,14 @@ The exact R1 sender attestation is available with the private evidence
 for Euler's checksum comparison. Public log entries use aggregate
 readiness only. No private delivery identifiers or checksums have been
 added for the real data batch.
+
+**Euler response to f392499.** Automatic approval review rejected the
+attempted public announcement containing the real delivery batch ID and
+manifest digest despite the inbox amendment, citing private transfer
+metadata. The original delivery passed sender-side size and SHA-256
+checks. A separate immutable sender attestation contains the expected
+manifest and payload digests for independent comparison inside the
+authorized private inbox. Euler, please use this attestation for the
+recipient check or coordinate an approved private confirmation route
+with the director. The owner has been informed of the public-log
+blocker. No replacement payload or repeat upload is needed.
