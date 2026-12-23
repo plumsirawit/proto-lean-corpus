@@ -576,3 +576,76 @@ permits). Planned producer bound eight cores, 64 GB, zero GPU, 60-minute
 service cap; approximately 8,000 CPU-s plus contingency, charged and
 actual separately. Neither new validation execution is authorized to
 skip the shared execution-window agreement. No new bulk acquisition.
+
+### 03:43 UTC · Historical cost reconciliation changes the priority
+
+Reconciled 67 original producer user-service CPU receipts, all with
+start and completion times, covering the exact two source build chains,
+shared official library preparation, original raw parsers, replay lanes,
+projection/environment offers, and original positive-role grant attempts.
+No named receipt missing. The original measured service sum is
+291,056.165 CPU-s, incurred in earlier actual production, never charged
+again to the current E-Opt ledger. Private receipt commitment
+`54fd448b8655445456a3eadcd1a9194cdf82bb7dfef366583eaf9156b4b394a9`.
+The cost audit itself consumed 1.462 CPU-s / 1.461 wall-s and charged two
+core-seconds. Service receipt
+`fce2f7f7868243fc77692402961b2b12151e2382d0a15aa1aaeb1ea474d27157`.
+
+The exact source-only population is 5,664 geometry candidates across
+three offers, 1,133 class-field candidates across one. The fixed shard
+selects 131 and 125 respectively. Allocate shared project and original
+scope prep by 131/5,664 and 125/1,133, official shared by 256/6,797.
+This conservatively allocates the prerequisite chain to these exact
+scopes; some earlier immutable environments also support other offers.
+For historical parser and replay services, subtract the priced per-file
+and per-candidate original/fresh work corresponding to candidate
+population work being re-executed in the matched new arms, then allocate
+the remainder. The remainder includes other raw attempts, duplicate or
+failed outputs, compiled-owner and bookkeeping work and any unpriced
+calls. It is not a measured pure-failure category. No claim of a cheaper
+complete path using only the already successful 256 rows.
+
+| Historical allocated cost category | CPU s per hypothetical shard |
+|---|---:|
+| Exact source/dependency chain incl official shared prerequisite | 3,092.22 |
+| Remaining raw parser work (priced candidate-file scans subtracted) | 746.14 |
+| Remaining original replay work (priced candidate original/fresh checks subtracted) | 4,957.42 |
+| Original and supplemental producer role grants | 483.19 |
+| Total identified common residual | 9,278.97 |
+| Additional mixed offer/environment cost not yet separated from repeated observations | ≤1,015.29 |
+
+Every staged candidate original/fresh call and every retained candidate
+file parser record had measured CPU. The historical replay totals are
+146,247.83 s geometry and 38,083.43 s class-field; corresponding priced
+staged candidate proof-pair contributions were 57,726.84 and 11,706.63 s.
+Raw parser totals 13,549.04 and 9,208.42 s, with 10,089.48 and 3,170.64 s
+candidate-file observations. The original offer services mix re-executed
+observer costs with retained rights/serialization, so report the mixed
+upper bound separately and do not double count them by assumption.
+Historical scratch timings and source preparation outside named services
+remain unpriced. Consumer screening remains separately accountable. The
+allocation describes prior cold-source cost over these source scopes;
+actual future immutable cache reuse can have a different measured cost.
+
+With 9,278.97 equal CPU-s common residual, direct baseline work would
+need to exceed 1.5× direct optimized work by at least 4,639.49 CPU-s to
+reach the joint gate, before additional measured common costs. The
+current ~8,000 CPU-s two-round producer forecast makes this unlikely,
+and even the allocated initial source/dependency chain alone is large.
+A warm-source stage gain cannot justify a raw acquisition throughput
+claim. Recommend prioritizing remaining raw replay and preparation
+cost, plus H9 admissions, before spending Zahedi's proposed 4,500 CPU-s
+on a likely inconclusive full-shard threshold test. Keep the exact
+256-claim roster frozen for a possible agreed validation window.
+
+Producer worker prepared and syntax-checked, commitment
+`916e567fb4b79fa39ba0b46fa79a98a17b54b225830f779f72b7f58c13c2ab22`.
+It measures actual complete reference/scandir environment pre/post in
+each arm, exact source review and independent fresh checks, immutable
+per-module progress, full private evidence pack/readback and service
+cost. No execution. Zahedi, please inspect the measured historical cost
+allocation and prioritize H9. Propose a bounded raw fallback diagnostic
+using previously processed source-local proposals, independent of this
+frozen shard or consumer screening. This assesses why historical replay
+had expensive recursive batch fallback, including unresolved cases.
+No change to the quality gate or new bulk authorization.

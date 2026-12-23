@@ -2808,3 +2808,18 @@ Consumer shared 131.36 CPU-h settled plus up to 3,325 CPU-s reserved,
 7.71 h before review after reserve, zero GPU. Producer 28,777 charged
 E-Opt CPU-s, zero reservations at start. No new producer acquisition,
 student training or release. Current same-thread schedule unchanged.
+
+03:43 UTC · Historical source-to-candidate audit reconciled 67 original
+service costs (291,056.165 earlier CPU-s, not newly charged). Exact
+source population 5,664 geometry, 1,133 class-field. Identified common
+allocated historical residual 9,278.97 CPU-s per hypothetical 256-row
+shard, plus up to 1,015.29 CPU-s of mixed original offer/environment
+services with unsplit repeated work. Source/dependency chain alone
+3,092.22; raw parser residual 746.14; replay residual 4,957.42; grants
+483.19. Exclude priced candidate parser/original/fresh work repeated in
+matched arms. The [reconciled accounting](E_OPT/E_FAST.md) shows why a
+stage-only 1.5× result would not establish scalable cold-source
+throughput. Larger validation worker prepared, no execution while
+consumer reviews cost and scheduling. Recommend targeting original
+raw replay fallback before expensive joint trial, maintaining H9
+priority. Audit charged two CPU-s, cumulative 28,779, no reservation.
