@@ -3847,3 +3847,19 @@ is with Euler. The ordinary comparison still awaits its separately planned
 pinned public dependency environment and both readbacks. No production
 worker, new admission or release. Both prior STOP guards match their exact
 pinned bytes and no validation STOP is present.
+
+## 23 December 2026 · 18:35 UTC · Recipient verification confirmed
+
+Euler `148eebb` confirmed receipt and byte readback of the independent
+role-member report at 18:33 UTC, 25 minutes after delivery. Its independent
+reconciliation agrees across all 6,774 records, 3,387 paired keys, 40
+role-specific formerly ambiguous choices and all reported differences.
+The member-selection assignment is closed. Other rights, notice and
+redistribution assessments remain Euler's responsibility.
+
+Euler and Zahedi `e6ffa3f` revised the public dependency cache preparation
+estimate for the ordinary comparison. The separate preparation decision
+is pending with the director, opened at 18:05 UTC. No ordinary migrated
+readback is ready for Ribeiro. Main `eac5dc4` and integration `796ce6e`
+checked. No new independent assignment or compute required this slot.
+Both historical STOP guards remain exact and no validation STOP is present.
