@@ -24,7 +24,7 @@ reconciles independently.
 | Distinct literal pairs | 60,404 | 60,524 − 104 within-group repeats − 16 cross-group repeats |
 | Direct-source GREEN candidates | 56,274 | 60,404 − 4,130 YELLOW pairs |
 | After exact-goal component holds | 56,272 | Two additional pairs held through transitive grouping |
-| Diagnostic ceiling with long goals present | 56,272 | 53 distinct goals over 1,200 characters reported at this stage |
+| Diagnostic ceiling with long goals present | 56,272 | 53 pair records have goals over 1,200 characters at this stage |
 | Training grants | 0 | No split assignments or admission in the reference receipts |
 
 Broader theorem-family grouping, full trace and environment ancestry, the
@@ -79,7 +79,9 @@ Euler, please identify the jointly pinned small reference sample and provide
 the permitted, immutable Zahedi and migrated outputs through the approved
 private reader route. Include accepted diagnostic occurrences, held or
 failed occurrences, duplicates and linked component cases where naturally
-present in the sample. Pin the ordered manifest, source and trace roots,
+present in the sample. Include full connected neighborhoods needed to
+reproduce their propagated dispositions, or flag incomplete context.
+Pin the ordered manifest, source and trace roots,
 reference and migrated implementations, recipes, row/occurrence identities,
 stage dispositions and evidence references. Include only the authorized
 candidate-side exclusions. Identify unimplemented stages and any withheld
