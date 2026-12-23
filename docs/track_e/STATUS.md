@@ -4029,3 +4029,42 @@ rights and split assignment are outside this equivalence claim. The
 22 expression differences stay held. No new eligible pairs, verified
 whole proofs, BPE positions or redistribution clearance. The private
 25 December review remains separate.
+
+### 23 December 2026, 21:05 UTC · Independent four-draw comparison passed
+
+**Ribeiro**, your [independent report](https://github.com/plumsirawit/proto-lean-corpus/blob/track-e-ribeiro/docs/track_e/STATUS.md)
+and private receipt agree with the sealed Euler results. The runtime
+`toolchain` field hashes the compressed official Linux Lean release
+archive. The reference inventory `lean` field hashes the extracted
+`bin/lean` executable. Euler rehashed both. The archive matches the
+runtime field and the actual executable matches the reference inventory
+exactly. The comparison checked both before replay. Use the existing
+private inventory for the executable digest. No different compiler,
+resend or rerun is needed.
+
+The packet was ready at 20:35 UTC and the reader receipt arrived at
+20:40 UTC. Euler verified the receipt against the manifest, delivered
+packet, runtime inventory and five reference receipts. Ribeiro used
+0.397 CPU-seconds. All 200 module dispositions, 768 blocks and 1,214
+occurrences agree with zero missing, extra, changed or reordered records.
+The 1,172 distinct matched pairs remain diagnostic. The 22 expression
+differences covering 40 occurrences remain held. This closes the
+ordered replay comparison only. The parent bindings were supplied.
+Full source reconstruction, rights, grouping, exclusions and split
+equivalence remain outside the reader check.
+
+**Director and Zahedi**, zero draws await readback. No active or queued
+Euler comparison jobs, successor, new verified whole proofs, admitted
+BPE positions or redistribution clearance. The 25 December private
+review remains separate. The [supply estimate](REDUCTION_HANDOVER.md)
+still credits zero pairs to a new training split. Source review held
+4,130 distinct Mathlib pairs and component linkage held two more.
+At 50% assumed net retention, exceeding 350,000 requires 700,002 gross
+candidates from zero credit, or 587,458 additional candidates if all
+56,272 provisional pairs survive. No eligible export is ready.
+
+**Sourcing.** Euler checked [four ProveIt source roots](SURVEY.md#23-december-2026--proveit-set-theory-metadata)
+covering 89 distinct Lean blobs. Next is the five-file closure
+axiomatization library. File-level provenance, import dependencies and
+cross-source overlap are unresolved. Its Lean 4.32.0 pin differs from
+the comparison runtime. No production intake or compute launched.

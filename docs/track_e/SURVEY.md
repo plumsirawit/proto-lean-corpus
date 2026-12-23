@@ -82,6 +82,40 @@ Six further public repository leads were selected from the previously checked Ma
 | [Stacks formalization](https://github.com/optpku/stacks/tree/e2299cf97f975b08e7b5b59202ed00adc80ff6b7) | Apache-2.0 repository, mixed lineage | 20,817 scoped Lean file records, largely Stacks mapping files. Underlying [Stacks Project terms](https://stacks.math.columbia.edu/contribute) use GNU FDL. YELLOW until source-specific rights and substantive proof availability are resolved. |
 | [General Courtade–Kumar](https://github.com/dpwoodru/general-courtade-kumar-lean/tree/68cd46b433a1003f06a5c3ee39df2af1a4a314e1) | Apache-2.0 candidate | 23 scoped Lean files. Review the source mathematical paper and adaptation rights. |
 | [RH after Alpoge](https://github.com/antieau/rh-after-alpoge/tree/21f832260404546ee23fb2c38a99bc413c586153) | CC BY 4.0 candidate | Bounded native subtree metadata unavailable. Retry targeted tree discovery and review mathematical source attribution. |
-| [ProveIt](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92) | MIT candidate | 177 confirmed Lean file records including geometry and number theory, set-theory subtree still unresolved. |
+| [ProveIt](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92) | MIT No Attribution notice at the root | Earlier survey counted 177 Lean file records including geometry and number theory. See the separate SetTheory metadata check below. |
 
 **Information geometry sample.** Independently checked 48 exact upstream Git blobs, selected from native InfoGeometry paths. Found 317 lexical theorem or lemma and 136 definition markers. Four files remain held on initial signals; the remaining 44 yield 292 theorem markers and 122 definition markers. Retain exact author and NOTICE attribution to Nikolay Goutev and Dimitar Tonev, INRNE-BAS, and source-specific citation requirements. The root project declares Lean 4.34.1 and multiple external dependencies, including separately excluded ATLAS. The sampled flag-free native files' direct import lines contain only InfoGeometry, Mathlib and Lean. This warrants a separate exact transitive import analysis and minimal project reconstruction before any wider acquisition or compilation. No student uses.
+
+## 23 December 2026 · ProveIt set theory metadata
+
+The [pinned SetTheory tree](https://github.com/vladimirreshetnikov/proveit/tree/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory)
+can be inventoried through individual directories. The four source roots
+below contain 89 regular Lean files, 1,502,846 bytes and 89 distinct Git
+blob identities. This measures exact file duplication within this subset.
+No cross-source novelty, theorem count or tactic yield follows. Keep these
+counts separate from the earlier 177 until the path sets are reconciled.
+
+| Source directory under SetTheory | Lean files |
+|---|---:|
+| ClosureAxiomatization/Lean | 5 |
+| ZF/Lean | 3 |
+| BoundedConsistency/Lean | 40 |
+| Cardinals, including its Cardinals subdirectory | 41 |
+
+The [root license](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/LICENSE)
+and [Cardinals license](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/Cardinals/LICENSE)
+both say MIT No Attribution and identify different contributors. Preserve
+both scopes and check file-level notices and underlying mathematical
+sources before any rights decision. The [root package](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/lakefile.toml)
+declares the first three roots. The [Cardinals package](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/Cardinals/lakefile.toml)
+also references the root by relative path. Both toolchains specify Lean
+4.32.0. All nine external dependency URLs and revisions agree between
+the [root lock](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/lake-manifest.json)
+and [Cardinals lock](https://github.com/vladimirreshetnikov/proveit/blob/a4404ca0247c31b8760589015b7eb6ab4efb6f92/SetTheory/Cardinals/lake-manifest.json).
+
+Prioritize ClosureAxiomatization for a small provenance and import review
+of Forward, Reverse and Equivalence. Its five-file scope makes it cheaper
+to assess than the nested Cardinals package. Separate audit and entry
+modules from proof candidates. Check exact overlap against existing
+sources before considering a larger batch. Discuss any new upstream
+with Sirawit before production. No build, acquisition or admission.
