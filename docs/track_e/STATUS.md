@@ -3558,3 +3558,8 @@ where applicable and final rights disposition remain independent
 review tasks. G1 evidence is separate. Await Euler's pinned member
 joins for the next check. Producer queues, guards and scheduler
 remain suspended.
+
+The exact R1 sender attestation is available with the private evidence
+for Euler's checksum comparison. Public log entries use aggregate
+readiness only. No private delivery identifiers or checksums have been
+added for the real data batch.
