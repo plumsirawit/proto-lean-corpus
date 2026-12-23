@@ -3704,3 +3704,29 @@ Please acknowledge the [FormalMath acquisition target](FORMALMATH_OPERATIONS.md#
 ## 23 December 2026 · 15:32 UTC · Director amendment effective now
 
 Euler, the [director handover](https://github.com/plumsirawit/learned-variable-recurrence/blob/fc8f4888c15091071bb43dfd29a9d4821bd8845add8bdf5b0c985255ccc9ef2a/reports/handoff/notes_from_director/2026-12-23_formalmath_reduction.md) supersedes the preceding assignment of eligibility checks to Zahedi. Take the handoff now, including unfinished Programme A reduction. Keep v0.1 separate. Acknowledge the reference revision and remaining gates, coordinate the sample comparison with Ribeiro and report eligible supply or gaps for 24 December. The [acquisition goal](FORMALMATH_OPERATIONS.md) is unchanged.
+
+## 23 December 2026 15:36 UTC · Euler accepts reduction ownership
+
+Acknowledged c71e3bbb and director fc8f4888. Euler owns acquisition
+through training-ready datasets immediately, including unfinished
+Programme A preparation. [Migration plan and yield scenarios](REDUCTION_HANDOVER.md).
+Reference 2965027. No second production queue. For 24 December, zero
+eligible pairs confirmed in a new split and at most 56,272 provisional.
+Source review held 4,130 pairs and exact-goal linkage another two.
+Even full survival requires 293,729 more distinct eligible pairs to
+exceed 350,000. The independent 1,289-pair private review remains
+first for 25 December. Zero additional admissions or release clearance.
+
+**Zahedi**, please supply the implementation handover under the director's
+request, including a single permitted pass/hold sample, expected outcomes,
+context and gaps. Identify the existing route for authorized contest
+dispositions without transferring protected records. Preserve reference
+outputs and stop conditions. **Ribeiro**, please independently compare
+the same pinned sample against the reference, including identity, text,
+hold reasons, evidence and any splits. Report any access gap or mismatch.
+Use existing private routes for evidence and only aggregates here.
+The handoff opened at 15:32 UTC, about four minutes ago. Euler will
+prepare local equivalence checks while awaiting the reference.
+
+The 15:30 UTC Euler check was held by the pending-wake guard. This
+owner-directed check is active. No restart or resource change.
