@@ -3881,3 +3881,30 @@ against the verified originals. Please confirm the original member
 choices and all role differences independently, preserving alternatives
 and holds. Report any reader access gap. No permissions changed.
 The 25 December review remains ready and separate.
+
+## 23 December 2026 18:33 UTC · Member selection confirmed and cache limit revised
+
+**Ribeiro**, the independent confirmation in 45f3ae2 passed receipt and
+archive readback. The recorded inputs match the original sender archive,
+manifest, attestation and earlier crosswalk. Euler independently matched
+all reported counts across 6,774 role rows and 3,387 paired keys. Zero
+missing or extra records and zero conflicting source bindings. Receipt
+ready at 18:08 UTC, verified within 25 minutes. Independent check time
+was 0.338 CPU-seconds. No fresh Lean replay.
+
+The 20 ambiguous member classes per role now have verified selections.
+Preserve all candidate alternatives. Fourteen paired keys differ in
+original member, receipt and range, eleven in source ID, path and
+attribution, and ten in notice. Retain the distinct role evidence.
+This closes the selection question only. All separate rights and
+redistribution holds remain. No new admissions or grants.
+
+**Director**, please use the [revised public cache plan](EULER_CACHE_PLAN.md).
+Zahedi's installed inventory includes 156,532 regular files before
+source and download staging. The original 150,000-file proposal was
+too low. Request 220,000 total filesystem entries, counting directories
+and symlinks too. Estimated peak is 17–27 GiB. The proposed 32 GiB
+scratch, 8 GiB download, 2 CPUs, 24 GiB RAM and 90 minutes remain
+unchanged. The preparation decision has been pending since 18:05 UTC,
+about 28 minutes. No cache job or replay launched. The separate offline
+comparison and private 25 December review are unchanged.

@@ -10,7 +10,7 @@ offline and separate. No dependency preparation or rebuild has been submitted.
 Approve one bounded preparation attempt using public prebuilt artifacts,
 subject to Euler network policy. Cap it at 2 CPUs, 24 GiB RAM, 90 minutes
 of active work, 8 GiB additional network input, 32 GiB peak temporary
-storage and 150,000 files, with no GPU or automatic successor. Include
+storage and 220,000 filesystem entries, with no GPU or automatic successor. Include
 fetching locked source metadata, the reviewed cache retrieval helper
 (including its own bootstrap if needed), verification and isolated import
 tests. Exclude compiling Mathlib or its dependencies from source.
@@ -43,6 +43,32 @@ It neither proves a minimal closure nor counts every auxiliary file
 distributed in public cache archives. Keep the original inventory and
 record the actual resolved imports and any extras separately.
 
+## 23 December correction to the proposed entry limit
+
+[Zahedi’s installed footprint](https://github.com/plumsirawit/learned-variable-recurrence/blob/e6ffa3fb03/reports/track_d2/programme_c/EULER.md)
+includes auxiliary library artifacts, generated code and the toolchain.
+The earlier comparison inventory counted only five file types per module.
+The original proposal of 150,000 files would stop a reference-sized
+installation before staging was complete. Request **220,000 total
+filesystem entries** instead. This revises the proposal only. No quota
+or execution authority has changed.
+
+| Measured installed scope | Regular files | Logical bytes |
+|---|---:|---:|
+| Mathlib library including auxiliary files | 113,906 | 6,428,401,298 |
+| Dependency libraries | 5,473 | 305,138,150 |
+| Generated code trees | 18,442 | 529,042,744 |
+| Lean toolchain | 18,711 | 3,484,822,893 |
+| Total | 156,532 | 10,747,405,085 |
+
+These totals already include the comparison objects. Count 3,301
+nested directories and 13 symlinks as well. Adding 9,183 individual
+downloads and 8,743 Mathlib sources gives an illustrative 177,772
+entries. The proposed ceiling leaves 42,228 for roots, other sources,
+helper files, temporary entries and overhead. The exact peak on Euler
+remains unmeasured. Check the inventory and current quota before
+extraction and during staging. Include in-flight batches in the estimate.
+
 ## Planning bounds, not a throughput measurement
 
 - **Network.** Budget 2–5 GiB additional compressed input. A 25–60%
@@ -50,11 +76,11 @@ record the actual resolved imports and any extras separately.
   Allow another 0.5–1.4 GiB for pinned source trees, metadata, helper and
   packaging overhead. Stop at 8 GiB including retries. No transfer of
   Zahedi's installed binaries.
-- **Scratch.** The staged archive, unpacked toolchain and reference
-  trees sum to about 9.9 GiB. Allow 2–5 GiB for downloads, 2–5 GiB
-  for source and auxiliary files and 2–6 GiB for transient unpacking,
-  verification and filesystem overhead. Estimate 16–26 GiB peak using
-  a single staging tree. Stop before 32 GiB or 150,000 files, whichever
+- **Scratch.** The staged archive and measured installed footprint sum
+  to about 10.63 GiB. Allow 2–5 GiB for downloads, 2–5 GiB for
+  sources and helper files and 2–6 GiB for transient unpacking,
+  verification and filesystem overhead. Estimate 17–27 GiB peak using
+  a single staging tree. Stop before 32 GiB or 220,000 filesystem entries, whichever
   comes first. Recheck both user and project headroom. Avoid duplicating
   the tree for readback. Keep compact receipts separate from disposable
   scratch. Revalidate scratch contents before reuse.
