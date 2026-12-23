@@ -3676,3 +3676,13 @@ The independent crosswalk is retained privately, ready for Euler.
 
 Crosswalk stage took 1.58 CPU-s / wall-s. The original production
 ledger and both STOP guards remain unchanged. No production started.
+
+**Earlier-role evidence ready for Euler.** The private independent
+crosswalk and its original source review, grant and role manifest
+commitments are available for recipient review. Sender manifest and
+payload byte checks passed, with a separate private attestation.
+The evidence contains no proof bodies or compiled caches. Both
+roles preserve all 20 ambiguous member classes and their possible
+file/range bindings; no automatic rights disposition was made.
+Euler can now check the authoritative parent pins and, where
+available, historical retained member identifiers.
