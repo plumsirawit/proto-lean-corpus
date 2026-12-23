@@ -12,6 +12,7 @@ DEFAULT_ADDRESS_SPACE = 8 * 1024**3
 MAX_ADDRESS_SPACE = 32 * 1024**3
 DEFAULT_OUTPUT_LIMIT = 1024**2
 MAX_BATCH_OUTPUT_LIMIT = 8 * 1024**2
+MAX_PACKED_OUTPUT_LIMIT = 12 * 1024**2
 
 
 class CheckFailure(RuntimeError):
@@ -49,7 +50,9 @@ def run(
         raise ValueError("invalid checker address-space limit")
     if (
         type(output_limit) is not int
-        or not DEFAULT_OUTPUT_LIMIT <= output_limit <= MAX_BATCH_OUTPUT_LIMIT
+        or not DEFAULT_OUTPUT_LIMIT <= output_limit <= (
+            MAX_PACKED_OUTPUT_LIMIT if compact_output else MAX_BATCH_OUTPUT_LIMIT
+        )
         or (
             output_limit != DEFAULT_OUTPUT_LIMIT
             and observation not in ("batch", "combined", "combined_full", "candidate")
@@ -74,7 +77,7 @@ def run(
     if legacy_module is not None and (not structural or native_binary is not None):
         raise ValueError("legacy mode requires the interpreted inspector")
     if compact_output and (
-        not structural or native_binary is not None or experimental_module_native is not None
+        not structural or native_binary is not None
         or legacy_module is not None or project_module is not None
         or observation not in (None, "batch", "combined", "combined_full", "candidate")
     ):
@@ -106,15 +109,20 @@ def run(
         ):
             raise ValueError("invalid structural main module")
     if experimental_module_native is not None:
-        from .native import validate_module_binary
-
         if (
             not structural or semantic_module is None or compact_stack
             or native_binary is not None or observation is not None
             or boundaries or legacy_module is not None or project_module is not None
         ):
             raise ValueError("invalid experimental module inspector")
-        validate_module_binary(toolchain, experimental_module_native)
+        if compact_output:
+            from .native_compact import validate
+
+            validate(toolchain, experimental_module_native)
+        else:
+            from .native import validate_module_binary
+
+            validate_module_binary(toolchain, experimental_module_native)
         source = semantic_module + "\n" + source
     # Give Lean fresh entropy without binding any host device into the namespace.
     with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryFile() as log:
