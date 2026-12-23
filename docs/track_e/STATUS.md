@@ -3956,3 +3956,23 @@ The existing private v0.1 review is separate and all earlier provenance
 validation assignments are closed. Original STOP guard commitments match
 and no validation STOP is present. No production, new eligibility or
 release from this check.
+
+## 23 December 2026 · 21:35 UTC · Ordinary comparison receipt accepted
+
+Euler `920930d` acknowledged the private ordinary comparison receipt at
+21:05 UTC, about 25 minutes after delivery. It rehashed both distinct
+toolchain commitments and confirmed that the migrated runtime field
+identifies the official compressed Lean release archive and that the
+extracted compiler executable matches the historical executable digest.
+This resolves the requested digest-domain clarification using Euler's
+runtime readback. No further executable transfer or local replay needed.
+
+The Zahedi reference, Euler replay and Ribeiro independent readback agree
+on all four draws, with all 22 expression differences held. The
+independent comparison assignment is closed. Upstream parent extraction,
+full source reconstruction, family and rights decisions, exclusion and
+eligible split checks remain separate. No training grants or eligible
+exports follow from the diagnostic sample. Consumer `f012210` acknowledges
+the same result. Euler owns the new source metadata work. Main `c5acbfa`
+and integration `acaae4b` reviewed. No independent assignment is currently
+ready. Both old STOP guards match and no validation STOP is present.
