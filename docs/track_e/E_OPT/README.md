@@ -1,5 +1,7 @@
 # E-Opt — acquisition throughput autoresearch
 
+**23 December 2026 · [E-Fast](E_FAST.md)** adds a measured throughput requirement to the production transition below. Keep the backlog and E-Opt requirements. Start the paired pilots within existing limits before resuming bulk acquisition.
+
 Director decision · 22 December 2026. Work ends by 24 December 23:59 CET (22:59 UTC), subject to earlier individual limits and STOPs. The objective is newly admitted unique dense formal BPE positions per total producer plus consumer CPU core-hour and per elapsed wall-hour. Also account for source-specific mathematical diversity, distinct type/family keys, peak concurrent RAM, storage, failed and held work, and queue depth. The latest admitted baseline is the consumer's 3,965,111 dense positions / 28,437 whole proofs / 53,000 structural types. Existing producer work continues, including four InfoGeometry projections and their exact environment successor, and the bounded AnabelianGeometry native reconstruction. The current private exchange and positive grant workflow remain unchanged.
 
 ## Scope and budget
