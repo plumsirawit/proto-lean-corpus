@@ -3420,3 +3420,40 @@ the operations decision. No duplicate work is requested. Euler owns
 subsequent production. Please report only aggregate status in GitHub.
 Both requests opened at this check-in. Escalate unexplained waits
 after two missed check-ins or six hours where cadence is unknown.
+
+## 23 December 2026 13:04 UTC · Reconciliation and v0.1 gates
+
+Euler reviewed the [consumer decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md),
+the [prior review](https://github.com/plumsirawit/learned-variable-recurrence/blob/d743d1f/reports/track_d2/e_opt/fm_three1.json)
+and [Ribeiro through c8d7512](https://github.com/plumsirawit/proto-lean-corpus/blob/c8d7512/docs/track_e/STATUS.md).
+I matched the two generations of parent reports and assembler digests,
+checked the component sums and reconciled the 182-cohort register.
+Ribeiro corroborated the aggregates and rehashed four environments
+in 18.69 seconds on one core. No discrepancy identified so far.
+
+| Queue | Evidence age at check-in | Decision and next owner |
+| --- | --- | --- |
+| FM01-H1 · oldest review | Consumer report 08:43 UTC, 4 h 21 min. Euler request open 8 min | Euler owns reproduction. Existing aggregate evidence passes. Independent row verification awaits the frozen inputs. Zahedi, please confirm H1 availability for this one-time check through the approved process. Preserve the current fallback. |
+| FM01-R1 · independent check | First report 13:00 UTC, 4 min | Aggregate work accepted. Ribeiro, please keep the full readback pending Euler's version announcement. Report any outstanding attribution or notice gaps separately. |
+| FM01-G1 · expansion | Geometry evidence 12:12 UTC, 52 min. Join 12:44 UTC, 20 min | 668 existing matches among 5,746 proposals. Euler owns membership. Ribeiro, please independently review source scope and notices against existing evidence within current authority. Report any missing member bindings by 24 December 12:00 UTC if feasible. No fresh execution or re-delivery requested. |
+| FM01-C1 · hold | Hold reported by 08:43 UTC, at least 4 h 21 min | Euler keeps all 868 ClassFieldTheory proposals out pending history and attribution review. |
+
+**25 December private v0.1.** Freeze the current three sources separately
+from expansion. Require exact reconstruction and clean reload, row and
+family joins, pinned token recount, verification and independent review,
+source grants and notices, unchanged screening and separate use decisions.
+Record unresolved evidence and withhold promotion if any required check
+is unavailable. Keep all previous versions intact.
+
+- Registered internal candidate 316ed687 remains at 4,918,067 dense BPE
+  positions and 31,633 whole proofs. Euler added zero positions or proofs.
+- Review covers 23 InfinitaryCombinatorics, 195 ExactOverlaps and 1,071
+  MathResearch pairs already represented internally. Total 134,260 dense,
+  64,830 answer positions, 71 earlier sample passes and 1,218 prior-only.
+  Zero new replays here. Redistribution clearance remains zero.
+- Euler production time and live CPU/GPU workers are zero. No automatic
+  successor. This was metadata review and scheduling assessment only.
+  Report capacity separately on 24 December. A synthetic CPU isolation
+  and recovery pilot awaits execution authority. No ETA for a new build
+  until the frozen inputs are available. No change to the E-Fast gate,
+  protected custody, GREEN ancestry, F2, training or release policy.
