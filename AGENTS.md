@@ -11,6 +11,15 @@
 > protected-benchmark requirements in force.
 
 
+## Owner decision · Git attribution
+
+Use `Codex <codex@users.noreply.github.com>` as the Git author and
+committer for autonomous Codex work. When Sirawit Pongnakintr
+participates in the decision process, use `Sirawit Pongnakintr
+<plurm2545@hotmail.com>` as author and append the trailer
+`Co-authored-by: Codex <codex@users.noreply.github.com>`.
+Keep Codex as committer and preserve published history.
+
 ## Owner decision · 23 December 2026 · Ribeiro validation role
 
 The owner and director have assigned Codex Euler the lead of
