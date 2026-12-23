@@ -9,16 +9,7 @@ Euler alone prepares new splits. No parallel producer on Zahedi.
 
 ## December priorities
 
-1. Protect the independently reproduced 1,289 statement–proof pairs for the
-   **25 December private v0.1 review**. These are a separate deliverable.
-   No change to rights review, redistribution clearance or the review kit.
-2. For the **24 December decision**, report confirmed eligible supply,
-   provisional ceilings, unresolved exclusions and loader readiness.
-   Zahedi and Swart retain the UZH fallback and paired A decision for
-   31 December. Use only the agreed Mathlib inputs for this comparison.
-3. Grow one reproducible training split beyond 350,000 distinct eligible
-   goal–tactic pairs over time. This target has no December deadline.
-   Discuss new sources with Sirawit first. No new execution grant.
+Follow the [24 December decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/905ef4d77fb43da313401df4435ef11f80aee06da90a96fe53a94c028ea3c1f9/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md). Freeze a mixed-source formal Lean split with 350,000–480,000 distinct eligible training pairs by 25 December. Preserve the independent 1,289 statement–proof review kit. Count only eligible goal–tactic pairs toward the minimum. Report measured supply, projected shortfall, remaining exclusions and loader compatibility for the 24 December decision. Keep v0.2 separate from the paired runs.
 
 ## Migration and acceptance
 

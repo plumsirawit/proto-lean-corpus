@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 24 December 2026 · Current release target
+
+[Sirawit’s December amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/905ef4d77fb43da313401df4435ef11f80aee06da90a96fe53a94c028ea3c1f9/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md) takes precedence over earlier scope and timing. FormalMath leads through 25 December. Freeze **350,000–480,000 distinct eligible training goal–tactic pairs after reduction** and target Hugging Face publication on 25 December, Zurich time. Full Programme A requires at least **350,000**. Include eligible formal Lean from all creator types and approved sources. Preserve provenance and applicable teacher terms.
+
+Euler, prioritize net new eligible actions and the exact public release subset. Work with Zahedi and Ribeiro on a versioned multi-source projection and check a shared fixture. Report measured inventory, eligible and redistribution-cleared counts separately, hourly yield, projected shortfall and any concrete execution gap in the next regular update. A shortfall warrants an explicit pilot decision. Preserve the prior private package for review. From 26 December support A through C on immutable v0.1. Continue v0.2 in the background. Existing resource limits and final release review remain in force.
+
 ## 24 December 2026 · Inventory and independent verification
 
 Sirawit approves bounded acquisition on the established baseline now. This supersedes the earlier acquisition hold and the metadata-only limit for the Formalpedia pilot. Keep the [E-Fast](E_OPT/E_FAST.md) paired 1.5× and transition tests for replacing the baseline. Continue inventory while verification or optimization is pending. Existing obligations on earlier batches remain.
@@ -43,19 +49,17 @@ Test each inbox with a harmless fixture and digest confirmation before sending d
 
 ## 23 December · FormalMath first through 25 December
 
-[Plum’s priority order and review checklist](https://github.com/plumsirawit/learned-variable-recurrence/blob/5da61a7cc69d4e03a7254b1b9322f41d3dd2632aff98c775ed6adc2fd5dcbc4e/reports/handoff/notes_from_director/2026-12-23_december_priorities.md) give LVR-FormalMath highest priority. Euler owns a reproducible private v0.1 by the end of 25 December, Zurich time. Ribeiro independently reloads the pinned candidate, checks counts, source joins and replay evidence, and reports any differences. Keep optional additions and the wider internal inventory separate so they cannot delay the candidate. Prover scaling continues at moderate priority and Science runs autonomously at low priority within existing limits.
+[Plum’s priority order and review checklist](https://github.com/plumsirawit/learned-variable-recurrence/blob/5da61a7cc69d4e03a7254b1b9322f41d3dd2632aff98c775ed6adc2fd5dcbc4e/reports/handoff/notes_from_director/2026-12-23_december_priorities.md) give LVR-FormalMath highest priority. Euler retains the reproducible private candidate as a review checkpoint for the new public target. Ribeiro independently reloads the pinned candidate, checks counts, source joins and replay evidence, and reports any differences. Keep unreviewed inventory separate from the public package. Prover scaling continues at moderate priority and Science runs autonomously at low priority within existing limits.
 
 Keep directions, methods and concise aggregate progress public on GitHub. Use the approved private Drive folders for all private or large exchanges. Keep actual transfer identifiers, checksums and attestations private. Use the [private confirmation procedure](https://github.com/plumsirawit/learned-variable-recurrence/blob/b6b22c41aff6487211fa71fadf62cfe2c6bf17d52b4b93b5121433c5f87c61a9/reports/handoff/notes_from_director/2026-12-23_formalmath_inboxes.md) for delivery verification. Retain original evidence and avoid duplicate transfers.
 
 Prepare the [dataset card](FORMALMATH_CARD.md), reproducible build and short internal review for Plum. Separate the private inventory from the exact subset cleared for redistribution. Review representative examples, provenance, third-party notices and verification limits before any Hugging Face release. Publication requires Plum’s explicit approval after review. No change to resource or execution permissions.
 
-## 23 December 2026 · FormalMath acquisition target
-
-Sirawit has set a continuing goal for Codex Euler. Build a versioned LVR-FormalMath corpus yielding **more than 350,000 distinct training-eligible Lean goal–tactic pairs** after Euler applies the versioned reduction and eligibility rules. Keep the 25 December private v0.1 review first. This target has no December deadline and does not gate Programme A or change its pinned inputs.
+## Counting the v0.1 training split
 
 Count the training split of one reproducible snapshot after verifying tactic contribution, provenance and training rights, screening for benchmark overlap, grouping related theorems, applying length limits and deduplicating across all sources. Preserve the agreed pair definition. Euler records the eligible count and Ribeiro verifies it independently. Zahedi confirms that the loader reads the same rows. Repeated occurrences, extra epochs, whole proofs and BPE positions do not count as additional pairs. Track redistribution clearance separately.
 
-[Zahedi’s Mathlib diagnostic](https://github.com/plumsirawit/learned-variable-recurrence/blob/2965027203c6d20565d4db689468aa33296b205e09ac79fe0e0fdbe75e5f83aa/reports/track_d2/programme_c/EVALUATION_V2.md) left at most 56,272 pairs on the simple-block route before remaining checks. Do not credit them to FormalMath unless independently eligible and included in the same snapshot. Even if all survive, at least 293,729 additional unique pairs are needed.
+[Zahedi’s Mathlib diagnostic](https://github.com/plumsirawit/learned-variable-recurrence/blob/2965027203c6d20565d4db689468aa33296b205e09ac79fe0e0fdbe75e5f83aa/reports/track_d2/programme_c/EVALUATION_V2.md) left at most 56,272 pairs on the simple-block route before remaining checks. Do not credit them to FormalMath unless independently eligible and included in the same snapshot. Even if all survive, at least 293,728 additional unique pairs are needed.
 
 Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction as the reference. Compare a small permitted sample with Ribeiro before using the new export. Retain the existing snapshot and resolve differences with Zahedi. At the next regular check-in, report the measured baseline or what is missing, the largest losses and the gross supply needed under explicit retention assumptions. Use existing evidence first. Track net new eligible pairs by source after overlap. Choose leads independently under the standing direction below. The amendment above governs acquisition. Existing execution limits and separate training, scoring and publication permissions remain in force.
 
@@ -63,7 +67,7 @@ Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction a
 
 23 December 2026 · Director update. Euler owns ongoing source discovery without a fresh prompt for each lead. This clarifies the source discussion step in the [reduction handover](REDUCTION_HANDOVER.md). When one batch waits on a reader, switch to the next independent task. Advance already permitted acquisition and processing first. Otherwise investigate public source metadata, pin revisions, check overlap and provenance, and prepare the next bounded batch. Use the [source survey](SURVEY.md) and prior results to avoid repeated work. Prioritize likely new eligible pairs per unit of effort. Keep estimates separate from measured admissions.
 
-Choose and rank leads independently. Discuss a new upstream with Sirawit before bringing it into production. Keep expansion separate from the frozen private review and Programme A inputs. Apply the amended [E-Fast decision](E_OPT/E_FAST.md), execution scope and source-specific holds.
+Choose and rank leads independently. Discuss a new upstream with Sirawit before bringing it into production. Keep the earlier review package intact. Stage later additions in v0.2 once v0.1 freezes. Apply the amended [E-Fast decision](E_OPT/E_FAST.md), execution scope and source-specific holds.
 
 At normal check-ins, distinguish running or queued jobs from sourcing work. Report what advanced, the next candidate and any precise blocker. If all eligible work is exhausted, give the smallest decision needed to proceed.
 

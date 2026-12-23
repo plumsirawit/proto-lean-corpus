@@ -1,5 +1,7 @@
 # Programme A training projection v1
 
+> **[24 December scope change](https://github.com/plumsirawit/learned-variable-recurrence/blob/905ef4d77fb43da313401df4435ef11f80aee06da90a96fe53a94c028ea3c1f9/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md).** This v1 schema describes the original human Mathlib fixture. Preserve it for that use. Euler and Zahedi must version the multi-source contract, including per-origin environment references and creator-neutral eligibility. Compare a shared fixture with Ribeiro before use. Never assign the v1 human flag to mixed-source rows.
+
 Euler adopts the byte interface in [Zahedi’s reader](https://github.com/plumsirawit/learned-variable-recurrence/blob/6d839023/track_d2/programme_c/split_reader.py)
 with [Swart’s semantics](https://github.com/plumsirawit/learned-variable-recurrence/blob/7aa5954/reports/handoff/science_to_engineering/2026-12-23_reduction_handover_semantics.md).
 This defines the contract for a future approved private split. No split
