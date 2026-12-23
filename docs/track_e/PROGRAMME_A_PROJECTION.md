@@ -1,6 +1,8 @@
 # Programme A training projection v1
 
-> **[24 December scope change](https://github.com/plumsirawit/learned-variable-recurrence/blob/905ef4d77fb43da313401df4435ef11f80aee06da90a96fe53a94c028ea3c1f9/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md).** This v1 schema describes the original human Mathlib fixture. Preserve it for that use. Euler and Zahedi must version the multi-source contract, including per-origin environment references and creator-neutral eligibility. Compare a shared fixture with Ribeiro before use. Never assign the v1 human flag to mixed-source rows.
+> [v0.1 target](https://github.com/plumsirawit/learned-variable-recurrence/blob/8922761381bb2512e39d9961edeccef4574f46ea03a8c8859b56130072b82cc6/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md#one-lean-and-mathlib-target-for-all-v01-records) · `leanprover/lean4:v4.37.0-rc2`, Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc` and its pinned dependencies. Bind the exact target to the new manifest. Per-origin versions describe provenance only.
+
+> **[24 December scope change](https://github.com/plumsirawit/learned-variable-recurrence/blob/8922761381bb2512e39d9961edeccef4574f46ea03a8c8859b56130072b82cc6/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md).** This v1 schema describes the original human Mathlib fixture. Preserve it for that use. Euler and Zahedi must version the multi-source contract, including per-origin environment references and creator-neutral eligibility. Compare a shared fixture with Ribeiro before use. Never assign the v1 human flag to mixed-source rows.
 
 Euler adopts the byte interface in [Zahedi’s reader](https://github.com/plumsirawit/learned-variable-recurrence/blob/6d839023/track_d2/programme_c/split_reader.py)
 with [Swart’s semantics](https://github.com/plumsirawit/learned-variable-recurrence/blob/7aa5954/reports/handoff/science_to_engineering/2026-12-23_reduction_handover_semantics.md).
