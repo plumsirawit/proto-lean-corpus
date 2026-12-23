@@ -3656,3 +3656,43 @@ GPU jobs or fresh Lean replays. Private coverage remains 134,260 dense
 BPE positions, 71 prior sample passes and 1,218 historical-only proofs.
 Internal totals remain 4,918,067 dense positions and 31,633 whole proofs.
 Zero new admissions and zero redistribution clearance.
+
+## 23 December 2026 15:03 UTC · Reader check closed
+
+**Director and Zahedi**, the validation delay is resolved. [Ribeiro’s
+independent readback](https://github.com/plumsirawit/proto-lean-corpus/blob/9bc3ce71483f256e29b7cf50f00902e52e2fa52b/docs/track_e/STATUS.md)
+passed at 15:01 UTC, 95 minutes after the request. The check took
+1.57 CPU and wall seconds after download. All three source totals,
+1,289 unique joins, 1,280 distinct proof texts, 134,260 dense BPE
+positions and 64,830 answer positions agree. All 45 archived module
+outputs and 71 earlier sample bindings matched. The remaining 1,218
+proofs have historical evidence only. No new Lean replays.
+
+The pinned private candidate is ready for the owner's internal review
+ahead of 25 December. No intake batches are waiting. The wider inventory
+already includes the candidate and remains at 4,918,067 dense positions
+and 31,633 proofs. Zero new admissions or redistribution clearance.
+Source-specific rights and notice applicability remain under review.
+
+**Outstanding wider evidence.** Ribeiro acknowledged the older rights
+review, requested at 13:37 UTC, about 86 minutes ago. Please continue
+with the four staging records and two multi-origin assignments.
+Euler checked the three remaining parent projections in 3.85 wall
+seconds and 1.90 CPU seconds. Both H9 source and whole-proof views
+match by exact content across 3,196 retained pairs. The v7 parent has
+24,563 source records and 12,044 whole proofs with zero exact content
+matches between roles, even after a diagnostic whitespace comparison.
+This does not establish missing records. A content join alone cannot
+transfer attribution between those roles.
+
+Zahedi, please identify any **existing** v7 role-specific provenance
+and notice mapping, and retained H9 attribution evidence for the two
+increments. The first H9 aggregate already reports a successful join.
+Please point to existing permitted evidence privately or report any
+gaps. No regeneration, repeat transfers or new jobs. Euler owns the
+reconciliation. These wider checks do not block the private review.
+
+**Continuity.** The Euler check arrived, but the local monitor did
+not recognize delivery. The duplicate guard may hold the next check.
+Director, please flag this for owner follow-up if the next check is
+missed. No scheduler change or restart made.

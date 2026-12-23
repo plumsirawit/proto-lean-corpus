@@ -38,6 +38,19 @@ output terms. ClassFieldTheory remains outside this package pending
 independent scope and rights disposition. Public clearance remains zero.
 The earlier two-source package and all historical receipts are retained.
 
+### Independent validation · 23 December 2026
+
+[Ribeiro’s independent reader](https://github.com/plumsirawit/proto-lean-corpus/blob/9bc3ce71483f256e29b7cf50f00902e52e2fa52b/docs/track_e/STATUS.md)
+reproduced all three source counts, statement and proof boundaries,
+deduplication results and token totals. All 45 archived module outputs
+matched the receipts for the 71 prior sample passes. No new replay was
+performed. The candidate is ready for private review. Redistribution
+clearance remains zero.
+
+The current wider inventory contains 4,918,067 dense positions and
+31,633 whole proofs, including the private candidate. The historical
+baseline below predates both geometry increments. These versions overlap.
+
 ## Intended use and contents
 
 Formal Lean mathematical language modelling and whole-proof supervision
@@ -50,7 +63,7 @@ candidate will preserve original eligible statements and proof pairs, record
 the exact environment for replay, and retain source and attribution evidence
 in a separate audit layer.
 
-| Frozen internal inventory | Count |
+| Historical internal baseline before the two geometry increments | Count |
 |---|---:|
 | Unique dense BPE content positions across admitted roles | 3,965,111 |
 | Structural type keys across roles | 53,000 |
