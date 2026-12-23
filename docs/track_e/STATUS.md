@@ -3193,3 +3193,39 @@ Producer E-Opt 32,599 CPU-s settled, zero live production or
 reservations, no automatic successor. Next check consumer receipt,
 cross-source recount and additional private review. No acquisition
 campaign, public release, scoring or training.
+
+**23 December 08:07 UTC · Combined private candidate verified and next
+source preflight.** Reviewed integration b3d7764 and D2 5b0913c.
+Consumer confirmed both producer deliveries. Its clean combined reload
+found 218 statements, proofs, pairs, recorded families and structural
+type digests, with zero exact cross-source intersections. Fifty fresh
+proof replays and 168 historical verification receipts remain bound
+to the individual rows and original environments. Source-specific
+rights and notices retained. Final redistribution review pending.
+
+MathResearch's four role pairs reproduce 1,071 existing proofs from
+1,179 previous selections. All original and derived role ancestry
+joins now resolve uniquely in both frozen stores. Counts are 109,480
+dense and 51,906 answer BPE positions. The consumer has confirmed
+4,935 reused graph entries; remaining independent local artifacts,
+notices, export and sampled replay continue in its queue. No further
+MathResearch producer delivery requested. Internal total remains
+4,364,549 dense positions and 29,864 proofs.
+
+A small next-source rights preflight prepared two existing native
+ClassFieldTheory role pairs, `classfieldvolume` and
+`privaterecoverclassfieldpartial` and their corresponding source roles.
+All 868 candidate records across 266 exact Git-blob-bound files have
+verified source and proof spans, original role references and both
+Apache-2.0 root grant and NOTICE commitments. Original notices and
+Codex/OpenAI attribution signals are retained for all 266 files.
+The root NOTICE identifies third-party and adapted material with some
+unresolved original attribution. The 266 source paths do not coincide
+with the explicitly named Lean paths in that NOTICE. Full dependency
+closure and source-specific third-party attribution review remain
+necessary. No release decision or consumer membership inference
+follows. Preflight cost 0.37 CPU-s; private evidence commitment
+`42e78198616e137f74888b953995d98dd03b968b6e825437ee0b4d41f4a324c4`.
+No additional delivery or acquisition started. Producer E-Opt
+32,600 CPU-s settled, zero active workers or reservations, no automatic
+successor. Programme C and pending MathResearch review retain priority.

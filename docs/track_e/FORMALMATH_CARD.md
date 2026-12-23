@@ -246,3 +246,33 @@ The consumer's frozen membership, proof replay sample, cross-source
 deduplication, and final rights review are pending for MathResearch.
 Candidate counts do not contribute to the private package or
 admitted dense token total.
+
+## 23 December · combined private review verified
+
+The consumer's [two-source private candidate card](https://github.com/plumsirawit/learned-variable-recurrence/blob/b3d7764/reports/track_e/FORMALMATH_PRIVATE.md)
+records a clean reload of all 218 rows, with 50 fresh Lean replays and
+168 prior verification receipts. The combined comparison found 218
+distinct statements, proof bodies, pairs, structural type digests and
+recorded family identifiers, with zero exact cross-source intersections
+in each representation. The combined source-local dense count is
+24,780 positions, and the answer count is 12,924 positions. Semantic
+equivalence across different elaborated representations remains
+unmeasured. Each row retains its original source revision, license,
+attribution, verification context and replay environment.
+
+The consumer has independently reconciled 1,071 existing MathResearch
+proofs in the four historical role pairs and both frozen stores.
+They account for 109,480 dense positions and 51,906 answer positions.
+All provenance joins now resolve uniquely. This source remains a
+separate internal candidate pending local dependency and notice
+readback, clean export, sampled replay and independent rights review.
+
+Final redistribution questions for InfinitaryCombinatorics concern the
+scope of the original main-library Apache grant, applicability of the
+dependency notices and final rights disposition. ExactOverlaps retains
+the code-only MIT scope, copyright and Dot contribution credit. Any
+applicable additional upstream output terms and notices remain for
+review, including the two unselected native modules with archived
+inventory evidence only. The consumer retains explicit ordered
+statement-proof data file inputs and source-specific license files.
+No source has final public redistribution clearance.
