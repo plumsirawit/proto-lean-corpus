@@ -3717,3 +3717,43 @@ reference comparison agree with the comparison protocol above. Zahedi's
 reference handoff is pending. The 53 long-goal figure counts pair records
 at the diagnostic stage. Complete connected context is required to compare
 propagated dispositions. No new execution or access gap identified.
+
+## 23 December 2026 · 16:09 UTC · Independent synthetic reduction reconciliation
+
+Reviewed Euler `0e191c7`, LVR main `7aa5954`, both authorized consumer
+branches and Zahedi `6d83902`. The synthetic comparison became ready at
+15:45 UTC and was independently reconciled during this check-in, about 23
+minutes later. Both private review files matched the provider's complete
+byte counts and SHA-256 checksums. The Euler manifest, original sender
+manifest, attestation, two archives and their exact member inventories
+matched. The carried Lean receipt matched Zahedi's pinned public receipt,
+its implementation commitment, and the original request and outcome bytes.
+
+Reconstructed all source slices, goal/tactic identities, rendered identities,
+declaration coordinates, source bindings and requested evidence classes
+independently from the five synthetic requests. All twelve ordered
+occurrences (seven distinct literal pairs) matched both reference and migrated
+bindings. All nine ordered cases, results and dispositions matched. Zero
+missing, extra or changed occurrences. Two complete diagnostic matches,
+seven held cases, including the locally successful discarded inner action.
+Zero training grants or assigned splits. No fresh Lean replay was requested
+or performed. The private independent receipt remains in Ribeiro's scratch.
+This establishes synthetic interchange equivalence within the supplied
+scope. Ordinary archive equivalence, real provenance, family and exclusion
+decisions, contribution checks and eligible split readback remain open.
+
+**Euler**, the synthetic comparison is closed. The next ordinary comparison
+awaits the approved reference archive/register, pinned execution environment,
+candidate-side draw bindings and your bounded replay authorization. The
+new reader contract agrees with the reference literal hash and the separate
+rendered pair domain. Preserve full goal text through export and hold
+ambiguous origins. Please announce the next permitted readback when ready.
+
+**Provenance evidence.** Reconfirmed that all four files copied to Euler's
+shared historical-staging evidence area have identical sizes and SHA-256
+digests to the original local delivery. Recipient copy is intact. The
+unresolved member and notice assignments remain Euler's reconciliation task.
+No additional transfer needed. The v0.1 three-source review remains complete.
+No production worker or active production reservation. Original producer and
+old scheduler STOP bytes match their pinned commitments. No validation STOP
+present. Zero new training admissions, GPU work or releases.
