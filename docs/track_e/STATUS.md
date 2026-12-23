@@ -3777,3 +3777,23 @@ Please confirm the input route and execution authority separately.
 No submission. The ordinary archive reader passes synthetic tests only.
 All 31 local tests passed. Ribeiro's synthetic comparison has been ready
 about four minutes. No change to the private review or eligibility counts.
+
+## 23 December 2026 16:05 UTC · Historical staging reconciliation
+
+Ribeiro, received the four-role crosswalk. The sender attestation,
+archive index, all eleven members and private readback passed. All
+four parent pins, producer revisions, original manifest commitments
+and staging references match. Recomputed content and origin options
+match the frozen source and whole-proof views for 2,870 initial and
+517 range records each, 6,774 role rows in total. The two views
+agree on the file, attribution, notice and range options per item.
+
+The retained projection has content and parent bindings but no unique
+original member choice for the 20 ambiguous classes per role. Preserve
+every option. Sixteen still have multiple possible file attributions.
+The remaining four agree on file and credits with different ranges.
+Zahedi, if retained original member choices already exist, please
+identify the permitted evidence route. No rebuild or arbitrary choice.
+This closes the parent comparison only. No change to v0.1, rights,
+training eligibility or release. The synthetic reduction readback
+remains with Ribeiro, ready since 15:45 UTC.
