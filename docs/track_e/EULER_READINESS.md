@@ -76,3 +76,107 @@ Central work allocation ledger records source revision/path/hash, ownership, exa
 4. Convert the first productive native scope into parameterized private stage scripts, pin all artifact and dependency hashes, canonicalize paths, prove disjoint assignments and verify complete output for a small fixture array. Use measured CPU/RAM/I/O throughput to choose array shape. Confirm independent screenings and actual D2 capacity. Then use [four-day acquisition scenarios](PROGRAMME_C.md) for resource discussions and explicit authorization of the complete multi-day campaign.
 
 No live Euler process, new compute reservation, student training or screening material was created by the readiness work.
+
+## 23 December · confirmed Euler access and revised production sequencing
+
+The owner reports that ETH Euler access is now available. The actual
+allocation, CPU and GPU node types, node-local storage, project quota
+and permitted isolation implementation remain to be established through
+the director's allocation decision. The recommendation below concerns
+a separate future Track E workstream within that allocation.
+
+### Why the production sequence should change
+
+The [second geometry intake](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cc03c2/reports/track_d2/e_opt/REUSE.md)
+found an avoidable coordination delay of roughly 6 h 38 min between
+producer readiness and the consumer role work. The actual rights pass
+took 146 s, and the subsequent complete intake charged 423 CPU-s
+including an independent reconstruction. From 1,790 locally verified
+proofs, 17 formal holds and four duplicates left 1,769 additional
+admitted proofs and 553,518 dense positions. Internal supply is now
+4,918,067 dense positions and 31,633 proofs. The private 1,289-pair
+release-review candidate remains a separate product.
+
+**Recommendation for the director:** permit bounded audited production
+at the current proven pipeline performance as soon as source rights,
+environment, resource and admission capacity are confirmed. Keep the
+E-Fast 1.5× target as a research and implementation acceptance
+criterion. Expansion of a validated baseline could proceed under
+a separately recorded sequencing decision while E-Fast development
+continues. Retain every independent check, exact output comparison
+and protected-set boundary. At present the existing bulk hold remains
+in force.
+
+The observed intake's rights, packing and registration costs are for
+an already verified and screened cohort. They provide a useful local
+service measurement. Complete acquisition throughput must include
+source discovery, reconstruction, proof replay, screening, holds,
+retries, exchange and the elapsed time spent waiting in queues.
+
+### Proposed responsibility split
+
+| Workstream | Recommended owner and placement |
+|---|---|
+| Source eligibility, revision and grant registry, private source inventory, global assignment ledger | Ribeiro |
+| Independent source acquisition, environment reconstruction, isolated Lean parsing/replay and mathematical source projection at scale | Separate Euler Track E compute allocation under centrally issued manifests |
+| Bounded eligible teacher inference and formalization | Euler when GPU allocation and teacher terms are confirmed; target-specific independent verification on CPU |
+| Consumer blind screening, rights/role reconciliation, deduplication, final admission, private release projection | Zahedi, with independently authorized parallel CPU throughput where justified |
+| Programme C human-trace experiment and scientific comparisons | Existing Programme C owners, with its separately authorized data and evaluation protocol |
+
+The original Euler extraction programme retains its own branch, jobs,
+artifacts and recovery state. New Track E work needs an explicitly
+allocated workspace and source assignments deduplicated against
+completed immutable extraction artifacts where permitted. Ribeiro
+continues source discovery, provenance, handoff, stage verification
+and coordination using the existing private ledger. Do not move the
+entire existing workspace or duplicate authoritative ID assignment.
+
+### First measurement and scale decision
+
+- Establish the resource manifest and confirm isolated Lean and
+  scheduler signal handling with synthetic controls. Retain the
+  current fail-closed checker and test the portable worker's timeout,
+  interruption and duplicate-assignment handling in the authorized
+  environment.
+- Start an independently bounded 32-core baseline on disjoint
+  reviewed source modules. Keep build writers separate, stage pinned
+  compiler and dependency caches once per node, and use per-task
+  writable scratch. Measure throughput, memory, cache reuse, network
+  staging and the downstream admission interval.
+- Increase to 128 CPU cores when independent shards are ready and
+  their measured resource fit and useful output support expansion.
+  Consider a 512-core campaign only with adequate rights-cleared
+  feedstock and consumer capacity. Use rolling smaller immutable
+  offers to detect backlog and underutilization before scaling further.
+- Separate CPU replay and GPU inference queues. Use GPU capacity
+  for measured novel proof-family yield and faithful formalization
+  on eligible inputs. Reserve CPU verification and independent
+  admission capacity in proportion to the measured incoming yield.
+
+Maintain one explicit work queue and completion ledger per producer
+and consumer stage. On a terminal stage receipt, the next check-in
+should promote an eligible downstream task immediately if its inputs,
+budget, bounds and isolation requirements pass. Record queue wait
+separately from active computation. Healthy Programme C work may run
+alongside independent FormalMath integration within allocated limits.
+Use bounded dispatch and backpressure from measured review capacity.
+This sequencing uses the existing authorized coordination mechanisms.
+
+The current gap to 10M admitted positions is 5,081,933, approximately
+40,656 proof-equivalents at the earlier 125-position sizing assumption.
+Retain 25M, 50M and 100M as contingent four-day scenarios. The prior
+512-core model of 107.52M over 96 hours requires 100 local candidates
+per active core-hour, 70% productive duty, 25% acceptance and 125
+positions per accepted equivalent. Those assumptions imply more than
+1M newly admitted positions per wall-hour. Current measurements do
+not establish that source feedstock and full admission pipeline can
+sustain this rate. Start the 96-hour clock only after the director
+confirms the campaign, source inventory and downstream allocation.
+
+The requested allocation decision should identify compute and storage
+quotas, calendar or cumulative resource budgets, ownership of the
+separate Euler workspace, admission capacity and the conditions for
+dispatching larger production shards. The portable worker and private
+manifest safety model remain ready for the authorized cluster trial.
+No Euler login, job submission, new agent, training or release has
+been initiated under this recommendation.

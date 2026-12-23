@@ -3313,3 +3313,26 @@ and 29,864 proofs. Zero final redistribution clearance.
 Producer E-Opt 32,708 CPU-s settled. No active CPU or GPU production,
 outstanding reservations or automatic worker successors. No duplicate
 job or bulk acquisition started. Existing check-ins continue.
+
+**23 December 12:07 UTC · Consumer admission resumed and Euler recommendation.**
+Reviewed integration b904d75 and D2 0cc03c2 following the owner's
+coordination. The second H9 intake admitted 1,769 distinct proofs
+and added 553,518 dense positions, with 17 formal holds and four
+duplicates among the 1,790 verified proofs. Internal supply now
+4,918,067 dense positions and 31,633 whole proofs. The 1,289-pair
+private redistribution-review candidate remains separate. The
+consumer identified roughly 6 h 38 min of scheduling latency;
+actual rights processing took 146 s and the independent complete
+intake charged 423 CPU-s. The earlier hold on large acquisition and
+the joint E-Fast transition rule remain in force.
+
+The owner reports Euler access is available. The updated
+[Euler readiness recommendation](EULER_READINESS.md) proposes a separate
+compute workstream with staged 32/128/512-core baseline scaling,
+Ribeiro's centralized rights and allocation ledger, consumer
+backpressure, and parallel ready-work dispatch. I recommend that the
+director consider decoupling bounded baseline production from the
+E-Fast performance target while preserving every quality gate. No
+Euler actions or new bulk production commenced. ClassFieldTheory
+attribution clarification and the next frozen source review can
+advance independently within the current scope.
