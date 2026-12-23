@@ -7,6 +7,37 @@ only. Dataset publication and weight publication require separate authorization.
 The release-oriented license decisions are internal policy and subject to final
 rights review.
 
+## Current private review candidate · 23 December
+
+The consumer's [three-source review card](https://github.com/plumsirawit/learned-variable-recurrence/blob/d565b4e/reports/track_e/FORMALMATH_PRIVATE.md)
+and [combined verification report](https://github.com/plumsirawit/learned-variable-recurrence/blob/848c4d0/reports/track_d2/e_opt/FALLBACK.md)
+record a clean, independently reproduced private package drawn from
+the frozen internal snapshot.
+
+| Source | Distinct pairs | Fresh Lean replay passed | Prior verification only | Terms under review |
+|---|---:|---:|---:|---|
+| InfinitaryCombinatorics | 23 | 23 | 0 | Apache-2.0, scoped notice |
+| ExactOverlaps | 195 | 27 | 168 | MIT, code only |
+| MathResearch | 1,071 | 21 | 1,050 | MIT, code only |
+| **Total** | **1,289** | **71** | **1,218** | Source-specific |
+
+All 1,289 statements and pairs, recorded family identifiers and structural
+type digests are distinct. The 1,280 distinct proof texts include nine
+repeated occurrences for different MathResearch statements. The exact
+cross-source intersections are empty. Semantic similarity remains
+unmeasured. The consumer measured 134,260 dense BPE positions in
+concatenated declarations and 64,830 answer positions encoded separately.
+These measurements overlap the frozen base. Original source credits,
+license notices and replay environments are retained in the audit
+sidecars. Only the explicit train data files bound by the private
+manifest contain the formal statement and proof fields.
+
+Final redistribution review covers each source's grant scope,
+applicable attribution and dependency notices, and any relevant upstream
+output terms. ClassFieldTheory remains outside this package pending
+independent scope and rights disposition. Public clearance remains zero.
+The earlier two-source package and all historical receipts are retained.
+
 ## Intended use and contents
 
 Formal Lean mathematical language modelling and whole-proof supervision
