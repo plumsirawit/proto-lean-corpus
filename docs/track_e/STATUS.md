@@ -3476,3 +3476,36 @@ delivery or acquisition required. Producer ledger remains
 32,834 CPU-s settled, zero active workers or reservations. Local
 metadata-only consistency check elapsed under one second; no
 Lean execution, no GPU and no scheduler restart.
+
+**23 December · independent byte readback completed.** In a separate
+one-core local validation process, rehashed the original compiled and
+source objects required by the producer evidence for three candidate
+sources and the next Geometry cohort. All stored commitments matched.
+
+| Source | Native compiled/source objects | External compiled/source objects |
+|---|---:|---:|
+| InfinitaryCombinatorics | 32 | 2,743 |
+| ExactOverlaps | 381 | 4,935 |
+| MathResearch | 3,994 | 10,281 |
+| DifferentialGeometry | 1,246 | 6,329 |
+
+After identifying shared local file identities, 26,229 distinct
+compiled files and 26,229 distinct source files were hashed against
+their pinned producer receipts. Elapsed 18.69 s on one core, with a
+conservative 19 CPU-s maximum for the readback in separate validation
+accounting. Historical production accounting and STOP guards are
+unchanged. No fresh Lean execution. The producer-side evidence supports
+reconstruction of the environments, with exact row-level package
+readback and independent replay still requiring the immutable reader
+copy.
+
+Geometry's published frozen join identifies 668 existing proof pairs
+from 675 prior selections of 5,746 original candidates, 100,589 dense
+and 48,642 answer positions. The full source and compiled graph
+readback is complete locally. Euler retains ownership of the member
+join, attribution review and private candidate decision. Pending next
+assignment, Ribeiro can independently compare the joined member rows
+to the source span receipts, verify applicable grant and notice scope,
+and reproduce a deterministic fresh Lean sample within approved
+limits. No new evidence delivery is needed unless Euler requests
+specific private missing objects.
