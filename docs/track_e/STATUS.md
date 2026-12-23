@@ -3952,3 +3952,56 @@ reported memory. The offline continuation has a 58-minute cap within
 the original cumulative budget. No GPU, automatic successor or new
 role grants. All 200 modules await fresh replay. No new verified proofs,
 admitted positions or redistribution clearance from this preparation.
+
+### 23 December 2026, 20:08 UTC · Independent four-draw replay complete
+
+Euler reproduced all 200 ordered module dispositions, 768 block
+outcomes and 1,214 occurrences against the frozen reference. A separate
+readback confirmed all four result commitments and per-draw pair sets.
+The fresh selection used the supplied parent bindings and independent
+sequence parsing. It did not rederive the upstream parent extraction.
+The comparison opened the reference verdicts after sealing all four
+lanes. No cases were replaced.
+
+| Outcome | Count |
+|---|---:|
+| Modules replayed | 103 |
+| Modules without a binding | 55 |
+| Modules without a simple block | 39 |
+| Modules with trace errors | 3 |
+| Matching blocks and occurrences | 746 and 1,174 |
+| Distinct literal goal–tactic pairs among matches | 1,172 |
+| Expression differences held, blocks and occurrences | 22 and 40 |
+
+**Environment.** Both isolated parser fixtures passed. Cold shared
+storage reads had timed out at 240 and 930 seconds. Staging 36,775
+companions locally and mounting the rest read-only brought the two
+fixture runs to 125 and 110 seconds. Preserve the pinned compiler,
+versioned companion archive, ordered search paths, inventory and
+receipts on private storage. Recheck on every use. The comparison
+verified the full node-local runtime in 38 seconds. Private scratch
+remains subject to expiry.
+
+| Slurm measurement | Preparation | Offline comparison |
+|---|---:|---:|
+| Combined queue wait | 5 min 18 s | 32 s |
+| Allocated wall time | 52 min 59 s | 9 min 20 s |
+| Total CPU time | 880.1 s | 550.9 s |
+| Peak reported resident memory | 14.44 GiB | 11.17 GiB |
+| CPUs and allocated memory | 2 and 24 GiB | 2 and 40 GiB |
+
+Preparation totals include six failed starts or interrupted stages and
+one successful completion, all against the same cumulative budget.
+The public payload was 509.1 MB. Estimated peak preparation footprint
+including temporary local copies was 22.81 GiB and at most 217,222
+accounted entries. No GPU or source rebuild. The separate comparison
+succeeded on its sole submission. Effective processing took 550.6 s,
+including staging, controls, replay and readback.
+
+**Disposition.** Zero pending draws and no automatic successor.
+Retain all expression differences on hold. No additional eligible
+pairs, verified whole proofs, BPE positions or redistribution
+clearance are claimed. The December 25 private review remains separate.
+Zahedi and Ribeiro can use this result for verification coordination.
+The next engineering step is to validate reduction beyond this sample
+against the frozen controls before projecting production yield.
