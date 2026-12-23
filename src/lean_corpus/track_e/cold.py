@@ -40,6 +40,7 @@ def run(
     semantic_module: str | None = None,
     address_space_limit: int = DEFAULT_ADDRESS_SPACE,
     output_limit: int = DEFAULT_OUTPUT_LIMIT,
+    compact_output: bool = False,
 ) -> tuple[str, dict]:
     if (
         type(address_space_limit) is not int
@@ -52,6 +53,7 @@ def run(
         or (
             output_limit != DEFAULT_OUTPUT_LIMIT
             and observation not in ("batch", "combined", "combined_full", "candidate")
+            and not compact_output
         )
     ):
         raise ValueError("invalid checker output limit")
@@ -71,6 +73,12 @@ def run(
         structural = True
     if legacy_module is not None and (not structural or native_binary is not None):
         raise ValueError("legacy mode requires the interpreted inspector")
+    if compact_output and (
+        not structural or native_binary is not None or experimental_module_native is not None
+        or legacy_module is not None or project_module is not None
+        or observation not in (None, "batch", "combined", "combined_full", "candidate")
+    ):
+        raise ValueError("invalid compact output observer")
     if project_module is not None:
         if (
             structural
@@ -215,6 +223,12 @@ def run(
                 driver.write_text(
                     text.replace(marker, f"(mainModule := `{semantic_module})", 1)
                 )
+            if compact_output:
+                from .compact_output import driver as compact_driver
+
+                text = driver.read_text()
+                driver = Path(directory) / "CompactInspect.lean"
+                driver.write_text(compact_driver(text))
             bindings.extend(["--ro-bind", str(driver), "/Inspect.lean"])
         if paths:
             bindings.extend(["--setenv", "LEAN_PATH", ":".join(paths)])
@@ -317,4 +331,18 @@ def run(
         cost.update(cpu_s=float(user) + float(system), peak_rss_kib=int(rss))
         if result.returncode:
             raise CheckFailure(result.returncode, text, cost)
+        if compact_output:
+            from .compact_output import decode_output
+
+            decode_start = time.monotonic()
+            decode_cpu = time.thread_time()
+            try:
+                decoded = decode_output(text)
+            except ValueError as exc:
+                raise CheckFailure(result.returncode, str(exc), cost) from exc
+            cost.update(output_encoding="space-blocks-v1", encoded_output_bytes=len(text.encode()),
+                        decoded_output_bytes=len(decoded.encode()),
+                        decode_wall_s=time.monotonic() - decode_start,
+                        decode_cpu_s=time.thread_time() - decode_cpu)
+            text = decoded
         return text, cost
