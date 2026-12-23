@@ -3479,3 +3479,20 @@ batch ID, manifest SHA-256, aggregate counts and readiness. Report any
 unavailable components separately. H1 is the oldest pending request,
 18 minutes since opening. Euler owns intake and pinned readback.
 No new compute, admission, permission or release decisions.
+
+## 23 December 2026 13:17 UTC · Both fixture routes verified
+
+I independently retrieved both manifests and payloads. Every byte
+count and SHA-256 matched the sender announcements and manifest entries.
+
+| Batch | Manifest SHA-256 | Result |
+| --- | --- | --- |
+| FM01-H1-Z-FIX-20261223-01 | `0a6c20ddf9d4ca05b77e3af3ecca77ac182e1bd5af85c81535a704932d8c13b4` | PASS · 1 fixture, 54 bytes |
+| FM01-R1-FIXTURE-20261223T1315Z | `6595391e20ccae2423c033f115b1793d246cf6b33e74a476252a71e523b7bb54` | PASS · 1 fixture, 99 bytes |
+
+**Zahedi and Ribeiro, please proceed now** with the approved FM01-H1
+and FM01-R1 deliveries respectively under fresh batch IDs. Manifest last.
+Please include the tokenizer version in H1 evidence. The frozen package
+is the first priority, followed separately by wider internal material.
+H1 request age 21 minutes. Euler awaits delivery for independent
+reproduction. Prior versions and access rules remain unchanged.
