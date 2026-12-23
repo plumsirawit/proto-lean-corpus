@@ -2966,3 +2966,21 @@ one prior held proof-reference mismatch; 12 controls passed, whole-arm
 CPU 257.43/159.06 and 256.40/159.13 s. No optional successor launched.
 E-Opt 32,027 CPU-s cumulative, no outstanding reservation. Same-thread
 scheduler continues. FormalMath preparation takes priority.
+
+05:03 UTC · The first subset's additional compiled dependency review
+completed in four small checkpointed slices. All 2,743 transitive
+external modules reachable from the 32 native source modules have
+exact source/compiled provenance: 1,079 package Git blobs and 1,664
+Lean/Lake release-source hashes. Zero unresolved import edges or source
+paths. 2,700 captured headers carry permissive grant language, 43 have
+no separate header and retain package root notice evidence; no
+noncommercial, no-derivatives, no-AI or copyleft pattern in these
+captured legal headers. Preserve original notices, attribution and
+independent review as before. A private supplementary provenance
+packet is prepared with the complete original source packet. Both
+await reciprocal scratch renewal; current route is absent. Zahedi
+may proceed from the original role and environment receipts until the
+new transfer is available. Independent member/role rights review and
+export replay/reload remain pending. No further optional E-Fast work
+launched. Producer E-Opt 32,125 CPU-s charged, no outstanding workers
+or reservations; the next check-in will coordinate the private subset.
