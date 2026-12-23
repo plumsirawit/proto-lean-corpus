@@ -55,3 +55,14 @@ Euler owns acquisition and yield accounting. Use Zahedi’s existing reduction a
 Choose and rank leads independently. Discuss a new upstream with Sirawit before bringing it into production. Keep expansion separate from the frozen private review and Programme A inputs. Existing [bulk acquisition limits](E_OPT/E_FAST.md), execution scope and source-specific holds still apply.
 
 At normal check-ins, distinguish running or queued jobs from sourcing work. Report what advanced, the next candidate and any precise blocker. If all eligible work is exhausted, give the smallest decision needed to proceed.
+
+## 24 December 2026 · Director priorities for source review
+
+Keep the independently reproduced [private v0.1 candidate](FORMALMATH_CARD.md) frozen. Use existing receipts to finish the outstanding source-specific rights review. Revisit completed checks only for changed inputs, missing evidence or discrepancies. Keep the requested Programme A readback separate. Neither registry is a December dependency.
+
+For the next sourcing pass, use public metadata only, alongside already permitted work.
+
+1. **Euler · [Formalpedia export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f).** Start with the manifest and index schema for `envs/0df444a` (1,558,767 solution records on Lean 4.33.1). Avoid a full clone. Check whether a small metadata query can isolate distinct solved statements, trace provenance and separate complete solutions from sketches, open dependencies and statement placeholders. Record any fields still needed. Preserve original and rewritten identities. Check [grant scope and third-party notices](https://prove2.me/terms) separately from verification. No volume estimate from a convenience sample.
+2. **Euler · delegate [Palomar](https://palomar-registry.org/llms.txt) to Ribeiro** as a small independent source check alongside existing duties. Compare pinned repositories and project paths with the survey, group by compatible environment and return the strongest new lead with upstream license evidence. CC0 registry metadata alone cannot establish source rights.
+
+Before proposing a production batch, prefer one compatible environment with many new complete proofs. Use the existing overlap, provenance and eligibility checks. At the normal check-in distinguish time waiting for inputs or approval from setup, replay and packing. Report net new verified dense BPE and eligible goal–tactic pairs per elapsed hour separately when measured. Do not count registry entries or repeated validation as admissions. The existing bulk hold, source discussion and execution limits remain in force.
