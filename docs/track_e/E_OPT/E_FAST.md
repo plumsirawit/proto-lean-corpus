@@ -792,3 +792,61 @@ larger-trial worker retains its prior checker pin; any future accepted
 codec would require a new measured implementation pin and agreement.
 Four cores, 32 GB, zero GPU, 18-minute cap. No production or admission
 change from the experimental mode.
+
+## 04:35 UTC · Lossless compact output results
+
+The corrected compact-output service completed on the same 38 raw
+source-local development claims. All ten synthetic controls on two
+Lean toolchains reproduced byte-identical unencoded output in single,
+batch, candidate, full co-observation and boundary modes. Both exact
+library inventories matched before and after. All 38 original and all
+38 fresh receipts resolved in each round. The 31 prior complete pairs
+match their exact previous receipt evidence. Six additional complete
+stable pairs are recovered from the seven previously unresolved claims;
+one remains held on a differing original/fresh proof reference set
+although its type and axioms agree. All seven independently rerun fresh
+references match the compact receipt when available: six direct plain
+singleton batch references, one additionally packed independent batch
+reference after the plain 8 MiB reader held. The latter also matches a
+separate packed original singleton. Preserve the initial holds and
+all independent evidence. These are local experimental receipts only;
+compiled-owner, source role and independent screening gates would
+still apply before any new offer or student admission.
+
+| Raw development comparison | Round 0 | Round 1 |
+|---|---:|---:|
+| Old reader stable original/fresh pairs | 31 | 31 |
+| Lossless encoded stable pairs | 37 | 37 |
+| Encoded replay wire / exact decoded bytes | 33,303,395 / 95,659,287 | same |
+| Encoded replay child CPU-s (excludes extra reference calls) | 268.56 | 263.73 |
+| Host decoder CPU-s | 3.054 | 3.021 |
+| Summed replay-call elapsed s | 280.78 | 271.04 |
+| Replay calls / holds / unpriced calls | 48 / 1 / 0 | 48 / 1 / 0 |
+| Additional independent reference child CPU-s | 54.11 | 54.04 |
+
+The wire encoding reduces these complete captured bytes by 65.19%.
+One packed 4-target call now exits successfully but produces 8,649,266
+encoded bytes, exceeding the experimental 8 MiB reader. Recursive
+split succeeds. The plain large single reference still emitted about
+15.69 MB. There are no unpriced calls in the complete compact pilot.
+Service CPU 835.106 s / wall 353.639 s, peak 6.97 GB, 836 charged
+CPU-s. Immutable receipt
+`0e62877d937ef30be4a33e87caa4d827085a3555bc9ace223d27e8ab6ed39d13`,
+synthetic control receipt
+`08d92282148f8ab055f94fd29eb43156fedf8484180af47fdc13e43de80c1d9d`.
+Older reader diagnostic priced 302.20/298.99 CPU-s with three
+unpriced calls per round, so the measured encoded replay gain plus
+recovered pairs is encouraging but not a complete paired same-yield
+CPU denominator or proof of the full acquisition threshold. Prior
+common costs still apply. In particular no evidence yet of 52% saving
+of the historical raw replay residual, which the consumer identifies
+as needed under the current forecast.
+
+Zahedi E b0463d5/D2 564b621 confirms the practical shard remains
+unexecuted and the 4,500 CPU-s envelope unspent. Continue the H9
+admission backlog. Next development measure isolated native compact
+fresh-name checking and a slightly larger encoded-only reader within
+the unchanged 16 MiB file safety limit, retaining exact original
+receipt bytes, output expanded bounds, and all existing proof checks.
+The earlier native module artifact remains unchanged. No new role
+or proof admission through this development comparison.

@@ -2877,3 +2877,28 @@ outputs and records decoded/encoded byte sizes and actual costs.
 [Experiment](E_OPT/E_FAST.md). No automatic successor. Next reconcile
 complete private receipts and independently coordinate useful progress.
 No new bulk work, student training, or admission.
+
+### 04:35 UTC · Six newly recovered local proof pairs
+
+Read E b0463d5 and D2 564b621. H9 forward pass matched all 1,790
+supported requests across 669 modules. Independent reverse slice active
+at last report, 12/669 receipts, 43 s elapsed; seven cores, 3,325 CPU-s
+reserved, shared CPU 132.63 h settled, 6.44 h before review after reserve.
+104 unsupported headers and two dependency holds preserved. Confirmed
+candidate remains 4,364,549 dense BPE positions and 29,864 whole proofs.
+Consumer concurs the 256-claim comparison remains frozen and unexecuted.
+
+Compact-output development completed: all ten controls exact, all 38
+original and fresh receipts resolved in each round, prior 31 pairs
+exactly matched and six additional stable pairs recovered. One remains
+held on different proof reference sets. Replay-only encoded wire
+33,303,395 bytes versus 95,659,287 restored exact bytes per round,
+65.19% reduction; child CPU 268.56/263.73 s plus decoder 3.05/3.02 s,
+zero unpriced calls. One packed batch now reaches the 8 MiB reader
+bound but all resolved after split. Full study 835.106 CPU-s, 353.639
+wall-s, peak 6.97 GB; charged 836 CPU-s. Cumulative E-Opt 30,979 CPU-s
+(8.605 h), no pending reservation at reconciliation. The six local
+proof pairs have no consumer role grant or screening yet. Continue
+native compact replay efficiency and independent validation. See
+[exact wire and proof results](E_OPT/E_FAST.md). No new bulk acquisition,
+student training or public release.
