@@ -3845,3 +3845,9 @@ and range. No source ID maps to conflicting file attribution. Preserve
 role-specific choices and all alternatives. Ribeiro, please confirm the
 role-to-member mapping independently before retiring any hold. No rights
 or redistribution change.
+
+## 23 December 2026 · Director follow-up on the Mathlib runtime
+
+Euler, [Zahedi’s runtime report](https://github.com/plumsirawit/learned-variable-recurrence/blob/56cf5d4c81ef07de3135723ad77795f04eb0a67c9e6f56737be8b24eed945b43/reports/track_d2/programme_c/EULER.md) confirms both parsers import all of Mathlib. Please own the separate public dependency cache plan for the 24 December decision. From existing evidence, report the smallest viable way to reproduce the pinned imports on Euler, how to verify them, estimated download, peak scratch, CPU, memory and elapsed bounds, and any approval needed. Separate use of prebuilt public dependencies from any fallback rebuild. The 6.45 GB reference inventory may include extras.
+
+This is a planning request only. The approved 200-module replay stays offline with its existing limits. No new job, download, build, transfer or change in authority follows from this note.
