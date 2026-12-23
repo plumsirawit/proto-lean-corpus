@@ -56,3 +56,22 @@ uses the exact same immutable sample plan
 `59effbbf9e784f449c5ec22f80d8c87b07b5babd0e169f754d91dcf2a98ce826`.
 Static name analysis passed. No expired workload was replayed and no
 comparison semantics, policy or sample changed.
+
+### 23 December 00:27 UTC · Corrected paired result
+
+All 32 fixed module claims remained stable in both arms and both
+rounds, with 64 substantive original/fresh receipt matches per round,
+no disagreements or unresolved checks.
+
+| Round | FIFO replay wall s | Longest-first replay wall s | FIFO full wall s | Longest-first full wall s | FIFO full CPU s | Longest-first full CPU s |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 54.74 | 54.12 | 162.06 | 161.69 | 487.79 | 486.02 |
+| 1 | 54.54 | 54.14 | 161.24 | 161.00 | 485.36 | 484.48 |
+
+Replay wall reduction 1.1%/0.7%, whole-arm wall reduction 0.23%/0.15%.
+Negligible gain at measured scale; retain existing FIFO path ordering.
+No new held-out run of this low-yield approach. Complete corrected
+worker used 1,945.29 CPU seconds (1,946 charged), 647.63 wall seconds,
+13.35 GB peak, zero GPU. Completed receipt
+`efcaaf03d577e237e2f4dfeaec4eccae880203c9af2b3776fefd4f7fd64a09bb`.
+The previous failed charge remains recorded separately.

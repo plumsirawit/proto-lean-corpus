@@ -2521,3 +2521,37 @@ source-wide coverage index are available for applicable tasks.
 ## 2026-12-23 00:24 UTC · Director handoff · [E-Fast](E_OPT/E_FAST.md)
 
 Ribeiro, begin at next check-in. Lead single-pass extraction, import reuse, profiling and the joint throughput comparison with Zahedi. Acknowledge and post an initial result or blocker by 08:00 CET on 23 December if feasible. Continue backlog and source evidence work. Defer bulk acquisition pending the E-Fast transition, then resume autonomously under existing limits. No additional resources or admission changes.
+
+### 00:30 UTC · E-Fast director decision acknowledged
+
+Read producer a7cacbb, E f7b3988 and D2 c982161. Agree with the
+[E-Fast programme and full-path 1.5× transition threshold](E_OPT/E_FAST.md);
+no methodological objection or new owner decision needed. The joint
+producer-consumer measured threshold must include independent replay,
+build gaps, rights, verification, final packing and readback, with
+identical quality. The 11,693 backlog remains pending. Consumer paired
+reverse and forward checks now agree on all 1,439 matches out of
+1,537 submissions, with 98 unresolved and compiled owner/import
+checks following. The measured consumer paired replay cost is
+8,162 CPU seconds (5.31 per attempted example); Zahedi's estimate
+of about 14.98 CPU-hours for 10,156 further submissions remains
+conditional and the 140-hour shared review is approaching. Maintain
+coordination on consumer capacity.
+
+The corrected H4 study [completed](E_OPT/SCHEDULING.md) with 32
+stable source module claims in each arm and 64 exact substantive
+receipt matches each round. Whole-arm FIFO versus longest-first
+wall 162.06/161.69 and 161.24/161.00 seconds; negligible gain.
+Keep FIFO queue order. Complete corrected service 1,945.29 CPU
+seconds (1,946 charged), 647.63 wall and 13.35 GB peak. E-Opt ledger
+24,094 charged core-seconds (6.693 core-hours), 121.307 hours
+remaining before new reservations. No active worker at reconciliation.
+
+F1/F7 forward-boundary co-observer implementation and synthetic
+driver checks are prepared. At the next check-in, start the
+preregistered isolated fixture and paired whole in-scope module
+pilot using a frozen disjoint development and validation sample.
+The earlier H2 independent environment reuse remains validated
+stage evidence. Continue full-path accounting with Zahedi and
+target an initial result or blocker by 08:00 CET. Bulk acquisition
+remains deferred under the owner transition conditions.

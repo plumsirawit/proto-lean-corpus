@@ -10,7 +10,8 @@ from .fixture import sha
 from .init_audit import source
 
 
-def compare_module(tools, raw, rows, libraries, module, expected_types, guard, reverse=False):
+def compare_module(tools, raw, rows, libraries, module, expected_types, guard, reverse=False,
+                   include_boundaries=False):
     """Compare one original batch plus two candidate checks with two joint checks.
 
     Both use independent cold invocations and the existing fallback policy.
@@ -29,10 +30,8 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
             guard()
             started = time.monotonic()
             try:
-                output, cost = cold.run(
-                    tools, request, libraries, compact_stack=True,
-                    observation=kind, **opts,
-                )
+                mode = dict(boundaries=True) if kind == "boundaries" else dict(observation=kind)
+                output, cost = cold.run(tools, request, libraries, compact_stack=True, **mode, **opts)
                 attempts.append(dict(kind=kind, cost=cost, output=sha(output)))
                 return output, cost
             except (cold.CheckFailure, ValueError, subprocess.TimeoutExpired) as exc:
@@ -79,6 +78,12 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
         errors = (cold.CheckFailure, ValueError, AssertionError, subprocess.TimeoutExpired)
 
         def original(items):
+            if len(items) > 32:
+                return [
+                    result
+                    for start in range(0, len(items), 32)
+                    for result in original(items[start:start + 32])
+                ]
             request = ",".join(f'{row["stop"]}:{row["name"]}' for row in items)
             try:
                 output, cost = call("batch", request + "\n" + raw[:items[-1]["stop"]].decode())
@@ -115,15 +120,30 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
                 split = len(items) // 2
                 return candidates(items[:split]) + candidates(items[split:])
 
+        def check_boundaries(output):
+            spans = boundary.parse(raw[:rows[-1]["stop"]], output)
+            for row in rows:
+                local = dict(row, offsets=[row["start"], row["stop"]], key=row["declaration"])
+                boundary.reconcile(raw, local, spans)
+                if spans[row["stop"]] != row["outer"]:
+                    raise ValueError("outer boundary drift")
+            return dict(output=sha(output), boundary_count=len(spans))
+
+        boundary_result = None
         if variant == "combined":
             request = ",".join(f'{row["stop"]}:{row["name"]}' for row in rows)
             request += "\n" + raw[:rows[-1]["stop"]].decode()
             try:
-                a, ac = call("combined", request)
-                b, _ = call("combined", request)
+                mode = "combined_full" if include_boundaries else "combined"
+                a, ac = call(mode, request)
+                b, _ = call(mode, request)
                 if a != b:
                     raise ValueError("combined observer is not repeatable")
-                proof, candidate = combined.split_output(a, len(rows))
+                if include_boundaries:
+                    proof, candidate, boundaries = combined.split_full_output(a, len(rows))
+                    boundary_result = check_boundaries(boundaries)
+                else:
+                    proof, candidate = combined.split_output(a, len(rows))
                 proof_results = check_original(proof, ac, rows)
                 candidate_results = check_candidates(candidate, rows)
                 if any(p["qualified"] != c["qualified"] for p, c in zip(proof_results, candidate_results, strict=True)):
@@ -132,10 +152,16 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
                 fallback = True
                 attempts.append(dict(kind="combined_fallback", reason=digest(str(exc)), cost=None))
         if variant == "separate" or fallback:
+            if include_boundaries:
+                try:
+                    output, _ = call("boundaries", raw[:rows[-1]["stop"]].decode())
+                    boundary_result = check_boundaries(output)
+                except errors as exc:
+                    boundary_result = dict(error=digest(str(exc)))
             proof_results = original(rows)
             candidate_results = candidates(rows)
         return dict(variant=variant, wall=time.monotonic() - start, attempts=attempts,
-                    fallback=fallback, proof=proof_results, candidate=candidate_results,
+                    fallback=fallback, proof=proof_results, candidate=candidate_results, boundaries=boundary_result,
                     **e_opt.measured_call_costs([a["cost"] for a in attempts if a["kind"] != "combined_fallback"]))
 
     rounds = []
@@ -148,6 +174,12 @@ def compare_module(tools, raw, rows, libraries, module, expected_types, guard, r
             "unresolved" if "error" in p or "error" in q else "match" if p == q else "disagree"
             for p, q in zip(a["candidate"], b["candidate"], strict=True)
         ]
-        rounds.append(dict(arms=arms, proof=proof, candidate=candidate))
+        boundary_comparison = None
+        if include_boundaries:
+            x, y = a["boundaries"], b["boundaries"]
+            boundary_comparison = (
+                "unresolved" if "error" in x or "error" in y else "match" if x == y else "disagree"
+            )
+        rounds.append(dict(arms=arms, proof=proof, candidate=candidate, boundaries=boundary_comparison))
         order.reverse()
     return rounds

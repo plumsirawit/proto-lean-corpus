@@ -7,7 +7,7 @@ still runs in a fresh cold sandbox. Existing collector templates stay pinned.
 from pathlib import Path
 
 
-def driver():
+def driver(*, include_boundaries=False):
     base = Path(__file__).resolve().parent
     inspect = (base / "Inspect.lean").read_text()
     candidate = (base / "Candidate.lean").read_text()
@@ -37,7 +37,24 @@ def driver():
         raise ValueError("unexpected candidate observer end")
     observer = "\n".join("    " + line if line else line for line in observer.splitlines()) + "\n"
     batch = batch.replace(print_marker, print_marker + "        let cmd := stx\n" + observer)
-    return inspect_helpers + "\n" + candidate_helpers + "\n" + batch
+    helpers = inspect_helpers + "\n" + candidate_helpers + "\n"
+    if include_boundaries:
+        boundary = (base / "Boundary.lean").read_text()
+        boundary_header = "import Lean\n\nopen Lean Lean.Elab\n"
+        pending_marker = "  let mut pending := targets\n"
+        syntax_marker = '    let some stx := front.commands.back? | throw (IO.userError "missing syntax")\n'
+        end_marker = '  unless pending.isEmpty do throw (IO.userError "missing target")\n'
+        if (
+            not boundary.startswith(boundary_header)
+            or boundary.count(main_marker) != 1
+            or any(batch.count(marker) != 1 for marker in (pending_marker, syntax_marker, end_marker))
+        ):
+            raise ValueError("full observer template drift")
+        helpers += boundary.removeprefix(boundary_header).split(main_marker, 1)[0] + "\n"
+        batch = batch.replace(pending_marker, pending_marker + "  let mut spans := #[]\n")
+        batch = batch.replace(syntax_marker, syntax_marker + "    if let some span := boundary? stx then spans := spans.push span\n")
+        batch = batch.replace(end_marker, end_marker + '  IO.println ("BOUNDARIES " ++ (Json.arr spans).compress)\n')
+    return helpers + batch
 
 
 def split_output(output, target_count):
@@ -50,3 +67,12 @@ def split_output(output, target_count):
     ):
         raise ValueError("unexpected combined observer output")
     return "".join(lines[::2]), "".join(lines[1::2])
+
+
+def split_full_output(output, target_count):
+    """Keep the complete forward outer-boundary stream distinct."""
+    prefix, marker, payload = output.rpartition("BOUNDARIES ")
+    if not marker or not payload.endswith("\n") or payload.count("\n") != 1:
+        raise ValueError("missing combined boundary stream")
+    proof, candidate = split_output(prefix, target_count)
+    return proof, candidate, marker + payload

@@ -126,3 +126,29 @@ the existing resource, cumulative, reservation and individual runtime
 limits. Retain the separate advance discussion requirement for any planned
 workload that could exceed 24 hours. No change to eligibility, isolation,
 benchmark custody, student training or public release authorization.
+
+## Director intervention · 23 December 2026 · E-Fast
+
+Start [E-Fast](docs/track_e/E_OPT/E_FAST.md) within the remaining E-Opt
+allocation and original deadline. Target a measured result or concrete
+blocker by 08:00 CET on 23 December. Ribeiro leads single-pass native
+extraction, cached-import and safe worker-reuse comparisons, and joint
+end-to-end throughput accounting; Zahedi leads independent verification
+profiling and compiled-reuse checks. Keep the 11,693-candidate backlog,
+FormalMath rights review and Programme C priority intact. Freeze disjoint
+development and validation source modules independently of screening,
+measure the current best path and experimental alternatives at matched
+quality and resources, and preserve all independent proof checks.
+
+Hold bulk acquisition until the prior backlog/E-Opt requirements and the
+director's joint E-Fast transition threshold pass. At equal verified
+identities, roles and proof evidence, require 1.5-fold verified declarations
+per combined producer and consumer CPU-hour without elapsed slowdown,
+or 1.5-fold per elapsed hour without combined CPU increase, in each
+paired validation round through packing and readback. Stage-only or
+modeled improvement cannot satisfy this threshold. Coordinate the
+joint recorded decision before one bounded previously unprocessed
+production trial, then scale only after positive verified net dense
+positions and sustained comparable efficiency. Keep all existing
+resource, rights, F2, protected custody, individual runtime and
+authorization boundaries.

@@ -1,6 +1,6 @@
 import pytest
 
-from lean_corpus.track_e.combined import driver, split_output
+from lean_corpus.track_e.combined import driver, split_full_output, split_output
 
 
 def test_combined_driver_keeps_both_collectors_and_single_frontend():
@@ -20,3 +20,15 @@ def test_combined_output_demultiplexes_and_rejects_incomplete_output():
         split_output("TRACK_E {}\n", 1)
     with pytest.raises(ValueError, match="unexpected combined"):
         split_output("CANDIDATE {}\nTRACK_E {}\n", 1)
+
+
+def test_full_driver_collects_original_boundaries_in_same_frontend():
+    text = driver(include_boundaries=True)
+    assert text.count("unsafe def main : IO Unit := do") == 1
+    assert text.count("Frontend.processCommand.run") == 1
+    assert "if let some span := boundary? stx" in text
+    assert split_full_output("TRACK_E {}\nCANDIDATE {}\nBOUNDARIES []\n", 1) == (
+        "TRACK_E {}\n", "CANDIDATE {}\n", "BOUNDARIES []\n"
+    )
+    with pytest.raises(ValueError, match="missing combined boundary"):
+        split_full_output("TRACK_E {}\nCANDIDATE {}\n", 1)
