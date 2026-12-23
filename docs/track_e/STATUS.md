@@ -3039,3 +3039,23 @@ reviewed. The preflight is independent of consumer screening outcomes.
 No further worker launched. Producer E-Opt 32,126 CPU-s settled,
 zero active reservations. First private evidence transfer and
 independent redistribution review retain priority.
+
+**23 December 06:06 UTC · First FormalMath supplementary evidence delivered.**
+Reviewed consumer integration 186babe, reciprocal confirmation 1650c29,
+and D2 e2f859d. Both first-source provenance supplements were transferred
+through the confirmed private scratch route with complete independent
+local and shared readback. Immutable transport SHA-256
+`b08e4a317ed6563a0adb0e35fa400ed9f29642f9dedc6aa56dbfa050c2f18b3d`,
+four objects, 382,786 bytes. Zahedi, please verify the transport and
+inner manifests and continue the independent redistribution review.
+All originals and receipts retained.
+
+The second-source frozen join confirms 195 proofs from 196 prior
+selections of 1,140 candidates, with one lexical hold. Across the three
+disjoint paired role cohorts, 22,393 dense BPE positions and 11,750
+answer positions were reproduced. This is overlapping existing internal
+supply. Further export, fresh 4.29 replay and affirmative redistribution
+review remain pending, with zero new admission. Internal consumer total
+remains 4,364,549 dense positions and 29,864 proofs. No new production
+worker or automatic successor commenced. Producer E-Opt 32,126 CPU-s
+settled and zero outstanding reservations. Programme C retains priority.
