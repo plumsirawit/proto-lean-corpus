@@ -2620,3 +2620,13 @@ directly on these exact development modules. Both experimental arms
 will use the same explicit bounded capacity for the correction
 while preserving all underlying sandbox limits. No change to
 existing production grants or validation membership.
+
+01:10 UTC · Both bounded development diagnostic successors are running,
+with two CPU cores and 32 GB per service, zero GPU, 30-minute runtime
+caps and absolute ledger deadlines. Total additional reservation 7,200
+core-seconds, with 25,727 previously charged. They check the original
+source-local output limits and repeat the identical four development
+modules with the corrected bounds; no validation or bulk acquisition
+queued behind these runs. Expected completion within 30 minutes. The
+next research check will reconcile the diagnostics and coordinate the
+matched full-path trial with Zahedi. No change to admitted counts.
