@@ -126,3 +126,31 @@ redistribution review remain pending the consumer join. Preserve
 source-specific licenses and attribution, immutable revision,
 verification, transformation and family evidence for an eventual
 release candidate. Model-visible fields remain formal-only.
+
+## 23 December · first verified private export
+
+The consumer's [independent export and replay report](https://github.com/plumsirawit/learned-variable-recurrence/blob/ae89f9a/reports/track_d2/e_opt/FALLBACK.md)
+reproduced the native InfinitaryCombinatorics subset of frozen snapshot
+`d30645f2`. The private package has 14 files and 650,166 bytes, including
+the tokenizer and audit evidence.
+
+| First private source subset | Count |
+|---|---:|
+| Original candidate declarations | 68 |
+| Positively selected before build holds | 30 |
+| Retained original proofs and elaborated types | 23 |
+| Recorded families | 23 |
+| Unique dense BPE positions | 2,387 |
+| Answer BPE positions excluding EOS | 1,174 |
+| Supervised BPE positions including EOS | 1,197 |
+| Freshly replayed proofs passing Lean | 23 / 23 |
+| Affirmatively redistribution-cleared proofs and dense positions | 0 / 0 |
+
+Both frozen stores and clean-directory export reload reproduced the role
+counts. All 13 proof-bearing modules were covered by the predeclared
+16-module sample. All 23 proofs passed independent Lean replay, with zero
+failures and zero untestable cases. These positions overlap the internal
+base and represent zero net corpus growth. Source and transitive dependency
+rights review, preservation of applicable notices in a release artefact,
+and an affirmative redistribution decision remain pending. All private
+package contents stay within the authorized private exchange.
