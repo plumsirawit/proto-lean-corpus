@@ -2648,3 +2648,15 @@ verification, final packing and readback remain decisive. Cumulative E-Opt
 reconciliation. All 11,693 additional positives remain pending disposition;
 3,965,111 admitted dense BPE and 28,437 proofs unchanged. Consumer shared
 130.35 CPU-hours settled at its last update. No GPU or bulk expansion.
+
+01:40 UTC · The bounded fresh-name runner comparison is active on the
+same 49 development claims. Four CPU cores, 32 GB, zero GPUs, 30-minute
+service cap; 7,200 additional core-seconds reserved. The trusted driver
+is compiled twice independently, with exact binary and module binding
+checks, positive and negative fixtures, alternate task order and an
+independent fresh sandbox per declaration. Compare full interpreted and
+native receipts against the frozen previous evidence. The native build
+and controls are accounted for. Expected completion within 30 minutes;
+no automatic successors and untouched validation. No new bulk acquisition
+or student-visible material. The next check-in will reconcile the service
+and joint consumer evidence.

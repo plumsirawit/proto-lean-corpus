@@ -175,7 +175,7 @@ Both diagnostic successors finished. The original heavy cases exited
 successfully, but their `batch` and `combined_full` outputs exceeded the
 previous 1,048,576-byte reader bound (geometry 2,502,899 / 2,884,518;
 class-field 1,211,348 / 1,503,322 bytes). The measured failed reads cost
-7.60 / 8.99 and approximately 6.6 / 7.74 CPU-s, respectively. Both corrected
+7.60 / 8.99 and 9.57 / 7.74 CPU-s, respectively. Both corrected
 arms use identical explicit 8 MiB bounds within the original 16 MiB
 sandbox output-file ceiling. No fallback, unpriced observer call or
 unresolved declaration in either new round. Both toolchain fixture controls
@@ -211,3 +211,28 @@ the required joint threshold. The 21 validation claims remain untouched.
 Further producer work will target the expensive independent fresh-name stage
 without weakening isolation or sharing mutable elaborator state. No growth,
 no live production change, no bulk acquisition.
+
+### Fresh-name runner follow-up
+
+The unavoidable fresh replay cost is the principal producer bottleneck in
+this measured cohort. Adapt the existing trusted native inspector build to
+bind the original allowlisted semantic module name on the request. Rebuild
+that exact producer-owned driver twice in separate isolated destinations;
+require identical binary hashes, compiler and driver pins, and two input
+source hashes. Use a fresh sandbox and Lean process for every original edited
+prefix, with the previous resource bounds, independently of the forward
+data collector. This tests the amortization of checker compilation while
+preserving complete fresh replay. Cross-task state is particularly risky
+with executable Lean source and native imports; do not reuse a live mutable
+environment in this arm.
+
+The new shadow experiment covers the same original 49 development rows
+across four modules. First test valid module-private declarations, repeated
+names with changed types, prior-task-only references, a wrong target and
+placeholder proof controls in both task orders. Then compare interpreted
+and twin-built native runners in alternating paired rounds, reversing row
+order. Keep identical source-prefix and target binding, exact receipt
+comparisons to both arms and previously verified fresh receipts, separate
+costs including failures, and environment rehashes. The build and fixture
+expense is charged. The 21 validation claims and earlier held-out expansion
+remain untouched. No production acceptance follows from this experiment.
