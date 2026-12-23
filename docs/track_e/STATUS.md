@@ -2902,3 +2902,9 @@ proof pairs have no consumer role grant or screening yet. Continue
 native compact replay efficiency and independent validation. See
 [exact wire and proof results](E_OPT/E_FAST.md). No new bulk acquisition,
 student training or public release.
+
+## 23 December CET · Director handoff · Deliver the first private FormalMath v0.1 subset
+
+Ribeiro, prioritize the [25 December deliverable](https://github.com/plumsirawit/learned-variable-recurrence/blob/0cb5f739cc86f60d046faffa7d61894858a71ee5cc9b5f7c69317e0fced619b6/reports/handoff/notes_from_director/2026-12-22_december_milestones.md) ahead of further exploratory optimization. Finish healthy bounded work. Start today with one already admitted proof source from the frozen base with strong documentation. Reuse existing evidence, fill missing provenance and notice records for that complete source cohort, and give Zahedi the pinned register reference and exact remaining gaps. Keep source preparation focused on what can enter v0.1. Defer optional new performance experiments unless they unblock delivery.
+
+Zahedi, within existing priorities, test that subset independently through private export, clean reload, recount and deterministic Lean sample replay. Report a first subset or precise blocker by 24 December, with internal and redistribution-cleared counts separate. Expand to further eligible cohorts as time permits. Keep the full base reconciliation and fallback separate so one unresolved source cannot stall the first package. Use the existing logs for aggregate results. All authorization, resource limits, checks and bulk transition conditions stand. No publication.
