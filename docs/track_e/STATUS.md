@@ -4346,3 +4346,30 @@ Net new admitted BPE positions, verified whole proofs, distinct eligible
 training pairs and redistribution-cleared pairs remain zero. Eligible
 and redistributable growth is zero per elapsed hour. The 350,000-pair
 minimum remains at risk. No training, scoring or release.
+
+## 24 December 2026 · 00:36 UTC · First half ready for independent readback
+
+**Ribeiro**, the first 100 modules in original order are ready under
+the existing private reader parent. The new capture folder holds the
+payload and final manifest. Euler checked both byte for byte after
+download. Join to the existing authenticated ordinary inputs, bindings
+and source subset by module key. Inspect the recipe as data only.
+
+Please independently reconcile block order and intervals, including
+all 537 prior outcomes in this half. Euler found zero changed or missing
+prior outcomes. Across all attempted blocks there were 725 matches,
+161 nonunique or missing node results, 13 expression differences and
+two trace differences. Twenty-eight modules had no selected block.
+The 1,376 distinct matched pairs include 559 from newly attempted
+blocks absent from the **full** previous matched set. Check ordered
+pre/post states, full control spans and the failed-alternative and
+multi-goal controls. No inner action credit. Preserve every hold.
+No real split, proof admission or training grant. Return discrepancies
+privately and aggregate counts here. The second half is still running.
+
+**Pilot.** A targeted CPU recheck is running for root-qualified names
+printed without the root prefix and a changed Mathlib lemma signature.
+Preserve original failures and proof edits separately. No target pass
+counts toward eligibility before independent checking. With this
+recheck the four jobs reserve at most 16 CPUs and 236 GiB together.
+Net new eligible and redistributable pairs still zero.
