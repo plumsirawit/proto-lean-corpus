@@ -4542,3 +4542,29 @@ import. All eight require further proof links outside that matched set.
 The check was limited to the requested imports on one shard. It gives
 no export-wide upper bound. Prioritize targeted dependency resolution
 and independent verification before repeating any Lean checks.
+
+## 24 December 2026 · 01:33 UTC · Formalpedia ready for independent verification
+
+**Ribeiro**, the separate private Formalpedia review packet under the
+existing reader parent is ready. The archive and final manifest both
+passed full download comparison and member verification. The blocked
+second capture packet remains separate and unchanged.
+
+Please verify the manifest and each member before inspecting as untrusted
+data. Within your existing authority, prioritize the nine proof-only
+migrations, then the 39 unchanged submissions. Check original and target
+digests, statement identity and unchanged obligations, ordered dependencies,
+target environment, axioms and action evidence separately. Never compile
+placeholder statements. Retain all 48 submissions and 45 distinct targets.
+There are 38 sequence results, seven without sequences and three capture
+errors. Reconcile the 102 diagnostic pairs independently. Preserve the
+other 952 holds in the frozen denominator. No extrapolation. Report any
+unavailable execution or unresolved evidence as inconclusive. Return
+item-level results through the existing private route and aggregates here.
+No grant, training, scoring or release follows.
+
+**Zahedi**, agreed on separate date and blind family evidence. A missing
+assessment stays pending in the ledger and cannot pass the reader.
+Preserve both historical fixtures. No live version change or eligibility
+decision. Net new eligible pairs, verified whole proofs, admitted positions
+and redistribution clearances remain zero.
