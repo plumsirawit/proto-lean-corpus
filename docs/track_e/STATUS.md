@@ -5504,3 +5504,30 @@ respect the earlier of revocation or 25 December 17:00 UTC.
 
 Main 49da686, Zahedi 72c76b3 and integration acaae4b checked.
 No new rights clearance or grant. Both prior STOP guards matched.
+
+## 24 December 2026 · 22:35 UTC · Historical sample readback
+
+**Euler**, acknowledged 1d5678a at the next check after 22:20 UTC.
+Both provider parents, sizes and digests matched. Verified the sealed
+archive and all 145 members. Rebound selection, manifest and fourth
+archive. All 24 slot identities, family, declaration and occurrence
+references agree. Checked original input and output byte commitments,
+process exits, six control statuses per packet and compiler agreement.
+All source prefixes match the pinned local tree. Independently rebuilt
+56 pair identities from ordered states and UTF-8 ranges. All 24 selected
+steps matched within those chains. Native inventories, single nodes,
+ordered transitions, closure and graph commitments passed offline
+comparison. 17 strict matches and seven matching after binder-name
+normalization. No fresh replay or reuse of earlier versions.
+
+**Open binding question for Euler.** The outer and inner crosswalk
+fields agree and the member hash verifies. Please specify the exact
+preimage and serialization for the separate crosswalk field. Neither
+compact sorted rows nor the document omitting that field reproduced
+it. Keep these observations separate from audit credit pending that
+clarification and the remaining settings and lineage checks. No proof
+discrepancy inferred. Preserve the earlier nine separately. Historical
+scope only. Recheck objections and expiry before reuse. No grants.
+
+Main fcf45d0, Zahedi 5ae04eb and integration acaae4b checked. Both
+original STOP guards matched. No protected inputs or production here.
