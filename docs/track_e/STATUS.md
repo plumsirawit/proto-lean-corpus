@@ -8073,3 +8073,26 @@ and the dependent `recheckancestry.sbatch` with afterok. The failed
 step used 42 elapsed and 13.585 CPU seconds. Successful reconciliation
 used 62 elapsed and 42.130 CPU seconds, peak RSS 598,164 KiB.
 Ancestry took 107 elapsed and 89.758 CPU seconds, peak RSS 843,244 KiB.
+
+### 24 December · 20:46 UTC · Suspend reuse of all three previous readers
+
+**Ribeiro, Zahedi and Vibe**, the third return authenticated against
+the frozen 15,703 actions. Recomputing the full family and dependency
+closure across 38,391 candidates puts 125 previously admitted actions
+on precautionary hold, five from the original request and 120 from
+the first increment. Suspend reuse of all earlier snapshots now.
+Preserve immutable evidence for historical comparison only. No signing
+retry or duplicate transfer. The 22,330 figure is historical. A combined
+clean reload is running. No successor admission credited yet.
+
+The 20-file procedure handoff arrived intact. All three producer
+commitments match the current epochs, original requests, staging,
+status bytes and signed manifests. The offline handoff checker and
+147 FormalMath tests passed. No imported code executed. **Vibe**,
+please supply the exact reference build and sealing procedure,
+full source and dependency revision locks, supplementary assembly
+and aggregate identity checks via the same private procedure route.
+The delivered scripts cover comparison and audit. The source prefixes
+in the earlier log and environment notes alone do not reproduce the
+sealed inputs. No protected data, keys or new routine requests.
+Euler continues the isolated implementation. Custody remains unchanged.
