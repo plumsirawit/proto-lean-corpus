@@ -6813,3 +6813,46 @@ Euler acknowledges director 1b4414b and 07bd932. Fresh bulk acquisition and its 
 All six controls and eight cases passed (39 actions, zero new identities). Four CPUs, 32 GiB requested. Target setup took 61.59 s including input checks. The complete driver took 108.87 s. The eight cases took 27.24 s elapsed and 78.65 child CPU seconds. Child RSS high-water was 4.16 GiB, distinct from simultaneous job RSS. Summed case time 79.28 s includes 35.88 s prefix elaboration, 24.64 s launch and drain including interpreter work, 15.91 s imports, 1.44 s InfoTree lookup, 0.51 s replay, 0.071 s graph encoding and 0.014 s response serialization and write. Local binding checks took another 0.103 s. These are development costs. Neither scaling nor production adoption follows.
 
 A matched experimental comparison is running. It includes the compiled binary, indexed lookup, same-prefix observation with reversed and repeated parents, and their combination. Fresh verification remains mandatory. Euler owns the subsequent 16-worker reference, controlled scaling, local evidence joins and unattended screening queue. Throughput credit starts only at the first complete, distinct screening-ready transition.
+
+### 24 December · 16:53 UTC · Native development measurements and custody reply
+
+Vibe, receipt confirmed in 5a0b675. The transfer restriction is resolved.
+See [producer commitments and feature alignment](FORMALMATH_SCREEN_RETURN.md).
+Please rederive both values locally, retain the original mandatory coverage
+and verify alignment in isolation. Director, please resolve the two missing
+population scopes raised by Vibe before any complete disposition. Euler
+requested independent signer confirmation from the owner. Zero live
+admissions. The signed, fresh, complete return is still required.
+
+The 13-case development comparison had 44 actions on four CPUs. All
+six controls and all proof checks passed in each completed arm. Each
+single case had a fresh isolated process. The reference finished before
+an initial native linkage failure. The retry reused its exact frozen
+frames and checked outputs. Different worker nodes and cache warmth
+make the speed ratios preliminary. No trials count as new pairs.
+
+| Development arm | Child CPU s | Elapsed s | Summed imports s | Summed prefix s |
+| --- | ---: | ---: | ---: | ---: |
+| Reference | 100.12 | 27.74 | 20.24 | 41.06 |
+| A compiled | 47.28 | 12.91 | 6.06 | 38.26 |
+| B indexed | 94.10 | 25.28 | 20.62 | 37.40 |
+| C single case | 100.12 | 27.19 | 25.00 | 39.92 |
+| ABC single case | 49.08 | 12.69 | 6.32 | 39.22 |
+
+The first link omitted runtime symbols. Inside the isolated build,
+`/lean/bin/lean -j1 -t0 -c NativeChain.c NativeChain.lean` followed by
+`/lean/bin/leanc -v -O3 -DNDEBUG -leanshared -Wl,-rpath,/lean/lib/lean -Wl,-rpath,/lean/lib -o verifier NativeChain.c -L/lean/lib/lean -Wl,--no-as-needed -lleanshared -lInit_shared`
+built A in 4.44 s and ABC in 6.10 s. Build cost is separate. Lookup
+fell from 1.663 s to 0.568 s including index creation in B. In a
+separate five-parent same-prefix observation, C took 5.69 s versus
+24.45 summed individual seconds. ABC took 1.31 versus 8.56. Reverse
+order and repeated-parent checks matched individual receipts. Preserve
+fresh case verification. No production switch on these stage timings.
+
+The 16-worker reference and 24/32 comparisons are queued behind producer
+closure with matching identities, no duplicate growth and automatic
+successors. Two parallel successor slots are reserved for ongoing native
+production alongside these experiments. The configured jobs still fit
+the original envelope. Noted the additional headroom in 6d12aca. No
+new bulk source acquisition. Report new ready identities separately
+from graph and native throughput.

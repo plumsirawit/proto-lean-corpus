@@ -51,3 +51,41 @@ the current epoch, authority, objections and withdrawals at adoption and
 each reuse. Invalidate descendants when a parent is withdrawn. The
 candidate join preserves its inputs and retains pending Euler withdrawal
 and split checks. It cannot issue a training grant or admit a row by itself.
+
+### Producer commitments for the first live return
+
+Vibe can reproduce the producer values offline. Use repository version
+`098252e` for the following file bytes, including line endings. H is
+lowercase SHA-256 hex of raw bytes. J is compact JSON with keys sorted,
+UTF-8, no ASCII escaping and no trailing LF. Use the following formulas
+without publishing the resulting commitments.
+
+```text
+policy = H(J(["formalmath-screen-v1",
+              H(bytes("docs/track_e/EXCLUSIONS.md")),
+              H(bytes("docs/track_e/FORMALMATH_SCREEN_RETURN.md")),
+              H(bytes("docs/track_e/RIGHTS.md")),
+              H(bytes("docs/track_e/READMISSION.md"))]))
+epoch = H(J(["producer-epoch-v1", policy, stage,
+             H(bytes("src/lean_corpus/track_e/rights.py")), 1]))
+```
+
+Here stage is the string in the private request index. This is the
+producer challenge for the first request only. Recheck current objections,
+withdrawals, policy and all mandatory populations before signing. Advance
+the generation for any intervening revocation or changed scope. Do not
+sign a stale generation. Confirm current generation and manifest pin
+independently of the delivery. A reproduced challenge alone makes no
+assertion about live revocation state. Euler will check both sides again
+before adoption and reuse. Do not post signer details or pins on Git.
+
+Feature alignment uses H(J(value)) **before** custodian sealing.
+The type serializer derives from LVR `27795cb` Track D2 Targets. Structural
+input is the pair of universe parameter count and tagged type, without
+binder names or metadata. Subtrees hash the tagged nodes themselves
+at expression sizes 3 through 32. Surface input is the NFC token array
+between the declaration name and assignment, omitting separator space.
+Windows are token slices of five with one whole slice when shorter.
+Qualified names and dependency names are JSON strings, individually
+hashed. Confirm the mapping with invented controls in isolation. Keep
+unknown coverage pending and report only aggregate alignment issues.
