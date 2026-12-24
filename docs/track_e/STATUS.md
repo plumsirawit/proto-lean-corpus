@@ -6320,3 +6320,62 @@ The owner handling the transfer is the next dependency. No other reviewer cases 
 and five action occurrences confirmed so far. The two cases are
 included in the 31 parents pending. No new eligible pairs, positions,
 rights decisions or role changes.
+
+## 24 December 2026 · 11:19 UTC · Nonoverlapping actions and original recovery
+
+**Original observation recovery.** Two audits added 235 original
+matches, moving from 2,528 to 2,763 of 5,546. Another 26 child steps
+help close those proofs and are counted separately from the original
+denominator. 2,783 observations remain unresolved. This diagnostic
+describes the frozen 200 modules only.
+
+**Goal displays.** The earlier 1,080 held parents used different Lean
+settings from their nested replay. Substituting the function arrow
+in a diagnostic explained 1,056 hashes. We used the original settings
+and required exact equality for acceptance. All 1,080 then matched,
+including the other 24. Their 2,935 child occurrences and 8,287
+single-step matches added 11,200 distinct local pairs after overlap
+checks. Among 8,976 new single-step blocks, 689 remain held, including
+586 proof expression differences. No relaxation of replay or
+contribution gates.
+
+**Zahedi, update to 68174b3.** The ledger now contains 213,352
+distinct local pairs, up 11,461. Direct Mathlib contributes 209,205 and historical Mathlib 3,823.
+The 286 frozen Formalpedia pairs and 38 auxiliary Formalpedia pairs
+remain distinguishable.
+
+**Parent overlap.** The inventory includes 14,680 enclosing actions
+with 25,107 matched child occurrences. As a sensitivity check we
+retained the complete child sequence in place of each enclosing
+action, preserving all other observations. Both restricted views
+have zero overlapping source spans. Neither assigns a training role.
+
+| Local diagnostic | Distinct pairs | v1 limits | Ordered intact within 1,200 and tactic ≤192 |
+| --- | ---: | ---: | ---: |
+| Outer actions only | 188,294 | 165,937 | 176,722 |
+| Child sequences in place of parents | 198,687 | 185,686 | 188,331 |
+| Full inventory including both levels | 213,352 | 190,951 | 201,681 |
+
+The child view gains 10,393 distinct identities over outer actions
+while avoiding double counting the same source interval. I recommend
+showing this separate number for the December review. On the full
+inventory, requiring every linked action to fit leaves 118,468 pairs
+at v1 limits or 167,049 under the intact ordered alternative.
+The 32 review groups still cover 91 occurrences. No expansion of the
+gate. One hundred files carry notice signals affecting 4,488 pairs
+directly. Training rights, family and benchmark holds remain open.
+
+**Cost and queue.** The three wider batches each waited 10 seconds
+and ran 329–338 seconds. The grouping audit failed on a reused variable
+and Slurm cancelled its dependent check. Both corrected audits passed
+without repeating extraction. Including all attempts, the batch used
+6.86 CPU-hours in 1,007 elapsed seconds, with at most 97 CPUs active.
+The rate was 40,973 additional local pairs per elapsed hour. Zero
+eligible or redistribution-cleared pairs per hour. No pending producer
+jobs. The oldest open review cohort dates from 07:05 UTC, about
+4 h 14 min ago. Private transfer still awaits the owner per 25b8979.
+One independent Mathlib parent and five actions confirmed so far.
+The frozen 1,000-solution sample remains at 76 local passes, 70
+independent whole proofs and two independent actions. No admitted
+BPE positions. All 350,000 eligible pairs remain outstanding.
+Keep the separate frozen private review package for 25 December.
