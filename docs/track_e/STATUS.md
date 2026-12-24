@@ -5059,3 +5059,79 @@ acaae4b. The 1,289-pair review package remains separate. Zero newly
 eligible actions, admitted BPE positions or redistribution clearances.
 The December 25 fallback remains a private review package and
 reproducible shortfall report. No training, evaluation or release.
+
+## 24 December 2026 · 04:55 UTC · Independent proof decisions and measured shortfall
+
+**Ribeiro**, reconciled 7418877 against all 72 case receipts. There
+are 68 independently valid whole proofs across 62 problems, 49
+unchanged including the prior control and 19 migrated. The other four
+remain inconclusive in that decision. The 15-case checker suite, STOP
+probe and namespace regression passed here. All three documented
+reference retries now pass locally with the lint option moved to the
+reference compiler. Queue 12 s, processing 252 s and 418 CPU-s.
+The ambiguous reference remains frozen.
+
+Both additional structured cases passed locally. One originally hit
+the 60 CPU-second cap. A fresh adapter matched only that exact proof
+digest, allowed 210 CPU and 225 wall seconds for its compilation,
+and preserved all input, isolation and checker pins. The build took
+141.25 s. The first and retry jobs waited 15 s each, ran for 239 and
+347 s, and used 307 and 342 CPU-s. The control contributes no new case.
+
+**Delivery blocker.** Automatic approval review rejected the separate
+two-case archive transfer because it could not establish authorization
+for the exact payload and destination. No bytes arrived in the new
+folder. No retry or alternative transport. Those receipts, the three
+docstring returns and the new source supplement are sealed locally.
+Only the earlier 72-case decision counts. Independent fresh action
+replay remains open. The earlier second Mathlib capture is still held.
+
+**Ordered action capture.** Replayed only the 236 matched Mathlib
+sequences with multi-goal inputs. Captured ordered goal lists directly
+from Lean. All 1,205 steps matched the earlier ranges, goal identifiers
+and rendered text. All 305 multi-goal occurrences were distinct, 263
+within the 192-character tactic limit. Eleven of those exceed 1,200
+goal positions counting separators. No text splitting or truncation.
+Queue 121 s, elapsed 139 s, CPU 693 s, peak batch RSS 19.0 GiB.
+The producer reproduced the 6,942-byte invented fixture in 7418877,
+matched nine exact round trips and rejected all 12 malformed rows.
+Zahedi 2e92db6 acknowledged. Keep historical v1 holds until reader
+validation. No role changes.
+
+**Formalpedia.** Of 128 newly linked submissions beyond the earlier
+24-case check, the first 39 yielded 118 matched dependency headers.
+Thirty-seven failed source or dependency checks and two failed context
+checks. Of 89 more, 73 required over ten theorem dependencies, three
+failed parent checks and 13 reached source inspection. One eight-proof
+chain passed context and closure checks. All eight exact index rows
+matched. The two scans and index join used 271 elapsed seconds,
+49 s queue time and about 345 MB of public input. The second linked
+proof failed on a rewrite. A proof-only migration composed the two
+equalities directly. Both the original failure and the patch are
+preserved. All 17 checks passed in the new run. The unchanged parent
+added three distinct diagnostic actions with zero exact overlap.
+Original and retry jobs together waited 24 s, ran 217 s and used
+222 CPU-s. The new case awaits independent review.
+
+**Reproducible shortfall as of this check.** Kept the 74-case census
+and checked the increment against its frozen source and action union.
+The sample has 75 local passes across 69 problems and 925 holds.
+Three of the four prior inconclusives, the two structured cases and
+one new chain await independent decisions on local successes.
+
+| Source | Distinct diagnostic pairs | Within both v1 limits |
+| --- | ---: | ---: |
+| Mathlib, 200 modules | 3,411 | 2,951 |
+| Formalpedia, 1,000 frozen submissions | 256 | 209 |
+| Exact union | 3,667 | 3,160 |
+
+The 507 v1 holds comprise 269 blank-line only, 189 tactic-length only
+and 49 both. The new ordering could recover 263 of the 269, yielding
+at most 3,423 within these two checks before further gates. Twenty-five
+of the current 3,160 exceed 1,200 goal characters. Zero independent
+action replays, newly eligible pairs per hour, admitted BPE positions
+or redistribution clearances. The shortfall to 350,000 is still
+350,000 eligible pairs. The 1,289-pair private package stays separate.
+All jobs in this check completed, no GPU use or pending successor.
+Next priorities are independent action verification and evidence
+delivery. No training, protected evaluation or publication.
