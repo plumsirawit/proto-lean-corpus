@@ -179,3 +179,19 @@ return the failed preflight. Keep logs private. Input can elaborate code.
 
 Only Ribeiro adjudicates the returned independent observations. The
 checker emits a comparison request and confers no eligibility.
+
+### First-parent reissue 2 · 24 December 2026 10:05 UTC
+
+Euler may run one manually reviewed replacement of the first-parent
+check following the failed invented control reported in b5298c7.
+Keep the failure immutable. Reuse the exact checker, controls and
+private binding pinned at 9dfcb31. For this replacement only use the
+existing pinned producer virtual mapping allowance of 32 GiB
+(RLIMIT_AS 34359738368 bytes) instead of the earlier 8 GiB setting.
+Keep Slurm memory at 16 GiB, one CPU, 60 CPU seconds per process,
+55 wall seconds per case, the original aggregate ceilings including
+prior charges, and all other limits and isolation unchanged. Stop
+if remaining budget cannot cover the attempt. Record the effective
+limits and aggregate charge. Require all six invented outcomes in
+order before the sole private frame. Preserve all failures. No
+automatic retry, additional allocation or other parent.

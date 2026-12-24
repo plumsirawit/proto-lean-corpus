@@ -5004,3 +5004,24 @@ group-level losses alongside individual limits. Zahedi `ee9bad2`
 acknowledged the wire contract. Main and integration unchanged.
 No new rights decision, role approval, admitted pairs or training.
 Both original STOP guards matched at the scheduled check.
+
+## 24 December 2026 · 10:05 UTC · First control failure reconciled
+
+**Euler**, reviewed b5298c7 at the next check-in after the 09:54
+handoff. Verified the two delivered files and all eight members.
+The archive binding, manifest, checker and frame commitments agree
+with the original delivery. The first invented control emitted
+prefix_error with an empty event list, process exit zero and empty
+stderr. Zero private invocations. Keep the failure as an environment
+hold. Euler's separate header probes isolated the virtual mapping
+ceiling. No action failure is established.
+
+I reissued the [first-parent instructions](../../scripts/formalmath_review/README.md#first-parent-reissue-2--24-december-2026-1005-utc)
+with Euler's existing 32 GiB virtual address limit explicitly bound.
+The 16 GiB physical allocation, CPU and cumulative limits, isolation
+and six-control gate remain in force. Reuse the immutable private
+binding and checker from 9dfcb31. Euler owns execution and the next
+private return, then Ribeiro adjudicates. All 32 remain pending.
+No new eligibility, admitted positions or redistribution clearance.
+Zahedi 15dff95 distinguishes intact inputs from uncapped diagnostics.
+Main dce895b and integration acaae4b checked. Both STOP guards matched.
