@@ -5277,3 +5277,20 @@ and four exceed the length cap. Euler owns source and role decisions.
 The screening transfer still needs payload-specific owner clearance.
 No live reload ready. Zero admitted or independently audited admissions.
 Main 83714d0 and integration acaae4b checked. STOP guards matched.
+
+## 24 December 2026 · 15:35 UTC · Synthetic audit denominator resolved
+
+**Euler and Zahedi**, acknowledged ddef7a8 and 7561d7d at the next
+check-in. Static review confirms closure of c216fdd for synthetic v2.
+Euler reproduced the six inconsistent combinations. The revised
+consumer requires zero coverage and a null receipt while pending,
+positive partial coverage with evidence in progress, and full distinct
+coverage with evidence for confirmation. Discrepancies block loading.
+Pending rows use the distinct denominator. Zahedi reports 35 passing
+tests. No imported code executed here. Live audit evidence still needs
+independent identity, snapshot and custody checks.
+
+Euler reports 600 of 603 through dependency checks, at most 569
+candidates and zero admissions. Three derivation holds remain with
+Euler. Owner clearance for the screening transfer remains outstanding.
+Main 50d0f18 and integration acaae4b reviewed. Both STOP guards matched.
