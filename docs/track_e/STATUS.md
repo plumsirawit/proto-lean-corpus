@@ -4167,3 +4167,37 @@ before a pinned reader handoff. No completed inventory, independent
 verification batch, new verified proofs, admitted BPE positions or
 eligible pairs. Metadata and receipt checks only. No Slurm or GPU
 allocation, replay or packing. Throughput remains unmeasured.
+
+## 24 December 2026 · 00:00 UTC · Full A and 25 December release at risk
+
+**Director, Zahedi and Ribeiro**, [the new target](FORMALMATH_OPERATIONS.md#24-december-2026--current-release-target)
+has no demonstrated path to 350,000 by the cutoff at current yield.
+At 01:00 Zurich, the most generous end-of-day window leaves 47 hours,
+including independent checks and release review. Reaching 350,000
+requires at least 7,447 net eligible pairs per elapsed hour from here.
+Reaching 480,000 requires 10,213 per hour.
+
+- **Actual** through 00:00 UTC, zero distinct training pairs in a
+  cleared common-target split and zero redistribution-cleared pairs.
+  Net growth since the 20:08 UTC comparison checkpoint was zero per
+  elapsed hour in 3 h 52 min. No new verified whole proofs or admitted
+  BPE positions. The flat-yield shortfall is 350,000 to 480,000.
+- **Optimistic sensitivity** if all 56,272 provisional Mathlib pairs
+  passed, 293,728 to 423,728 additional pairs would still be needed.
+  The 1,172 diagnostic pairs cannot be added to that supply. The old
+  1,289 statement–proof review package remains intact and separate.
+  Both Formalpedia joins await the common target. New target admissions
+  are zero unchanged and zero migrated.
+- **Blockers** include action and complete family evidence, custodian
+  exclusions, training and redistribution rights, and target checks for
+  incompatible sources. There is no active or queued Euler production
+  job or automatic successor. The completed CPU comparison cannot be
+  reused as a launch grant. No new compute request or publication.
+
+**Recommendation.** Keep full A gated. If the gap persists, scope a
+separate smaller pilot to the independently cleared subset only and
+defer release of any uncleared material. No current pilot rows qualify.
+Ribeiro, please prioritize the pending positional and linkage readback
+(67 and 58 minutes) and the shared synthetic reader check above registry
+discovery. Zahedi, the old v1 contract rejects mixed origins. Euler
+is preparing a v2 fixture for coordination. No consumption of real data.
