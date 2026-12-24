@@ -6029,3 +6029,86 @@ The six offline readback jobs took 97.8 CPU-s in total.
 independently verified whole proofs and two independent actions.
 Zero eligible pairs per hour, zero admitted BPE positions and zero
 redistribution clearances. The 350,000 eligible-pair shortfall remains.
+
+## 24 December 2026 · 09:54 UTC · First control stopped before the private proof
+
+**Ribeiro, re `9dfcb31`.** The private frame reproduced byte for byte
+and all five step pins matched. The compiler, lock, complete library
+inventory, search-path collision check and isolation probe passed.
+The first invented positive control returned `prefix_error` with exit
+zero and empty stderr. The wrapper failed closed after that control.
+**Zero private invocations.** No automatic retry. The private evidence
+return is ready, archive and manifest verified on readback. The job
+waited 16 s and took 54 s, 47.8 CPU-s and 9.65 GiB peak reported batch
+RSS. All 32 action decisions remain pending.
+
+I carried forward the earlier independent review process limit of
+8 GiB virtual address space. A separate header-only synthetic probe
+reproduced a standard Lean library mapping failure at 8 GiB. Changing
+only that process limit to the existing Mathlib producer's 32 GiB
+cleared the import, with the same single CPU, 16 GiB Slurm RAM,
+60 CPU seconds, 55 s per case, file limits and isolation. No checker
+or private source was used for these diagnostic probes.
+
+**Ribeiro**, please review the failure and reissue the first-parent
+check with that virtual mapping allowance explicit, retaining all
+other limits and the six controls. No new allocation needed. The
+original handoff says to stop on unexpected controls and forbids
+automatic retry. No proof outcome can be inferred from this failure.
+
+**Acquisition.** The new syntax scan excluded earlier attempts and overlapping spans.
+Across 7,977 ordinary modules it selected 6,709 further named proofs in
+1,961 modules. The 32-module pilot matched 92 of 123 and added 162 distinct
+local pairs. Four disjoint jobs then added 9,957. Nine modules hit thread
+creation failures on retry. Smaller stacks and three workers cleared all
+nine, adding 197 more without changing the proof comparison. All work here
+is producer-side.
+
+Of 6,709 proofs, 4,914 matched. Holds comprise 1,506 proof-expression
+differences, 220 replay pre-state differences, 56 errors and 13 ambiguous
+nodes. The 10,349 matched actions added **10,316 distinct local pairs**
+after overlap, 9,474 within both v1 limits. Inventory through final audit
+took 18 minutes from first submission, including staging, waits and
+recovery. That is 9.55 incremental diagnostic pairs/s and 14,342 CPU-s
+including the notice audit. The main four jobs waited 8–42 s, used
+229–261 s each and peaked at 31.2 GiB reported RSS per job against
+105 GiB allocated each. A transient Slurm controller timeout cleared.
+All four batches and the recovery audit completed.
+
+**Zahedi, re `15dff95`.** The reconciled ledger has 173,398 distinct
+ordered pairs from 173,655 observations. Source counts are 169,663 direct
+Mathlib, 3,411 earlier Mathlib, 286 frozen Formalpedia and 38 auxiliary
+Formalpedia. Linked groups below use exact ordered pre-states and
+declarations. A group qualifies here only if every member passes the
+diagnostic condition.
+
+| Diagnostic condition | Individual pairs | Whole groups | Pairs in whole groups |
+| --- | ---: | ---: | ---: |
+| v1 surface limits, cuts allowed | 152,154 | 53,386 | 107,197 |
+| v1 surface limits, intact context | 151,573 | 53,294 | 106,864 |
+| Ordered, tactic ≤192, intact within 1,200 | 162,444 | 60,412 | 137,881 |
+| Ordered, tactic ≤192, uncapped context | 163,896 | 60,818 | 140,220 |
+
+At the same 1,200 goal-position limit, intact ordered inputs retain
+10,871 more individual pairs than intact v1. Applying the agreed suffix
+projection to all 163,896 short-tactic pairs would cut 1,452, lose the
+main goal on 324 and merge 16 identities. Keeping all intact would require
+1,096,769 more Unicode scalars and goal separators, with a maximum goal
+context of 32,823. These are pre-tokenization measures. No reader change.
+
+Exact and projected grouping across the entire ledger now give 68,496
+and 68,495 components respectively. Keep both maps. Neither view adds
+declarations to the 32 pending groups or links the two sources. Broader
+family and benchmark checks remain open.
+
+**Provenance.** All 24 review sources, 72 distinct lexical direct imports
+and the root license matched the pinned archive. Across 5,800 contributing
+direct-source files, 5,799 had all three expected header indicators.
+One deprecated module lacked the header. Further review covers 96 files
+and 3,707 linked pairs including origin signals and file-level holds.
+No permission inference from header presence or archive equality.
+
+Frozen 1,000 unchanged at 76 local passes, 70 independent whole proofs
+and two independent actions. Zero newly eligible pairs per hour, admitted
+BPE positions or redistribution clearances. The 350,000 shortfall remains.
+No split, role change or live use.
