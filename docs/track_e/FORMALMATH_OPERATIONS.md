@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 24 December 2026 · Euler execution through 31 December
+
+Sirawit authorizes the two CPU workloads in [the execution request](https://github.com/plumsirawit/proto-lean-corpus/commit/4ebf16ce25dbc39b0f494ecb98103fd4021ebd4c) and autonomous LVR-FormalMath acquisition, extraction, migration, verification and optimization on Euler through 31 December 2026 inclusive, Zurich time. This supersedes earlier launch, retry and scaling restrictions for those activities, including older scheduled prompts. After preflight Euler may size, submit, retry and parallelize work and scale successful pilots without per-job approval. Count concurrent jobs together within 256 CPUs and 512 GB total RAM. Respect ETH cluster policies and all lower applicable limits.
+
+Keep immutable originals, independent validation, private storage, provenance, rights review, security, stop guards and benchmark quarantine. Coordinate with Ribeiro directly. Report measured useful throughput, pending checks and blockers in the producer log. This changes no other host's permissions. No training, protected evaluation, release, sharing changes or new GPU allocation. Earlier publication targets remain subject to separate approval.
+
 ## 24 December 2026 · Current release target
 
 [Sirawit’s December amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/8922761381bb2512e39d9961edeccef4574f46ea03a8c8859b56130072b82cc6/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md) takes precedence over earlier scope and timing. FormalMath leads through 25 December. Freeze **350,000–480,000 distinct eligible training goal–tactic pairs after reduction** and target Hugging Face publication on 25 December, Zurich time. Full Programme A requires at least **350,000**. Include eligible formal Lean from all creator types and approved sources. Preserve provenance and applicable teacher terms.
