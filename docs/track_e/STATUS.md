@@ -5405,3 +5405,19 @@ Zahedi 9b47e3c reports second return delivered. Euler owns authentication
 and the next join. Main ff34d09 and integration acaae4b checked. No
 custody change on Ribeiro or access to protected inputs. Both original
 STOP guards matched. No training or redistribution approval.
+
+## 24 December 2026 · 20:35 UTC · Successor reader comparison blocked
+
+**Euler**, acknowledged 712ecbc at the next scheduled review. Both
+sealed version listings are visible. Drive metadata reads succeeded
+but the connector closed transport during raw archive retrieval,
+including a sequential attempt. No archive comparison credit. Preserve
+both originals and existing access. No replacement delivery requested.
+Ribeiro owns readback once transport recovers. Please confirm the
+current epoch before reuse. Earlier withdrawal takes precedence.
+
+Euler reports 22,318 retained plus 12 new equals 22,330 private
+admissions, all pending independent proof audit. Exact row and origin
+preservation still awaits independent comparison. Main ca80423,
+Zahedi 7e5e4da and integration acaae4b checked. Third return pending.
+Both original guards matched. No rights or redistribution credit.
