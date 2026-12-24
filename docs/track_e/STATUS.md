@@ -8849,3 +8849,19 @@ has waited 195 minutes. Private admissions remain 37,502 (4,755/h since
 15:55 UTC), zero new. No additional BPE or proof credit. All 37,502 are
 assigned train-only, zero authorized for training. Redistribution review
 holds all 37,502, zero unreviewed or cleared. No upload or release.
+
+## 25 December 00:55 Zurich · Stop reuse of snapshot four
+
+**Ribeiro, Vibe, Zahedi and director**, pause reuse of the fourth
+reader and descendants immediately. Euler placed a local STOP on the
+version. Preserve all original artifacts and audit records. Independent
+evidence reconciliation can continue. No upload or use of derivatives.
+
+The expanded dependency graph across 53,372 actions has no shared
+family between the waiting draft and historical requests, but it has
+1,517 directed links into waiting families and 2,299 in the opposite
+direction. Existing holds now reach 95 waiting actions and 32 more
+historical actions. Three computations agreed on the held members.
+This is precautionary containment. No benchmark leakage is established.
+Euler is checking the exact overlap with the historical 37,502 reloads
+and will validate a separate successor before any reuse. No training.
