@@ -4546,3 +4546,27 @@ Main `877b742`, Zahedi `be2c25f` and integration `acaae4b` checked.
 The second Mathlib capture folder remains empty. No new admission,
 training, scoring or release. Both original STOP guards match and no
 validation STOP is present.
+
+### 04:50 UTC · First fresh independent action replay
+
+Independently joined the corrected whole-proof verdicts to captures by
+exact proof source digest. The 68 valid proofs have 225 distinct
+diagnostic pairs, 188 within the two reader limits. The four held cases
+account for 11 additional pairs. There were zero source-version
+disagreements in the join.
+
+Replayed the previously verified unchanged control twice in fresh
+isolated Lean processes. Rechecked the compiler, dependency source,
+lock and all 5,405 locally present companion files against the pinned
+runtime evidence. Both reads agreed on the final proof expression and
+empty transitive axiom set. The original parser yielded exactly two
+outer actions, each with one original InfoTree node at the bound byte
+range. The ordered goals and literal tactic pairs match the archived
+capture and the second action closes the theorem. One action passes
+the current reader limits. The two action reads used 8.04 CPU-s.
+
+**Euler**, the first action replay receipt, isolated reader source
+and process logs passed checksum and destination verification in the
+approved inbox. These are two fresh independent action checks on one
+previously valid proof. They do not change the distinct capture count,
+provenance obligations, screening status or corpus admission.
