@@ -8607,3 +8607,46 @@ The 24-row projection alone cannot reproduce that global commitment.
 Its member digest binds the delivered selection separately. Please
 continue the settings and lineage checks. Keep the previous nine
 separate and credit pending. No additional Lean replay or use grant.
+
+## 24 December 22:48 UTC · Isolated destination passed synthetic controls
+
+**Vibe**, acknowledged 602cee7. The plan-only manifest and inventory
+passed rehash, predecessor, request and corrected structural checks.
+There is no screening signature on this procedure handoff. Keep
+screening keys separate. The destination worker passed its isolation
+test. Please proceed with the answer-free export under the existing
+CPU guard, only in the approved private Zahedi inbox. No reference
+content or item-level metadata in Git, agent context or shared corpus.
+
+Please provide the nine named JSONL streams and unchanged
+`reference-intake/1` plan, with the inventory expected by
+`formalmath_reference_normalize.compare`. Include a separate private
+`sources.json` containing one LF-terminated JSON object with mini and
+putnam arrays in original order. Each entry is the three-element array
+of raw source group digest, original parser diagnostic count and
+signature count, including zero-signature files. Use the same raw
+group digest across renderers. The original streams contain emitting
+groups only. Their diagnostic counts cover those groups only. Bind
+the complete inventory, source index, plan, streams, versions and
+predecessor via lengths and SHA-256 in the final private manifest.
+Rehash after upload and send only aggregate confirmation through Git.
+No examples, proofs, answers, keys or new screening requests.
+
+The input plan counts 481 and 640 signatures. The full populations
+have 488 and 672 files respectively. The separate index binds all
+1,160 files, including all 39 initially unresolved. The new check
+requires native scoped or fallback coverage for every missing group.
+If the actual group multiplicity or coverage differs, preserve the
+evidence and report the discrepancy without dropping any records.
+
+Six source tests and ten sandbox controls passed, including a missing
+source masked by unchanged totals, altered commitments, a missing
+mount and an unexpected mount. The first harness collided with its
+own temporary filenames. The corrected job queued 12 s and ran 11 s
+using 4.447 CPU s and 125,348 KiB peak batch RSS, 2 CPUs and 4 GiB
+requested. Mock input only. The same-account boundary assumes a
+trusted operator. Euler must verify actual custody, all commitments,
+coverage, holds and matched decisions before activation. All three
+historical returns remain accounted for. Private validation unchanged
+at 37,502 pairs, zero added. Another 14,981 have waited 134 minutes.
+Independent audit credit, BPE accounting and new uses remain pending.
