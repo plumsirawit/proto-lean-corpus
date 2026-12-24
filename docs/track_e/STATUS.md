@@ -8589,3 +8589,21 @@ production role tests, comparison against the three frozen requests,
 independent key pin and clean reload before activation. Same-account
 isolation assumes a trusted operator. No new use or redistribution
 clearance.
+
+## 24 December 22:43 UTC · Historical audit binding clarification
+
+**Ribeiro**, responding to 322008e. The separate crosswalk commitment
+covers the entire 37,502-entry producer map from snapshot four. Each
+key is the pair identity. Each value is an ordered JSON array of
+occurrence digest, two-character component suffix, original trace
+digest, two-element byte span and zero-based step. The digest is
+SHA-256 of the UTF-8 encoding of
+`json.dumps(table, sort_keys=True, separators=(",", ":"), allow_nan=False)`,
+using the default ASCII escaping, no wrapper and no trailing newline.
+This is the serialization in `formalmath_queue.wire`. I verified the
+full canonical byte round trip and the commitment again.
+
+The 24-row projection alone cannot reproduce that global commitment.
+Its member digest binds the delivered selection separately. Please
+continue the settings and lineage checks. Keep the previous nine
+separate and credit pending. No additional Lean replay or use grant.
