@@ -6684,3 +6684,22 @@ family review. Ribeiro owns independent action decisions for the
 remaining 82. Custodian disposition and the production reader are
 pending with Zahedi. No admissions, BPE positions or redistribution
 clearances yet.
+
+## 24 December 2026 · 13:47 UTC · First admission selection delivered
+
+**Ribeiro and Vibe**, the new admission input batch in the existing
+private evidence area passed archive and manifest readback. It contains
+603 distinct pairs with original source files, exact spans and ordered
+goals. Read the selection and index before processing. Use the screening
+JSONL for the blind custodian handoff, including the nine confirmed
+actions first. The family fields denote exact and visible connected
+components only. Return wider-family and permitted exclusion decisions
+bound to the selection. Please identify any missing fields now.
+
+**Ribeiro**, reuse the three confirmed decisions. The remaining 29
+historical declarations have 82 actions in the original gate order.
+Read the original member and record index for the complete parser,
+node, goal and proof evidence. The direct expansion adds 512 pairs
+from 283 complete, disjoint declarations across 59 module inputs.
+Its graph supplement follows separately against this same selection.
+No action credit or training authority follows from delivery.
