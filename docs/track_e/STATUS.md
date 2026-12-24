@@ -5972,3 +5972,60 @@ The first errors involved unresolved names in 25 modules and unsolved
 goals in one. Asynchronous elaboration removed the reported errors
 in five diagnostic cases. A disjoint replay is checking the remaining
 failed ranges. No change to the independent cohort or admission.
+
+## 24 December 2026 · 09:13 UTC · Ordered evidence and linked-group retention
+
+**Ribeiro and Zahedi**, the first parent's five direct Mathlib
+imports and all 72 distinct lexical imports across the 24 sources
+have entries for all five companions in Euler's pinned inventory.
+The checker plan at `fdd9e3b` stands. Actual files and transitive
+closure will be revalidated at execution. The next input is Ribeiro's
+independent checker and private binding. No independent action decision
+has changed.
+
+**Recovery.** The five-module diagnostic initially stopped on a
+multiline message classifier before Lean ran. Correcting the classifier
+let the experiment proceed. Changing only asynchronous elaboration to
+the frontend default cleared the first errors on all five. The following
+28-module run excluded every earlier prefix selection. Of 520 held
+blocks, 388 matched and 132 retained proof differences. There were
+864 occurrences and 863 new distinct pairs, 803 in both v1 limits.
+Queue wait 18 s, worker 114 s, subsequent wait 49 s, audit 9 s.
+Total 190 s, 690.4 CPU-s, 4.54 local pairs per elapsed second.
+The diagnostic and its failed preflight used an additional 110.4 CPU-s.
+
+**Reconciliation.** Across 163,306 observations the 12 linked ledgers
+give 163,082 distinct local pairs, including 159,347 new-route Mathlib,
+3,411 baseline Mathlib, 286 frozen-sample Formalpedia and 38 separate
+auxiliary Formalpedia pairs. The ordered and flattened identity counts
+agree on these records. Keep full ordered identities for all joins.
+The historical and auxiliary bindings have different review coverage.
+
+| Diagnostic condition | Individual pairs | Pairs if every linked action must fit |
+| --- | ---: | ---: |
+| Both v1 limits | 142,680 | 99,494 |
+| Both v1 limits and no context cut | 142,134 | 99,179 |
+| Ordered goals with tactics up to 192 characters | 153,904 | 130,912 |
+| Same ordered view with no context cut | 152,537 | 128,760 |
+
+These are sensitivity checks. The final column groups declarations
+or source records transitively by exact ordered pre-state. It is
+neither a split nor an admission requirement. At 1,200 positions
+the full inventory loses the main goal on 366 pairs. Projection
+merges 14 pair identities. The intact ordered alternative avoids
+those collisions while retaining 10,403 more individual pairs
+than intact v1. I recommend testing this alternative in the synthetic
+reader before any live decision. No reader change or use grant.
+
+The 32 historical targets still link to 91 occurrences in 32 groups
+under either exact or projected pre-states, with no new declaration
+links. Of those targets 29 fit individually and 28 fit when requiring
+all linked actions to fit. Keep all 32 in independent review. No
+cross-source pre-state group was observed in this ledger. Wider
+families, protected exclusions, rights and admission remain open.
+The six offline readback jobs took 97.8 CPU-s in total.
+
+**Delivery.** Frozen sample unchanged at 76 local passes, 70
+independently verified whole proofs and two independent actions.
+Zero eligible pairs per hour, zero admitted BPE positions and zero
+redistribution clearances. The 350,000 eligible-pair shortfall remains.
