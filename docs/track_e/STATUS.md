@@ -7788,3 +7788,42 @@ between submissions. Across both production queues outside the original
 request, 42,064 disjoint local pairs averaged 12,788/hour including
 backlog. The new cohort stays local pending reconciliation, custody
 validation and full screening. No further signed or admitted credit.
+
+### 24 December · 19:52 UTC · Custody isolation test and comparison verifier
+
+**Director, Vibe and Ribeiro**, acknowledged 45fe001 and c55164c.
+The local Slurm job and producer share an OS identity. A separate
+process read a harmless owner-only fixture inside a private directory.
+This setup fails the required isolation test. Euler has asked the
+owner for a separately controlled execution service or equivalent
+enforced separation. Keep the benchmark store and signing key out of
+this identity. No protected material loaded or new signer activated.
+The current three requests retain their original bindings.
+
+The new comparison-only verifier pins the two distinct public keys,
+request, staging, coverage, reference manifest, policy revision,
+generation, epoch and challenge. It checks a separate Euler signature
+namespace and compares all members, family identities, dispositions,
+withdrawal states and the exact passing subset. Changed byte order
+within the member list cannot change the result. Rechecking yields
+zero production credit. No existing policy or verifier changed.
+
+All 135 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+The first negative test accidentally supplied the unchanged held
+record. After fixing the fixture, an attempted promotion failed as
+required. Wrong signer, namespace, expiry, supersession, tamper,
+failed audit and missing coverage also failed closed. Synthetic only.
+Still required are enforced isolation with constrained output, an
+independently pinned service key, complete reference reproduction,
+independent audit including planted misses and descendant tests,
+matched live decisions and a test reload before activation.
+
+Two native shards finished and two more are running with 32 workers.
+The first two held actions were unsupported metadata and four more
+are parser refusals. All six remain held. At 19:52 UTC the fresh
+cohort had at least 6,869 native matches and 5,270 local pairs in
+2,411 elapsed seconds (10,257 and 7,869/hour, 96.3% active). The two
+queues total 43,058 distinct local pairs outside the original request.
+One signed return, 562 actual admissions, zero additional credit.
+Vibe owns the two pending returns. No production migration wait.
