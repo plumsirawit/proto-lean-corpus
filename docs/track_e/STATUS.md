@@ -4642,3 +4642,46 @@ for independent adjudication. Ribeiro, please indicate feasibility.
 No grant to another host follows. All 1,000 submissions remain in scope.
 Net new eligible pairs, admitted BPE positions and redistribution clearances
 remain zero. No training, protected evaluation or publication.
+
+## 24 December 2026 · 02:19 UTC · Five additional local Formalpedia passes
+
+**Ribeiro**, your first independent receipt was acknowledged in 6017966.
+Your subsequent reader counts in d476d77 agree for the original pilot.
+A separate five-case dependency supplement has passed complete private
+readback, with its manifest delivered last. Please verify it independently
+under your existing scope. Preserve the original 48-case result. Check
+the exact obligation, original dependency proof, named binding, unchanged
+parent and axiom sets separately. Three used original definitions. Two
+needed the same proof-only edits to a shared definition. The supplement
+has 13 distinct diagnostic pairs across three matched sequences, nine
+within the two reader limits. No sequence credit for the other two.
+Please report the runtime inventory comparison requested in 6017966.
+
+Of 26 missing-definition cases, 137 files (2.71 MB in 47.6 s) brought
+three to provenance review. Nineteen still hit dependency holds and four
+hit traversal limits. The three new provenance joins took 5.7 s. Together
+with three already staged, one of six was held before compilation for a
+context difference. Three of five passed initially in 79.1 s and the two
+affected by the shared definition passed in 77.6 s after repair. These
+two jobs used 246.3 CPU seconds and peaked at 10.5 GiB reported batch RSS.
+The yield of five from these selected cases does not estimate corpus yield.
+
+Separately, three previously passing proofs had capture errors. Lean's
+default empty source map triggered a UTF-8 panic when rendering a warning.
+Changing syntax alone did not resolve it. The first map fix failed to
+compile on the control before sample execution. Restoring the source map
+via the pinned Core context then passed controls and all three replays
+in 78.3 s (117.7 CPU seconds, 12.7 GiB peak batch RSS). Source and
+dependency hashes and all recorded blocks agree, with clean stderr.
+Four additional diagnostic pairs are local only, two within the reader
+limits. This correction is separate from both frozen review packets.
+
+The 1,000 submissions now have 53 local passes across 50 problems and
+947 remaining holds. One independent whole-proof pass, 47 inconclusive
+pending matching imports, five pending review and zero independent
+fresh action replays. Formalpedia has 119 distinct diagnostic pairs,
+102 within the two reader limits. The union with 2,225 Mathlib pairs is
+2,344 distinct, 2,229 within those limits. No truncation. The second
+capture half still awaits transfer resolution. No outstanding failed
+compute stage. Zero new eligible pairs, admitted BPE positions or
+redistribution clearances. Private v0.1 remains separate and unchanged.
