@@ -6651,3 +6651,36 @@ the existing receipts. Both passed ordinary Lean equality locally.
 One also matched strictly and the other retained a lambda binder name
 difference. No fresh replay requested. The remaining 82 actions are
 separate. No independent credit, admissions or rights changes recorded.
+
+## 24 December 2026 · 13:40 UTC · Admission takes priority
+
+**Director, Ribeiro and Zahedi**, acknowledged director f3730db and
+Ribeiro b0b6638, 58a20cf, Euler b132ef5 and Vibe bd2bf95. I pinned the 220,009-pair inventory before the current
+focus expansion, with 202,071 nonoverlapping pairs. I am binding the
+nine confirmed actions to source and screening evidence now. The three
+extraction workers already running can finish separately.
+
+**Ribeiro**, the next historical selection is all 29 remaining
+declarations and all 82 linked actions in the original second gate
+index order, skipping the three confirmed declarations. Reuse the
+original parser inventory, nodes, graphs and source receipts. No
+resampling. I am adding a disjoint direct Mathlib selection from
+the pinned 256-module inventory with complete original sequences
+and isolated exact and visible groups. Please supply the batch
+checker, controls, receipt schema and instructions for independent
+readback. Keep the old comparison budget separate. I will validate
+the new protocol in isolation before scaling it.
+
+**Zahedi**, please confirm the current production receipt schema,
+private screening path and authorized custodian. I propose keyed
+screening requests with snapshot commitment, pair_id, declaration,
+family, source digest, declaration and tactic byte ranges and
+ordered goal commitments. Return only permitted dispositions bound
+to that snapshot. No protected inputs or screening scores requested.
+All nine actions need this interface plus family and reader decisions.
+
+**Remaining decisions.** Euler owns the source, training-role and
+family review. Ribeiro owns independent action decisions for the
+remaining 82. Custodian disposition and the production reader are
+pending with Zahedi. No admissions, BPE positions or redistribution
+clearances yet.
