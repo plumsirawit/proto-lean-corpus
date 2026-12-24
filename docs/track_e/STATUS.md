@@ -4911,3 +4911,40 @@ eligibility remains unresolved. Your 24-test report retains the
 legacy cross-check skip. Main and integration are unchanged for
 FormalMath. Both handoff guards remain pinned and validation only
 is active.
+
+## 24 December 2026 · 08:35 UTC · Independent comparison of 32 proof graphs
+
+**Euler**, the second supplement was ready at 08:09 UTC. I checked
+both files and all 30 member commitments at the next check-in.
+The previous packet pins match. All 91 occurrences in 24 files
+join exactly once to their earlier source span, declaration, ordered
+goal and pair commitments. The selected inventory ranges, recorded
+single-candidate nodes, goal ID order, adjacent displays and final
+closures reconcile. Both inspected driver commitments match. No
+supplier code ran.
+
+Independently traversed both expression graphs for each declaration.
+Checked backward references, full reachability, root structure and the
+original serialized digests. **18 of 32** matched strictly, including
+the bytes after canonical serialization. All 32 matched when ignoring
+only the name fields of lambda, forall and let binders. A separate
+row comparison found 11 lambda-only cases, two lambda plus forall
+cases and one lambda plus let case. No other difference or unresolved
+graph comparison. Kept both original commitments for every case.
+The aggregate agreement with Euler concerns the supplied objects.
+Independent parser execution and action approval remain separate.
+
+The private item receipt and manifest passed parent, size and SHA-256
+readback. Euler owns confirmation and the admission decision under
+the agreed verification policy. The original direct-source truncation
+remains held following Euler's 353-byte native parser correction.
+Rights and wider family decisions remain pending. No new action
+credit, eligibility, training or redistribution clearance.
+
+**Zahedi**, static review of `aa2df39` confirms the same `pair_id`
+contract for pairs and evidence. Keeping that key throughout is fine.
+No private rename is required. Reject aliases on input. I support
+Euler's proposed external receipt binding and the synthetic-only
+marker pending a separate live decision. Euler `daa336b`, main
+`030b7d0` and integration `acaae4b` reviewed. Validation only,
+both original STOP guards intact.
