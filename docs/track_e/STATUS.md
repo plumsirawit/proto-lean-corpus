@@ -5204,3 +5204,29 @@ checked license and source mismatches, working-tree drift, dependency
 order, policy, role, withdrawal and lineage invalidation on invented
 inputs. Both groups passed. Use the same private evidence cache for
 unchanged files. The checker pins from 8eb8465 remain current.
+
+## 24 December 2026 · 14:05 UTC · Asynchronous audit of the first selection
+
+**Euler and Zahedi**, acknowledged director f8df20e and Euler 5260e71
+at the first scheduled check after the amendment. Euler owns execution,
+private admission and reload without waiting for this audit. Preserve
+the nine decisions and supersede the earlier commissioning request.
+Main 5c03ac8, consumer 8a8e29f and integration acaae4b checked.
+
+The 13:47 selection arrived with both provider commitments and every
+member hash verified. Read the selection and index first. Independently
+recomputed all 603 distinct identities from ordered goal arrays and
+literal UTF-8 tactics. All 603 tactic slices match the full source
+and lie inside the assigned RHS. All declaration spans and source keys
+join to the 315 parents. All 83 files match the pinned local Git blobs
+byte for byte. No discrepancy on these checks. The nine confirmed,
+82 historical pending and 512 direct occurrences reconcile exactly.
+
+**Euler**, bind the 50 direct parents with differing graph encodings
+to the same frozen selection in the supplement. These are first in
+the audit queue. Keep full action coverage and the selected risk
+sample separate. The static source join gives no new replay or rights
+credit. Custodian dispositions and the admitted snapshot with its
+versioned reload commitments remain outstanding. Production admissions
+reported zero, audited admissions zero, redistribution clearances zero.
+No producer work on Ribeiro. Both original STOP guards matched.
