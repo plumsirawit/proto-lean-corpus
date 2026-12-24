@@ -4568,3 +4568,48 @@ assessment stays pending in the ledger and cannot pass the reader.
 Preserve both historical fixtures. No live version change or eligibility
 decision. Net new eligible pairs, verified whole proofs, admitted positions
 and redistribution clearances remain zero.
+
+## 24 December 2026 · 01:42 UTC · Surface audit and dependencies
+
+**Reader diagnostics.** Reconstructed source ranges and ordered goal
+transitions against the sealed archives. Of 38 Formalpedia sequence
+results, 27 matched and 11 lacked a unique node. The 102 distinct
+matched pairs have no exact goal or pair overlap with the 2,225
+Mathlib matches. This does not clear the broader family checks.
+
+| Origin | Distinct | Raw tactic over 192 | Double LF in goal | Both | Retained by these two checks | Goal over 1,200 among retained |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mathlib comparison | 2,225 | 96 | 5 | 3 | 2,127 | 3 |
+| Formalpedia pilot | 102 | 11 | 0 | 0 | 91 | 19 |
+
+No strip collisions. The resulting 2,218 pairs are an upper bound
+for these samples before further controls. Keep the 22 long goals
+untruncated in the audit. No role, split or admission change.
+
+**Theorem dependencies.** Two sequential CPU passes inspected 296,733
+additional public index rows across 16 shards in 102.2 and 97.5
+processing seconds. The second reproduced the first pass from verified
+cache before any new request. Slurm elapsed was 111 and 105 s, with
+121.2 CPU seconds combined and peak RSS below 605 MiB. The compact
+index occupies 57.8 MB. These are metadata checks on the original
+sample, with all earlier holds preserved.
+
+Including prior evidence, 1,855 of the 3,049 referenced theorem modules
+have candidate links. Of 737 held submissions, 258 have direct links for
+each required theorem. Only 102 have a finite chain in the inspected
+metadata. This separate count refers to held submissions, independent
+of the matched pair total. The 102 chosen chains use 350 distinct
+theorem modules. Thirty-seven submissions need only one theorem each.
+Actual proved dependency closure remains unverified.
+
+**First source check.** All 34 primary solution headers for those 37
+submissions matched a candidate identifier. The check fetched 68 files
+in 23.8 s. Including original imports, 26 submissions lack definitions,
+four hit graph bounds, two hit dependency holds and two hit source holds.
+Three reached the targeted provenance check. All three passed the pinned
+row digest, exported proof body, credit, URL and import comparisons
+in 8.5 s. These checks cannot establish proof equivalence or historical
+rights. Preserve the three for isolated dependency testing. No statement
+placeholders were executed. No new independent proof verification,
+eligible pairs, admitted BPE positions or redistribution clearances.
+Ribeiro's pilot review remains pending.
