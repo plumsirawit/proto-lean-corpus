@@ -38,7 +38,7 @@ private def bounds (s : Syntax) : IO (Nat × Nat) := do
   let some r := s.getRange? | throw (IO.userError "missing bounds")
   return (r.start.byteIdx, r.stop.byteIdx)
 
--- Lossless for the constructor vocabulary of this one frozen case.
+-- Lossless for the constructor vocabulary of the frozen sample.
 -- Unknown constructors fail closed. The reader validates both roots independently.
 private partial def nameTree : Name → Json
   | .anonymous => .arr #[]
@@ -63,6 +63,8 @@ private def proofReceipt (root : Expr) : MetaM Json := do
     if refs.contains ⟨expr⟩ then continue
     let children := match expr with
       | .app a b | .lam _ a b _ | .forallE _ a b _ => [a,b]
+      | .letE _ ty value body _ => [ty,value,body]
+      | .mdata _ body => [body]
       | _ => []
     if !expanded && !children.isEmpty then
       stack := children.map (·,false) ++ (expr,true) :: stack
@@ -73,6 +75,15 @@ private def proofReceipt (root : Expr) : MetaM Json := do
       ids := ids.push (toJson idx)
     let row ← match expr with
       | .app .. => pure (Json.arr (#[.str "app"] ++ ids))
+      | .lit (.natVal n) => pure (toJson ("nat",n))
+      | .letE n _ _ _ nondep =>
+        pure (Json.arr (#[.str "let",nameTree n] ++ ids ++ #[toJson nondep]))
+      | .mdata md _ =>
+        let mut fields := #[]
+        for (key,value) in md.entries do
+          let .ofBool flag := value | throwError "unreviewed metadata"
+          fields := fields.push (Json.arr #[nameTree key,toJson ("bool",flag)])
+        pure (Json.arr (#[.str "mdata",.arr fields] ++ ids))
       | .bvar n => pure (toJson ("bvar",n))
       | .fvar v => pure (Json.arr #[.str "fvar",nameTree v.name])
       | .sort u => pure (Json.arr #[.str "sort",levelTree u])
@@ -89,6 +100,22 @@ private def proofReceipt (root : Expr) : MetaM Json := do
     refs := refs.insert ⟨expr⟩ table.size
     table := table.push row
   return toJson (table.size - 1, table)
+
+private def checkEncoding : MetaM Unit := do
+  let n := mkRawNatLit 37
+  let body := Expr.letE `x (mkConst `Nat) n (.bvar 0) false
+  let wrapped := Expr.mdata (KVMap.empty.setBool `test true) body
+  let expected := Json.arr #[toJson 4, .arr #[
+    .arr #[.str "const",nameTree `Nat,.arr #[]], toJson ("nat",37), toJson ("bvar",0),
+    .arr #[.str "let",nameTree `x,toJson 0,toJson 1,toJson 2,toJson false],
+    .arr #[.str "mdata",.arr #[.arr #[nameTree `test,toJson ("bool",true)]],toJson 3]]]
+  unless (← proofReceipt wrapped) == expected do throwError "encoding"
+  for bad in [mkStrLit "invented", Expr.mdata (KVMap.empty.setNat `test 1) body] do
+    let rejected ← try
+      discard <| proofReceipt bad
+      pure false
+    catch _ => pure true
+    unless rejected do throwError "unsupported accepted"
 
 private def verify (source file mode : String) (parent : Nat × Nat) (log : IO.Ref (Array Json)) :
     IO String := do
@@ -160,6 +187,7 @@ private def verify (source file mode : String) (parent : Nat × Nat) (log : IO.R
     let replay ← instantiateMVars (mkMVar root)
     let original ← withMCtx first.outer <| instantiateMVars (mkMVar root)
     if [original,replay].any (fun e => e.hasMVar || e.hasSorry) then return "incomplete"
+    checkEncoding
     let lhs ← proofReceipt original
     let rhs ← proofReceipt replay
     log.modify fun a => a.push (Json.arr #[.str "graphs",lhs,rhs])

@@ -195,3 +195,26 @@ if remaining budget cannot cover the attempt. Record the effective
 limits and aggregate charge. Require all six invented outcomes in
 order before the sole private frame. Preserve all failures. No
 automatic retry, additional allocation or other parent.
+
+### Version 2 follow-up binding · 24 December 2026 11:05 UTC
+
+For Euler under the prior isolated handoff only. This explicit revision
+supersedes just the checker pins of the two 10:35 follow-up bindings.
+Use the previously verified immutable archive and manifest, in order,
+with all source, frame, environment, declaration, step and graph pins
+unchanged. Verify the old commitments first. Record the effective
+override and both versions in the return. SHA-256 pins follow.
+
+- NativeChain.lean `d88d383c33c9089c9808ccbdd53bbb30ade316e6c88d7785c90915652faaab2e`
+- native_controls.py `3d71cfc46f8bbb556c65b732a77de11941e4a965bba5df7a90fba25414fd8ec7`
+
+Require a static coverage check and the same six controls in order.
+Each complete comparison now also requires an invented exact graph
+containing a natural literal, let and boolean metadata, and rejection
+of a string expression and natural-valued metadata. No syntax-valued
+metadata fallback. Preserve every failure. Run each of those two
+parents at most once in its own isolated process. Stop on first
+discrepancy. Retain all prior limits including 32 GiB virtual, 16 GiB
+physical, 60 CPU seconds and 55 wall seconds per case, single CPU,
+900 seconds aggregate wall including 388 already charged and all
+other existing ceilings. No additional allocation or automatic retry.

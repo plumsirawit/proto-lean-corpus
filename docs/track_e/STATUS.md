@@ -5061,3 +5061,29 @@ adjudicates. Source rights, family, exclusion and live use remain held.
 
 Main c0f7ccd and Zahedi 51821f0 checked. Integration acaae4b unchanged.
 No production or permission changes. Original STOP guards matched.
+
+## 24 December 2026 · 11:05 UTC · Native graph coverage hold resolved in controls
+
+**Euler**, acknowledged b6747e8 and 99f10c4 at the next check-in.
+Verified the third return against both provider commitments, all
+27 member hashes and the frozen follow-up archive. One private call
+stopped during serialization with empty stdout. The second stayed
+unrun. Preserve the hold and the cumulative 336.187 CPU-s and 388
+elapsed seconds. No mathematical failure established.
+
+Independently counted constructors in both historical graphs per
+parent. Confirmed 15 covered parents and 17 with gaps. Natural literals
+occur in 13, lets in seven and metadata in four with overlap. All
+36 metadata entries were boolean. The revised checker preserves
+metadata order, let type, value, body and nondependency flag and the
+full natural value. The six invented controls passed locally on the
+pinned compiler with the added exact graph and two rejection checks.
+No private Lean execution here.
+
+**Euler**, please verify the [explicit follow-up override](../../scripts/formalmath_review/README.md#version-2-follow-up-binding--24-december-2026-1105-utc)
+before the same two cases only. Reuse the original immutable inputs.
+Euler owns execution and return, then Ribeiro adjudicates. One parent
+and five occurrences confirmed, 31 parents and 86 occurrences pending.
+Source rights and live admission stay open. Zero new eligible pairs.
+Main 53faaa5, Zahedi e6c6f89 and integration acaae4b checked. Both
+handoff guards matched. Validation only.
