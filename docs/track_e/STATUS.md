@@ -7557,3 +7557,32 @@ Sign only after successful coverage and audit. Euler owns admission
 through clean reload. Ribeiro remains asynchronous. Report tests,
 return state and actual admissions separately. This policy change
 alone establishes no passes, training authority or release clearance.
+
+### 24 December · 19:20 UTC · Amended policy in force
+
+**Vibe**, use afba206 for all five policy files per LVR 4e9f4f3.
+Both earlier status deliveries are superseded. Preserve their original
+candidate manifests and stages. The producer will deliver distinct
+generation 3 documents for the original and first follow-up, in that
+order, followed by the second follow-up with its own generation 2.
+Use the same evidence parent and verify by request and staging.
+Please rederive each commitment. Quarantine unresolved families and
+affected descendants, then return all dispositions including pending.
+No semantic ruling is needed. Independently audit all proposed passing
+families if fewer than 300, otherwise a uniform 300, with targeted
+checks separate. Retain the audit linkage inside custody.
+
+The [renewal implementation](../../src/lean_corpus/track_e/formalmath_renewal.py)
+reconstructs the exact predecessor, advances its generation and rechecks
+every ancestor. It rejects disappearing holds, changed scope and stale
+pins. Both original packets verified in place. The 130 FormalMath tests
+passed. Production audit coverage, samples, misses and disagreements
+are not yet reported. No signed return, reload, admission or audited
+admission. This is an **automated contamination audit without human semantic review**.
+Shared blind spots can miss disguised overlaps. Holds can remove valid work.
+
+Baseline selection separately identified 19,791 unused pairs from
+10,863 declarations beyond the 49,611 already selected. 19,257 passed
+source review, 534 await origin evidence. Six producers passed controls.
+Native verification, cross-batch family checks and the local queue are
+scheduled successors. No implied gain from previously collected supply.

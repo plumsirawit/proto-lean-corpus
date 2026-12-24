@@ -38,6 +38,37 @@ class WithdrawalReview(unittest.TestCase):
         return w.issue(self.r, self.t.coverage, self.t.ledger,
                        **(dict(self.inputs, registry_pin=digest(self.r)) | inputs))
 
+    def renewal(self, **kwargs):
+        from lean_corpus.track_e.formalmath_renewal import renew
+        doc = self.issue()
+        review = dict(holds=[], withdrawn=[], objections=[self.alias])
+        args = dict(current_policy=digest("amendment"), reviewed=review,
+                    registry_pin=digest(self.r), status_pin=digest(doc),
+                    evidence_pin=digest("current review"), now=51, expires=70, guard=lambda: None)
+        return renew(self.r, self.t.coverage, self.t.ledger, doc, **(args | kwargs))
+
+    def test_renewal_scope_and_ancestry(self):
+        old = self.issue()
+        reg, doc = self.renewal()
+        self.assertEqual(old, self.issue())
+        self.assertEqual(reg["previous"], old["epoch"])
+        self.assertEqual(doc["generation"], 3)
+        self.assertEqual(doc["request"], old["request"])
+        self.assertNotEqual(doc["epoch"], old["epoch"])
+        self.assertEqual(set(doc["statuses"].values()), {"revoked"})
+        with self.assertRaises(ValueError):
+            w.issue(reg, self.t.coverage, self.t.ledger, registry_pin=digest(reg),
+                    current_policy=old["policy"], generation=3, now=54, guard=lambda: None)
+
+    def test_renewal_stale_or_incomplete(self):
+        for delta in [dict(now=9), dict(expires=51), dict(reviewed={}),
+                      dict(status_pin=digest("stale")), dict(registry_pin=digest("old"))]:
+            with self.assertRaises(ValueError):
+                self.renewal(**delta)
+        self.r["holds"] = [self.root]
+        with self.assertRaises(ValueError):
+            self.renewal()
+
     def test_complete_and_transitive_revocation(self):
         self.assertEqual(set(self.issue()["statuses"].values()), {"active"})
         for key in ["withdrawn", "objections", "holds"]:
