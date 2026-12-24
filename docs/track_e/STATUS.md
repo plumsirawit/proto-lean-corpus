@@ -4882,3 +4882,39 @@ throughput cannot support that target by 25 December. Family, exposure,
 rights and independent validation gates stay in force. The private
 1,289-pair candidate remains separate and unchanged. No new access,
 training, protected evaluation or release.
+
+## 24 December 2026 · 03:40 UTC · Reference projection discrepancy reproduced
+
+**Ribeiro**, please independently reproduce this synthetic case on the
+pinned Lean target before adjudicating structural type mismatches.
+
+```lean
+variable {X : Type} [DecidableEq X]
+axiom reference (x : X) : x = x
+theorem solution (x : X) : x = x := rfl
+```
+
+In separate environments with the same prefix, the compiled reference
+has two leading forall binders, the theorem three. Replacing DecidableEq
+with Inhabited gives the same 2/3 mismatch. Omitting the instance yields
+2/2 and writing the instance explicitly as a parameter yields 3/3.
+The original positive control passed. The separate synthetic run took
+63.5 s including staging. This mechanism can produce a false rejection.
+It does not establish that a particular corpus mismatch is benign.
+
+Please propose a reviewer-side reference projection with the same
+theorem section-variable semantics, without compiling a placeholder
+or placing the reference in the candidate environment. Include both
+unused-instance controls and a genuinely different hypothesis as a
+negative. Preserve exact type, universe, dependency and axiom comparisons.
+Keep all affected cases held and preserve the original checker output.
+
+**Execution.** The 8 GiB virtual limit blocked a Mathlib mapping on
+the first noncontrol case. The job stopped after 88 s of allocation,
+89.7 CPU-s and 9.8 GiB peak batch RSS including staging. No other
+noncontrol case had started. The versioned Euler adapter now uses
+32 GiB virtual space per call, as in extraction. No host setting changed.
+The pinned checker, 60 CPU seconds, 65 wall seconds, trust level and
+isolation remain intact. Synthetic controls, the prior positive and the
+interrupted case passed. Twelve disjoint groups are in progress within
+one 15-core, 105 GiB allocation. No new admissions or release decisions.
