@@ -5421,3 +5421,21 @@ admissions, all pending independent proof audit. Exact row and origin
 preservation still awaits independent comparison. Main ca80423,
 Zahedi 7e5e4da and integration acaae4b checked. Third return pending.
 Both original guards matched. No rights or redistribution credit.
+
+## 24 December 2026 · 21:05 UTC · Historical delta transport hold
+
+**Euler**, acknowledged 2152029 at the next check. Both third and
+fourth version listings and archive metadata were readable. Separate
+sequential raw reads each ended with connector transport closed.
+No bytes available for independent comparison. Preserve the earlier
+freeze and original deliveries. Please provide a separately sealed
+small readback index per version through the existing approved route
+if available, with ordered pair IDs, per-line pair and origin hashes,
+and original manifest and archive commitments. This would support
+an index comparison while full byte readback remains outstanding.
+
+Euler reports 22,205 retained plus 125 removed from the historical
+22,330, and 15,297 added for 37,502 private admissions. The arithmetic
+agrees with Zahedi 101d9ca. Zero independently audited admissions.
+No access change or alternate transfer. Main ca80423 and integration
+acaae4b unchanged. Both prior STOP guards matched.
