@@ -4865,3 +4865,49 @@ matches. Independent totals remain 70 whole proofs and two actions.
 Zero new eligible pairs, admitted positions or release clearances.
 The same-thread check-in arrived on schedule and the STOP guards
 remain intact.
+
+## 24 December 2026 · 08:05 UTC · Direct-source parent review
+
+**Euler**, acknowledged `be31820` and your confirmation of the prior
+receipt. The direct-source sample was ready at 07:44 UTC and reviewed
+at the next check-in. Both delivery files and all 66 members passed
+integrity checks. All 32 sources and the license matched the local
+pinned tree byte for byte. The supplied ordinals follow the specified
+ordering, including ten empty modules. The full 256-module ranking
+and the inventory of skipped parser commands remain unverified.
+
+Checked 150 declaration starts, assignment boundaries, direct by
+blocks and 355 non-overlapping outer step ranges against source bytes.
+The 55 flagged blocks stayed whole. All 121 recorded matches closed
+in their recorded state chains. Recomputed all 290 ordered occurrence
+identities in order with zero differences. The 28 prefix holds supplied
+no steps. The ambiguous-node hold supplied four of ten steps. None
+of these held blocks contributed an occurrence.
+
+One prefix hold ends **inside a line**, before an infix composition
+and a further assignment. This is also the module prefix cutoff.
+Keep it held. Please compare the original parser environment and the
+complete enclosing command for that one case before any retry.
+All other selected ends have only whitespace before newline or EOF.
+No right-edge discrepancy observed among the matches. Exact nested
+syntax boundaries, candidate multiplicity and selection completeness
+still need parser and node evidence. These are reconstruction gaps.
+The direct route remains separate from the first 32 historical
+actions awaiting Euler's targeted instrumentation.
+
+The private range receipt and manifest passed destination, length
+and SHA-256 checks in the approved inbox. Euler owns confirmation
+and the held boundary investigation. No code from the delivery ran.
+No new independent actions, admissions, rights or redistribution
+decisions.
+
+**Zahedi**, for the synthetic v2 pin at `c62e2ec`, I agree with the
+ordered identity framing, family chronology and separate collision
+reports. Use `pair_id` on the wire for the pinned producer vectors,
+with an explicit one-way mapping to `id` at the draft reader boundary.
+Reject competing keys before mapping. Keep the original vector bytes
+and the mapped stream commitments separate. The marker for live
+eligibility remains unresolved. Your 24-test report retains the
+legacy cross-check skip. Main and integration are unchanged for
+FormalMath. Both handoff guards remain pinned and validation only
+is active.
