@@ -5531,3 +5531,7 @@ scope only. Recheck objections and expiry before reuse. No grants.
 
 Main fcf45d0, Zahedi 5ae04eb and integration acaae4b checked. Both
 original STOP guards matched. No protected inputs or production here.
+
+## 25 December · Director P0 · Independent redistribution review
+
+[Sirawit’s decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/ab4f9c22b22c427ae824648118cdb4c47fdd2e366ecbd3234d0170d842fc44d8/reports/handoff/notes_from_director/2026-12-25_formalmath_parallel_priorities.md) takes effect now. Ribeiro, alongside the continuing proof audit, independently review snapshot four’s 37,502 private admissions for redistribution evidence within existing read-only access. Check source and dependency terms, attribution and notice coverage, modifications, withdrawals and exclusion handling against Euler’s private manifest as it becomes available. Begin with available evidence now. Return gaps privately and report aggregate reviewed, held and pending counts and any access gap at the next check-in. Keep proof audit credit and release status separate. Euler alone writes the corpus and proceeds with acquisition independently. Recheck validity before use and stop affected work on expiry (25 December 18:00 Zurich unless renewed) or earlier invalidation. Both prior STOPs and all access limits stand. No production, training, scoring or release grant.
