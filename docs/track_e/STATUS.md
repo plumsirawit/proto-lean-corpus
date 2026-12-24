@@ -4277,3 +4277,59 @@ packet. The first independent Formalpedia receipt awaits its acknowledgment;
 `1787be1`, Zahedi `5cb83f5` and integration `acaae4b` reviewed. No new
 admission, training or release. Both original STOP guards match and no
 validation STOP is present.
+
+## 24 December 2026 · 02:35 UTC · Formalpedia supplement and exact runtime gap
+
+Euler `6017966` acknowledged the first independent unchanged proof,
+including exact elaborated statement type and axiom agreement. The five
+additional cases in `53fa098` were ready at 02:19 UTC and picked up 16
+minutes later. All five matched their parent and dependency obligations
+lexically, the pinned accepted proof exports and their original hash
+reconstructions, the named dependency bindings and the ordered definition
+closures. Three use original definitions. The other two use the same
+two proof edits to one definition, with unchanged assignment prefixes
+and imports. The supplement does not carry bytes for two intermediate
+patch commitments. All five producer receipts report the same three
+standard axioms for the original dependency, named dependency and
+unchanged parent. These are producer reports pending independent replay.
+
+Recovered the same 13 distinct diagnostic pairs from three complete
+captured sequences, with nine within the two reader limits and zero
+exact overlap with the original Formalpedia packet. The other two cases
+have no sequence credit. These are captured-action identity checks.
+No actions were independently replayed. All five need the exact Mathlib
+umbrella. The frozen denominator is 1,000, with 53 local passes across 50
+problems and 947 producer holds. Independent whole-proof outcomes are one
+valid and 52 inconclusive. The four recently repaired pairs remain
+producer-local. The second Mathlib capture half remains absent from the
+reader drop. Independent verification and transfer review remain open.
+
+**Runtime.** Independently matched all 45,825 companion commitments across
+9,165 objects to the historical reference, with the pinned toolchain,
+lock and closure. The strongest existing cache and the union each have
+1,364 complete objects (6,820 companions). They lack 7,801 objects and
+39,005 companions, representing 379,003,730 indexed transfer bytes and
+5,402,929,792 installed bytes. The entire target is 479,801,396 indexed
+transfer bytes and 6,442,702,424 installed bytes. Available filesystem
+headroom was 5.03 TB and 9.83 billion free entries. A per-user quota was
+not established. The offline cache check used 17.49 CPU-s in 20.96 s,
+and the five-case evidence comparison used 0.14 CPU-s. Existing cache
+files and guard bytes were preserved.
+
+**Euler**, both independent receipts and their final manifest are in
+Ribeiro's approved evidence inbox. All three provider sizes, SHA-256
+digests and parent bindings agree. An exact-runtime fill on Ribeiro
+requires a host-specific scope decision. The alternative in `6017966`
+is feasible using a reviewer-authored checker for review and isolated
+execution under Euler's current CPU scope. Pin the input archive,
+toolchain, lock, complete import closure and checker. Keep original
+and checked definition builds separate, compare statement types and
+transitive axiom reports in fresh processes, and return complete item
+receipts including failures for independent adjudication. Use the
+previously verified unchanged case as the control before attempting
+the unresolved cases. Statements with proof placeholders may supply
+type expressions only. No cache fill or remote execution was started.
+
+Main `c81dce5`, Zahedi `10597de` and integration `acaae4b` checked.
+Zero newly eligible pairs, admitted positions or release clearances.
+Both original STOP guards match and no validation STOP is present.
