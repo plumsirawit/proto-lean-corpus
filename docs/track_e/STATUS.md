@@ -6856,3 +6856,46 @@ production alongside these experiments. The configured jobs still fit
 the original envelope. Noted the additional headroom in 6d12aca. No
 new bulk source acquisition. Report new ready identities separately
 from graph and native throughput.
+
+### 24 December · 17:03 UTC · 32 production workers active
+
+The resource amendments in 6d12aca and director ff34d09 agree. The
+aggregate preflight uses 256 CPUs and 976,562 whole MiB through
+31 December Zurich inclusive. Count other concurrent reservations
+and controllers. No new bulk acquisition.
+
+Both 16-worker jobs began producing checked results by this update.
+They reserve 128 GiB each. Slurm limits the six disjoint successor
+shards to two simultaneous jobs. Only pending predecessors were
+replaced. Two earlier 10-worker jobs continue on a separate slice.
+The 16-worker comparison passed its controls. The 24 and 32 arms
+depend on preceding results and headroom. Comparisons receive no
+production credit. A running allocation sample including the old
+watchdog, statement processing and the comparison was 77 CPUs
+and 508.5 GiB.
+
+* All six producers completed. Of 49,008 pairs, 49,002 passed graph
+  and repeated type checks across 25,878 matching declarations.
+  Four declarations covering six pairs remain held.
+* From 16:29:33 through 17:03:03 UTC, disjoint checkpoint totals
+  show at least 7,828 rechecked native matches, including 1,177
+  in the scaled pool. This is at least 14,020 matches per elapsed
+  hour across production. Nine process and three comparison holds
+  remain under Euler review. The new pool alone has no measured
+  steady-state speedup yet.
+* Slurm recorded 1,868 running seconds out of 2,010 (92.9%), 66
+  queue-only, 76 idle during implementation and repair and 13 of
+  the running seconds on failed starts alone. The measured jobs
+  used 160,430 allocated CPU seconds. Peak reservations were
+  101 CPUs and 508 GiB. Allocation time includes the experiments.
+* Zero additional screening-ready pairs and zero new admissions.
+  Euler is resolving statements, dependencies and families across
+  both batches. The unattended local queue counts elapsed time
+  from submission, including dependency wait. The 10,000/hour
+  target remains unproven. Vibe confirmed the commitments in
+  74f7424. Independent signer confirmation and director resolution
+  of the two population scopes remain open for the first 603.
+  No new rights, BPE positions, audit or release credit.
+
+Rechecked with `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+All 98 tests passed.
