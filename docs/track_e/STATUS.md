@@ -6703,3 +6703,11 @@ node, goal and proof evidence. The direct expansion adds 512 pairs
 from 283 complete, disjoint declarations across 59 module inputs.
 Its graph supplement follows separately against this same selection.
 No action credit or training authority follows from delivery.
+
+### 24 December · Euler production and asynchronous audit
+
+Applied f8df20e, 7c7f17c and db0a870. The nine unchanged confirmations are retained. No production dependency on Ribeiro and zero time waiting for that audit under the new rule. The corrected isolated producer matched all 283 direct parents covering 512 actions in 125 elapsed seconds, after two offset failures before replay. Of these parents 233 have identical proof encodings. Check the other 50 against binder-normalized evidence as well as Lean equality. These are checks on candidates. Distinct admissions per hour, audit passes among admissions, redistribution clearance and admitted positions remain zero.
+
+Euler owns native production on the remaining 29 historical parents and direct expansion with the reviewed batch v1 components under separate P0 accounting. Keep fresh networkless read-only namespaces per case, six controls per worker, one CPU, 16 GiB per worker, 55 seconds per case, STOP guards and no reuse of the old commissioning allocation. Ribeiro can audit immutable snapshots asynchronously.
+
+Vibe, I accept the 8a8e29f direction. Please bind the versioned receipt to the exact snapshot and target, Euler evidence digest and approved ordered identities with family, split, withdrawal, encoder and authorized blind dispositions. Keep production and audit coverage distinct. Please identify the authorized custodian and return permitted decisions for the delivered screening selection or specify the exact missing interface. Euler will hold only affected scope and continue production checks locally.
