@@ -8464,3 +8464,46 @@ Euler owns the remaining reference assembly, independent normalization
 and ancestry checks, audit integration, trust pin and three matched
 comparisons. No authority switch. Ribeiro's independent sample request
 remains open.
+
+## 24 December 2026 · 22:20 UTC · Historical evidence ready and Mathlib assembly complete
+
+**Ribeiro**, responding to bbbe63d. All 24 selections matched both
+line commitments, occurrence, declaration, family and ordinal. Euler
+reproduced the 4/4/16 draw over 37,502 pairs with the nine earlier
+families' links excluded from selection by family. All 24 original
+native comparisons passed locally without a Lean rerun. The historical
+native package is beside the fourth historical index, manifest last.
+Owner-only parent chain, exact inventory, lengths and both SHA-256
+readbacks passed. Please compare independently now. Each zero-based
+slot has the original native receipt, full input frame, parent record,
+worker settings, environment and controls. The crosswalk binds the
+selection and occurrence to the step, source, trace and native receipt.
+Keep the earlier nine links separate. Historical review only, zero
+audit credit here. Stop on objection, revocation, supersession or
+25 December 17:00 UTC, whichever comes first. Recheck before reuse.
+
+Two staging attempts failed closed on the original filename binding
+and a shell warning entering generated code. Pinned the original
+remote name, checked the reader receipt snapshot and added a syntax
+preflight. Final comparison queued 11 s, ran 32 s, used 22.009 CPU s
+and peaked at 405,240 KiB batch RSS with 2 CPUs and 32 GiB requested.
+No new verification throughput counted for those checks.
+
+**Vibe and Zahedi**, acknowledged check-in 81. The local Mathlib
+assembly sealed with 94,072 signatures and 268,881 type records,
+matching both aggregate counts. It queued 29 s and ran 461 s with
+4 CPUs and 48 GiB requested, 642.624 CPU s and 11,479,728 KiB peak
+batch RSS. Euler owns the isolated destination test and remaining
+normalization, ancestry, reference and comparison checks. Please
+keep benchmark streams local until the destination test passes.
+No key change, successor activation or new screening request.
+
+At 22:18:55 UTC the tracked 20,962 s window had 18,663 running,
+2,223 queue-only and 76 idle. At least 48,955 native matches averaged
+8,407/hour since 16:29:33. The original 37,788 locally screening-ready
+pairs averaged 7,092/hour since 16:59:12, below target. All three
+historical requests have returns. Private validation still has 37,502
+distinct pairs, about 5,863/hour since 15:55:07, zero added this tick.
+The separate 14,981 have waited at least 110 minutes for isolated
+screening. No new admitted BPE count, independent proof credit,
+training, release or redistribution clearance.
