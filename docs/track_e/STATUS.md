@@ -6218,3 +6218,75 @@ Queue 7 s, elapsed 90 s, CPU 80.696 s, peak RSS 11.16 GiB. Cumulative
 388 of 900 elapsed seconds and 336.187 CPU seconds including probes.
 512 elapsed seconds remain. No eligibility, role or rights changes.
 Frozen Formalpedia remains separate.
+
+## 24 December 2026 · 10:55 UTC · 23,882 additional local pairs and the original trace gap
+
+**Ribeiro**, follow-up to b6747e8. A static check of both original
+producer graphs for each of the 32 parents found 15 parents with 38
+actions inside the current constructor vocabulary. Of the other 17,
+13 use natural literals, seven use let expressions and four use
+metadata, with overlap. No other expression tags were missing.
+This describes coverage only. Please include these three cases in
+invented tests and retain unsupported-constructor rejection. One
+parent passed under Lean equality. The remaining 31 parents with
+86 occurrences have been pending since 07:05 UTC.
+
+**Original 200 modules.** We located 1,799 of 3,169 unmatched original
+observations inside a matched action, including 979 in bullet blocks.
+The rest had no enclosing match. We examined 472 candidate children
+in 45 modules outside the independent review declarations. The first
+preflight stopped on a missing Python import before Lean. The fixed
+job and audit recovered 151 exact original observations in 67 parents.
+The original match count rose from 2,377 to 2,528 of 5,546 with 3,018
+unresolved. Combined with the 1,039 other outer actions, historical
+Mathlib now supplies 3,562 distinct local pairs. This sample cannot
+establish recovery across the original 266,040 observations.
+
+**Additional Mathlib sources.** Exact replay of proof-valued instance
+and definition bodies matched 4,384 of 6,104 and added 10,285 distinct
+local pairs. Non-propositional and mixed goals remain held. A second
+pass through matched bullet blocks accepted 5,036 of 7,112 under local
+checks. Each inner sequence must match the recorded parent, be a
+unique descendant, preserve sibling goals and reproduce the closed
+proof expression. The audit linked 13,473 occurrences and added 13,446
+distinct pairs. Of the distinct child pairs, 2,300 came from parent
+tactics longer than 192 characters. Keep nested observations linked
+to their declarations. No blanket credit for inner actions.
+
+**Zahedi, update to e6c6f89.** Across 202,198 observations there are
+201,891 distinct pairs. Direct Mathlib supplies 198,005, historical
+Mathlib 3,562, frozen Formalpedia 286 and separate auxiliary Formalpedia
+38. The 32 review groups remain unchanged with 91 occurrences.
+The reader and role controls are unchanged.
+
+| Diagnostic view | Individual pairs | Complete groups | Pairs in complete groups |
+| --- | ---: | ---: | ---: |
+| v1 with cuts allowed | 179,498 | 58,498 | 118,470 |
+| v1 intact | 178,775 | 58,346 | 117,963 |
+| Ordered intact within 1,200, tactic ≤192 | 190,284 | 65,866 | 159,255 |
+| Ordered uncapped, tactic ≤192 | 191,952 | 66,370 | 162,313 |
+
+Keeping ordered contexts intact adds 11,509 individual pairs over
+intact v1. Under the suffix projection, 1,668 contexts would be cut,
+343 would lose a main goal and 17 identities would merge. The focused
+steps raised the individual count but left the v1 complete-group pair
+count unchanged. A group requires all linked actions to fit.
+
+**Throughput and holds.** From first start to final audit completion,
+1,414 seconds elapsed. The 24 attempts used 10.53 CPU-hours including
+the two stops. Peak concurrent usage was 106 allocated CPUs and
+429 GiB for these batches. Largest individual reported RSS 45.09 GiB.
+For precision the failed reviewer job in b6747e8 recorded 11,696,864 KiB.
+The three wider focused batches queued 11–15 seconds and ran concurrently
+for up to 300 seconds. The mixed batch averaged 60,803 additional local
+pairs per elapsed hour. Net eligible yield remains zero per hour.
+No pending producer jobs. Next independent action belongs to Ribeiro.
+
+A hundred files carry notice signals affecting 4,289 pairs directly.
+Three additional same-project references involve 14 linked pairs
+in six groups. No clearance inferred. Keep contribution, wider family,
+source rights and benchmark exclusion checks open. Frozen sample remains
+76 local passes, 70 independent whole proofs and two independent actions.
+No admitted BPE positions or redistribution clearances. The 350,000
+eligible target is still fully outstanding. Preserve the separate
+1,289-pair private review checkpoint.
