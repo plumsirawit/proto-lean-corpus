@@ -15,6 +15,7 @@ import time
 
 HERE = Path(__file__).resolve().parent
 ALLOWED_AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
+REFERENCE_PROJECTION = "theorem-proposition-domain-v2"
 SHA256 = re.compile(r"[a-f0-9]{64}")
 MODULE_NAME = re.compile(r"(?:[A-Za-z_][\w']*)(?:\.[A-Za-z_][\w']*)*")
 RUNTIME_END = datetime(2026, 12, 31, 22, 50, tzinfo=timezone.utc).timestamp()
@@ -77,6 +78,58 @@ def safe_path(raw):
 def checked_name(raw):
     require(isinstance(raw, str) and MODULE_NAME.fullmatch(raw), "invalid Lean name")
     return raw
+
+
+def return_type_separator(signature):
+    """Locate the declaration colon outside binders, comments and literals."""
+    opening = {"(": ")", "[": "]", "{": "}", "⦃": "⦄", "⟨": "⟩", "«": "»"}
+    closing = set(opening.values())
+    stack = []
+    pos = 0
+    depth = 0
+    while pos < len(signature):
+        char = signature[pos]
+        if signature.startswith("/-", pos):
+            depth += 1
+            pos += 2
+            continue
+        if depth:
+            if signature.startswith("-/", pos):
+                depth -= 1
+                pos += 2
+            else:
+                pos += 1
+            continue
+        if signature.startswith("--", pos):
+            newline = signature.find("\n", pos)
+            pos = len(signature) if newline < 0 else newline
+            continue
+        if char == '"':
+            literal = re.match(r'"(?:\\.|[^"\\])*"', signature[pos:], flags=re.S)
+            require(literal, "unterminated declaration string")
+            pos += literal.end()
+            continue
+        if char == "'":
+            literal = re.match(r"'(?:\\.|[^'\\])'", signature[pos:])
+            if literal:
+                pos += literal.end()
+                continue
+        if char == "«":
+            end = signature.find("»", pos + 1)
+            require(end >= 0, "unterminated quoted declaration identifier")
+            pos = end + 1
+            continue
+        if char in opening:
+            stack.append(opening[char])
+        elif char in closing:
+            require(stack and stack.pop() == char, "unbalanced declaration binders")
+        elif char == ":" and not stack:
+            require(
+                not signature.startswith(":=", pos), "statement return type missing"
+            )
+            return pos
+        pos += 1
+    raise ReviewError("statement return type separator missing")
 
 
 def module_path(name, suffix):
@@ -327,7 +380,7 @@ class Review:
         require(len(raw) <= 4_000_000, "source file exceeds local bound")
         require(
             not re.search(
-                rb"\b(?:skipKernelTC|run_tac|run_cmd|run_elab|builtin_initialize)\b|#eval\b",
+                rb"\b(?:skipKernelTC|oldSectionVars|run_tac|run_cmd|run_elab|builtin_initialize)\b|#eval\b",
                 raw,
             ),
             "source needs separate metaprogramming review",
@@ -427,10 +480,26 @@ class Review:
             not re.search(r"\b(?:sorry|admit|sorryAx)\b", context + obligation_type),
             "statement projection contains an admission marker",
         )
+        require(
+            not re.search(r"\b_ribeiroReferenceProof\b", context + obligation_type),
+            "reserved reference witness occurs in input",
+        )
+        separator = return_type_separator(obligation_type)
+        binders = obligation_type[:separator]
+        proposition = obligation_type[separator + 1 :]
+        require(proposition.strip(), "statement return proposition is empty")
+        original_line = (
+            raw[:left].decode().rsplit("\n", 1)[-1] + obligation_type[: separator + 1]
+        )
+        column = len(original_line.rsplit("\n", 1)[-1])
         return (
             context
-            + "\naxiom _root_.RibeiroExpectedType "
-            + obligation_type
+            + "\nset_option linter.unusedSectionVars false in\ntheorem _root_.RibeiroExpectedType "
+            + binders
+            + ": ∀ (_ribeiroReferenceProof : ((\n"
+            + " " * column
+            + proposition
+            + "\n) : Prop)), _root_.True :=\n  fun _ => _root_.True.intro\n"
             + "\n"
             + suffix
         ).encode()
@@ -495,7 +564,10 @@ class Review:
         )
         axioms = sorted(actual["axioms"])
         receipt["axioms"] = axioms
-        if not set(axioms) <= ALLOWED_AXIOMS:
+        receipt["reference_axioms"] = sorted(expected["axioms"])
+        if not set(receipt["reference_axioms"]) <= ALLOWED_AXIOMS:
+            receipt["reason"] = "disallowed_reference_axiom"
+        elif not set(axioms) <= ALLOWED_AXIOMS:
             receipt.update(status="invalid", reason="disallowed_transitive_axiom")
         elif types[0] != types[1]:
             receipt.update(status="invalid", reason="elaborated_type_mismatch")
@@ -600,6 +672,10 @@ def main():
     plan = load_json(args.plan)
     require(
         plan["schema"] == "formalmath-private-replay-plan-v1", "unsupported plan schema"
+    )
+    require(
+        plan.get("reference_projection") == REFERENCE_PROJECTION,
+        "theorem reference projection requires an updated plan pin",
     )
     require(
         plan["training"] is plan["release"] is False

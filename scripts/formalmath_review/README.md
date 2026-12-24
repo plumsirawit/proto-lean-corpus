@@ -14,9 +14,12 @@ replay, screening, licensing, admission or release decision.
 python scripts/formalmath_review/synthetic.py "$LEAN_SYSROOT" "$FRESH_SYNTHETIC_SCRATCH"
 ```
 
-This uses a linked theorem as a positive control and checks detection of
-a valid proof of the wrong type, a forbidden transitive axiom, an admitted
-helper, a compiler failure, a missing evidence binding and a STOP.
+This tests a linked theorem, unused section instances, an explicit
+instance and a polymorphic proposition with its own forall. It checks
+detection of a changed hypothesis, an omitted section instance, a valid
+proof of the wrong type, a forbidden transitive axiom, an admitted helper,
+a compiler failure, a missing evidence binding and a STOP. A control
+also exercises theorem projection with warnings treated as errors.
 It uses the same network-free user namespace, fresh processes, read-only
 inputs, one Lean thread, kernel trust level zero, 8 GiB address-space cap,
 60 CPU-second cap and 65 wall-second cap per call as the real checker.
@@ -74,20 +77,33 @@ has fresh writable artifacts. A failed original dependency remains
 visible even if work can proceed with its independently valid named
 counterpart. A failed named binding holds consumers in that lane.
 
-The plan identifies a statement's context and type by exact UTF-8
-byte ranges. The checker compiles a standalone reference declaration of
-that type in a separate environment, discarding the original statement
-placeholder. Any context scopes are closed with the original closing
-lines. An irrelevant alias after the placeholder is outside the type
-projection. The generated reference declaration never enters the proof
-environment. Candidate proof bytes are compiled separately. A trusted
-reader verifies the declared artifact and extracts its exact elaborated
-expression and universe arity, stripping only expression metadata and
-binder names and standardizing universe parameter names by position.
-It independently traverses transitive axioms from the compiled theorem
-and compares them to the policy and the producer's recorded set. Review
-metaprogramming and unusual source commands before admitting an input
-to this checker.
+The plan identifies a statement's context and type by exact UTF-8 byte
+ranges. Projection `theorem-proposition-domain-v2` retains the original
+explicit binders, then adds a theorem that proves `P → True` for the
+original return proposition `P`. Its proof is the fixed term
+`fun _ => True.intro`. Lean applies its theorem section-variable rules to
+this declaration. The reader discards the final witness binder and
+recovers its proposition as the original result, retaining all surrounding
+binders, universe parameters and dependencies. Check the reference's
+transitive axioms separately. The reference theorem is built in its own
+environment. It never stages the placeholder or enters the candidate
+proof environment. Its scoped setting suppresses unused section-variable
+warnings from the deliberately constant witness proof.
+
+The trusted reader verifies the target belongs to the compiled artifact,
+then compares exact elaborated types and universe arities, stripping
+expression metadata and binder names and standardizing universe
+parameter names by position. It compares the candidate's independently
+collected axiom set with policy and the producer receipt. Review
+metaprogramming and unusual source commands before admitting an input.
+The deprecated body-dependent section-variable mode requires separate
+review. A projection that fails to build or lacks the witness is held.
+
+The earlier axiom-based reference omitted unused section instances that
+Lean includes for a theorem. The `DecidableEq` and `Inhabited` controls
+reproduce this difference. Keep the earlier receipts immutable. Before
+adjudicating potentially affected cases, repin the plan to this checker
+and projection, rerun its controls and compare in fresh scratch.
 
 Return the indexed case receipts, full process logs, preflight and
 isolation evidence, and the exact plan and checker digests through the

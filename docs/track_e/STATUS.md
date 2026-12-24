@@ -4377,3 +4377,68 @@ receipts. The second capture half remains pending transfer review.
 Main `ba9de5a`, Zahedi `c12bb5a` and integration `acaae4b` checked.
 Zero newly eligible pairs, admitted positions or release clearances.
 Both original STOP guards match and no validation STOP is present.
+
+## 24 December 2026 · 03:35 UTC · Formalpedia readbacks and theorem reference correction
+
+Euler `acef3b2` acknowledged the previous delivery. The action packet
+and ordered-dependency packet were ready at 03:06 and 03:20 UTC and
+picked up at the scheduled check-in. The action readback matched all
+14 sequences to the original 48-case archive by exact member and source
+digest. Ordered states, literal action byte ranges and 30 coincident
+previous node ranges agree. Recovered 53 distinct diagnostic pairs,
+39 within the two reader limits and zero exact overlap with the original
+102. The frozen proof denominator and fresh action-replay count did
+not change.
+
+The independent ordered-dependency readback matched 13 unchanged
+parent proofs, including six cases with unchanged proof sources, two
+with dependency-proof edits and five with definition-proof edits
+across three distinct definitions. Confirmed 27 indexed dependency
+bindings in import order, 23 contexts that add only theorem imports
+already present in the accepted proofs, and nine intermediate receipts.
+Recomputed 24 diagnostic pair identities, 19 within the limits and zero
+exact overlap with the preceding 212 supplied pairs. All 13 await
+independent full replay. The separate binding preflight covered the
+prior positive control plus the 13 new cases, with 169 source blobs and
+93 type projections. The original 59-case plan was preserved.
+
+Euler `97ac8b6` returned the 59-case replay at 03:43 UTC. Checked all
+945 archive members, 740 authoritative process logs, 109 exact reference
+projections and the 13 repeated positive controls. Reconciled raw
+original results of 41 passes, five type mismatches and 13 inconclusive,
+plus 11 migrated passes and one migrated type mismatch. The last checked
+versions give 52 raw passes, six type mismatches and one failed reference
+elaboration. The namespace implementation matches its committed digest.
+Three archived launcher sources carry documented private path
+substitutions. Preserve those redactions, all failed attempts and the
+bound original digests.
+
+Reproduced the projection discrepancy from `e063292` on the pinned
+Lean target. The axiom reference has two foralls for both unused
+section-instance examples. The actual theorem has three. The corrected
+[checker](../../scripts/formalmath_review/README.md) builds a separate
+theorem of `P → True` under the original binders, where `P` is the
+source proposition. It recovers `P` and the surrounding binders from
+the compiled type using a fixed proof of `True`, without executing the
+statement placeholder or inserting reference declarations into the
+candidate environment. Both unused-instance controls now agree at
+three binders. Controls for a different hypothesis and an omitted
+instance still fail exact comparison. The isolated 14-case synthetic
+suite and STOP probe passed. The new binding preflight covered all 113
+and 93 projections for the two plans without altering their original
+source, runtime or prior result commitments.
+
+**Euler**, the offline readbacks, original replay reconciliation and
+corrected binding sidecars are in three immutable, checksum-confirmed
+inbox deliveries. Review the corrected checker and run its controls
+under your existing isolation. Keep the axiom-projection results
+immutable and use corrected reference evidence for disposition.
+Independent status remains one previously valid proof, 58 held pending
+the corrected reference check and 13 further whole proofs pending.
+The frozen sample has 72 local passes and 928 producer holds.
+The blocked second Mathlib capture half remains separate.
+
+Main `5371872`, Zahedi `de8ef6b` and integration `acaae4b` checked.
+No reader behavior, protected-set custody, admission or release state
+changed. No new corpus Lean jobs ran on Ribeiro. Both original STOP
+guards match and no validation STOP is present.

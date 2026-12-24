@@ -10,7 +10,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from review import HERE, digest, load_json, write_json
+from review import HERE, REFERENCE_PROJECTION, digest, load_json, write_json
 
 
 def add_blob(root, text):
@@ -20,9 +20,11 @@ def add_blob(root, text):
     return sha
 
 
-def obligation(blobs, module, target, proof, type_text, *, prefix="", export=False):
+def obligation(
+    blobs, module, target, proof, type_text, *, prefix="", binders="", export=False
+):
     declaration = "theorem Placeholder"
-    raw = f"{prefix}{declaration} : {type_text} := by sorry\n"
+    raw = f"{prefix}{declaration}{binders} : {type_text} := by sorry\n"
     return {
         "module": module,
         "target": target,
@@ -96,8 +98,80 @@ def create_fixture(root, lean):
         "True",
     )
     fake_binding = dict(wrong_type, statement_sha256="0" * 64)
+    section_cases = []
+    for label, instance in (
+        ("unused-decidable", "[DecidableEq X]"),
+        ("unused-inhabited", "[Inhabited X]"),
+        ("without-instance", ""),
+    ):
+        prefix = f"variable {{X : Type}} {instance}\n"
+        target = obligation(
+            blobs,
+            "Section",
+            "sectionExample",
+            prefix + "theorem sectionExample (x : X) : x = x := rfl\n",
+            "x = x",
+            prefix=prefix,
+            binders=" (x : X)",
+        )
+        section_cases.append(case(label, target))
+    strict_prefix = (
+        "set_option warningAsError true\nvariable {X : Type} [DecidableEq X]\n"
+    )
+    strict_source = (
+        strict_prefix
+        + "theorem strictExample (x : X) : x = x := by\n"
+        + "  cases (inferInstance : DecidableEq X) x x with\n"
+        + "  | isTrue h => exact h\n"
+        + "  | isFalse h => exact False.elim (h rfl)\n"
+    )
+    strict_warning = obligation(
+        blobs,
+        "StrictWarning",
+        "strictExample",
+        strict_source,
+        "x = x",
+        prefix=strict_prefix,
+        binders=" (x : X)",
+    )
+    explicit = obligation(
+        blobs,
+        "Explicit",
+        "explicitExample",
+        "theorem explicitExample {X : Type} [DecidableEq X] (x : X) : x = x := rfl\n",
+        "x = x",
+        binders=" {X : Type} [DecidableEq X] (x : X)",
+    )
+    universe = obligation(
+        blobs,
+        "Universe",
+        "universeExample",
+        "universe u\ntheorem universeExample {X : Type u} : ∀ x : X, x = x := fun _ => rfl\n",
+        "∀ x : X, x = x",
+        prefix="universe u\n",
+        binders=" {X : Type u}",
+    )
+    different_hypothesis = obligation(
+        blobs,
+        "Hypothesis",
+        "hypothesisExample",
+        "variable {X : Type} [Inhabited X]\ntheorem hypothesisExample (x : X) (_ : True) : x = x := rfl\n",
+        "x = x",
+        prefix="variable {X : Type} [Inhabited X]\n",
+        binders=" (x : X) (_ : False)",
+    )
+    missing_instance = obligation(
+        blobs,
+        "MissingInstance",
+        "missingInstance",
+        "variable {X : Type}\ntheorem missingInstance (x : X) : x = x := rfl\n",
+        "x = x",
+        prefix="variable {X : Type} [DecidableEq X]\n",
+        binders=" (x : X)",
+    )
     plan = {
         "schema": "formalmath-private-replay-plan-v1",
+        "reference_projection": REFERENCE_PROJECTION,
         "input_commitments": {"synthetic": True},
         "packet_sha256": {},
         "checker_sha256": {
@@ -118,6 +192,12 @@ def create_fixture(root, lean):
             case("admitted-dependency", incomplete),
             case("proof-compile-failure", no_proof),
             case("statement-binding-missing", fake_binding),
+            *section_cases,
+            case("warnings-as-errors", strict_warning),
+            case("explicit-instance", explicit),
+            case("polymorphic-nested-forall", universe),
+            case("different-hypothesis", different_hypothesis),
+            case("missing-section-instance", missing_instance),
         ],
         "grants": 0,
         "release": False,
@@ -165,6 +245,14 @@ def main():
         ("admitted-dependency", "disallowed_transitive_axiom"),
         ("proof-compile-failure", "proof_compile_failed"),
         ("statement-binding-missing", "pin is not a regular file"),
+        ("unused-decidable", "exact_type_and_transitive_axioms"),
+        ("unused-inhabited", "exact_type_and_transitive_axioms"),
+        ("without-instance", "exact_type_and_transitive_axioms"),
+        ("warnings-as-errors", "exact_type_and_transitive_axioms"),
+        ("explicit-instance", "exact_type_and_transitive_axioms"),
+        ("polymorphic-nested-forall", "exact_type_and_transitive_axioms"),
+        ("different-hypothesis", "elaborated_type_mismatch"),
+        ("missing-section-instance", "elaborated_type_mismatch"),
     ]
     if actual != expected:
         raise SystemExit(json.dumps({"actual": actual, "expected": expected}))

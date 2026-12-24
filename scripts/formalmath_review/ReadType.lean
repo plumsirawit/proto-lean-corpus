@@ -38,6 +38,17 @@ private partial def encodeExpr : Expr → Json
   | .mdata _ e => encodeExpr e
   | .proj n i e => Json.arr #[toJson "proj", encodeName n, toJson i, encodeExpr e]
 
+private partial def recoverReference : Expr → IO Expr
+  | .mdata _ e => recoverReference e
+  | .forallE n domain tail binder =>
+    if n == `_ribeiroReferenceProof then do
+      unless binder == .default && tail.isConstOf ``True do
+        throw (IO.userError "unexpected reference witness")
+      return domain
+    else do
+      return .forallE n domain (← recoverReference tail) binder
+  | _ => throw (IO.userError "reference witness binder missing")
+
 private def inspect (moduleName target : Name) (kind : String) : IO Json := do
   let env ← importModules #[{module := moduleName}] {} (loadExts := true)
   let some moduleIndex := env.getModuleIdxFor? target
@@ -46,16 +57,15 @@ private def inspect (moduleName target : Name) (kind : String) : IO Json := do
     throw (IO.userError "target belongs to another artifact")
   let some c := env.find? target | throw (IO.userError "missing target")
   match kind, c with
-  | "proof", .thmInfo _ | "expected", .axiomInfo _ => pure ()
+  | "proof", .thmInfo _ | "expected", .thmInfo _ => pure ()
   | _, _ => throw (IO.userError "unexpected declaration kind")
-  if c.type.hasSorry || c.type.hasMVar || c.type.hasFVar || c.type.hasLooseBVars then
+  let original ← if kind == "expected" then recoverReference c.type else pure c.type
+  if original.hasSorry || original.hasMVar || original.hasFVar || original.hasLooseBVars then
     throw (IO.userError "open or incomplete type")
   let levels := (List.range c.levelParams.length).map fun i => Level.param (.num .anonymous i)
-  let type := c.type.instantiateLevelParams c.levelParams levels
-  let axioms ← if kind == "proof" then
-    (collectAxioms target : CoreM (Array Name)).toIO'
-      {fileName := "ReadType", fileMap := default} {env}
-    else pure #[]
+  let type := original.instantiateLevelParams c.levelParams levels
+  let axioms ← (collectAxioms target : CoreM (Array Name)).toIO'
+    {fileName := "ReadType", fileMap := default} {env}
   return Json.mkObj [
     ("type", encodeExpr type),
     ("universes", toJson levels.length),
