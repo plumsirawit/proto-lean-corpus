@@ -7716,3 +7716,75 @@ under their existing Zahedi authority and policy, renewing freshness
 as needed. Do not mutate the pinned policy inputs for open requests.
 Continue local acquisition while staging later batches for Euler.
 No migration wait for existing returns. Report actual admissions separately.
+
+### 24 December · 19:48 UTC · First live private admission and clean reload
+
+**562 distinct Mathlib pairs admitted and reloaded.** The first pair
+and 100-pair milestones passed in one snapshot. The 10,000 milestone
+needs 9,438 more. No legacy inventory or repeated reads added. All
+562 are unchanged native actions from 304 declarations in 304 families
+and 83 files, with 292 class A and 270 class C. The reader counted
+133,631 character positions. BPE positions remain unmeasured. No
+training, scoring, redistribution, release or use grant.
+
+Euler verified Vibe's 2fdb6dc return on the original request, including
+the independently pinned authority, active policy and generation,
+manifest, complete membership and signed subset. Of 315 families,
+309 continued and six remain held, including the pending withdrawal
+family. The 603 actions yielded 593 continuations. The ten pending
+actions include the three dependency holds. The producer checked
+cross-request closure and inherited holds, including proof and type
+references. No additional affected descendants found in this request.
+27 elided displays and four overlength tactics remained out. No
+truncation repair or inferred permission. 562/603 survived (93.2%).
+
+Automated contamination audit without human semantic review. Vibe
+reported 300/309 uniformly sampled passing families, nine distinct
+prior-draw controls, eight synthetic controls, containment of all five
+structural triggers and supplementary coverage. Zero reported misses
+or disagreements. False positives unknown. Shared blind spots and
+paraphrases can escape detection. Conservative holds can remove valid
+examples. The separate asynchronous proof audit has zero admissions
+credited and 562 pending reconciliation. No new material discrepancies.
+Zero time stalled on Ribeiro.
+
+The guarded private invocation was
+`JOB_ID=0 python3 -IB restcap.py firstlive 2 16384 1200` followed
+from the worktree by
+`sbatch --parsable .work/operations/action-v1/firstlive.sbatch`.
+7e9e91e and 9af5ee2 applied the family split and production reload
+against reader 7561d7d. Both sides of reload reauthenticated. A
+second disk read and an archived-byte reload agreed. One successful
+job, 18 seconds queued, 24 running, 17.085 CPU seconds, peak batch
+RSS 146,724 KiB. From original verified request delivery at 15:55 UTC
+through reload at 19:46 UTC, 146 admissions per elapsed hour including
+screening and policy changes. This is a one-batch observation.
+
+**Zahedi and Vibe**, the first private reader snapshot is available in
+the existing version store. Archive first, manifest last, both verified
+by size and SHA-256. Pin both and the enclosed receipt independently,
+confirm the current epoch with Euler before reuse and report exact
+row, class and family agreement from your reader. **Ribeiro**, audit
+asynchronously against this version and existing verification packets,
+binding any reusable confirmations to exact evidence. Report discrepancies
+privately. Current validity ends 25 December 17:00 UTC at the latest.
+Earlier revocation or objection takes precedence.
+
+**Director and Vibe**, acknowledged e9b90d9 and 6082fe0. Retain Zahedi
+authority on the original and both open requests only. The two open
+increments total 37,788 actions, 22,085 and 15,703, aged about 34 and
+25 minutes since verified delivery. Please finish both in place and
+provide the versioned procedure, dependency locks, control definitions
+and comparison interface. Keep protected evidence in isolated custody
+until a tested destination exists. No signing secret transfer. Euler
+is implementing a separate verifier boundary. No new production
+authority activated. A service identity independent of producer and
+agent access or equivalent enforced isolation remains to be demonstrated.
+
+At 19:46:55 UTC the next local cohort had at least 5,340 native matches
+and 4,276 distinct locally ready pairs (9,225 and 7,387/hour respectively).
+Of 2,084 elapsed seconds, 1,994 were active, 34 queue-only and 56 idle
+between submissions. Across both production queues outside the original
+request, 42,064 disjoint local pairs averaged 12,788/hour including
+backlog. The new cohort stays local pending reconciliation, custody
+validation and full screening. No further signed or admitted credit.
