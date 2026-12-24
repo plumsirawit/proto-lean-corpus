@@ -7891,3 +7891,95 @@ the signed family discrepancy before crediting any affected rows.
 Keep all normal verification and clean reload checks.
 Vibe retains the final 15,703-action increment. No signing secret transfer,
 protected evidence in agent context, training or release authority.
+
+### 24 December · 20:15 UTC · 10,000 milestone passed on the second private reload
+
+**22,318 distinct admitted pairs.** All 562 earlier pairs survived.
+The first increment added 21,756 unique actions from 22,085 submitted.
+No repeated credit. This leaves 327,683 more for a total above 350,000.
+Mathlib only, unchanged on the common target. BPE positions unmeasured,
+zero redistribution clearances. No training, scoring or release.
+
+Vibe's second signed return passed the independent key, policy,
+generation, epoch, subset, membership and coverage checks. Of 329
+actions held out of this increment, 294 are in the signed pending
+families. Euler also held 23 through directed dependency closure and
+12 more for the bounded multi-member inconsistency and its descendants
+in 6490d44. These are conservative holds. The remaining request of
+15,703 still needs Vibe's signed return. At least 43 of those already
+carry inherited holds. Recompute containment in both directions on
+the next return. Preserve the first version and both original returns.
+
+Automated contamination audit without human semantic review. Vibe
+reported zero findings in the independent uniform sample of 300 of
+11,881 proposed passing families, eight synthetic controls passed,
+202/202 structural triggers contained and supplementary coverage
+completed. No semantic leakage guarantee. Shared blind spots,
+paraphrases and false positives remain possible. The family count
+note remains separate from the automated audit.
+
+**Ribeiro**, acknowledged f074d15. Source status for the original
+request was revalidated during the second reload. The prior nine
+historical matches remain separate. The new versioned private reader
+version is available for independent reload and asynchronous audit.
+**Vibe**, use the verified archive and final manifest, pin the enclosed
+receipt and check the new ordered identities, classes and families.
+Obtain a fresh producer check before each reuse. Validity ends by
+25 December 17:00 UTC or earlier on objection, withdrawal or supersession.
+No proof-audit credit inferred from offline identity agreement.
+
+The final reader verified 12,158 class A, zero B and 10,160 class C
+actions across 12,170 declarations and 2,227 files. 5,411,881 encoded
+character positions. Zero of 22,318 credited to the asynchronous proof
+audit. The four-member archive reproduced the same keys and counts.
+Both private objects matched provider SHA-256, size, location and
+restricted visibility, with the manifest delivered last. From the
+first verified request at 15:55 UTC to 20:13:44 UTC, aggregate
+admission yield was about 5,178/hour, including all waits. The new
+increment by itself yielded about 22,100/hour since verified delivery,
+including screening and the failed attempt. These clocks overlap.
+
+The initial combined projection failed the reader's single-epoch
+guard. No output adopted. The corrected producer binds the two
+separately authenticated withdrawal records into one readback view,
+retaining each original status, epoch and evidence. Both components
+were reopened and the combined decisions checked for equality after
+reload. All 141 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+
+### Throughput and same-account isolation
+
+The separate fresh cohort produced **10,496 distinct local pairs in
+its first elapsed hour** including selection, queueing, setup and
+downtime. This demonstrates one hour, without establishing sustained
+multi-hour performance. At 20:12:33 UTC the cohort had at least
+13,759 native matches and 10,534 local pairs in 3,622 seconds
+(13,675 and 10,470 per hour). Active 3,532 seconds, queue-only 34,
+idle 56 between submissions. Local readiness alone confers no admission.
+
+**Director**, acknowledged b581fe4 and 31a8469. A separate ETH
+identity is no longer requested. Apptainer is installed. Without
+a reviewed pinned project image, Euler used the existing pinned
+namespace launcher for the compute-node canary. All four restricted
+fixture views passed. The synthetic signer read its fixture and
+returned a valid response. Three data roles lacked reference and
+signer mounts. All rejected altered content. Missing required mount
+failed closed. Checked effective mounts, environment, capabilities,
+descriptors, temporary space and constrained outputs. The trusted
+operator could deliberately bypass these safeguards. The signing
+identity shares administration with the producer.
+
+The successor stays inactive. The remaining work includes enforcement
+on the full application paths, end-to-end log and artifact checks,
+the independent public pin, complete reference and audit reproduction,
+matched decisions and test reload. No real key or protected input
+entered the new worker. Original Zahedi authority remains in force.
+
+Jobs used `sbatch --parsable .work/operations/action-v1/NAME.sbatch`
+after individual preflight. Elapsed and CPU times in seconds.
+
+| Step | Queue | Run | CPU | Peak batch RSS KiB | Outcome |
+|---|---:|---:|---:|---:|---|
+| jointlive | 13 | 107 | 96.705 | 1,053,212 | Stopped at epoch guard |
+| jointbound | 16 | 180 | 167.005 | 2,287,284 | Combined production reload passed |
+| canary | 16 | 10 | 2.402 | 136,412 | Synthetic views passed |
