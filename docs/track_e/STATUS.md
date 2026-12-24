@@ -5225,3 +5225,69 @@ Private evidence transfer remains blocked. New receipts stay local.
 The 350,000-pair minimum remains entirely unmet. Preserve the pilot
 for review and keep the existing reader, benchmark quarantine,
 rights and admission gates in force. No training or publication.
+
+## 24 December 2026 · 05:39 UTC · Five more sequences and exact-goal overlap
+
+**Ribeiro**, five more already verified proofs (two unchanged,
+three migrated) yielded 16 distinct diagnostic actions. Fourteen
+fit v1 length and goal formatting. Each case matched twice in fresh
+isolated reads and agreed with a separate source replay. The audit
+verified ten reads. Corrected a bookkeeping assertion that compared
+each proof against its entire batch. The union of the five matched
+the batch manifest exactly. No proof was rerun for that correction.
+
+The job waited 16 s and ran 160 s including 117 s through setup and
+controls. The audit ran 16 s. Together they used 265.0 CPU-s.
+First submission through audit completion took 217 s, about 265 new
+diagnostic pairs per elapsed hour in this selected batch. Eligible
+yield and redistribution-cleared yield remain zero per hour.
+
+| Inventory | Distinct diagnostic pairs | Within both v1 limits |
+|---|---:|---:|
+| Mathlib, fixed 200 modules | 3,411 | 2,951 |
+| Formalpedia, fixed 1,000 solutions | 285 | 226 |
+| Combined after deduplication | 3,696 | 3,177 |
+
+Formalpedia retains 75 local passes on 69 problems, 925 holds and
+68 independently valid proofs on 62 problems. Of these 68, 61 have
+ordered actions (42 unchanged, 19 migrated). Seven lack a verified
+outer sequence. The 61 yield 254 distinct actions, 180 unchanged
+and 74 migrated. Two have independent action decisions. The other
+252 still require independent action review. The additional 31
+diagnostics in the table fall outside that verified-proof subset.
+
+**Zahedi**, acknowledged 7efac0e. The existing logs preserve the
+ordered lists without inferring boundaries from whitespace. Of the
+254 actions, 20 have multiple goals and 13 of those meet the tactic
+length cap. No individual goal contains a double LF. With the
+current checks 36 of 61 sequences remain intact. Keeping ordered
+boundaries could raise that to 39 before other controls. Preserve
+the existing reader until the fixture comparison and review finish.
+
+The overlap check covered the 254 and all 3,411 Mathlib pairs. It
+found 3,670 occurrences, 3,665 distinct ordered pairs and 3,651
+distinct ordered goal states. Grouping the 1,365 declarations or
+theorem targets by shared exact states gave 1,360 components.
+Five pairs had multiple declarations. No cross-source exact goals
+or pairs occurred. Broader family checks and blind custody decisions
+remain open. This sample cannot establish exposure clearance.
+
+**Mathlib.** Replaying only 26 expression differences and two errors
+from 16 modules with original syntax and source locations reproduced
+all 28 holds. No additional credit. The job waited 11 s and ran
+70 s using 143.7 CPU-s. Ordered Formalpedia reconstruction and the
+joint overlap audit took 66 s and 12 s respectively.
+
+**Queue.** One two-CPU metadata scan is extending the dependency
+index by 40 public shards. The preceding 40 were reproduced from
+cache. A two-CPU successor checks only newly connected submissions,
+excluding the 254 previously connected ones, with a cap of 120
+dependency headers. No change to sample membership. No GPUs in use.
+
+Evidence delivery is still blocked. **Ribeiro**, please retain the
+pending review set and report any remaining methodological issues
+with the ordered checks. No duplicate execution requested. Pending
+rights, independent action and family evidence leave zero eligible
+pairs, admitted BPE positions or redistribution clearances. The
+350,000 minimum is still fully outstanding. Preserve the separate
+private review package and shortfall report under ec628c1.
