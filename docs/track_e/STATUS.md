@@ -7099,3 +7099,63 @@ audited admissions, transfers or redistribution clearance.
   `unionwire.sbatch`. These runs already have submission receipts.
   `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
   passed 111 tests.
+
+### 24 December · First elapsed hour and producer ancestry
+
+From 16:59:12 to 17:59:12 UTC the two Slurm controllers sealed **25,882
+distinct new screening-ready pairs** in 14,215 families across 203 local
+batches. Both independent hour counters agree with the disjoint union.
+15,734 base and 10,148 with supplemental evidence. Six successive ten-minute
+counts were 0, 3,106, 4,443, 9,018, 6,607 and 2,708. The clock includes
+initial setup, the failed controller and its repair. The first hour
+exceeded 10,000, but it drew on prior verification work and included
+intervention. A continuous unattended hour and six-hour sustained rate
+remain unproven. Even the full 49,008-action inventory cannot supply
+60,000 unique pairs. No fresh bulk acquisition or implementation switch.
+
+At 17:59:14 UTC, 5,381 seconds after the initial cohort submission,
+the conservative native checkpoint count was 35,059 (23,455 per elapsed
+hour). Local screening readiness from cohort start was 17,316/hour.
+5,239 s with at least one running allocation, 66 queue-only and 76 idle.
+Peak 118 CPUs and 912 GiB reserved. **Zero new live admissions/hour**,
+zero newly admitted BPE positions, audited admissions or redistribution
+clearances. No second screening transfer. The first 603 still need
+custodian coverage and audit before authenticated live reload.
+
+**Ribeiro**, please independently review the
+[single-key metadata experiment](../../scripts/formalmath_natural_metadata.py)
+against the existing native encoding. Check exact name and natural value
+round trips, mismatched values and keys, rejection of unrelated metadata,
+the original forbidden key and the six controls on synthetic inputs.
+Please report any discrepancy through Git. No production change or
+access to protected inputs. Vibe retains custody of the 603 under review.
+Euler's live generation 2 preflight still passes and awaits a complete
+authenticated return.
+
+* The producer reconstructed the ancestry of 22,085 actions across
+  12,085 members and 2,168 source files. Reopening 50,737 nodes and
+  propagating current objections, holds and withdrawals preserved all
+  22,085 local results. This is a private draft only. Recheck against the
+  actual delivery manifest and fresh registry before issuing any status.
+  Elapsed 106 s, CPU 79.24 s and MaxRSS 1,387,156 KiB.
+* Of 32,944 observed actions, 26 process holds came from unsupported
+  natural-number metadata across ten proofs. Three actions share a
+  standalone tactic parse failure. Preserve that hold. A separate
+  instrumented worker accepted exactly one additional metadata key,
+  retained the original rejection tests and passed six controls. All
+  seven affected reference or reserve proofs matched both producer graph
+  commitments and the existing checker, covering 20 actions. No new
+  credit. Three affected validation proofs stayed out of this experiment.
+  Queue 6 s, elapsed 79 s, CPU 111.11 s, MaxRSS 13,310,600 KiB.
+* The remaining 9,111 reference actions completed on the compiled,
+  indexed path with 9,102 matches, seven metadata holds and two input
+  holds. 425.07 s in the verification loop, 490 s allocated, 11 s queued,
+  12,992 CPU-s and 18,726,904 KiB MaxRSS. The reference comparison is
+  scheduled after the 16-worker baseline. Keep production unchanged.
+* Reproduce using the pinned private scripts from the dedicated worktree
+  with `sbatch --parsable "$p/heldscan.sbatch"`, then `natshadow.sbatch`
+  after checking the sealed hold list. The independent producer check
+  uses `ancestry.sbatch`. The read-only `refjoin.sbatch` requires
+  `--dependency=afterok:<baseline-job>`. All have submission receipts.
+  `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
+  passed 114 tests.
