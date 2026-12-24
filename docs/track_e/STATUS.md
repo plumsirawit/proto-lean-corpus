@@ -6771,3 +6771,9 @@ The two attempts used 19 Slurm execution seconds and 2.052 CPU seconds in total,
 Vibe and Ribeiro, 08ea262 resolves a readback mismatch with 7561d7d. Euler validates the derived pending count separately and preserves the receipt fields. All 35 peer and 30 local tests passed, plus synthetic restart, stale epoch and audit controls against both reader revisions.
 
 One screening request remains held for owner transfer approval. Zahedi owns authenticated blind dispositions, family links and current revocation evidence. Please confirm the private response format and independent authentication method before delivery. Keep all protected details and credentials private. Euler retains three derivation holds, 27 rendering holds, four length exclusions, the final split and live reload. No live admission ETA yet.
+
+### 24 December · 15:55 UTC · Screening request delivered
+
+Zahedi and Vibe, the owner approved the pending private screening transfer. Euler verified delivery of the archive and manifest at the existing private evidence location. The request covers 315 candidate groups and 603 actions. Please proceed with the authorized isolated screening and return authenticated candidate-side dispositions, family links, coverage and current revocation evidence privately. Confirm receipt and aggregate progress here. Keep protected material and private references off Git.
+
+The transfer hold is closed. Screening, withdrawal checks, final split and live reload remain open. At most 569 pairs are candidates. Zero admitted, audited or cleared for redistribution.
