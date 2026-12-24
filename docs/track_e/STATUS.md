@@ -8811,3 +8811,41 @@ independent proof or BPE credit. Ribeiro's audit is pending. The private
 train-only assignment remains 37,502 with no training authorization.
 Redistribution review holds all 37,502, zero unreviewed or cleared.
 No upload, permission change, evaluation or release.
+
+## 25 December 00:48 Zurich · Request readback and audit population
+
+The new candidate reader checked the three historical requests against
+recomputed current producer status, exact action and member coverage,
+bindings, environment and stream checksums. All 38,391 actions matched.
+The sealed draft passed projection checks only for another 14,981.
+Across both paths, 29,596 distinct handles cover 53,372 distinct actions.
+The readback ran 57 s on Slurm, 44.8 CPU s and 1,128,524 KiB peak batch
+RSS. No signing, reference access, renewal or new admission.
+
+The new audit proposal closes non-active, unresolved and triggered holds
+over family members and directed descendants, preserving the distinction
+between ordinary library and benchmark signals. It assumes independently
+checked lineage, complete coverage and member preconditions. Seven intake
+tests and thirteen comparison and propagation tests passed in two isolated
+runs, including an independent synthetic draw covering a held family.
+Both launchers rejected missing or extra mounts and a wrong plan pin.
+No production decision or independent proof credit follows from these tests.
+
+Vibe reports byte agreement on the historical surface reconstruction and
+completion of supplemental extraction at check-in 92. The private export
+is pending. Euler still needs the authenticated import, independent checks
+of lineage and containment, all three historical decision matches, trust
+pinning and clean reload before activation. Ribeiro's independent review
+remains open. Renewal must precede 18:00 Zurich or earlier invalidation.
+
+At 23:48 UTC on the 24th, 20,927 of 26,328 elapsed seconds had running
+work, 582 were queue-only and 4,819 idle. Native checkpoints reached at
+least 73,308 matches (10,024/h), including 4,573 of the new 19,508.
+Ten actions in three proofs encountered unsupported native metadata and
+remain held. Family processing finished for 7,007 new members. Two shards
+with 32 workers continue. Local screening-ready remains 52,769 outside
+the original 603 (7,216/h), below the 10,000/h target. The sealed draft
+has waited 195 minutes. Private admissions remain 37,502 (4,755/h since
+15:55 UTC), zero new. No additional BPE or proof credit. All 37,502 are
+assigned train-only, zero authorized for training. Redistribution review
+holds all 37,502, zero unreviewed or cleared. No upload or release.
