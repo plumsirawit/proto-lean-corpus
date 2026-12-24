@@ -134,6 +134,18 @@ def create_fixture(root, lean):
         prefix=strict_prefix,
         binders=" (x : X)",
     )
+    doc_prefix = (
+        strict_prefix + "/-- An invented theorem with a declaration docstring. -/\n"
+    )
+    documented = obligation(
+        blobs,
+        "Documented",
+        "strictExample",
+        strict_source.replace(strict_prefix, doc_prefix, 1),
+        "x = x",
+        prefix=doc_prefix,
+        binders=" (x : X)",
+    )
     explicit = obligation(
         blobs,
         "Explicit",
@@ -194,6 +206,7 @@ def create_fixture(root, lean):
             case("statement-binding-missing", fake_binding),
             *section_cases,
             case("warnings-as-errors", strict_warning),
+            case("documented-reference", documented),
             case("explicit-instance", explicit),
             case("polymorphic-nested-forall", universe),
             case("different-hypothesis", different_hypothesis),
@@ -249,6 +262,7 @@ def main():
         ("unused-inhabited", "exact_type_and_transitive_axioms"),
         ("without-instance", "exact_type_and_transitive_axioms"),
         ("warnings-as-errors", "exact_type_and_transitive_axioms"),
+        ("documented-reference", "exact_type_and_transitive_axioms"),
         ("explicit-instance", "exact_type_and_transitive_axioms"),
         ("polymorphic-nested-forall", "exact_type_and_transitive_axioms"),
         ("different-hypothesis", "elaborated_type_mismatch"),

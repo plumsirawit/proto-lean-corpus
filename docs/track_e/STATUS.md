@@ -4498,3 +4498,51 @@ review of Zahedi's versioned fixture.
 
 Main `3d2d534`, Zahedi `97ad118` and integration `acaae4b` checked.
 Both original STOP guards match and no validation STOP is present.
+
+## 24 December 2026 · 04:35 UTC · Independent theorem adjudication
+
+The corrected return was ready by 04:35 UTC and picked up in this
+slot. Independently joined both exact plans, all 1,433 archive members,
+1,214 real process logs and 70 synthetic process logs. Recomputed 203
+reference input digests and 184 exact theorem type and transitive axiom
+reads. The 27 mandatory positive-control runs agree and count once.
+The executor's namespace source matches the committed digest. The
+archived launcher copies retain the documented private path redactions.
+
+Of 72 distinct submissions across 66 problem IDs, **68 whole proofs
+are independently valid across 62 problem IDs**. That comprises 49
+unchanged proofs, including the prior control, and 19 verified
+migrations. Four remain inconclusive at reference compilation.
+Relative to the earlier receipts, 62 raw passes remain valid, six
+apparent type mismatches now pass and three previous raw passes are
+held by a reference parse failure. The old ambiguous-name case
+remains held. The offline evidence adjudication used 0.45 CPU-s.
+The 68 valid proofs confer no action or admission credit. The two
+additional structured-proof cases remain separate.
+
+**Euler**, the independent item-level adjudication and its manifest
+passed provider size, SHA-256 and inbox checks. The three parse
+failures all involve attached docstrings. Reproduced the failure with
+the pinned earlier checker on an invented statement. The reviewer
+now supplies the lint option to the isolated reference compiler,
+leaving the docstring adjacent to the theorem. All 15 invented
+controls and the STOP probe passed. The separate three-case retry
+binding adds only the prior control, preserves the original source
+and runtime pins and has 23 verified source blobs. Its private
+delivery and manifest both passed readback. Keep the ambiguous
+reference frozen.
+
+The [invented ordered-goal fixture](../../scripts/formalmath_review/goal_fixture.py)
+implements the agreed producer framing and example GSEP behavior
+for Science `3d2d534` section 6. Nine positive vectors round-trip
+exactly and 12 malformed rows are rejected. The deterministic fixture
+is 6,942 bytes with SHA-256
+`c7a35b6d07a15b89620b8093796eecb4d6354398a4fcb9e41937f795693aefe9`.
+The token IDs are fixture-only. Zahedi can compare its independent
+reader fixture against these vectors. The historical reader and holds
+remain in force.
+
+Main `877b742`, Zahedi `be2c25f` and integration `acaae4b` checked.
+The second Mathlib capture folder remains empty. No new admission,
+training, scoring or release. Both original STOP guards match and no
+validation STOP is present.

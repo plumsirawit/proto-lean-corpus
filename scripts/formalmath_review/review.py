@@ -376,7 +376,7 @@ class Review:
         )
         return relative
 
-    def compile(self, module, raw, case, deps, step):
+    def compile(self, module, raw, case, deps, step, *, options=()):
         require(len(raw) <= 4_000_000, "source file exceeds local bound")
         require(
             not re.search(
@@ -399,6 +399,7 @@ class Review:
             deps,
             out,
             [
+                *options,
                 "--root=/input",
                 "-o",
                 f"/result/{artifact}",
@@ -494,7 +495,7 @@ class Review:
         column = len(original_line.rsplit("\n", 1)[-1])
         return (
             context
-            + "\nset_option linter.unusedSectionVars false in\ntheorem _root_.RibeiroExpectedType "
+            + "\ntheorem _root_.RibeiroExpectedType "
             + binders
             + ": ∀ (_ribeiroReferenceProof : ((\n"
             + " " * column
@@ -531,7 +532,12 @@ class Review:
             "projection_sha256": hashlib.sha256(expected_source).hexdigest(),
         }
         receipt["expected_build"] = self.compile(
-            "RibeiroExpected", expected_source, expected_path, deps, "expected-build"
+            "RibeiroExpected",
+            expected_source,
+            expected_path,
+            deps,
+            "expected-build",
+            options=("-Dlinter.unusedSectionVars=false",),
         )
         if "olean_sha256" not in receipt["expected_build"]:
             return receipt

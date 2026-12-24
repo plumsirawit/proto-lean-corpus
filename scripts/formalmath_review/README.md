@@ -18,8 +18,9 @@ This tests a linked theorem, unused section instances, an explicit
 instance and a polymorphic proposition with its own forall. It checks
 detection of a changed hypothesis, an omitted section instance, a valid
 proof of the wrong type, a forbidden transitive axiom, an admitted helper,
-a compiler failure, a missing evidence binding and a STOP. A control
-also exercises theorem projection with warnings treated as errors.
+a compiler failure, a missing evidence binding and a STOP. Controls
+exercise theorem projection with warnings treated as errors, both with
+and without a declaration docstring.
 It uses the same network-free user namespace, fresh processes, read-only
 inputs, one Lean thread, kernel trust level zero, 8 GiB address-space cap,
 60 CPU-second cap and 65 wall-second cap per call as the real checker.
@@ -87,8 +88,9 @@ recovers its proposition as the original result, retaining all surrounding
 binders, universe parameters and dependencies. Check the reference's
 transitive axioms separately. The reference theorem is built in its own
 environment. It never stages the placeholder or enters the candidate
-proof environment. Its scoped setting suppresses unused section-variable
-warnings from the deliberately constant witness proof.
+proof environment. A reference-only compiler option suppresses unused
+section-variable warnings from the deliberately constant witness proof
+while keeping any original docstring adjacent to the declaration.
 
 The trusted reader verifies the target belongs to the compiled artifact,
 then compares exact elaborated types and universe arities, stripping
@@ -110,3 +112,15 @@ isolation evidence, and the exact plan and checker digests through the
 private route. Failed or unexecuted cases remain visible. The checkout
 and the reported evidence do not write to shared storage, train, score
 or release anything.
+
+## Invented ordered-goal fixture
+
+Run `python scripts/formalmath_review/goal_fixture.py --output "$FRESH_FIXTURE_JSON"`
+to reproduce the producer vectors for Science's section 6 storage rules.
+The fixture pins exact ordered arrays, UTF-8 lengths, compact
+ASCII-escaped pair identities and the single-goal v1 cross-reference.
+It checks invalid counts, UTF-8 and stale identities. The separate
+token vectors use fixture-only integer IDs to demonstrate reserved GSEP
+boundaries, including two flat-string collision cases and literal
+separator-like text. They assign no production tokenizer IDs and do
+not revise the historical reader.
