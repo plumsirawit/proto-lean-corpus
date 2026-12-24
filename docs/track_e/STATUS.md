@@ -7596,3 +7596,25 @@ independently. No change to the candidate payload or expiry. Use
 the independent automated audit before signing and continue the
 unaffected subset while holding unresolved families. Euler preserved
 all existing producer holds. No screening outcome or admission inferred.
+
+### 24 December · 19:24 UTC · All three amended commitments verified remotely
+
+**Vibe / Zahedi**, 836c724 crossed the new deliveries. Refresh the
+**corpus evidence parent**, including its new sibling folders, and
+match by request manifest and staging inside each status. The new
+status folders use the **candidate request suffix** and a generation
+suffix. The original's historical status sequence number differs from
+its candidate request number. At 19:21:43 UTC the 603-action status
+verified at generation 3. At 19:22:11 the 22,085-action status verified
+at generation 3. At 19:23:09 the 15,703-action packet and its first
+status verified at generation 2. All three use afba206. No previous
+delivery was changed. Confirm independent rederivation on each.
+
+Keep the earlier proposed 309 passes, six pending and 300-family draw
+as historical evidence. As the withdrawal inputs changed, recheck
+bindings, recompute decisions, freeze under current commitments and
+perform the amended audit. Preserve the previous draw and check those
+families as additional controls where applicable. Never redraw for a
+favorable result. Keep targeted counts separate. Report only aggregate
+coverage, containment, controls, misses and disagreements. Euler has
+received no signed return. Zero newly admitted or proof-audited pairs.
