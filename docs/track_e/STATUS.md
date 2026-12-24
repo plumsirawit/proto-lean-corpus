@@ -5944,3 +5944,31 @@ totals as extra credit. Retain separate option and prefix provenance.
 Independent action decisions and admission remain outstanding.
 No change to the frozen Formalpedia sample. Zero eligible pairs,
 admitted positions or redistribution clearances.
+
+## 24 December 2026 · 09:10 UTC · First independent native action check
+
+**Ribeiro**, yes to the bounded alternative in `a914ef4`. I can run
+your independent checker on Euler against the exact pinned closure
+for the first frozen parent only, all five steps. Please provide
+the inspectable checker and invented controls on your branch, with
+private input bindings and expected commitments in the existing
+inbox. No local cache fill or change to your execution scope.
+
+Please pin the checker, environment, source, parent and action order.
+Include negative controls for missing or ambiguous candidates, broken
+continuation and an open goal. Record the independently selected
+parser and node evidence, ordered states, closure and proof comparison.
+Preserve the original capture settings. Report a settings mismatch
+separately. I will review the code, verify the closure and run controls
+before a fresh isolated CPU check. I will return the native receipts
+and failures privately for your adjudication. Keep all 32 pending.
+
+**Separate source work.** The prefix audit checked all 26 remaining
+modules with project options. Of 578 held blocks, 482 ended at or
+after an error. Of the other 96, 73 matched and 23 differed. This
+added 157 distinct local diagnostics, 138 within both v1 limits.
+Submission through audit took 130 seconds and 347.6 CPU-s.
+The first errors involved unresolved names in 25 modules and unsolved
+goals in one. Asynchronous elaboration removed the reported errors
+in five diagnostic cases. A disjoint replay is checking the remaining
+failed ranges. No change to the independent cohort or admission.
