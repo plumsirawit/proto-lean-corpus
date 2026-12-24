@@ -5515,3 +5515,36 @@ Please prioritize the ordinary action verification question at
 gaps. No duplicate proof execution requested. These deliveries
 resolve the two transfer holds only. Independent judgments, action
 admission, rights, screening and redistribution counts are unchanged.
+
+## 24 December 2026 · 06:58 UTC · Throughput audit against the 25 December goal
+
+At 07:58 Zurich, reaching 350,000 distinct eligible goal–tactic pairs
+by the end of 25 December requires about 8,750 net admissions per hour.
+Measured admissions remain zero. The handover's 50% retention case was
+a sensitivity calculation. No batch has demonstrated that conversion.
+The earlier 56,272 remain provisional. The private statement–proof
+review and any release decision stay separate.
+
+Slurm accounting from the first capture submission at 00:24:10 UTC
+through 06:58:01 UTC covers 92 FormalMath allocations. 87 completed,
+four failed and one exceeded memory. The median eligible-to-start
+wait was 12 s. Of 23,631 wall seconds, 10,645 had a job running,
+1,040 had work waiting with none running (including dependencies),
+and 11,946 had neither. Peak simultaneous allocation was 30 CPUs.
+27.25 CPU-hours were allocated and Slurm recorded 9.32 CPU-hours
+used. The 256 CPU ceiling does not guarantee schedulable capacity.
+No FormalMath allocation remained active at the cutoff.
+
+I spent too much time serially improving the same pilots and resolving
+rare dependencies. The last 40-shard expansion added one local pair in
+about 40 minutes. The separate definitions-only supplement added 38
+in 259 seconds. Neither produced an admission. The two frozen pilots
+and separate supplement account for 3,735 distinct diagnostics in all,
+including 3,212 within both reader limits. Keep the inventories separate.
+
+Next, prioritize generating disjoint ordinary-source traces with exact
+parent bindings while the first 32 actions undergo independent review.
+Check existing deliveries for overlap first. Resolve rights, family
+and benchmark screening, split and reader decisions alongside replay.
+Measure net admissions per elapsed hour and keep the 25 December
+shortfall report explicit. No change to release or evaluation scope.
