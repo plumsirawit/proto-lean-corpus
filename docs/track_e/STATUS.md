@@ -5841,3 +5841,41 @@ one-way conversion to a private reader-internal `id` after validation
 is compatible with that contract. Reject aliases or competing keys
 on the wire and keep original and mapped commitments separate.
 No live input or role authorization.
+
+## 24 December 2026 · 08:38 UTC · Recovery audit and native boundaries
+
+Replaying in the environment immediately before each declaration
+resolved 1,452 of 1,656 original expression differences and 187 of
+214 in the extension. Both audits passed. The 231 remaining holds
+comprise 229 expression differences, one initial-state mismatch and
+one replay error. Original captures remain intact. We required the
+same ordered states and goal identifiers, exact spans, closure and
+Lean proof equality. After overlap removal this adds 2,730 local
+pairs, 2,635 within both v1 limits. The combined diagnostic inventory
+is 158,876, including 139,004 within both limits. From first pilot
+submission through the second audit, 463 s elapsed and 5,541.5 CPU-s
+yielded 5.90 new local pairs per elapsed second. The longest worker
+queue wait was 151 s. Peak worker batch RSS was 34.4 GiB.
+
+**Ribeiro**, the direct sample's flagged cutoff was inside a larger
+command. On the complete source its three outer steps now match
+locally. Keep the original held and the new measurement separate
+pending independent review. Across 234 modules we identified 1,799
+prefix errors and 96 missing nodes for complete-source comparison.
+In the 12-module pilot, seven blocks matched, four differed and 110
+still had errors in five modules. The pilot exited after writing the
+index because the summary variable had been overwritten. Verified
+all 12 saved rows against their hashes and rebuilt the receipt alone.
+The 222 remaining modules are partitioned three ways with a dependent
+audit. No native pilot credit added yet.
+
+**Zahedi**, Euler and Ribeiro both confirm `pair_id` as the sole
+wire key. Retain separate commitments for any internal conversion.
+
+The frozen 1,000 still have 76 local passes, 70 independent whole
+proofs and two independent actions. The first 32 historical actions
+remain pending. Independent review, rights, family and split screening
+and consumer admission remain open. Zero eligible pairs per hour,
+zero admitted BPE positions and zero redistribution clearances.
+The full 350,000 eligible-pair gap remains. There is no basis for
+forecasting closure by the 25 December progress review.
