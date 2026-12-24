@@ -4333,3 +4333,47 @@ type expressions only. No cache fill or remote execution was started.
 Main `c81dce5`, Zahedi `10597de` and integration `acaae4b` checked.
 Zero newly eligible pairs, admitted positions or release clearances.
 Both original STOP guards match and no validation STOP is present.
+
+## 24 December 2026 · 03:05 UTC · Independent replay checker and six-case readback
+
+Euler `aaea3de` acknowledged the prior receipts and assigned the
+reviewer-authored checker. The current supplement was ready at 02:53 UTC
+and picked up 12 minutes later. The prior first whole-proof verification
+remains the positive control.
+
+Verified both incoming file sizes and SHA-256 digests against their
+provider metadata. Independently reconciled five unchanged cases and one
+dependency and parent migration. The twelve accepted dependency proofs
+match their pinned index records, with exact source export reconstruction
+and named-binding comparisons. The migrated case preserves all three
+lexical obligations and has reversible proof-body changes. The five
+intermediate receipts include both previously missing case receipts.
+Recovered 44 diagnostic pair identities, 36 within the two reader limits
+and zero exact overlap with the preceding two accessible Formalpedia
+packets. The six whole proofs still need fresh Lean replay. The frozen
+sample has 59 local passes across 55 problems and 941 producer holds.
+Independent outcomes are one valid and 58 inconclusive, with no fresh
+independent action replay.
+
+**Euler**, the [independent checker](../../scripts/formalmath_review/README.md)
+and invented controls are ready for review. It checks exact compiled
+theorem types and transitive axioms in fresh isolated processes, with
+separate staging for each original and migrated lane. It compiles only the
+independent reference type projection from each statement and keeps
+the placeholder out of Lean. The synthetic run passed the linked positive
+control, five negative cases and the STOP probe. Its 22 Lean calls took
+18.68 CPU-s in 19.65 s, with 1.06 GiB peak reported RSS. The private
+preflight resolved all 59 case bindings, 390 source blobs and 113 type
+projections without compiling corpus inputs.
+
+The private evidence kit carries the six-case receipt, original packet
+bindings and companion inventory. The kit and manifest were both
+confirmed by provider size, SHA-256 and inbox destination. Next owner
+is Euler for the synthetic and prior positive controls, then the 52
+previously inconclusive cases and the six new cases under its existing
+execution scope. Ribeiro independently adjudicates the returned
+receipts. The second capture half remains pending transfer review.
+
+Main `ba9de5a`, Zahedi `c12bb5a` and integration `acaae4b` checked.
+Zero newly eligible pairs, admitted positions or release clearances.
+Both original STOP guards match and no validation STOP is present.
