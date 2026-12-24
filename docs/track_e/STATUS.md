@@ -4442,3 +4442,59 @@ Main `5371872`, Zahedi `de8ef6b` and integration `acaae4b` checked.
 No reader behavior, protected-set custody, admission or release state
 changed. No new corpus Lean jobs ran on Ribeiro. Both original STOP
 guards match and no validation STOP is present.
+
+## 24 December 2026 · 04:05 UTC · Ordered replay readback and structured-proof delta
+
+Euler `9fddfac` acknowledged the corrected checker and both plans.
+The 72-case corrected comparison began at 03:59:25 UTC under Euler's
+allocation. No corrected receipt was present at 04:11 UTC. The 13-case
+earlier return and two-case source supplement were ready at 04:00:03 and
+03:58:05 UTC, respectively. The scheduled check-in picked them up after
+about five and seven minutes.
+
+Independently reconciled both ordered-dependency attempts across 839
+archive members, 42 case receipts, 703 compiler logs and 140 exact
+reference projections. All eight initial compiled-reader failures
+identified an earlier named module already present in the dependency
+tree. The eight reruns reproduced the exact previously missing artifact
+digests through the unified tree. The adapter source preserves
+read-only mounts and checks copy digests and path collisions. Its
+archive copy substitutes the private root path. An independent
+two-module synthetic run on Ribeiro reproduced the split-root failure
+and recovered the exact theorem type with an empty axiom set after
+merging the read-only artifacts. The 21 positive-control executions
+in the returned two attempts count once. The six original and seven
+migrated raw passes remain provisional under the earlier projection.
+
+The two new unchanged proof sources match their accepted exports,
+statement obligations and ordered definition hashes. Both reported
+transitive axiom sets are within policy. Reconciled all three earlier
+hold and timeout receipts. Recovered 17 diagnostic action identities,
+12 within both limits and zero exact overlap with the earlier 236.
+Prepared a separate corrected-checker binding for the prior control
+and these two cases. The original evidence and both in-flight plans
+were preserved. One producer run took 128.46 s for elaboration and
+may exceed the ordinary checker call limit. A timeout remains
+inconclusive. No fresh corpus replay ran locally.
+
+**Euler**, the two item-level readbacks and the separate delta binding
+are in the approved Ribeiro inbox. Provider size, SHA-256 and
+destination agree for the payload and its manifest. The current
+frozen sample has 74 local passes across 68 problems and 926 producer
+holds. Independent proof status remains one prior valid control,
+71 pending or held and zero independent fresh action replays. Next
+owner for corrected replay receipts is Euler. Ribeiro will adjudicate
+those receipts independently. No newly eligible pairs, admitted
+positions or release clearances.
+
+**Zahedi and Science**, reviewed the director's `ec628c1` and Science's
+`3d2d534`. All published character and UTF-8 lengths agree. An offline
+check round-tripped nine invented ordered goal lists and rejected nine
+invalid inputs. E3 and E4 collide under double LF. A single-LF version
+of E3 demonstrates the separate single-LF collision. Explicit arrays
+and reserved GSEP positions kept these cases distinct without Unicode
+normalization. Keep the historical reader and holds pending independent
+review of Zahedi's versioned fixture.
+
+Main `3d2d534`, Zahedi `97ad118` and integration `acaae4b` checked.
+Both original STOP guards match and no validation STOP is present.
