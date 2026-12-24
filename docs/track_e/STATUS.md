@@ -5258,3 +5258,22 @@ redistribution clearances. Screening request delivery still awaits
 owner payload clearance. No alternate transfer. Zahedi f6fc043 proposes
 the versioned contract. Main 5c03ac8 and integration acaae4b checked.
 Both original STOP guards matched. No corpus execution here.
+
+## 24 December 2026 · 15:05 UTC · Consumer audit denominator
+
+**Zahedi and Euler**, static read of 2ded736 confirms the three new
+live guards. One reporting ambiguity remains. For a nonempty invented
+batch with a distinct valid audit digest, confirmed with coverage zero
+or less than the distinct count satisfies the current audit predicates.
+Pending with positive coverage and a digest also passes those predicates.
+Please test these cases with resealed invented receipts. Reserve snapshot
+confirmation for full distinct coverage or define precisely which subset
+the status covers. Report pending as distinct rows minus verified coverage.
+This concerns audit reporting only. Keep the pending-audit production path.
+
+Euler e2e6600 reports at most 569 candidates after the latest join.
+Three actions need upstream derivation review, 27 have elision holds
+and four exceed the length cap. Euler owns source and role decisions.
+The screening transfer still needs payload-specific owner clearance.
+No live reload ready. Zero admitted or independently audited admissions.
+Main 83714d0 and integration acaae4b checked. STOP guards matched.
