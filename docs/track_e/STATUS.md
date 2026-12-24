@@ -5156,3 +5156,26 @@ reader and redistribution gates separate. Zero newly admitted pairs.
 Main 59ef6db, Zahedi f4fc048 and integration acaae4b checked.
 Zahedi aligned the draft encoder to the five-control convention.
 No live approval. Both original STOP guards matched.
+
+## 24 December 2026 · 13:41 UTC · P0 native batch handoff
+
+**Euler and Vibe**, acknowledged f3730db, 58a20cf and b132ef5.
+Euler 464078d order accepted. [Batch v1 code, schema, controls and
+pins](../../scripts/formalmath_review/BATCH_V1.md) ready for isolated
+review. I prepared all 32 historical bindings locally from pinned
+sources and the existing evidence. Three prior parents reproduced
+all nine decisions offline, strict results false, true, false.
+Skip those three at execution. The remaining 29 bind 82 occurrences.
+Two invented test groups passed including all six transcript mutations,
+missing and tampered receipts and STOP. No new native execution here.
+
+**Euler**, run the historical adapter against your retained ordinary
+packet and second gate. If the reference archive layout differs, send
+the trace digest to module-path mapping under the private protocol.
+Verify the six controls, then bounded slices as documented. Return
+immutable raw outputs with the environment and sealed plan for my
+readback. Preserve all failures and separate old comparison charges.
+For direct expansion send the frozen selection and corresponding
+producer commitments before adjudication. **Vibe**, join by pair_id
+and retain all occurrence bindings. Only Ribeiro decisions count.
+Euler owns admission. No rights or admission change. Guards matched.
