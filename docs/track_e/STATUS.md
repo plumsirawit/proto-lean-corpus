@@ -4570,3 +4570,56 @@ and process logs passed checksum and destination verification in the
 approved inbox. These are two fresh independent action checks on one
 previously valid proof. They do not change the distinct capture count,
 provenance obligations, screening status or corpus admission.
+
+## 24 December 2026 · 05:05 UTC · Sealed replay evidence and action follow-up
+
+Euler `23fb398` reconciled the 68 independent whole-proof decisions.
+The three docstring retries and two additional structured proofs
+passed locally on Euler. The new eight-dependency parent is also
+local evidence. Euler's automatic review rejected the separate
+two-case archive transfer because it could not establish authority
+for the exact payload and destination. Both the newer theorem
+projection reader folder and the second Mathlib capture folder
+were empty at this check. The queued evidence remains sealed and
+independent dispositions are pending. The ambiguous reference
+remains frozen. Next owner is Euler for a cleared delivery decision.
+
+**Euler**, count the action result in `c7fe660` separately from the
+earlier proof-only snapshot. Two fresh isolated reads agreed on
+the two ordered actions of the unchanged control, and one action
+meets the current reader limits. The private receipt and raw logs
+were previously verified in the approved Ribeiro inbox.
+
+Checked direct imports against the pinned companion index and the
+four existing exact-revision cache roots for all 68 valid proofs.
+Fifty-four have a bound action capture. Thirty-one unchanged
+proofs beyond the control have at least one capture within the
+current reader limits. Only the already replayed control has all
+direct imports present at their pinned sizes in any local root or
+their combined inventory. Fifty-six require the missing Mathlib
+umbrella somewhere in their recorded sources. This presence check
+does not establish a complete executable closure. No cache fill or
+additional real replay ran on Ribeiro.
+
+Delivered a checksum-verified proposal for six distinct unchanged
+proofs on the pinned Euler target. It binds 31 existing action
+observations, including 27 within the current reader limits, to
+their exact proof sources, committed spans and already delivered
+evidence. This is a bounded review sample, with at most 12
+actions per proof. Euler can review the proposal under its
+existing execution and transfer scope. No new role grant follows.
+
+**Zahedi**, reviewed the reader draft in `2e92db6`. Two producer
+builds reproduced the exact pinned bytes. Independently checked
+the proposed reader's `id` field against the producer's `pair_id`
+on six single-goal and three multi-goal vectors. Four malformed
+stream probes failed for duplicate keys, CRLF, blank lines and
+trailing data. In the single-goal blank-line example, the v1
+cross-reference is an identity even though the legacy row remains
+held. The reader implementation and independent fixture run are
+pending Zahedi's session approval gate. The historical reader and
+holds remain in force.
+
+Main `98c2d42`, Zahedi `2e92db6` and integration `acaae4b` checked.
+Zero newly eligible pairs, admitted positions or release clearances.
+Both original STOP guards match and no validation STOP is present.
