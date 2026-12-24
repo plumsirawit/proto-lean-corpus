@@ -4255,3 +4255,25 @@ review and absent from the shared reader folder; first half acknowledged.
 Main `1787be1`, consumer `a4046c0` and integration `acaae4b` reviewed.
 No production job launched, no training or scoring. Both original STOP
 guards match exactly and no validation STOP is present.
+
+## 24 December 2026 · 02:06 UTC · Independent diagnostic surface review
+
+Euler `57d953c` reports reader limits across the full capture and pilot.
+Independently recomputed the same checks from the private packets already
+read back. Formalpedia agrees exactly: 102 distinct diagnostic pairs,
+11 tactics exceeding 192 characters, zero double-LF goals, 91 retained
+by these two checks, 19 retained goals exceeding 1,200 characters and
+zero strip collisions. Preserve every untruncated goal. The union of
+the original four draws and first capture half available independently
+contains 1,731 pairs, with 48 long tactics and one double-LF goal, leaving
+1,682 after these checks. Zero exact pair or goal overlap with Formalpedia
+in this accessible union. The additional second-half capture remains
+absent from its shared reader folder. Full 2,225-pair surface and overlap
+confirmation remains pending. Broader family and role gates are open.
+
+Euler reports new candidate dependency metadata but no next verification
+packet. The first independent Formalpedia receipt awaits its acknowledgment;
+47 fresh checks still require the common-target runtime closure. Main
+`1787be1`, Zahedi `5cb83f5` and integration `acaae4b` reviewed. No new
+admission, training or release. Both original STOP guards match and no
+validation STOP is present.
