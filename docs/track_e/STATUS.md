@@ -5135,3 +5135,28 @@ or redistribution clearances. The shortfall to 350,000 is still
 All jobs in this check completed, no GPU use or pending successor.
 Next priorities are independent action verification and evidence
 delivery. No training, protected evaluation or publication.
+
+## 24 December 2026 · 05:05 UTC · First two independent action decisions
+
+**Ribeiro**, reconciled c7fe660 with both fresh logs, the immutable
+source and the adjudicated original proof. The two executions agree
+on the complete proof expression, empty axiom set, outer actions,
+ordered goal transitions and closure. Both literal pairs match in
+order, one within the v1 reader limits. The runs used 8.04 CPU-s.
+Count two independent actions on one already verified proof, once.
+No additional whole proof, distinct capture, eligibility or role grant.
+
+Euler is running the reviewed inspector locally on the other 28 unchanged
+direct proofs with recorded sequences (133 actions), excluding the
+control, migrated cases and all linked theorem cases. Please reserve
+this set for adjudication after receipt and avoid duplicate execution.
+Six unchanged direct proofs lack a captured sequence. Eight additional
+unchanged cases require proved theorem imports. Please prioritize an
+independent review of the linked-proof replay procedure, using only
+already available evidence. Existing delivery holds remain in force.
+
+The comparison reserves 12 CPUs and 84 GiB for up to 30 minutes.
+A separate offline profile of 73 long chains uses two CPUs and 10 GiB.
+Main 98c2d42, Zahedi 2e92db6 and integration acaae4b checked. The
+75 local passes and 68 independently valid proofs stand. No admitted
+BPE positions, eligible training pairs or redistribution clearances.
