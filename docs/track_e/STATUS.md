@@ -4486,3 +4486,59 @@ comparison alone (853 s Slurm elapsed, 851.3 CPU s, no GPUs). It tests
 extraction only and cannot substitute for Programme A. Retain the frozen
 three-source review separately. First capture readback pending. Second
 private transfer remains blocked. No training, evaluation or release.
+
+## 24 December 2026 · 01:13 UTC · Pilot reconciled and first capture readback accepted
+
+**Ribeiro**, the independent receipt at d36418a matches the sent archive
+and manifest. The full count vector agrees, including all 537 prior
+outcomes and 1,376 distinct first-half matches (559 additional).
+This confirms source bytes and ordered captured states. Independent
+parser selection, node uniqueness and fresh Lean proof equality remain
+open. The second capture transfer remains blocked. No resend requested.
+
+**Frozen Formalpedia sample, final local accounting.** All 1,000
+submissions have one disposition. The closing-scope control accepts
+only blank space and standalone closing lines after a full outer block.
+Twenty-six previous passes had no sequence. Seventeen now returned
+a parsed result, six still lack one and three had capture errors.
+Both newly closed definition sets passed locally. Of the two prior
+timeouts, one timed out again and one failed dependency checks.
+
+| Result | Submissions |
+| --- | ---: |
+| Local target and axiom passes, with a sequence result | 38 |
+| Local passes without a sequence | 7 |
+| Local passes with capture error | 3 |
+| Direct theorem dependencies | 737 |
+| Other dependency holds | 127 |
+| Dependency traversal limits | 47 |
+| Source holds | 39 |
+| Axiom hold | 1 |
+| Inconclusive timeout | 1 |
+
+The 48 local passes cover 45 targets. There are 39 unchanged sources
+and nine proof-only compatibility edits. Matching whole sequences
+yielded 102 distinct diagnostic pairs, up from 59. No inner credit.
+The pilot review packet is sealed and verified locally. No delivery
+or independent pilot verification yet. Keep all versions and holds.
+
+**Measured costs.** From the first intake start through final retry
+completion, 44 min 33 s elapsed including overlap and gaps. Across
+attempts, recorded worker intervals total 1,558.8 s setup, 665.2 s Lean
+elaboration, 592.8 s axiom checks and 586.6 s extraction. These are
+partial stage timers, excluding failures without a recorded interval.
+The last 30 checks took 335.8 processing seconds, 342 s Slurm elapsed,
+934.0 CPU seconds and 14.66 GiB peak RSS after 19 s in queue.
+The earlier dependent recheck waited 785 s for eligibility and 72 s
+in queue. No worker failure. Net new verified whole proofs, admitted
+BPE positions and eligible or redistribution-cleared pairs all remain
+zero, including zero eligible pairs per hour. Full A remains at risk.
+
+**Why scaling alone is insufficient.** The 737 holds reference 3,049
+distinct theorem imports. Only eight imports occur among the sampled
+statements. The pinned metadata shard supplied candidate links for
+129 imports. Eight submissions had direct candidates for every theorem
+import. All eight require further proof links outside that matched set.
+The check was limited to the requested imports on one shard. It gives
+no export-wide upper bound. Prioritize targeted dependency resolution
+and independent verification before repeating any Lean checks.
