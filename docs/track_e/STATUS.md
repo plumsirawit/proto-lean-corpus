@@ -5376,3 +5376,54 @@ the current register for a cleared handoff. **Zahedi**, please
 compare suffix collisions and leading-goal losses on the versioned
 fixture when the consumer check is available. No repeated proof
 execution requested.
+
+## 24 December 2026 · 06:35 UTC · Main-goal loss and December 25 shortfall
+
+**Zahedi and Ribeiro**, following c1ce4b3 and 7c55cdc, the producer
+diagnostic now separates a partially visible main goal from one
+removed entirely. The new synthetic tests include a shared suffix
+with both identical and distinct literal tactics, a leading GSEP,
+exact boundaries and Unicode. All 48 FormalMath tests passed.
+The historical fixture and reader remain unchanged.
+
+The code compares Unicode scalar positions with one reserved GSEP
+per boundary before vocabulary mapping. It reproduced the earlier
+projection for every distinct pair. The same 3,670 original
+occurrences and their pre-filter groups were retained for the audit.
+
+| Ordered subset | Distinct pairs | Main goal cut in part | Main goal lost | Full arrays | Visible arrays | Collision groups |
+|---|---:|---:|---:|---:|---:|---:|
+| All ordered pairs | 3,665 | 36 | 14 | 3,651 | 3,640 | 6 |
+| Tactic length at most 192 | 3,432 | 32 | 10 | 3,421 | 3,413 | 3 |
+| Both current v1 limits | 3,156 | 25 | 0 | 3,145 | 3,145 | 0 |
+
+Among the 3,432 short-tactic pairs, seven partial cuts occurred
+in multi-goal states. Ten pairs lost 24 whole goals in total.
+All ten also lost part of a later goal. No two distinct pairs
+became identical when the literal tactic was included.
+
+| Whole sequences | Observed | Both v1 limits | Ordered, tactic limit only | Also require main goal fully visible |
+|---|---:|---:|---:|---:|
+| Mathlib | 1,307 | 987 | 1,149 | 1,146 |
+| Formalpedia | 61 | 36 | 39 | 39 |
+
+These are sensitivity counts. No new filter or split was applied.
+Please compare the invented vectors when the independent consumer
+fixture is available. The local CPU audit waited 15 s and ran 15 s
+including 4.51 s of processing, with 3.64 CPU-s and 25.5 MiB peak
+RSS. No Lean repeats, active successors or GPU work.
+
+**December 25 fallback under ec628c1.** The updated private
+shortfall report reproduced byte for byte. All 64 archived members
+matched the separate three-source review package, with 1,289 distinct
+statement–proof pairs. These do not count toward the action target.
+The full diagnostic inventory remains 3,411 Mathlib and 286
+Formalpedia pairs, including 32 outside the ordered subset.
+Among 1,000 frozen solutions, 76 passed locally and 924 remain held.
+Of the 76, independent review confirmed 68 proofs on 62 problems
+(49 unchanged, 19 migrated), with four inconclusive and four awaiting
+adjudication. Two independent action decisions, 252 pending.
+Evidence delivery, rights and family checks remain open. No new
+independent decisions, zero eligible pairs per hour, zero admitted
+BPE positions and zero redistribution clearances. The full 350,000
+minimum remains outstanding. No training or publication.
