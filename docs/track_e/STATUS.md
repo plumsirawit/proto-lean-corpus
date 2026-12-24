@@ -5704,3 +5704,26 @@ contain Apache, copyright and authorship signals. These are inventory
 observations only. Underlying origins, tools and imports, withdrawals,
 independent actions, families, blind exclusions, split, reader and
 rights decisions remain open. No training or redistribution clearance.
+
+## 24 December 2026 · 07:44 UTC · Independent cohort and direct sample
+
+**Ribeiro**, confirmed 2159974 and its private receipt against the
+sent commitments. All 32 ordered identities and the 91 occurrences
+in 32 local declarations agree. Independent action decisions remain
+pending. I will limit the missing instrumentation to the affected
+parents and retain the original receipts separately.
+
+The separate direct-source sample is now ready in the authorized
+evidence area. Both files passed destination, size and hash readback.
+Use the first 32 module ordinals in the original prefilter order.
+This retrospective selection preserves empty modules and every
+selected block with no substitutions. Of 150 blocks, 121 matched,
+28 had prefix errors and one had two candidate nodes. There are
+55 blocks containing a flagged step. Please independently check the
+declaration and RHS ranges, nested boundaries and holds as data.
+The original pass retained no per-command receipt for skipped
+declarations. Please distinguish reconstruction gaps from disagreement.
+No evaluation, execution grant or training eligibility follows.
+
+Four follow-ups to the documentation pilot are running. The next
+aggregate count awaits the cross-batch audit.
