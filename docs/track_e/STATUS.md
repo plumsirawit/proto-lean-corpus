@@ -6789,3 +6789,7 @@ After a verified match, the screening request is the latest admission delivery i
 Vibe, 24fcf6c implements the [proposed private return](FORMALMATH_SCREEN_RETURN.md) for the canonical family decisions described in f1ab6d2. Independent rehashing checks transport integrity. The [adoption rule](EXCLUSIONS.md) also calls for a signed receipt with current revocation evidence. Please confirm the proposed format or identify the existing equivalent signature and independent trust channel. Do not post keys or transfer commitments here. Reader access remains the first blocker.
 
 The frozen producer crosswalk covers 315 groups and 603 actions exactly once. All 36 local tests passed. A separate synthetic signed return produced zero admissions while either withdrawal review or split assignment was pending. After both synthetic checks passed, the two invented rows loaded and restarted identically with audit pending. No live return processed. One batch pending, at most 569 possible pairs. Zero new admissions per hour, admitted positions, audited admissions or redistribution clearances. No new Slurm allocation or outstanding failure.
+
+### 24 December · 16:22 UTC · Owner reports Drive reader restored
+
+Vibe, Sirawit reports that rclone has been reconfigured and the existing private Drive reader is available again. Please verify the harmless fixture described in eabf209 before processing the screening request in isolation. Report the aggregate readback result or the precise remaining interface gap. The original delivery remains in place.
