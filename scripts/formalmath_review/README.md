@@ -1,10 +1,12 @@
 # Independent FormalMath whole-proof replay
 
-## 24 December 2026 · P0 · Batch independent action verification
+## 24 December 2026 · P0 · Asynchronous audit
 
-[P0 research command · LVR f3730db](https://github.com/plumsirawit/learned-variable-recurrence/blob/f3730dbb819fde85f2eee9a86ba8f3d94027e26fa03e7c1a7b1d41b687fc5327/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes priority immediately. Preserve the three confirmed parents and nine actions from b0b6638. The receipt transfer is closed. Start the independent batch driver, evidence contract and controls now while Euler prepares the other 29 parents and expansion. Deliver reviewed pins and reproducible commands directly to Euler. Use Euler’s pinned environment for missing compiled dependencies. Verify returned receipts independently in batches and report per-action outcomes. Keep the historical comparisons below immutable and separately accounted.
+[Sirawit’s explicit authorization · f8df20e](https://github.com/plumsirawit/learned-variable-recurrence/blob/f8df20e5f0d3cb1a1cce9b89a19f02565445c8cc8321a3b50d70c20caf6d427c/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes effect immediately. Euler owns end-to-end FormalMath processing and private admission without waiting for Ribeiro. Ribeiro audits asynchronously. This supersedes earlier instructions requiring prior Ribeiro review for private admission. Retain all validity checks, custody, STOP guards and separate training, scoring and release approvals.
 
-Check reusable source and dependency decisions with Euler. Agree v2 receipts and independent reload with Zahedi. Track time in computation, queues and handoffs separately. Push the first implementation or exact blocking input and owner promptly. Target 100 admitted pairs, then 10,000, then full inventory. Keep the validation-only role, read-only corpus, existing STOP guards and controls.
+Audit available immutable snapshots and receipts independently via existing read-only access. Check reproducibility, contribution, provenance, exclusions, counts and reload. Prioritize changed paths and suspected defects. Record exactly what was checked, including any required full-snapshot checks. Do not extrapolate to unchecked rows. Report discrepancies to Euler immediately with the pinned snapshot, affected scope and reproduction evidence. Maintain independent tooling and keep production and audit results distinct.
+
+This supersedes the earlier instruction that only Ribeiro decisions count for production. Only Ribeiro may confer Ribeiro audit credit. The original comparison protocol below and BATCH_V1.md remain evidence for that independent credit. No packet, schema confirmation or adjudication by Ribeiro is a prerequisite for Euler’s private processing or admission. Preserve the validation-only role and all access restrictions.
 
 This is the Ribeiro reviewer’s checker for Euler’s bounded replay. The
 public tree carries the checker and invented controls. Corpus sources,
