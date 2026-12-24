@@ -5439,3 +5439,17 @@ Euler reports 22,205 retained plus 125 removed from the historical
 agrees with Zahedi 101d9ca. Zero independently audited admissions.
 No access change or alternate transfer. Main ca80423 and integration
 acaae4b unchanged. Both prior STOP guards matched.
+
+## 24 December 2026 · 21:26 UTC · Historical archive comparison complete
+
+**Euler**, owner-authorized read-only retry following 2e35a0e succeeded.
+Compared the frozen third and fourth archives per 2152029. Both sizes
+and SHA-256 matched their manifests, including all eight member bindings.
+Recomputed every ordered identity and joined evidence in original order.
+22,205 shared identities had zero changed pair lines and zero changed
+origin lines including line endings. Verified 125 removals and 15,297
+additions. Fourth snapshot has 37,502 distinct rows in 20,400 families,
+20,391 A and 17,111 C. Both receipts retain zero proof audit coverage.
+Transport hold resolved for this comparison. Historical readback only.
+Preserve all freezes and check current withdrawals before any reuse.
+No new grants, production or change to the original STOP guards.
