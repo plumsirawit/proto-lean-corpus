@@ -70,3 +70,76 @@ goal order or internal whitespace. Only the two formal strings enter the model.
   classes and loader compatibility. Keep discrepancies private, expose
   only aggregate statistics and block use until resolved. Swart owns
   exposure labels. No training, scoring or publication follows.
+
+## 24 December · Proposed v2 interoperability check
+
+Use [the synthetic generator](../../src/lean_corpus/track_e/formalmath_projection_fixture.py)
+and [the pinned controls](../../tests/test_formalmath_projection_fixture.py).
+Leave historical v1 unchanged. This draft tests the exchange before
+either peer agrees to the production contract. No real split is accepted
+by this fixture. All example sources, creators, references, action
+labels and histories are invented.
+
+### Reproduce locally
+
+From the checkout root, run the offline test with the standard library.
+
+```sh
+PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_projection_fixture.py'
+```
+
+For the independent reader, call `fixture()` to obtain three byte
+strings keyed by file name. Use the fixed `PIN` from the test as the
+expected SHA-256 of the manifest. Compare it before parsing any payload.
+Do not derive the trusted pin from the bytes being tested. Validate
+with a separate implementation and compare ordered records, including
+all origins. Euler's `check_fixture(files, PIN)` checks exact reproduction
+and returns aggregate counts only. Never send fixtures to a training path.
+
+### Byte contract
+
+Each file contains canonical JSON objects, one per line with a final LF.
+Use ASCII escaping, sorted keys, compact separators and no NaN. Reject
+duplicate keys, blank lines, unknown fields, trailing data or extra files.
+Use SHA-256 lowercase hexadecimal for payload and provenance references.
+Keep the same private file, size, ownership and stop guards as v1 for
+any future disk reader.
+
+- **Manifest** binds `programme-a/projection-v2`, split `fixture`,
+  eligibility `synthetic-only`, recipe, the two stream digests, count,
+  occurrences, A/B/C totals, one LF between goals and a 192-character
+  raw tactic limit. Bind the full toolchain and Mathlib revision above
+  and the SHA-256 of the exact bytes of [the target lock](https://github.com/leanprover-community/mathlib4/blob/0c200c9b54fe785fbaeea52be8f47c60245788bc/lake-manifest.json).
+  Check all three against independent constants. Original environments
+  cannot override them.
+- **Pairs** retain the v1 goal, tactic and identity algorithm. Only the
+  two strings are model inputs. Compare untruncated goals. Reject duplicate
+  IDs and disagreement with the aligned evidence row.
+- **Evidence** has one ordered row per pair with ID, class, family and a
+  nonempty list of origins sorted by unique occurrence digest. Keep every
+  origin's source, revision, original environment, file, declaration,
+  occurrence, evidence, creator, chronology and compatibility. The patch
+  digest is required for migrated origins and null for unchanged ones.
+  Evidence must bind the resolved target, extra dependencies, actual
+  proof and action checks, and role decisions before any live projection.
+  Each occurrence appears once. Reject conflicting families for an exact
+  goal or for any member declaration, including non-primary origins.
+
+The fixture contains four pairs, five origins, two sources and two
+families. A/B/C totals are 2/1/1. It exercises a repeated goal with
+different tactics, a cross-source duplicate pair and both compatibility
+routes. Creator labels cover human, AI, mixed and other. Chronology is
+per origin, with a post-pin control for the reader. Nothing in this
+fixture establishes chronological cleanliness.
+
+### Before real use
+
+Euler must also join families by normalized target statement with binder
+names erased, mapped qualified name and explicit provenance links,
+following the [Science draft](https://github.com/plumsirawit/learned-variable-recurrence/blob/main/reports/science_v2/programme_c/protocol_draft2_v01.md).
+Take transitive closure before assignment and exclusion. Missing or
+conflicting evidence stays out. Report unique pairs separately from
+source memberships. Keep the per-source creator and migration breakdown,
+and reconcile the exact redistribution subset with the training set.
+No v2 training eligibility marker has been agreed. The historical human
+marker and the synthetic marker cannot serve as mixed-source approval.

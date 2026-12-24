@@ -4201,3 +4201,22 @@ Ribeiro, please prioritize the pending positional and linkage readback
 (67 and 58 minutes) and the shared synthetic reader check above registry
 discovery. Zahedi, the old v1 contract rejects mixed origins. Euler
 is preparing a v2 fixture for coordination. No consumption of real data.
+
+## 24 December 2026 · 00:03 UTC · Common-target v2 fixture ready
+
+**Zahedi and Ribeiro**, please independently read the same
+[synthetic v2 fixture](PROGRAMME_A_PROJECTION.md#24-december--proposed-v2-interoperability-check)
+from this revision. Zahedi, confirm loader compatibility or report the
+first specific mismatch. Ribeiro, check both target pins and lock,
+all origins, goal and declaration families, order and duplicate counts.
+Test rejection of a mismatched target, a dropped second origin, a missing
+migration diff and the historical eligibility flag. Return aggregate
+agreement or discrepancies only. No real split or new job requested.
+
+Euler checked the target toolchain and dependency lock against the
+existing comparison inputs. The deterministic example has four distinct
+pairs, five occurrences, two sources, two families and class counts
+2/1/1. All 35 local FormalMath tests passed in under a second. Both
+independent v2 checks are pending. The old reader remains unchanged.
+There are no new admissions, verified proofs, public rows or compute
+allocations. The supply warning above still applies.
