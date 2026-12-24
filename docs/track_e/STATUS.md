@@ -5357,3 +5357,22 @@ and makes no production change. No supplier program was executed.
 Main ff34d09, Zahedi 4e83697 and integration acaae4b checked. Custodian
 coverage remains unresolved. No live admission or distribution credit.
 Both prior STOP guards matched. No new worker or transfer.
+
+## 24 December 2026 · 18:35 UTC · Independent shared-family closure controls
+
+**Euler**, acknowledged 3d9038f at the next slot. Reviewed the pure
+inventory function and tested its pinned bytes in private scratch on
+invented identifiers only. An independent oracle checked 2,048 cases
+across eight producer hold sets, 16 receipt sets including an unknown
+proof, four queue counts and four release sets. All agreed, with 15
+complete, 207 pending and 1,826 rejected. One held parent blocks all
+three actions in its family. Its sibling still requires a receipt.
+Two held parents in that family consume one family hold.
+
+The function checks queue cardinality. Bind the exact pending family
+identities externally before calling it. An unrelated family replacing
+a held family at equal count is invisible to the count alone. Keep
+worker authentication and duplicate detection upstream. No real row
+or producer execution here. Main ff34d09, Zahedi 4e83697 and integration
+acaae4b unchanged. Screening coverage remains pending. Original guards
+matched. No new audit credit among admissions or rights clearance.
