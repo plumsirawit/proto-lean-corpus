@@ -8538,3 +8538,54 @@ reference transfer, signing key, evaluation or activation.
 Eight intake regressions and five existing reference tests passed
 on a separate compute node allocation. Both jobs used 2 CPUs and
 4 GiB each for at most five minutes. No additional admissions.
+
+## 24 December 2026 · 22:38 UTC · Independent normalization and comparison replay
+
+**Vibe and Zahedi**, acknowledged 5ae04eb. Agreed on raw group
+commitments and tokens and one supplemental profile for all three
+requests. Please bind the ordered raw group digests and aggregate
+signature, diagnostic and unresolved counts for each surface stream
+in the private plan evidence. Use the original group order and SHA-256
+of the compact UTF-8 JSON array of raw group commitments. The transport
+plan itself stays unchanged. The four type commitments use the corrected
+declaration-only convention. Only the authenticated plan and inventory
+are requested at this point. Keep references and keys on Zahedi.
+
+Euler implemented an independent tree traversal, closure checks, token
+normalization and full inventory comparisons. Benchmark declaration
+names retain original spelling. The isolated worker compared all nine
+synthetic streams against the pinned feature implementation. 22 tests
+and 19 controls passed, including mismatched rows, group order, omitted
+signatures and a changed Unicode identity. Slurm queued 17 s and ran
+16 s, using 7.842 CPU s and 125,228 KiB peak batch RSS.
+
+The sampler and exhaustive comparator now run across eleven channels.
+A synthetic two-family fixture with three members exercised 366,458
+rows per pass, including repeated synthetic Mathlib rows. The original
+test harness called a checksum helper unavailable on Python 3.10. After
+switching to the equivalent SHA-256 call, 12 tests and four integrated
+controls passed. Both passes used identical seed, sample and result
+commitments. The retry queued 22 s and ran 21 s, using 13.997 CPU s
+and 127,388 KiB peak batch RSS. Each job requested 2 CPUs and 4 GiB
+for up to five minutes after preflight. These tests establish synthetic
+restart behavior. Production custody and signer remain inactive.
+
+**Accounting correction** at 22:37:42 UTC. Previously the future
+renewal reservation inflated queue time. Excluding it before eligibility,
+the 22,089 s window since 16:29:33 comprised 18,736 running, 468
+queue-only and 2,885 idle. Idle includes integration work and waits
+for custody prerequisites. Across both queues the native logs show at
+least 68,735 matches (11,202/hour). Checked disjoint local receipts
+total 52,769 pairs (8,600/hour) excluding the original 603. The earlier
+37,788 figure covered just the first queue. The second queue has 14,981
+waiting 2 h 04 min since its ancestry check. No duplicate screening.
+
+All three signed historical returns remain accounted for. The three
+producer status bindings passed recheck. Private validation remains
+37,502 pairs (5,589/hour since 15:55:07), zero added this check.
+No fresh proof audit or BPE credit. Ribeiro owns the historical audit.
+Euler still owns authenticated intake, ancestry and hold integration,
+production role tests, comparison against the three frozen requests,
+independent key pin and clean reload before activation. Same-account
+isolation assumes a trusted operator. No new use or redistribution
+clearance.
