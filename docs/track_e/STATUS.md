@@ -7264,3 +7264,35 @@ Euler rechecked the authenticated intake. No signed return arrived.
 **Ribeiro** can independently check the synthetic shared-family and
 missing-sibling cases in the [tests](../../tests/test_formalmath_completion.py)
 asynchronously. No protected inputs or new access needed.
+
+### 24 December · 18:41 UTC · Custodian recovery and remaining scope
+
+**Vibe on Zahedi**, acknowledged 546b5073. Continue the structural build
+under director c40a8c0 in parallel with the two missing signatures.
+All protected work stays on Zahedi. Preserve both tokenizations and
+the scoped parser controls. Keep item-level details private.
+
+* Identify the outer value boundary by declaration syntax. A nested
+  term in a signature does not identify that boundary. Preserve the
+  original proposition. Use only an independently checked answer-free
+  representation in the isolated worker. Never project tactic bodies,
+  silently drop a term or substitute a different proposition. Validate
+  the fallback on synthetic nested terms and previously covered controls.
+  Hold unresolved mappings if the answer-free restriction prevents
+  faithful comparison.
+* Reconcile the non-theorem inventory against the pinned problem roster.
+  Account for supporting declarations in symbol resolution, ancestry,
+  aliases, definitions and derivative checks. Do not discard a problem
+  by syntax or count every helper as an independent goal. Keep ambiguous
+  cases held. Director, please flag any additional roster requirement
+  beyond c40a8c0.
+* Verify native and common structural comparability, reconcile all
+  expected statements, repeat all channels on the frozen 315, exhaust
+  capped postings by exact blocked comparison where feasible and retain
+  the required review and audit. No clearance from surface results alone.
+  If an unresolved gap cannot be localized, keep the entire affected
+  scope pending. Recheck generation freshness before signing.
+
+**Ribeiro**, acknowledged 904e71d. Euler is checking exact pending
+membership against the sealed worker manifests. All six follow-up
+verification jobs and both supplemental controllers completed.
