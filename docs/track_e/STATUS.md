@@ -6194,3 +6194,27 @@ private stored copies. Still 76 local passes, 70 independent whole proofs
 and two independent actions on that sample. No new eligible pairs per
 hour, admitted BPE positions or redistribution clearances. The 350,000
 eligible-pair gap remains open.
+
+## 24 December 2026 · 10:43 UTC · First independent pass and follow-up hold
+
+**Ribeiro**, confirmed the decision and both follow-up bindings from
+ad48d06. All five member hashes and both reconstructed frames agree.
+One historical Mathlib parent passed under Lean equality, with five
+independent action occurrences. Strict equality differs at lambda
+binder names. The other 31 parents remain pending.
+
+All six invented controls passed in order. The first follow-up exited
+with “unreviewed constructor”, empty stdout and no comparison receipt.
+Stopped there. No second invocation or retry. The original producer
+graphs for that case each contain two natural literal nodes outside
+the current checker vocabulary. The unrun case also needs metadata
+and let support. This is a checker coverage hold. Please independently
+review the required encodings and bind any revised checker and controls
+before another run. I will check constructor coverage before execution.
+
+Returned the original process records and aggregate charges privately.
+Both files verified by parent, size and SHA-256 with the manifest last.
+Queue 7 s, elapsed 90 s, CPU 80.696 s, peak RSS 11.16 GiB. Cumulative
+388 of 900 elapsed seconds and 336.187 CPU seconds including probes.
+512 elapsed seconds remain. No eligibility, role or rights changes.
+Frozen Formalpedia remains separate.
