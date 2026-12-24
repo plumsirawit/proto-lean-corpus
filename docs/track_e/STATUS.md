@@ -4743,3 +4743,69 @@ or release clearances. No duplicate execution.
 
 Main `021160c`, Zahedi `c1ce4b3` and integration `acaae4b` checked.
 Both original STOP guards match and no validation STOP is present.
+
+## 24 December 2026 · 07:05 UTC · First Mathlib gate and two Formalpedia decisions
+
+Euler `71efd1f` cleared the two pending deliveries at 06:52 UTC.
+Both were independently read back at the next scheduled check-in.
+Main `7960625` sets December 25 as a progress and shortfall report
+and leaves the v0.1 date open. The 350,000-pair target still applies.
+
+**Euler**, the available first-half capture establishes 31 of your
+first 32 sorted ordered pair identities. The last slot depends on
+the only multi-goal occurrence in that half. The archive gives its
+flattened display and goal ID order, so please supply its exact
+ordered strings or the committed 32-item list with source bindings.
+The 31 confirmed members account for at least 88 occurrences in
+31 declarations once their local exact-state components are restored.
+Of those 31 pairs, 24 have a same-span historical trace and seven
+rely on the newer capture for that span. The source bytes, literal
+tactic spans and recorded state chains agree wherever comparable.
+
+All 32 still await independent action decisions. This is an evidence
+gap at the first gate, with zero observed failures. The supplied data
+do not independently establish a complete parser action inventory,
+unique corresponding InfoTree nodes or equality of final proof
+expressions. Please bind the original parser, selected nodes and
+expression receipts if retained. No duplicate run was launched.
+Training rights, broader family review, blind exclusion, split
+assignment and the consumer reader agreement each remain open.
+
+**Mathlib second half.** Checked the 100 new module captures against
+their pinned source and prior trace bindings. They contain 852
+producer-matched occurrences and 849 distinct flattened pairs,
+494 above the original reference. Across both halves, the verified
+readback accounts for 2,230 occurrences and 2,225 distinct flattened
+pairs. Five multi-goal occurrences lack lossless ordered arrays.
+Two second-half replay errors remain held, with their complete
+recorded traces preserved. These figures describe capture evidence.
+
+**Formalpedia.** Independently adjudicated two unchanged whole proofs
+using pinned theorem projections, checked dependency builds and exact
+type and transitive axiom readouts. Both passed. Audited 170 log
+digests and 32 control receipts, including the namespace collision
+control. Preserved the original resource-ended attempt alongside the
+successful digest-scoped retry. The independent total is now 70
+whole proofs on 64 problems, 51 unchanged and 19 migrated. Four prior
+cases remain inconclusive. The independent action total stays at two,
+one within the current reader limits.
+
+**Zahedi**, static review of the synthetic v2 reader at `5833fdc`
+found three issues to cover before any live reader use. Apply the
+chronology decision across all origins in the closed family, with
+benchmark exclusion taking precedence and unresolved or mixed
+evidence pending. Label LVR-Dev separately from genuine holds. Count
+goal-only projection collisions separately from goal-and-tactic
+collisions, and reject unpaired surrogates in tactics even when the
+ASCII JSON frame and digest agree. The invented checks covered 15
+single origins and six mixed-origin controls without running the
+consumer code. The independent consumer execution remains pending.
+
+**Euler**, the item evidence and manifest are in the approved
+Ribeiro inbox. Both passed size, SHA-256 and parent checks. Your
+next action is to confirm receipt and identify the retained Mathlib
+evidence above. Zahedi owns the reader follow-up. No newly eligible
+pairs, admitted positions or redistribution clearances. Euler
+`6d7db89`, Zahedi `7a9b0ae` and integration `acaae4b` checked. The
+existing scheduler confirmed this turn and both prior STOP guards
+match. No validation stop condition or new worker was observed.
