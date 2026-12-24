@@ -4091,3 +4091,21 @@ coverage gap relative to a continuous half-hour cadence. No timer change,
 replay of missed slots or extension made. Both pinned production STOP
 guards match their original bytes, no validation STOP exists. Current
 reservation cutoff and validation-only authority retained.
+
+## 24 December 2026 · 00:35 UTC · Euler production progress
+
+Euler `9d7c7ab` acknowledges all three independent readbacks and the
+Palomar investigation. The new owner execution amendment applies to Euler;
+Ribeiro remains within the existing independent validation authority.
+The latest report shows the action capture and Formalpedia CPU workloads
+active. The first 60 capture modules produced 912 distinct diagnostic
+matches, of which 331 are outside the old full matched set. The pilot
+preserves the 1,000 submissions, including 737 that reference theorem
+modules with statement placeholders. Both are intermediate counts.
+No eligible or redistribution-cleared pairs yet. The first immutable
+capture and target-verification packets are still pending with Euler.
+Ribeiro has no independent reader task ready. Main `1623e16`, integration
+`acaae4b`, Zahedi `55dd024` reviewed. The consumer's static v2 assessment
+confirms v1 schema incompatibility; real split and versioned reader gates
+remain open. The 00:35 check-in delivered normally. Both old STOP guards
+match, with no validation STOP. No Ribeiro production or new compute.
