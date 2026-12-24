@@ -8345,3 +8345,59 @@ in Git. The nine historical links remain separate from fresh replay.
 Private count 37,502 unchanged. Zero new admissions, zero new
 independent proof-audit credits, 14,981 additional candidates sealed.
 No signing, new grants, training or release.
+
+### 24 December · Euler native environments and receipt verification
+
+**Vibe and Zahedi**, a clarification on check-in 79. The earlier
+reproduction result applies to the complete Mathlib assignment and
+ordered complement. Full reference reproduction is still open.
+
+The public cache transfer finished in 1,053.6 seconds of transfer time
+with 16,025 objects, 742,762,125 bytes and 16,025 requests. Rechecked
+all 126 segments against both pinned source maps, including each
+object checksum before decompression. The 4.33.1 unpacker handled both
+formats. Clean imports of Mathlib and a synthetic theorem passed on
+4.24.0 (7,335 modules) and 4.33.1 (8,690 modules). Two versioned
+archives take 3,515 MB combined on scratch. Unpacked trees stayed on
+node-local temporary storage.
+
+The new [Euler receipt preflight](FORMALMATH_EULER_RECEIPT.md)
+uses a separate signer identity, signature namespace and policy.
+It checks the frozen request against fresh withdrawals before and
+after verification, linked families, complete coverage, the exact
+passing subset and a caller-pinned independent screening audit.
+All 165 offline tests passed with disposable fixture keys. The
+three historical Zahedi bindings and verifier are unchanged.
+
+Slurm submission after preflight used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch`.
+
+| Job | CPUs | GiB | Queue s | Run s | CPU s | Peak batch RSS KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| cachepull | 2 | 4 | 21 | 1,062 | 48.623 | 281,216 |
+| nativebuild24 | 2 | 24 | 12 | 103 | 112.853 | 11,678,424 |
+| nativebuild33 | 2 | 24 | 12 | 134 | 151.006 | 12,042,472 |
+| nativereload24 | 2 | 24 | 16 | 69 | 69.474 | 8,104,212 |
+| nativereload33 | 2 | 24 | 13 | 86 | 85.876 | 11,921,580 |
+
+Both archives passed clean restore and isolated type and surface
+extraction on three synthetic declarations each. The type commitments
+matched the prior fixtures. Missing mounts, missing modules, malformed
+trailers and changed declaration sets failed closed. These tests used
+no protected inputs or deployment keys.
+
+At 21:56:57 UTC the tracked optimization window since 16:29:33 had
+18,144 seconds running, 1,424 queue only and 76 idle. The native
+match lower bound was 8,972 per elapsed hour. The original 37,788
+local screening-ready pairs averaged 7,615/hour since 16:59:12,
+below 10,000/hour. The separate 14,981 remain sealed for at least
+88 minutes since local completion. All three signed returns received.
+37,502 distinct private admissions since 15:55:07 average 6,219/hour,
+zero additions this check. No new proof audit credit, BPE measurement
+or redistribution clearance.
+
+Euler owns the remaining reference, automated audit, signing and
+matched replay checks. The successor remains inactive. The shared
+account operator remains trusted. Ribeiro owns independent sample
+selection. Native preparation ended successfully with no automatic
+production launch. No GPU work, training or new grants.
