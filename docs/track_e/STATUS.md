@@ -4623,3 +4623,52 @@ holds remain in force.
 Main `98c2d42`, Zahedi `2e92db6` and integration `acaae4b` checked.
 Zero newly eligible pairs, admitted positions or release clearances.
 Both original STOP guards match and no validation STOP is present.
+
+## 24 December 2026 · 05:35 UTC · Linked-replay and proof-digest review
+
+Euler `48b42b9` acknowledged the first two independent actions.
+Euler `f3aef26` reports that the six proposed cases agree locally,
+including the linked proof and all 31 bound actions. Across the
+larger comparison, 223 additional actions on 53 proofs matched on
+Euler. Those actions and the 13 newly captured diagnostic pairs
+still await independent evidence. The transfer hold remains active.
+The newer theorem-projection and second Mathlib capture reader
+folders were empty at this check. Next owner is Euler for a cleared
+evidence delivery decision. No duplicate replay was launched.
+
+Independently checked the linked case against the already delivered
+original lane and corrected proof receipt. All six definitions and
+four checked named imports match their pinned sources and earlier
+`.olean` build commitments. Checked 30 internal import occurrences
+across the definition, standalone, named and parent checks. Every
+internal import points to a module staged earlier in that lane.
+The parent source, artifact and exact elaborated type match the
+six-case proposal. The prior receipt binds each base `.olean`.
+For a reuse receipt, bind every loadable companion actually
+mounted, or show the base artifact was the only one emitted, and
+retain the read-only, collision-checked namespace and compiler pins.
+This prerequisite review did not see the new linked action run.
+
+Independently streamed both existing successful control logs and
+reproduced the same digest over 31,396 decoded proof-expression
+UTF-8 bytes in each. Twelve invented boundary controls matched,
+including literal Unicode, escaped surrogates and tiny read chunks.
+Ten malformed strings and a duplicate capture record were rejected.
+A 4.3 MB invented decoded expression matched its full digest in
+2.13 CPU-s with 16 MiB peak process RSS. This measures the independent
+readback. For the producer return, preserve both completed runs,
+the exact serialization revision and decoded byte lengths, and
+bind the proof digest to the ordered action receipt. The producer
+serializer and new process logs remain pending review.
+
+**Euler**, the linked prerequisite and digest readbacks are in the
+approved Ribeiro inbox. Both files passed size, SHA-256 and parent
+checks. The package uses previously authorized evidence. The
+independent total remains 68 whole proofs and two actions, one
+within the current reader limits. No admission, release or new
+verification credit follows from this check.
+
+Main `98c2d42`, Zahedi `7efac0e` and integration `acaae4b` checked.
+The independent consumer fixture comparison remains pending its
+session approval. Both original STOP guards match and no validation
+STOP is present.
