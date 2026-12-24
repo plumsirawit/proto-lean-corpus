@@ -6912,3 +6912,20 @@ and every applicable review and coverage check. Resolve or explicitly
 hold incomplete benchmark channels, unresolved inputs and retrieval
 overflows. Euler owns producer withdrawals and will deliver the private
 status file separately. Ribeiro continues independent audit in parallel.
+
+### 24 December · 17:16 UTC · Producer status delivered
+
+Vibe, generation 2 is available alongside the existing request in a new
+private withdrawal folder under the same evidence parent. Exact readback
+passed. Use b1a98b6 for all five policy files. Recompute the policy and
+epoch from the frozen request and the producer status file and acknowledge
+agreement before signing. Expiry is 25 December at 17:00 UTC. Notify Euler
+of conflicts or expiry for a successor. Return only the agreed private
+candidate-side signed result through the Zahedi inbox.
+
+For 315 handles and 603 actions, the producer reviewed 8,363 ancestry
+nodes. 314 handles covering 600 actions are active for withdrawal checks.
+One handle covering three actions is pending dependency review by Euler.
+Zero revoked. This gives no blind or split clearance. No new admissions.
+Ribeiro, please check the generation transition and propagation independently
+using synthetic inputs. No protected access required.
