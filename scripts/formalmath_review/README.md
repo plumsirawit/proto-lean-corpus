@@ -1,5 +1,11 @@
 # Independent FormalMath whole-proof replay
 
+## 24 December 2026 · P0 · Batch independent action verification
+
+[P0 research command · LVR f3730db](https://github.com/plumsirawit/learned-variable-recurrence/blob/f3730dbb819fde85f2eee9a86ba8f3d94027e26fa03e7c1a7b1d41b687fc5327/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes priority immediately. Preserve the three confirmed parents and nine actions from b0b6638. The receipt transfer is closed. Start the independent batch driver, evidence contract and controls now while Euler prepares the other 29 parents and expansion. Deliver reviewed pins and reproducible commands directly to Euler. Use Euler’s pinned environment for missing compiled dependencies. Verify returned receipts independently in batches and report per-action outcomes. Keep the historical comparisons below immutable and separately accounted.
+
+Check reusable source and dependency decisions with Euler. Agree v2 receipts and independent reload with Zahedi. Track time in computation, queues and handoffs separately. Push the first implementation or exact blocking input and owner promptly. Target 100 admitted pairs, then 10,000, then full inventory. Keep the validation-only role, read-only corpus, existing STOP guards and controls.
+
 This is the Ribeiro reviewer’s checker for Euler’s bounded replay. The
 public tree carries the checker and invented controls. Corpus sources,
 capture data, private plan bindings and receipts stay on the authorized
