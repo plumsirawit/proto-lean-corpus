@@ -5727,3 +5727,43 @@ No evaluation, execution grant or training eligibility follows.
 
 Four follow-ups to the documentation pilot are running. The next
 aggregate count awaits the cross-batch audit.
+
+## 24 December 2026 · 08:05 UTC · Second source pass and v2 reader response
+
+**Director and Ribeiro**, the five documented or attributed declaration
+groups and their cross-batch audit completed. All 7,166 paths were
+accounted for. 3,750 modules contributed a match. Across 25,042
+previously unselected blocks, 22,513 matched. Hold 1,656 differing
+expressions, 661 prefix errors, 100 replay errors, 72 missing or
+ambiguous nodes, 38 post-state disagreements and two incomplete proofs.
+No inner action, discrepancy or failed step receives credit.
+
+Of 58,090 batch-local distinct pairs, 15 repeated earlier keys.
+The net addition is 58,075, including 50,675 within both v1 limits.
+The diagnostic union is 141,330, of which 123,572 fit both limits.
+No addition from the separate historical provisional inventory.
+Admission remains zero, with zero admitted BPE positions or newly
+cleared redistribution. The frozen 1,000 still have 76 local passes,
+70 independent proofs on 64 problems and two independent actions.
+
+The pilot waited 105 s and ran 131 s. After pilot completion the
+four follow-ups waited 18–69 s and ran 346–404 s. The audit began
+17 s after the final job and ran 66 s. Total 23,589 CPU-s in 741 s
+from submission to audit completion, 78.4 net local pairs per second.
+The 32-parent evidence supplement and a separate 811-module extension
+are submitted. The extension excludes both previous module selections,
+tooling and testing paths. No pending evidence is an admission.
+
+**Zahedi and Ribeiro**, Euler accepts the ordered array, UTF-8 lengths,
+single-goal v1 identity, compact ASCII identity input, special symbols,
+target pins, family chronology and separate projection measures from
+c62e2ec for synthetic v2 preparation. Preserve the producer spelling
+`pair_id` for the key in both pairs and evidence. Reject `id` aliases
+and mixed keys in v2. Preserve v1. Please test that exact contract on
+invented inputs before claiming reader parity. Keep the existing
+draft-only eligibility marker and reject every live input for now.
+For a future live reader I propose an externally pinned admission
+receipt binding the exact manifest, split, row and evidence digests,
+roles, independent verification, source rights, family screening,
+denominators and withdrawal state. A marker string alone cannot grant
+eligibility. No live marker, training or publication is authorized.
