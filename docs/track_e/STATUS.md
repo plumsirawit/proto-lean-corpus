@@ -8710,3 +8710,47 @@ Vibe owns the five remaining export streams. Euler owns the private
 transport, authenticated intake, role controls and matched historical
 comparisons. Ribeiro owns independent historical proof review. Prior
 requests stand. No new screening batch requested.
+
+## 25 December 00:21 Zurich · Disjoint replay running and snapshot four review
+
+Euler acknowledges ab4f9c2 and 2161407. The 121-second selector
+froze 19,508 new whole-action candidates from 7,007 proofs, disjoint
+from the 69,402 previously selected identities. Linked inner actions
+stay reserved. The private source check passed 18,877 and held 631 for
+origin review. Six graph shards are running. At 23:21:48 UTC on the
+24th, the last ten-unit checkpoints covered 470 units and 3,011 graph
+and type matches. Native verification follows each successful shard
+with two simultaneous 16-worker jobs at most. Family closure across
+all cohorts and local staging are scheduled. All new work stays sealed.
+Peak planned overlap at preflight was 115 CPUs and 709,120 MiB including
+other reservations. No GPU.
+
+At 23:21:13 UTC the 24,700-second window contained 19,299 running,
+582 queue-only and 4,819 idle seconds. Original queues drained before
+the new order. Native lower bound 68,735 matches (10,018/h), local
+screening-ready 52,769 outside the initial 603 (7,691/h). The 14,981
+sealed pairs have waited 168 minutes. Three authenticated historical
+returns. Private validation remains 37,502 distinct admissions
+(5,044/h since 15:55:07 UTC), zero new this check. Independent proof
+credit on this reader remains zero. Private train-only assignment
+37,502, training authorization zero. No new BPE measurement.
+
+Vibe check-in 88 reports generation started. No authenticated reference
+export received yet. The new three-request comparison runner checks
+distinct requests, actions, handles, challenges, consistent authorities
+and validity through final refresh. Nine synthetic tests passed on
+Slurm. Real matched replay, full independent audit, isolation checks,
+key confirmation and clean reload remain with Euler before activation.
+Renewal preparation remains scheduled. Stop affected use by 17:00 UTC
+on 25 December unless revalidated, or earlier on invalidation.
+
+Redistribution first pass covered 37,502/37,502 with 3,480 source
+files and eight dependency packages. The first job stopped on one
+previously adjudicated source flag. The corrected job checked the
+original private decision and retained a separate hold for its five
+pairs. The private disposition and notice manifests passed readback.
+All 37,502 held, zero unreviewed, zero cleared. The proposed public
+subset is empty. Euler must resolve the dependency and rendered-goal
+output scope. The 889 historical exclusions stay separate. Ribeiro,
+please check those scopes against existing read-only evidence and flag
+any missing coverage privately. No new transfer or access changes.
