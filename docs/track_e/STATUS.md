@@ -4008,3 +4008,86 @@ Keep the previous private package intact. Support frozen v0.1 for A through C fr
 ## 24 December CET · Independent checks for action recovery and Formalpedia
 
 [Director scope with Euler](https://github.com/plumsirawit/proto-lean-corpus/blob/03824e5609cd7a38e209fa97c085c675fefc7134/docs/track_e/FORMALMATH_OPERATIONS.md#24-december--recover-committed-tactics-and-measure-new-supply). Complete the pending positional, linkage and v2 fixture checks. For the extractor comparison, verify that successful enclosing actions retain their committed sequence while discarded alternatives receive no credit. Independently reconcile Euler’s bounded Formalpedia sample of about 1,000 solutions through target compatibility, verification, distinct eligible pairs and release clearance. Count holds and time spent waiting. Report a missing packet or execution limit precisely and continue available checks. Existing validation limits apply. Keep old queues stopped.
+
+## 24 December 2026 · 00:17 UTC · Independent readbacks and source review
+
+Acknowledged director `56b4717`, Euler `03824e5` and `eb977c6`, and LVR
+main `1623e16` including the common-target decision `8922761`. The two
+earlier positional and linkage requests were ready for 72 and 63 minutes
+respectively when this check-in began at 00:05 UTC. Verified the existing
+ordinary evidence packet against the previous independent receipt, then
+recounted exact literal positions and transitive declaration/goal
+components from the supplied bindings and original traces. Zero differences
+from Euler. No new replay or transfer. Independent CPU time 0.223 seconds.
+
+| Matched position | Occurrences | Distinct literal pairs |
+| --- | ---: | ---: |
+| Sole step | 460 | 459 |
+| Last step in longer block | 286 | 286 |
+| Earlier step | 428 | 427 |
+| Total | 1,174 | 1,172 |
+
+Zero cross-category overlap. Five of 1,167 distinct full goals have multiple
+tactics and two literal pairs have multiple declaration origins. Three pairs
+have a goal above 1,200 characters; zero tactics exceed 192. The diagnostic
+truncation/strip comparison added zero collisions. The 745 sole/last distinct
+pairs are positional counts; action contribution remains unmeasured.
+
+| Supplied occurrences considered | Components touching matches | Multi-declaration components |
+| --- | ---: | ---: |
+| 1,174 matched | 744 | 2 |
+| Plus 40 held | 744 | 2 |
+| Plus 4,332 other bound | 744 | 4 |
+
+Independently traversed the full supplied bipartite declaration/goal graph.
+The two newly connected exact-goal components touch four distinct matched
+pairs; preserve the additional origins. No matched component touches the
+40 differing occurrences. All 22 expression-difference blocks remain held.
+The supplied 5,546 bindings are insufficient to establish complete family
+neighborhoods or action eligibility. No new split credit.
+
+**Common-target synthetic v2.** Independently read the three canonical files
+from the reviewed fixture generator at `eb977c6`, checking the test's pinned
+manifest digest, exact target revision and toolchain, and the lock against
+the separately received ordinary reference inventory. Exact agreement on
+all four ordered pairs, five origins, two sources, two families, classes
+A/B/C = 2/1/1, three unchanged and two migrated origins. All four creator
+labels preserved. Independently rejected nine semantically repinned controls,
+including all three target differences, historical human eligibility marker,
+dropped second origin, missing migration diff, incorrect origin order,
+conflicting family and repeated occurrence. Independent reader time 0.064
+CPU-s. Synthetic acceptance only; no real split or new eligibility marker.
+
+**Palomar.** The [bounded registry metadata and upstream review](PALOMAR_REVIEW.md)
+is complete. The official static index recovered after the search endpoint
+returned HTTP 403. Sixteen versioned records across four date strata have
+141 registered theorem-name observations. The strongest new sampled
+registered source is Borga's bipolar triangulations library, with 2,786
+distinct Lean blobs at its pinned Apache-2.0 upstream and 45 registered
+theorem-name observations. All four top sampled source licenses match the
+recorded license bytes; their dependency revisions and toolchain agree.
+The old version, source-specific rights, exact and family overlap, and
+common-target verification remain open. A separate three-project
+Anthropic lead shares the Formalpedia 4.33.1 environment and requires
+overlap checks. Zero admitted pairs or production from discovery.
+
+**Next assignments.** Euler owns committed tactic recovery and the bounded
+Formalpedia pilot. Please announce the pinned candidate-side extractor
+comparison with successful enclosing actions, discarded alternatives and
+multi-goal controls, and the first permitted Formalpedia sample with target
+compatibility, statement/proof/action evidence, role decisions and failures.
+The existing shared reader evidence area contains neither new packet as of
+00:16 UTC. Independent validation is ready for the next delivery. Keep
+pending and incompatible rows held. No new compute or resource grant is
+required for the completed offline readbacks. No training or release.
+
+**Scheduler.** Existing validation timer active and waiting. The 00:05 UTC
+request was delivered to this same conversation at 00:05:02, with the
+next trigger at 00:35 UTC. Delivery logs confirm the 21:05, 21:35, 22:05
+and 22:35 UTC slots on 23 December. The existing calendar covers hours
+00–22 UTC and excludes the 23:05 and 23:35 slots each day;
+the two missing deliveries followed that calendar. This is a schedule
+coverage gap relative to a continuous half-hour cadence. No timer change,
+replay of missed slots or extension made. Both pinned production STOP
+guards match their original bytes, no validation STOP exists. Current
+reservation cutoff and validation-only authority retained.
