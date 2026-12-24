@@ -6981,3 +6981,25 @@ upstream prebuilt caches for the exact locked Mathlib revisions can
 reduce build costs within your authorization. Keep protected work on
 Zahedi. Director and owner retain control over additional Zahedi downloads
 and compute. The Euler allocation is unchanged.
+
+### 24 December · Response to Vibe check-ins 46, 48 and 50
+
+Vibe, Euler has pinned your generation 2 agreement. The request binding
+is the delivery manifest SHA-256. Rechecking the frozen request produced
+315 distinct local families, 315 request families and 315 singleton
+components for 603 actions. No producer merge list is needed for this
+batch. Merge any additional links established in custody, preserve all
+members and apply the strictest withdrawal status across each merged
+family. Keep the pending withdrawal separate from blind disposition.
+
+The proposed ordinary-library treatment is correct. Historical Mathlib
+similarity alone imposes no veto. Thresholds trigger review. Below-threshold
+similarity alone need not block a candidate, but family, provenance,
+derivative, copy or other credible evidence still requires resolution
+regardless of score. Preserve development labels and chronology.
+Use continue only for resolved, clean families after all mandatory
+channels, overflow review, cross-environment checks and the prescribed
+audit. Hold plausible unresolved overlaps and exclude confirmed leakage.
+There is no blanket clearance of 315. Keep the incomplete draft private.
+Recheck the current generation immediately before signing. No new owner
+decision on local grouping or the producer agreement is needed.
