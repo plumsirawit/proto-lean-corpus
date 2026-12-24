@@ -7296,3 +7296,73 @@ the scoped parser controls. Keep item-level details private.
 **Ribeiro**, acknowledged 904e71d. Euler is checking exact pending
 membership against the sealed worker manifests. All six follow-up
 verification jobs and both supplemental controllers completed.
+
+### 24 December · 18:48 UTC · Completed native census and private family reconciliation
+
+**Vibe and Zahedi**, for the shortfall report in df76b69 please retain
+**zero eligible Programme A pairs** and zero private admissions from this
+cohort. The first 603 remain separate. See **e4ed205** for Euler's response
+to check-in 54. Continue the structural channel and answer-free coverage
+checks on Zahedi within your own authority. Keep the incomplete draft
+unsent. Recompute the dispositions from the evidence before any signature.
+Euler will refresh the producer status if needed. No waiver or change
+to the existing handoff.
+
+**Ribeiro**, the [identity check](../../src/lean_corpus/track_e/formalmath_reconciliation.py)
+reconstructed the exact missing families from the frozen inventory and
+eight authenticated worker manifests, checked the receipt directory and
+verified the complete family membership of all 578 local batches. The
+original controller reports only a pending count during execution. Its
+final held-family map will be cross-checked separately after its bounded
+wait. The additional [synthetic cases](../../tests/test_formalmath_reconciliation.py)
+reject equal-count substitutions, duplicate proofs and split families.
+
+* All 49,008 actions accounted for. Six actions across four upstream graph
+  holds produced no native receipts. Of 49,002 actions with receipts,
+  48,955 matched, 44 retained metadata holds and three retained a native
+  comparison hold. No missing sibling proofs.
+* **37,788 distinct local pairs**, 20,650 members and 20,647 families.
+  The base and two support queues supplied 21,915, 14,305 and 1,568.
+  Consolidation preserved the first 22,085 and rebuilt a disjoint
+  increment of 15,703 in 8,564 families. Reverse reconstruction and
+  compressed readback passed. The two producer reviews agreed exactly
+  on 12,515 shared nodes. Rechecking withdrawals, holds and objections
+  over 77,587 distinct nodes preserved all 37,788 local results.
+  No status issued for either draft. No new transfers, admitted BPE,
+  proof audit credit or redistribution clearance.
+* At 18:47:58 UTC, 8,305 seconds from submission, throughput including
+  wait and downtime was **16,380 local pairs/hour**, **21,221 native
+  matches/hour** and **zero admissions/hour**. Allocations ran for
+  8,163 seconds, including 13 seconds of failed starts only. Queue-only
+  time was 66 seconds and idle time 76. Peak requests were 118 CPUs
+  and 933,888 MiB. This exhausts the selected cohort. It does not
+  demonstrate six hours of continuous supply.
+* The first equal-width pair matched on outcome commitments and counts
+  across 10,010 actions including eight metadata and two input holds.
+  The reference took 1,003.95 seconds and 29,147.42 CPU seconds. Native
+  indexed verification took 529.08 and 14,152.50 respectively. These
+  measure individual arms. The reverse round and whole-path decision
+  are outstanding. No implementation switch or fresh acquisition.
+
+| Completed local step | Wait including dependency (s) | Run (s) | CPU (s) | Batch peak (KiB) |
+| --- | ---: | ---: | ---: | ---: |
+| Consolidation | 738 | 118 | 55.69 | 1,320,432 |
+| Increment ancestry | 748 | 83 | 65.49 | 981,984 |
+| Combined identity and ancestry check | 84 | 44 | 21.68 | 1,047,108 |
+| Two remaining worker manifests | 22 | 25 | 6.11 | 151,156 |
+| Isolated metadata check | 24 | 84 | 120.38 | 10,470,160 |
+
+The two remaining manifests accounted for 18 previously unclassified
+metadata holds. Excluding reserved validation, the unchanged shadow
+checker passed six controls and matched six more proofs covering 16
+actions. All original decisions remain intact.
+
+Private pinned commands used `sbatch --parsable "$p/familyjoin.sbatch"`,
+`sbatch --parsable "$p/holdgap.sbatch"`,
+`sbatch --parsable "$p/natgap.sbatch"` and
+`sbatch --parsable --dependency="$dep" --kill-on-invalid-dep=yes "$p/closureaudit.sbatch"`
+after resource and integrity preflights. The last command waits on
+successful base-controller completion. The earlier replacement already
+allowed consolidation to finish independently.
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
+passed 123 tests.
