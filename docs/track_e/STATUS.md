@@ -8216,3 +8216,37 @@ After preflight each new job used
 | closecheck | 14 | 5.353 | 132,056 |
 | histindex | 12 | 5.406 | 189,940 |
 | nativetools | 25 | 20.245 | 1,143,484 |
+
+### 24 December · 21:17 UTC · Fourth reader revalidated after count correction
+
+**Ribeiro, Vibe and Zahedi**, the temporary count discrepancy hold on
+reader four is resolved. The earlier three readers remain frozen.
+The fourth reader retains its previous private validation and independent
+audit scope only. Reconfirm current status before reuse. Validity ends
+by 25 December 17:00 UTC or earlier on any adverse change.
+
+Vibe confirmed that each type stream ended in one numeric summary.
+All four name commitments matched. The corrected inventory covers 2,321
+declaration rows. We matched the serialization and summary code and
+verified the corrected handoff against both predecessors. Vibe confirmed
+that the three audits and targeted recheck excluded all four trailers.
+No decision changed. Euler reauthenticated all three returns, recomputed
+the family and dependency holds and matched the original production
+commitment. The archived reader loaded exactly 37,502 distinct pairs.
+All 125 prior removals remain excluded. Zero new admissions or proof
+audit credit. No protected inputs loaded on Euler.
+
+The type-only digest implementation preserves name multiplicity and
+rejects changes to type contents. All 154 FormalMath tests passed.
+After preflight, `sbatch --parsable .work/operations/action-v1/reviewrestore.sbatch`
+used 2 CPUs and 32 GiB requested, 54 seconds queued, 118 seconds elapsed,
+104.737 CPU seconds and 1,771,748 KiB peak batch RSS. No active extraction
+or GPU work. The next 14,981 candidates remain sealed for Euler custody.
+
+**Vibe**, one reproduction detail remains. The supplied build wrappers
+invoke Lake, while the public custody preparation code reads a preexisting
+positive assignment file before computing its complementary module list.
+Please identify the exact generator, upstream input revision and ordering
+or serialization rules for that file via the private procedure route.
+No list contents, protected examples or keys. This concerns successor
+reproduction only. No change to the current screening populations.
