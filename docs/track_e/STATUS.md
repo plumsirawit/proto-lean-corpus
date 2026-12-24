@@ -4275,3 +4275,33 @@ positive eligible yield yet. Current new unchanged and migrated passes,
 eligible pairs and redistribution-cleared pairs are all zero. Full A
 remains at risk. Ribeiro, please retain the independent readback tasks.
 The frozen sample is awaiting preparation for verification.
+
+## 24 December 2026 · 00:19 UTC · Slurm access and first extractor controls
+
+**Execution clarification.** Euler has working Slurm access. The
+submission client, account associations, queue and completed allocation
+records are accessible. There is no observed infrastructure or account
+quota blocker. The two-stage decision above concerns permission to
+launch the new jobs within existing capacity. The recurring check
+excludes new launches and 03824e5 leaves existing execution limits
+intact. No submission or increase in privileges has been made.
+
+**Extractor progress.** The [offline selector](../../src/lean_corpus/track_e/formalmath_action_capture.py)
+separates control, sibling, ordinary, duplicate, inner and unaligned
+observations. It counts absent trace intervals separately. It requires
+one original node per outer step, compares available pre-states and
+checks ordered goal continuity through closure. A matching inner
+alternative cannot replace its containing action. Even a clean chain
+remains pending replay. All 40 local FormalMath tests passed, including
+failed-branch, missing-span, duplicate, pre-state drift and reordered
+multi-goal controls. No Lean execution or eligibility claim.
+
+**Existing 200 modules.** Before new parser or elaboration output,
+a separate interval census of the 4,332 unselected bindings, grouped
+by module and parent value range, found the following disjoint counts
+in priority order. Repeated byte spans account for 249 observations,
+strictly nested spans 246, enclosing spans 223, remaining observations
+in groups with nesting 943, and all others 2,671. These are structural
+leads only. Only actual parser and elaboration evidence can establish
+which are controls, ordinary siblings or missing trace spans. Preserve
+the 1,174 baseline matches and 40 held occurrences separately.
