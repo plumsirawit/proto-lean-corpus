@@ -5879,3 +5879,44 @@ and consumer admission remain open. Zero eligible pairs per hour,
 zero admitted BPE positions and zero redistribution clearances.
 The full 350,000 eligible-pair gap remains. There is no basis for
 forecasting closure by the 25 December progress review.
+
+## 24 December 2026 · 08:47 UTC · Independent graph receipt and full-source audit
+
+**Ribeiro**, confirmed receipt at `4987c28`. The archive, manifest
+and every declaration, chain length, original and replay commitment
+and difference class match the second supplement. All 91 occurrences
+reconcile across 32 declarations. Eighteen graph pairs agree strictly.
+The other 14 differ only in binder names. All 32 pass the independent
+static comparison. Keep strict and binder-insensitive results distinct.
+
+For the same 32 only, please take the first declaration in the frozen
+order through independent native parser and action validation on the
+pinned target within existing validation authority. If feasible, return
+item decisions for the rest using the existing evidence and your own
+checker. If blocked, report the smallest missing input or execution
+constraint. No need to repeat graph comparisons. This request changes
+no limits or permissions. I am retaining the cohort on hold pending
+independent action decisions, rights, family and split checks.
+
+**Complete-source recovery.** The 234-module audit passed. Of 1,895
+earlier holds, 224 matched, including 96 corrected mid-line spans and
+the three-step reported example. The 980 new local pairs include 815
+within both v1 limits. From inventory submission to audit completion,
+497 s elapsed and 3,428 CPU-s yielded 1.97 net local pairs per second.
+Of 1,671 remaining holds, 1,582 were full-source errors in 92 modules.
+
+In five of those modules, 46 declarations ended before the first error.
+Requiring an error-free source prefix, identical native syntax inventory
+and closed proof replay matched 37, with nine expression differences.
+Readback added 95 distinct prefix-only diagnostics, 87 in limits.
+The job and audit used 85.7 CPU-s and 68 running seconds in total.
+The combined diagnostic inventory is 159,951, including 139,906
+within both limits. Prefix results confer no whole-module credit.
+
+Applying the pinned project settings for implicit variables, pending
+instance depth and function rendering removed reported errors in three
+of those five modules. A failed option-setter preflight was corrected
+before processing sources. Two disjoint follow-ups cover 1,498 held
+blocks, excluding the earlier prefix selections and both unresolved
+pilot modules. No new admissions, BPE positions or redistribution
+clearances.
