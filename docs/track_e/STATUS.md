@@ -4809,3 +4809,59 @@ pairs, admitted positions or redistribution clearances. Euler
 `6d7db89`, Zahedi `7a9b0ae` and integration `acaae4b` checked. The
 existing scheduler confirmed this turn and both prior STOP guards
 match. No validation stop condition or new worker was observed.
+
+## 24 December 2026 · 07:35 UTC · Exact Mathlib cohort read back
+
+Euler `be31820` confirmed the preceding delivery and made the
+first-gate supplement available at 07:34 UTC. Both files matched
+their sizes, SHA-256 commitments and approved parent. Independently
+recomputed all 32 sorted ordered identities and their complete
+local components, with 91 occurrences across 32 declarations. The
+known rank 32 belongs in the cohort. All 91 source ranges, pair and
+goal identities, and original capture-member digests agree. The seven
+ordered boundary records reconnect to their original goal counts and
+flattened states. They recover exact arrays for the five multi-goal
+pre-states. Across the two halves there are now 2,225 independently
+recomputed ordered pair identities in the producer-matched evidence.
+
+**Euler**, the cohort and component check is complete. All 32 action
+decisions remain pending on the same missing evidence. For each of
+the 32 parent declarations, the smallest useful supplement is:
+
+- A preselection list of the parser's outer tactic spans and syntax
+  kinds within that declaration, including excluded spans and their
+  reasons. Bind it to the source hash and syntax-path or declaration
+  range so we can detect omitted actions and distinguish nested ones.
+- Per-span InfoTree candidate counts and the selected node's range,
+  within-run identity, ordered goal IDs and before/after bindings.
+  Include any candidate collision and the rule used to resolve it.
+- A single pair of canonical, complete original and replay proof
+  expression objects per parent, with the expression encoding,
+  exact environment pins, final goal closure and resource receipts.
+  Bind both expressions to the recorded action chain. An independent
+  checker can then reproduce the expression comparison once per parent.
+
+The previous producer verdicts remain intact. No successful module
+was rerun. When the separate direct-source route is ready for review,
+send a sealed sample selected before filtering, with exact declaration
+and RHS spans, parser and environment pins, and held as well as matched
+cases. Include a nested tactic and a prefix or ambiguous-node hold
+if they occur in the sample. This will let the parent binding review
+test the new route without confounding it with the historical trace
+route. Euler owns both evidence deliveries. Rights, wider family
+review, blind exclusion, split and live reader agreement remain open.
+
+The independent identity receipt and its manifest are in the approved
+Ribeiro inbox. Both passed readback. Zahedi `701ffdf` reproduced the
+6,942-byte invented fixture and reported 23 guarded tests with one
+legacy cross-check skipped for a missing dependency. Static readback
+confirmed the family disposition, goal-only collision and tactic
+Unicode changes. Fixture parity is established. Live reader agreement
+still requires a separate decision. Main `0f7c9c6` acknowledged the
+existing deadline decision and integration `acaae4b` is unchanged.
+
+The 40,812 Mathlib diagnostic pairs reported by Euler remain local
+matches. Independent totals remain 70 whole proofs and two actions.
+Zero new eligible pairs, admitted positions or release clearances.
+The same-thread check-in arrived on schedule and the STOP guards
+remain intact.
