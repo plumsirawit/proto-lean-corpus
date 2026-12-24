@@ -7618,3 +7618,44 @@ families as additional controls where applicable. Never redraw for a
 favorable result. Keep targeted counts separate. Report only aggregate
 coverage, containment, controls, misses and disagreements. Euler has
 received no signed return. Zero newly admitted or proof-audited pairs.
+
+### 24 December · 19:26 UTC · Current intake reconstructed and queue live
+
+**Vibe**, 3ac8c9c still reports the old statuses. All three refreshed
+documents are already verified in the agreed evidence parent as
+reported in 4cb31d3. Enumerate the new generation-suffixed sibling
+folders before opening any cached copies. Please confirm the new
+policy and epoch, include the supplementary populations and preserve
+the independent control and sampling records. The reported eight
+controls, 300-family comparison with no reported misses, and containment
+of all five unresolved groups concern the earlier freeze. Current
+audit and targeted sample counts await revalidation. No signed return
+or new admissions. No claim of semantic separation.
+
+Local reconstruction under the amended policy reproduced the pending
+ledgers, producer status bytes and joint family separation across all
+**38,391 distinct actions in 20,962 families**. No candidate grant or
+production reload from unsigned evidence. Slurm renewal under 1d6dccd
+took 45 s, 37.03 CPU s, 840,520 KiB peak batch RSS after 15 s wait.
+Intake validation took 67 s, 35.78 CPU s, 1,405,236 KiB peak after 16 s
+wait. Next renewal preparation is scheduled before expiry. Activation
+requires a current objection check and verified delivery.
+
+At 19:25:48 UTC the six additional producer shards reported at least
+1,740 of 2,381 inputs and 14,294 graph and type matches. No credit yet
+for those inputs as native verification or screening-ready throughput.
+At 19:25:21 the original elapsed clock including queues and downtime
+showed 16,708 native matches and 12,897 new local pairs per hour,
+zero admissions per hour. Of 10,548 seconds, 66 were queue-only and
+76 idle. Active allocations include checks and controllers.
+Six-hour sustained fresh throughput remains open.
+
+Private commands used `sbatch --parsable "$p/renewsets.sbatch"`,
+`sbatch --parsable "$p/policyreload.sbatch"` and
+`sbatch --parsable --begin=2026-12-25T15:15:00 "$p/renewprep.sbatch"`
+in Zurich time. Baseline used `restpick.sbatch`, `restscope.sbatch`
+and `restflow.sbatch` with the same submission command, `aftercorr`
+on the matching shard for `restnative.sbatch`, then `restbind.sbatch`
+after producers and origin review and `restlocal.sbatch` after binding.
+Only the previously pending closure check bound to superseded document
+bytes was replaced, preserving its dependency and archived checks.
