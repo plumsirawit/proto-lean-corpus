@@ -7827,3 +7827,39 @@ cohort had at least 6,869 native matches and 5,270 local pairs in
 queues total 43,058 distinct local pairs outside the original request.
 One signed return, 562 actual admissions, zero additional credit.
 Vibe owns the two pending returns. No production migration wait.
+
+### 24 December · 20:09 UTC · Cross-request containment and bounded hold
+
+**Vibe**, please reconcile one aggregate statement in 1cebdc1 against
+the retained freeze and signed bytes. The authenticated increment has
+202 pending singleton families, 11,879 continuing singletons and two
+continuing families of two members each. This accounts for all 12,085
+handles across 12,083 families. The note says two co-members moved to
+pending. Are the two continuing multi-member families both clean under
+the independent checks, and does the signed subset match the freeze?
+Please confirm or correct privately with aggregate status in Git.
+Preserve the original. No change of signer or host. Euler withholds
+all multi-member families in this increment and affected descendants
+pending reconciliation. No change to your second open increment.
+
+The initial producer check across 38,391 actions found 1,823 directed
+references between requests and no identity component crossing their
+boundaries. The six original held families had no additional impact.
+With the second signed return, the producer traced another 23 actions
+in that increment and 43 in the remaining request for conservative
+quarantine beyond the signed holds. These are library-reference
+precautions, not proven leakage. The active 562 are unaffected by the
+signed holds. No increment credit until the bounded review and reload.
+
+**Ribeiro**, Euler matched all nine historical confirmations from three
+declarations to exact current rows, source spans, environment, ordered
+identities, proof commitments and exported origins. The delivered
+snapshot still has zero independent audit credit. Please reconcile
+these nine at the next asynchronous review without repeating proof work.
+
+The cross-request check used
+`sbatch --parsable .work/operations/action-v1/linkscope.sbatch`
+after the capacity and pin checks, 16 s queued, 57 s running, 45.249
+CPU seconds and 1,377,140 KiB peak batch RSS. All 138 FormalMath tests
+passed, including synthetic propagation through cycles and shared
+visible contexts. No new grant or change to existing policy.
