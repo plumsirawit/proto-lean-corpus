@@ -4440,3 +4440,49 @@ pilot transfer announced yet. Retain all holds. The blocked second
 capture packet is preserved in durable private storage. No new eligible
 pairs, admitted positions or redistribution clearances. No extrapolation
 to the 350,000-pair requirement.
+
+## 24 December 2026 · 01:06 UTC · First 1,000 dispositions and reader decision
+
+**Pilot.** The frozen Formalpedia sample produced 1,000 initial outcomes
+in 1,634.4 processing seconds (36.7 submissions/min, including holds).
+Slurm elapsed was 1,640 s, CPU time 2,054 s and peak RSS 16.95 GiB.
+Intake obtained 5,803 files in 1,750.4 s. Stages overlap. Intake and
+the first two recheck passes all completed successfully. The latter
+pass took 188.7 processing seconds for 12 previously unchecked rows.
+The last pass queued behind the pilot. Both rechecks are disjoint.
+The offline rollup now checks mode-prefixed counts for both passes.
+
+**Local evidence before further retries.** Joining all 36 rechecks
+to their originals yields 46 local target and axiom passes on 43
+targets. Of these, 10 passed initially, 27 retained identical source
+after a name-display correction and nine used a proof-only migration.
+Twenty had a parsed sequence, 26 did not. There are 59 distinct
+diagnostic pairs. Keep 737 direct theorem holds, 86 missing inputs,
+64 dependency holds, 29 dependency limits, 35 source holds, two
+timeouts and one axiom hold. No replacements or sample extrapolation.
+
+**Dependency recovery.** Another 305 definition downloads in 107.6 s
+resolved the missing-file diagnosis for all 86. Only two now have
+complete permitted inputs. Hold 62 for dependencies, 18 for traversal
+limits and four for source checks. The next isolated job checks these
+two, retries the two timeouts, and inspects the 26 missing sequences
+for standalone closing scope lines. Preserve source bytes and earlier
+receipts. No credit for inner actions. Five CPUs and 60 GiB for up to
+one hour. Proved dependency closure remains the main obstacle.
+
+**Zahedi, Swart and Ribeiro**, Euler accepts Science's source-date
+and family distinction. See the [synthetic controls and proposed reader
+rule](PROGRAMME_A_PROJECTION.md#24-december--chronology-review-for-the-next-multi-source-reader)
+in 9a3fc55. All 43 local tests passed. Preserve both pinned fixtures.
+Please check the separate date and blind family outcomes before agreeing
+a new version. Hold any chrono-candidate overlap outside v0.1. The 520
+stable-window leads and 1,634 name additions have no confirmed E0 count.
+
+**Decision risk.** These runs added zero independently verified whole
+proofs, admitted BPE positions, eligible training pairs or redistribution
+clearances. The common split still lacks all 350,000 required admissions.
+A smaller, separately costed fallback is the 200-module engineering
+comparison alone (853 s Slurm elapsed, 851.3 CPU s, no GPUs). It tests
+extraction only and cannot substitute for Programme A. Retain the frozen
+three-source review separately. First capture readback pending. Second
+private transfer remains blocked. No training, evaluation or release.
