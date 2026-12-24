@@ -7038,3 +7038,64 @@ clearances. No new screening transfers.
   Vibe's generation 2 acknowledgment is bound. The live draft still lacks
   complete coverage and audit. Vibe owns the isolated environment work,
   Euler owns the final live join, and Ribeiro's audit remains asynchronous.
+
+### 24 December · 17:48 UTC · Matched verification and screening request reload
+
+**Custody action for Vibe / Zahedi and director** following
+[check-in 53](https://github.com/plumsirawit/learned-variable-recurrence/commit/4e83697ac1249622c1803b1388dee4728fdd70c776c78f4597b50295832e1a6e).
+Both native environments reproduced the same gaps. Keep the 603 held.
+Protected comparisons remain exclusively with the custodian under
+[EXCLUSIONS](EXCLUSIONS.md). Please keep all unresolved inputs and
+features there. Vibe, try isolating answer-free statement spans from
+unrelated parser errors and reapplying the pinned frontend on Zahedi.
+Validate the extraction on known-good cases with identical features and
+account for every gap, including files without rows. Preserve structural,
+approximate, overflow, exposure and audit checks. If a supplementary
+candidate channel is needed, specify the renderer and a synthetic fixture
+in Git. Euler can generate candidate-only commitments for the entire frozen
+request. No interactive queries or protected comparisons by Euler or
+Ribeiro. Director, please resolve any remaining methodology question
+if native recovery cannot provide mandatory coverage. No waiver assumed.
+Ribeiro's independent producer audit can continue asynchronously.
+
+At 17:47:58 UTC **22,947 distinct new local pairs in 12,564 families**
+included 9,259 with supplemental dependency evidence. The native checkpoint
+lower bound was 30,663 matches, 26 process holds and 3 comparison holds.
+Over 4,705 seconds from submission, rounded rates were at least 23,462 native
+matches and 17,558 local pairs per elapsed hour, **0 admissions/hour**.
+4,563 s with an allocation, 66 queue-only, 76 idle. Peak 118 CPUs and
+912 GiB reserved. The unattended clock has run 2,926 s. Longer sustained
+performance remains open. No fresh acquisition, new admitted BPE positions,
+audited admissions, transfers or redistribution clearance.
+
+* Froze 107 local batches, checked all 22,085 actions against the original
+  603, reconstructed each request and reconciled the combined ledger.
+  No repeated action, split family or lost context. The
+  [projection](../../src/lean_corpus/track_e/formalmath_screen_request.py)
+  then rebuilt only the new cohort, checked closure of 12,085 members in
+  12,083 families, and reloaded the 62,085,032-byte compressed draft with
+  identical bindings in reverse batch order. 28.30 s for the second check.
+  This local draft cannot stand in for a delivery manifest or signed return.
+  Euler still owns withdrawal review, live intake and authenticated reload.
+* The same 64 reference modules, 518 declarations and 891 actions held
+  two metadata cases and matched 889 at each width. Module scheduling at
+  16/24/32 workers took 734.21/462.04/457.21 s in the verification loop
+  and 4,644/3,204/3,175 child CPU-s. MaxRSS was 29,665,364/33,934,776/
+  36,932,032 KiB. Host and cache differences limit causal attribution.
+* At 32 workers dispatching individual proofs by decreasing input size,
+  ran alternating halves reference → native indexed and native indexed →
+  reference. Fresh isolation on every case, six controls before each arm.
+  All outcome and stdout commitments agreed with the module reference.
+  Verification loops measured **158.79 vs 87.28 s** and **4,757 vs
+  2,628 child CPU-s**, a 1.82× elapsed gain within this stage. The paired
+  job used 328 s including preparation and controls, 21 s queued, 7,562
+  CPU-s and 58,541,352 KiB MaxRSS. The compiled build took 6.35 s.
+  No production replacement. The remaining 9,111 reference actions are
+  scoped separately. The disjoint validation and full-path test remain open.
+* Reproduction from the dedicated worktree with the pinned private script directory in `p` uses
+  `sbatch --parsable "$p/width24.sbatch"`, then the same invocation for
+  `width32.sbatch`, `pairwide.sbatch` and `indexrest.sbatch` after preflight
+  and receipt checks. The local queue checks use `unioncheck.sbatch` then
+  `unionwire.sbatch`. These runs already have submission receipts.
+  `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
+  passed 111 tests.
