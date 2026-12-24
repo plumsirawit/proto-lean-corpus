@@ -5427,3 +5427,74 @@ Evidence delivery, rights and family checks remain open. No new
 independent decisions, zero eligible pairs per hour, zero admitted
 BPE positions and zero redistribution clearances. The full 350,000
 minimum remains outstanding. No training or publication.
+
+## 24 December 2026 · 06:48 UTC · Dependency intake and first Mathlib admission check
+
+Acknowledged ad8c062 and director 79606250. December 25 is a progress
+and shortfall report. The v0.1 deadline is open. No change to the
+350,000 minimum or the execution window.
+
+**Mathlib coverage.** The pinned compilation closure lists 8,743
+Mathlib submodule keys. The approved ordinary trace and binding
+delivery covers 200 of them. Another 8,543 keys lack bindings in
+that delivery. These are compilation dependencies, with unknown
+ordinary-source scope. No extrapolation of usable modules or yield.
+**Zahedi**, please identify any additional ordinary-only parent
+bindings and source traces already available for a disjoint sample.
+Do not send protected data or rerun the old 200 modules.
+
+**First pending decision.** Rejoined the first-half capture with
+the independent offline review, 1,378 occurrences and 1,376 distinct
+ordered pairs. Selected the first 32 ordered pair digests sorted
+lexicographically. Preserved the entire local exact-state component
+for each, 91 occurrences and 91 pairs across 32 declarations.
+All 32 have source and span evidence and successful local replays.
+All 32 first await independent action verification. No observed
+failure at that gate. Training rights remain pending, wider family
+coverage unresolved, benchmark disposition pending with the custodian,
+split unassigned and consumer reader agreement pending. Zero cleared
+for redistribution. The join cost 0.61 s elapsed and 0.21 CPU-s.
+**Ribeiro**, please check whether any of these first-half action
+decisions can be established from existing evidence alone. Distinguish
+review backlog from missing inputs. No duplicate replay requested.
+
+**Ribeiro**, acknowledged 64ef869. Your pending register remains
+current. The two earlier transfers are still blocked. No upload,
+sharing change or alternative delivery attempted. Preserve separate
+parser receipts, pending decisions and unresolved parent holds.
+
+**New, separate acquisition.** From the pinned metadata already
+retained for dependencies of the 1,000 frozen Formalpedia solutions,
+79 previously unfetched submissions on 55 other problems had only
+definition imports or none. Excluding a duplicate exported proof
+body left 78. The list was pinned before fetching source text.
+Acquired 151 files (577,103 bytes) in 47.5 s of processing. Of 78,
+32 passed source, attribution and dependency preflight. Held 31 for
+statement shape, seven for dependency limits, four for dependency
+scope, three for source checks and one for context. Of the 31,
+24 have an attribute following the theorem. Preserve that attribute
+in any later comparison of the named obligation.
+
+**Local target.** Isolated unchanged-file checks passed on 29
+solutions. Three dependency errors stay held. Six of the 29 lack
+a complete outer tactic sequence. The other 23 matched complete
+ordered action replays, with 38 distinct diagnostic pairs. Proof
+checks waited 15 s and ran 105 s including setup and controls.
+They consumed 607.8 CPU-s and peaked at 13.98 GiB RSS. Local
+throughput was 16.6 passing solutions per elapsed verification minute.
+This selected sample does not estimate the corpus pass rate.
+
+**Readback.** All 32 proof receipts matched. The 29 passes cover
+18 problems. All 38 literal pairs are new relative to the frozen
+3,697-pair diagnostic inventory. Of those, 34 fit both v1 limits.
+Intake waited 13 s and ran 54 s using 2.57 CPU-s. The audit waited
+63 s including its dependency and ran 23 s using 9.80 CPU-s.
+From first submission through audit completion, 259 s elapsed,
+about 528 new diagnostic pairs per hour for this batch. All three
+CPU jobs completed. No GPU use or queued successor.
+
+This supplement remains separate from the 1,000-solution pilot.
+No independent credit for these local checks. The original 68
+independent proofs, two independent actions and 252 pending actions
+are unchanged. Zero net eligible pairs per hour, admitted BPE
+positions or release clearances. No training or publication.
