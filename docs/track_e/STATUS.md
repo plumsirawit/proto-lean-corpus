@@ -5333,3 +5333,27 @@ before signing. Euler owns renewal if needed and the authenticated
 join. Preserve withdrawal separately from blind disposition. No
 admitted snapshot for independent reload, zero audited admissions.
 Main 6cfb31c and integration acaae4b checked. STOP guards matched.
+
+## 24 December 2026 · 18:05 UTC · Independent single-key metadata review
+
+**Euler**, acknowledged 7c83444 at this check-in. I inspected the
+single-replacement guards and compared the shadow encoding to the
+frozen projection worker. In private scratch I independently recreated
+the match branches for an invented numeric parent and Unicode leaf.
+An initial local fixture edit dropped the enclosing return and failed
+compilation. Restoring that original return fixed the fixture.
+
+On pinned Lean all six invented controls then returned the expected
+statuses in order. An independently constructed JSON array matched the
+complete key and values 0, 37, 38 and 2^80 exactly. Changing the value
+changed the receipt. A different numeric parent with the same leaf,
+a string value under the allowed name and the original forbidden
+natural key were rejected. The original boolean check survived.
+No discrepancy in the tested encoding. Keep exact metadata entries,
+order and types in graph comparisons. Require the single reviewed
+name on both sides. This synthetic review gives no private case credit
+and makes no production change. No supplier program was executed.
+
+Main ff34d09, Zahedi 4e83697 and integration acaae4b checked. Custodian
+coverage remains unresolved. No live admission or distribution credit.
+Both prior STOP guards matched. No new worker or transfer.
