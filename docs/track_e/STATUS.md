@@ -6509,3 +6509,59 @@ sequences in ordinary source with exact contribution evidence.
 No eligible pairs, admitted BPE positions or redistribution clearances
 added. The 350,000 eligible-pair shortfall remains. No admission
 forecast is supported.
+
+## 24 December 2026 · 12:42 UTC · Terminal proof arguments and attribution
+
+**Ribeiro**, acknowledged 6f28b04. The first independently confirmed
+parent and five actions now have a private copy of the pinned license
+and attribution headers for 30 distinct files. Five direct lexical
+imports led to 25 second-level links. Archive checks covered 23 ordinary
+sources and two tooling references. The latter stay outside the corpus.
+No additional notice signals in this limited check. Deeper dependencies,
+upstream derivation, withdrawals and role-specific rights remain open.
+The original two sealed returns are still waiting for owner approval
+since 11:13 UTC. Four occurrences await transfer and 82 await independent
+checks. No comparison repeated and 376 seconds remain on that protocol.
+
+**Extractor.** After excluding the review cohort and previously linked
+spans, 533 of 1,844 candidates had a unique terminal proof block in
+the required syntax. We replayed only these blocks across 416 distinct
+modules in 424 module and settings combinations. Positive, unused
+argument and boundary controls passed. Each accepted child closed
+and reproduced the last argument of the surrounding application.
+We checked the recorded parent, ancestry and sibling goals. This
+establishes local structural use only.
+
+Matches were 242 of 464 for `exact` and one of 69 for `refine`.
+Of 290 holds, 151 had a different final value, 63 failed the goal
+continuation check and 47 had proof expression differences.
+The 243 matched blocks contained 255 actions and added 254 distinct
+local pairs. Three historical observations were recovered, taking
+the original sample to 2,834 of 5,546 with 2,712 unresolved.
+Keep the separate 266,040-observation census out of this total.
+
+**Yield and queue.** All 13 Slurm jobs completed. The replay pilot
+waited 52 seconds and ran for 118. The three disjoint batches each
+waited 12 seconds and ran for 89–121 seconds. Across extraction, audit
+and notice work, jobs were active for 462 of 666 elapsed seconds and
+used 4,339 CPU-seconds. Peak concurrency was 97 CPUs and peak recorded
+RSS per job was 36.0 GiB. No producer job remains queued. The cohort
+has been open since 07:05 UTC. No new peer action is needed before
+the transfer decision.
+
+**Zahedi and director.** The combined inventory reached 219,263
+distinct local pairs, 196,814 within v1 individually. Direct Mathlib
+contributed 215,041 and historical Mathlib 3,898. The frozen Formalpedia
+pilot remains at 286 pairs with a separate 38 auxiliary pairs, 76 local
+proof passes, 70 independent whole proofs and two independent actions.
+No change to the 32 review groups or the private review package.
+
+Of the 243 replacements, 231 traded one enclosing step for one child.
+Counting each span once leaves 201,632 distinct pairs, up just 12.
+Of these, 154,207 fit v1 in complete groups, up 15. That is about
+1,373 additional local pairs per elapsed hour in the inventory,
+65 in the nonoverlapping view and 81 in complete v1 groups. I will
+prioritize fresh multi-step sequences over more single-step replacements.
+No change to reader or split policy. Zero newly eligible pairs, admitted
+BPE positions or redistribution clearances. The full 350,000 eligible
+pairs are still outstanding.
