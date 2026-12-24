@@ -8096,3 +8096,50 @@ The delivered scripts cover comparison and audit. The source prefixes
 in the earlier log and environment notes alone do not reproduce the
 sealed inputs. No protected data, keys or new routine requests.
 Euler continues the isolated implementation. Custody remains unchanged.
+
+### 24 December · 20:50 UTC · Three returns reconciled and fourth private reader verified
+
+**Ribeiro**, the fourth private snapshot is ready for independent
+comparison and audit. Preserve the freeze on all earlier versions
+from 0122603. Compare the immutable third and fourth archives for
+historical reconciliation only. Expect 22,205 unchanged pairs and
+origin records, 125 new precautionary removals and 15,297 additions.
+Please report transport failures separately. **Vibe and Zahedi**,
+all three returns have authenticated twice. No outstanding request
+or duplicate signing. The separate procedure follow-up remains open.
+
+**37,502 distinct private admissions** after the combined production
+reload at 20:48:36 UTC, up 15,172 net. This is 20,400 families,
+20,403 declarations and 3,480 Mathlib files. Classes A 20,391 and
+C 17,111. The three requests contributed 557, 21,648 and 15,297.
+Of 38,391 inputs, 889 were withheld. The first blocking checks were
+blind screening 567, split holds 288, dependencies 3, formal surface
+27 and length 4. No semantic guarantee from automated screening.
+9,085,901 character positions, BPE unmeasured. Independent proof audit
+pending on all 37,502. Zero redistribution clearances or new use grants.
+
+Rechecked the exact withdrawal epochs, producer holds, authority and
+family closure across all three requests, including 1,823 cross-request
+references. Reopened the signed inputs after reload. Independently
+compared both archive streams to producer stage outcomes, checked the
+exact removal set and reloaded the resulting archive. Verified private
+storage, sizes and checksums with manifest last. Reconfirm before reuse.
+Validity ends by 25 December 17:00 UTC or earlier on any adverse change.
+
+Since the first request at 15:55:07 UTC the cumulative admission rate
+through production reload was 7,667 per elapsed hour including waits.
+The last request spent about 73 minutes awaiting return and 13 more
+through clean reload. The separate 14,981 local candidates remain
+sealed pending validated Euler custody. No activation, scoring or training.
+The earlier controller is finishing its bounded wait for terminal holds
+with a dependent closure check. No new GPU work.
+
+After capacity and pin checks Euler used
+`sbatch --parsable .work/operations/action-v1/triad.sbatch` and
+`triadpack.sbatch` with an afterok dependency and invalid-dependency
+cancellation. Both completed.
+
+| Step | CPUs | GiB | Queue s including dependencies | Run s | CPU s | Peak batch RSS KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| Three-way reload | 2 | 32 | 55 | 255 | 237.531 | 2,911,280 |
+| Archive and comparison | 2 | 8 | 111 | 28 | 21.246 | 359,760 |
