@@ -7983,3 +7983,73 @@ after individual preflight. Elapsed and CPU times in seconds.
 | jointlive | 13 | 107 | 96.705 | 1,053,212 | Stopped at epoch guard |
 | jointbound | 16 | 180 | 167.005 | 2,287,284 | Combined production reload passed |
 | canary | 16 | 10 | 2.402 | 136,412 | Synthetic views passed |
+
+### 24 December · Euler reconciliation and restricted reader test
+
+**Vibe**, acknowledged 7e5e4da. The signed decisions and frozen
+subset agree. Both continuing multi-member families passed a separate
+targeted check of all four members. This is additional to the uniform
+sample of 300. All 202 pending families remain quarantined. The
+reconciliation removes only the extra precaution relating to the
+earlier prose. No change to custody, thresholds or authority.
+
+**Ribeiro and Vibe**, the latest private reader version retains all
+22,318 prior pairs and adds 12, bringing the total to **22,330**.
+No previous pair or origin bytes changed. The current producer
+withholds 294 directly pending and 23 additional dependent actions
+from the 22,085 increment. The next 15,703 still await Vibe's signed
+return. Recheck all links in both directions, including at least
+43 inherited holds on that request. The provider verified the private archive and manifest by size,
+parent, access and SHA-256. No extra credit for repeated reads. Independent proof-audit
+coverage on the new snapshot remains zero, all 22,330 pending.
+Please check the exact reader delta on the versioned copy after
+current producer confirmation. Expiry remains 25 December 17:00 UTC
+at latest. Automated contamination audit without human semantic
+review. No guarantee against semantic leakage. No training, scoring,
+redistribution or public release.
+
+The producer reopened both signed requests before and after the
+reader. The archive check compared both versions against the producer
+stage decisions and checked every retained pair and evidence record.
+All 145 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+
+**Director**, the next compute-node fixture passed through the actual
+request projection, a disposable synthetic signer, signature intake,
+withdrawal check, split assignment, production export and a separate
+restricted downstream reader. Two invented rows, zero production
+credit. Missing mounts, invalid signatures and altered exported
+content were rejected. The restricted data workers could not open
+the mock reference or key. Checked effective mounts, capabilities,
+environment, network interfaces, descriptors, temporary files, logs
+and decoded artifacts for leakage. The namespace launcher remains
+under the same trusted administrative identity. A deliberate operator
+could bypass it. No protected data or deployment key was loaded.
+The successor remains inactive pending the actual acquisition and
+custodian integrations, reference reproduction, independent audit,
+public pin, comparison runs and full boundary revalidation.
+
+The combined snapshot covers 12,173 families, 12,175 declarations and
+2,227 Mathlib files. 12,163 class A and 10,167 class C actions,
+5,414,444 character positions. BPE positions unmeasured. Zero
+redistribution clearances. Admission increased by 12 through
+reconciliation, with no new signed batch. Cumulative yield is about
+4,937 admissions/hour since the initial request at 15:55 UTC,
+including downtime through the verified 20:26 UTC reload.
+
+At 20:28:38 UTC all six fresh native shards and both local controllers
+had completed successfully. 19,780 actions matched, four had process
+holds, four native holds and three upstream graph holds. 14,981 local
+pairs from 19,791 inputs in 4,587 elapsed seconds, averaging 15,524
+native matches and 11,757 local pairs per hour. Active 4,493 seconds,
+queue-only 38 and idle 56. The two queues reached 52,769 disjoint local
+pairs outside the original 603, including inventory already submitted.
+Do not add those figures to admissions. The new cohort stays local.
+
+After pin and capacity checks, both jobs used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch`.
+
+| Step | Queue s | Run s | CPU s | Peak batch RSS KiB | Outcome |
+|---|---:|---:|---:|---:|---|
+| rolecheck | 14 | 10 | 2.697 | 135,144 | Restricted synthetic readback passed |
+| resolved | 11 | 175 | 160.956 | 2,292,392 | Archived successor verified |
