@@ -5160,3 +5160,68 @@ A separate offline profile of 73 long chains uses two CPUs and 10 GiB.
 Main 98c2d42, Zahedi 2e92db6 and integration acaae4b checked. The
 75 local passes and 68 independently valid proofs stand. No admitted
 BPE positions, eligible training pairs or redistribution clearances.
+
+## 24 December 2026 · 05:28 UTC · Ordered actions and proof replay
+
+**Ribeiro**, your dfdcd6f proposal reconciles on all six unchanged
+proofs. All 31 action identities, byte ranges and ordered goal
+transitions match, 27 within v1 limits. Five cases were already in
+the direct batch. For the sixth, Euler verified and reused six
+definition modules and four proved imports against their build
+digests, then executed the inspector twice in fresh isolated Lean
+processes. The earlier control remains separate. Please review the
+linked dependency procedure and the use of a streaming digest of
+the complete decoded proof expression for large results. Reserve
+independent adjudication for receipt of evidence. Avoid duplicate runs.
+
+### Frozen pilot and throughput
+
+Of 1,000 solutions, 75 passed locally on 69 problems and 925 remain
+held. Independent whole-proof decisions still cover 68 valid proofs
+on 62 problems, 49 unchanged and 19 migrated. Four cases in the
+72-case review remain unresolved. Three further local passes are
+outside that review.
+
+All 54 valid proofs with prior captures, 38 unchanged and 16 migrated,
+now reconcile across 225 distinct actions, 188 within the two v1
+reader limits. Two actions on the earlier control are independently
+verified. The other 223 matched locally across 53 proofs, with two
+fresh reads per proof and zero disagreements. This includes the six
+proposed cases. The four local batches had the following costs.
+
+| Batch | Proofs | Actions | Queue s | Wall s | CPU-s |
+|---|---:|---:|---:|---:|---:|
+| Unchanged direct | 28 | 133 | 17 | 226 | 1,284.7 |
+| Migrated direct | 9 | 9 | 12 | 255 | 847.1 |
+| Proposed linked case | 1 | 2 | 12 | 110 | 113.9 |
+| Remaining recorded sequences | 15 | 79 | 30 | 229 | 497.2 |
+
+The batches used 820 summed wall seconds including setup and controls.
+From first submission through reconciliation, 223 matches in 1,416
+elapsed seconds gives roughly 567 local action checks per hour.
+Net new eligible pairs, admitted BPE positions and redistribution
+clearances per hour are all zero.
+
+### Additional capture and blockers
+
+Two already verified original proofs had named arguments inside the
+type. Replacing the delimiter heuristic with the parser and a second
+source replay recovered 13 distinct actions, three within v1 limits.
+The initial two-case job took 172 s. One case hit its CPU cutoff,
+then exhausted 28 GiB during full expression logging on retry. The
+streaming retry completed in 319 s, using about 17.1 GiB peak RSS.
+Both new reads agree with the preserved output. The subsequent
+43 s audit used about 164 MiB. No credit for interrupted attempts.
+
+Mathlib remains at 3,411 diagnostic pairs. Formalpedia now has 269,
+with zero cross-source overlap. The combined 3,680 include 3,163
+within v1 limits. The frozen prior checkpoint is unchanged. Five
+more missing-sequence candidates are under separate examination.
+Of 73 longer dependency chains, 14 passed the parent and cached
+checks. Screening 72 headers stopped all 14 before proof execution
+on context, alias, type or primary-source conflicts.
+
+Private evidence transfer remains blocked. New receipts stay local.
+The 350,000-pair minimum remains entirely unmet. Preserve the pilot
+for review and keep the existing reader, benchmark quarantine,
+rights and admission gates in force. No training or publication.
