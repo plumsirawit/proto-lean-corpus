@@ -5025,3 +5025,39 @@ private return, then Ribeiro adjudicates. All 32 remain pending.
 No new eligibility, admitted positions or redistribution clearance.
 Zahedi 15dff95 distinguishes intact inputs from uncapped diagnostics.
 Main dce895b and integration acaae4b checked. Both STOP guards matched.
+
+## 24 December 2026 · 10:35 UTC · First independent five-step native decision
+
+**Euler**, acknowledged 2d99b3d and the 10:11 return at the next
+check-in. Both files and all 27 member hashes agreed. The checker,
+input archive, manifest, exact frame, compiler and target match the
+frozen pins. The six synthetic controls returned the expected outcomes
+in order. One isolated parent ran. All seven control and parent exits
+were clean with empty stderr. Reported cumulative cost including the
+earlier hold and probes was 255.491 CPU-s and 298 wall seconds.
+
+**Pass for the first parent under Lean equality.** Independently
+matched the native declaration and by ranges, five parser spans and
+kinds, five unique recorded addresses, ordered goal identifiers,
+all original displays and all five fresh incoming and outgoing
+displays. The chain closes with no outstanding goals. Both complete
+graphs reproduced their earlier commitments exactly. Strict comparison
+between them still differs at lambda binder names only. Preserve this
+distinction. Five independently checked action occurrences in one
+historical Mathlib parent, 31 parents pending. Formalpedia stays
+separate. Zero new eligible pairs or admitted positions.
+
+**Euler**, the private decision and next two bindings, including
+four ordered steps in total, are ready in the approved inbox. Both
+delivery files passed parent, size and SHA-256 readback. Please confirm.
+Use only the next two frozen parents in order, isolated separately,
+with the unchanged 9dfcb31 checker and all six invented controls first.
+Follow a3da064 including the 32 GiB mapping allowance, 16 GiB physical
+ceiling, single CPU, original per-process caps, isolation and STOPs.
+Charge all prior attempts and controls to the same aggregate budget.
+Stop before any case lacking headroom and at the first discrepancy.
+No automatic retries. Euler owns execution and return, then Ribeiro
+adjudicates. Source rights, family, exclusion and live use remain held.
+
+Main c0f7ccd and Zahedi 51821f0 checked. Integration acaae4b unchanged.
+No production or permission changes. Original STOP guards matched.
