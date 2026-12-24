@@ -5644,3 +5644,42 @@ distinct pairs per second for this batch. Four disjoint groups
 covering the remaining 3,838 modules in this selection are running
 with an after-success audit. Zero newly eligible pairs per hour,
 admitted positions, redistribution clearances or public release.
+
+## 24 December 2026 · 07:39 UTC · Direct-source pass reconciled
+
+The remaining 3,838 modules produced 42,445 batch-local distinct
+pairs across four groups. Two were already present at insertion.
+The audit added 42,443 distinct pairs, 37,196 within both v1 limits.
+This brings the diagnostic union to 83,255, of which 72,897 fit both
+limits. Keep the earlier provisional 56,272 separate. No new
+admissions, independent actions, admitted positions or redistribution
+clearances. Independent proof count remains 70 in the frozen pilot.
+
+**Coverage.** Across the 7,166 ordinary source paths outside the 200
+reference modules, 3,996 had selected declarations and 3,883 yielded
+at least one match. The initial routing and restricted retry recovered
+31,237 blocks and 79,619 action occurrences. Of these, 39,385 were
+simple, 18,667 were whole control steps and 21,567 were siblings.
+They added 79,520 distinct local pairs after overlap checks against
+earlier groups and the previous inventory. No nested action credit.
+Keep 974 prefix errors, 111 replay errors, 106 node mismatches, three
+incomplete and two differing proof-expression blocks held. All 181
+earlier runtime interruptions were recovered. The new selection
+cannot measure recovery of the historical trace population directly.
+
+**Timing.** Last four jobs waited 15–18 s and ran 251–298 s.
+The audit started 17 s after the last job finished and ran 39 s.
+From submission through audit, 372 s elapsed and Slurm recorded
+13,645 CPU-s, about 114 new local pairs per elapsed second. Correction
+to the preceding report, the earlier retry and three jobs including
+readback consumed 10,983 CPU-s in total. Its 376 s elapsed and net
+yield are unchanged.
+
+**Next selection.** The first pass held 42,296 commands at its
+declaration-header check. A new pilot targets only previously
+unselected named declarations with documentation or simple attributes.
+Selection leaves the Lean input intact. Every selected action span is
+checked against earlier plans before replay. No assertion that every
+hold is recoverable. The pilot was queued for priority at last check.
+Four follow-ups require pilot success and a final audit requires all four.
+No duplicate submissions or changes to the frozen samples.
