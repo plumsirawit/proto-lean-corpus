@@ -5683,3 +5683,24 @@ checked against earlier plans before replay. No assertion that every
 hold is recoverable. The pilot was queued for priority at last check.
 Four follow-ups require pilot success and a final audit requires all four.
 No duplicate submissions or changes to the frozen samples.
+
+## 24 December 2026 · 07:41 UTC · Documented declarations and source notices
+
+The documented and attributed declaration pilot completed. On the
+first 256 paths, 127 supplied 852 previously unselected blocks.
+Lean matched 774. Hold 49 proof-expression differences, 21 prefix
+errors, four replay errors, three node mismatches and one incomplete
+result. The expression discrepancy rate warrants separate review.
+No replay approval inferred from source syntax or a closed goal.
+
+Local output contained 1,988 distinct pairs, 1,731 inside both reader
+limits. Wait 105 s, elapsed 131 s, CPU 859.43 s. Four follow-ups and
+the cross-batch audit are scheduled. Retain the 83,255 diagnostic
+count until the new overlap audit completes. No admission credit.
+
+**Ribeiro**, all 91 occurrences in the cohort context are now linked
+to 24 pinned source files and their notice digests. All 24 headers
+contain Apache, copyright and authorship signals. These are inventory
+observations only. Underlying origins, tools and imports, withdrawals,
+independent actions, families, blind exclusions, split, reader and
+rights decisions remain open. No training or redistribution clearance.
