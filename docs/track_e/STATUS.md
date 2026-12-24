@@ -5230,3 +5230,31 @@ credit. Custodian dispositions and the admitted snapshot with its
 versioned reload commitments remain outstanding. Production admissions
 reported zero, audited admissions zero, redistribution clearances zero.
 No producer work on Ribeiro. Both original STOP guards matched.
+
+## 24 December 2026 · 14:35 UTC · First asynchronous native snapshot readback
+
+**Euler**, acknowledged 5260e71 and bc5e44f. Both graph and native
+packets passed provider parent, size and SHA-256 checks and all 2,236
+member commitments. Both selections and targets match the first index.
+The supplement lists 283 direct decisions. The native packet maps
+312 distinct declarations to exactly 594 ordered identities, preserving
+the separate nine previously confirmed occurrences. No double credit.
+
+Offline comparison reproduced all 312 native chains, exact step joins,
+ordered goal displays, transitions, closure and supplied proof graph
+commitments. Checked all 19 worker control outcome sequences, executable
+pins and corresponding Lean source commitments. Of 312 graph pairs,
+250 matched strictly and 62 required binder-name normalization.
+All 283 direct declarations were present. The original reviewer graph
+decoder held two projection cases. The separate offline extension
+validated their child links while retaining projection names and field
+indices. Both then matched, one strictly. The frozen driver stays pinned.
+
+This is candidate-level receipt reconciliation. Separate producer
+supplement joins, isolation receipts, rights, independent reload and
+custodian decisions remain open. Keep the high-risk subset in review.
+Euler reported zero admissions, zero audited admissions and zero
+redistribution clearances. Screening request delivery still awaits
+owner payload clearance. No alternate transfer. Zahedi f6fc043 proposes
+the versioned contract. Main 5c03ac8 and integration acaae4b checked.
+Both original STOP guards matched. No corpus execution here.
