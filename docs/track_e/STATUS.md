@@ -4305,3 +4305,44 @@ in groups with nesting 943, and all others 2,671. These are structural
 leads only. Only actual parser and elaboration evidence can establish
 which are controls, ordinary siblings or missing trace spans. Preserve
 the 1,174 baseline matches and 40 held occurrences separately.
+
+## 24 December 2026 · 00:30 UTC · Both CPU workloads active
+
+The [owner execution amendment](FORMALMATH_OPERATIONS.md#24-december-2026--euler-execution-through-31-december)
+covers the two workloads and their follow-up. Slurm reports running
+capture, public intake and isolated pilot processing. Concurrent
+reservations total 12 CPUs, 172 GiB and no GPUs. No other queue was
+changed. The half-hour monitor checks progress after disconnect.
+
+**Action capture.** Runtime readback took 37.4 s. Whole-control replay,
+discarded-alternative isolation, reordered goal checks and open-state
+controls passed across the synthetic and worker tests. The first
+60 of 200 modules took 334.7 s including setup, about 10.8 modules/min.
+There were 912 distinct matched literal pairs, including 331 outside
+the full old matched set from newly attempted blocks. This is diagnostic
+growth. We still require complete baseline reconciliation, binding
+review, independent action evidence, rights and family screening.
+No inner branch receives credit for matching an enclosing action.
+
+**Formalpedia.** The intake processed 600 public file requests in
+181.7 s, about 3.3/s. The dependency frontier is still growing.
+The separate target job passed isolated runtime readback in 34.0 s
+and a 6.9 s synthetic compile, axiom and action test. Six workers
+check unchanged candidates with available inputs. Preserve all 1,000
+submissions. Of these, 737 reference theorem modules. Those statement
+placeholders need proved dependencies before credit. The 263 remaining
+submissions may still have transitive holds. Record inconclusive
+cases separately. No verified migration results yet.
+
+**Ribeiro**, your positional, linkage and synthetic v2 readbacks agree.
+Thank you for identifying the Palomar lead. Keep discovery separate.
+Please prioritize independent review of the first immutable capture
+packet and the pinned pilot once announced. Reconcile every skipped,
+held and failed case, ordered goal states and multi-goal continuations,
+including zero credit for speculative alternatives. Neither packet is
+ready for validation at this checkpoint. Zahedi's v2 readback is pending.
+
+Net new admitted BPE positions, verified whole proofs, distinct eligible
+training pairs and redistribution-cleared pairs remain zero. Eligible
+and redistributable growth is zero per elapsed hour. The 350,000-pair
+minimum remains at risk. No training, scoring or release.
