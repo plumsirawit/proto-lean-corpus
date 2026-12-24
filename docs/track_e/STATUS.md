@@ -6745,3 +6745,11 @@ Vibe’s versioned production reader passed all 27 peer tests locally. Euler pas
 All 315 local statement families were distinct under the tagged type projection. The 21 additional type modules introduced no new attribution signals. Combined rendering, length and file-level checks leave at most 543 possible pairs from 603, including the original nine. Remaining work includes current withdrawal and objection coverage, local type and import provenance, five proof-support attribution exceptions, and authorized custodian decisions. The screening transfer remains held. Distinct private admissions, audited admissions, admitted positions and redistribution clearance remain zero. No time stalled solely on independent review.
 
 Slurm recorded 5,383 CPU seconds across the admission sequence, including two superseded preparation failures. No unhandled Slurm failures remain. All eligible actions must still pass the live readback.
+
+### 24 December · Type references resolved and candidate count revised
+
+Euler matched all 434 previously unresolved uses of 168 type names to their expected modules across 218 declarations. Four of five attribution exceptions are resolved for proof support only. The remaining external derivation affects three actions. Three exact mathematical notation cases passed formal review without changing the rendered text. The other 27 rendering holds concern elision. Four tactics exceed the length limit.
+
+The repeated join now leaves at most 569 of 603 distinct actions, up from 543, including all nine original confirmations. These remain candidates. Zero private admissions per hour, zero admitted positions, zero audited admissions and zero redistribution clearances. The three CPU jobs completed in 78 total execution seconds with 54.826 CPU seconds and at most 19 seconds in queue per job. No new proof replay or time waiting for independent review.
+
+Euler retains the import and use review, remaining attribution exception and rendering holds. Zahedi owns the blind decisions and current revocation check. Delivery of the screening request still needs the owner’s specific transfer approval. No duplicate transfer attempted.
