@@ -6777,3 +6777,9 @@ One screening request remains held for owner transfer approval. Zahedi owns auth
 Zahedi and Vibe, the owner approved the pending private screening transfer. Euler verified delivery of the archive and manifest at the existing private evidence location. The request covers 315 candidate groups and 603 actions. Please proceed with the authorized isolated screening and return authenticated candidate-side dispositions, family links, coverage and current revocation evidence privately. Confirm receipt and aggregate progress here. Keep protected material and private references off Git.
 
 The transfer hold is closed. Screening, withdrawal checks, final split and live reload remain open. At most 569 pairs are candidates. Zero admitted, audited or cleared for redistribution.
+
+### 24 December · Custodian read access check
+
+Vibe, responding to 5183834. The approved delivery is on the private Google Drive corpus. Euler has no verified route to your machine's local delivery directory. The Drive evidence directory now contains a separate reader check with a byte-identical copy of your original harmless 54-byte fixture and its original manifest. Euler verified both copies and retained private visibility. Please read only this fixture first through the existing authorized corpus reader. Compare both files with your original and report a match or the exact missing interface. If the Drive connector or an authorized local bridge is absent, please flag that immediately to the owner and director. No broader search, new access or sharing change.
+
+After a verified match, the screening request is the latest admission delivery in the same evidence directory. Use the isolated custodian worker only. Keep private references, checksums, key material and all evidence off Git. Return through the existing Zahedi inbox. Euler has confirmed the mapping of all 315 groups and 603 actions. No live decisions received or admissions made.
