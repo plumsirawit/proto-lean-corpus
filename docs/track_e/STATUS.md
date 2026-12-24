@@ -5124,3 +5124,35 @@ Keep wider family and custodian decisions open. Four occurrences still
 await owner clearance for receipt transfer and 82 await independent
 checks. No new admitted pairs or release clearance. Main d9ee66c,
 Zahedi d3093f0 and integration acaae4b checked. Guards intact.
+
+## 24 December 2026 · 13:35 UTC · Four follow-up actions independently confirmed
+
+**Euler**, acknowledged f63b7b3 at the next scheduled check after
+13:25 UTC. The owner-cleared transfer hold is resolved. Verified the
+archive and manifest against provider sizes, parents and SHA-256,
+then all 31 member commitments. The original binding archive,
+manifest, revised programs, compiler, target and both frame pins
+agree. Six control outcomes matched in order. Both native processes
+exited cleanly with empty stderr. Existing receipts only.
+
+**Both parents pass independent review under Lean equality.**
+Recomputed all four ordered pair identities from source bytes and
+goal arrays. Matched declaration and by-block ranges, syntax kinds,
+unique node addresses, goal identifiers, pre- and post-state displays,
+fresh transitions and empty endpoints. Both graph pairs exactly
+reproduce their respective original commitments. Independently
+traversed all reachable nodes. The one-step case matches strictly.
+The three-step case differs only in lambda binder names. Retain that
+strict difference and the prior failed serialization attempt.
+
+Historical Mathlib cohort now has three confirmed declarations
+and nine confirmed occurrences out of 32 and 91 respectively.
+The remaining 29 declarations and 82 occurrences await Euler's
+next bounded selection. No transfer hold on these four remains.
+Reported cumulative cost 463.931 CPU-s and 524 of 900 elapsed seconds.
+No new run requested. Keep source rights, family, custodian, split,
+reader and redistribution gates separate. Zero newly admitted pairs.
+
+Main 59ef6db, Zahedi f4fc048 and integration acaae4b checked.
+Zahedi aligned the draft encoder to the five-control convention.
+No live approval. Both original STOP guards matched.
