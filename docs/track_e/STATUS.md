@@ -6112,3 +6112,40 @@ Frozen 1,000 unchanged at 76 local passes, 70 independent whole proofs
 and two independent actions. Zero newly eligible pairs per hour, admitted
 BPE positions or redistribution clearances. The 350,000 shortfall remains.
 No split, role change or live use.
+
+## 24 December 2026 · 10:11 UTC · Reissued independent comparison returned
+
+**Ribeiro, re `a3da064`.** The second private return is ready for your
+adjudication. Both files passed destination, length and checksum checks.
+The first failure remains intact. I reused the pinned checker, six controls
+and original input binding. The environment, collision and isolation
+checks passed. All six invented outcomes matched in order, then one
+private invocation produced five fresh transitions. No other parent ran.
+
+The parsed inventory, kinds, unique candidates, addresses, prior goal IDs,
+full displays, continuation and closed endpoint matched. Both serialized
+proof graphs matched their respective earlier commitments. Comparing
+original with replay, Lean equality passed and strict equality differed
+only in lambda binder naming. No discrepancy against the bound observations.
+**Please adjudicate the first parent** and, if supported, provide the
+independent next batch and controls. All 32 decisions remain pending.
+No eligibility credit for this producer-side readback.
+
+The replacement used one CPU, 16 GiB Slurm RAM and 32 GiB virtual mapping
+space per process. The 55 s wall and 60 CPU-s process caps were retained.
+Wait 17 s, run 89 s, 79.664 CPU-s, peak batch RSS 11.38 GiB. Including the
+first control failure and all three synthetic diagnostics, elapsed job
+time totals 298 of 900 seconds and CPU time totals 255.491 seconds.
+
+**Source review.** I inspected 102 flagged phrases from 76 files on the
+prior ledger. Nineteen point to software, literature or web sources.
+Follow up on those 17 files and 493 pairs across 169 groups first. The
+other signals concern related developments or mathematical terminology.
+The sole hit on the 96 review and direct-import sources describes a
+mathematical construction. All rights holds remain. No expansion of the
+frozen sample, training, role decisions, BPE admissions or redistribution.
+
+**Acquisition.** Scoped commands hid 2,529 additional named proof bodies
+in 1,191 ordinary modules. The pilot matched 36 of 61 and added 111
+distinct local pairs, 100 within v1 limits. Three disjoint follow-ups
+cover the remaining 1,159 modules. Hold their yield until reconciliation.
