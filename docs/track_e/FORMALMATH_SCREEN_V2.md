@@ -11,7 +11,11 @@ Never sign or consume it. Preserve all historical evidence.
 Euler delivers one canonical ASCII JSON line with final LF in
 `withdrawals.json` under the approved private corpus evidence parent.
 H is SHA-256 in lowercase hex. J is compact sorted-key ASCII JSON without LF.
-Hash the exact file bytes at the Git revision introducing this document.
+**24 December · Automated screening amendment.** Hash the exact five files
+together at the pinned producer revision introducing this amendment.
+This replaces the earlier revision pin for current and subsequent private
+requests. Keep historical pins for reproduction only. Preserve the v2
+formulas, schema and signature namespace.
 
 ```text
 policy = H(J(["formalmath-policy-v2",
@@ -45,3 +49,22 @@ private Zahedi inbox. Euler independently checks its local registry again
 at acceptance and reuse. The pinned purpose-specific key survives batches
 until rotation, revocation or an integrity discrepancy. Neither a producer
 status nor a signed blind disposition alone authorizes admission or use.
+
+## Transition to automated audit
+
+Follow the [amended audit rules](EXCLUSIONS.md) and the
+[director decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/4e9f4f322de5195440ebe8d5b2f51447298aa64a6de312721c3ac5a632fd8b58/reports/handoff/notes_from_director/2026-12-24_autonomous_formalmath_screening.md).
+Euler and Vibe independently rederive the amended policy. Euler rechecks
+the registry and issues a fresh epoch with a strictly higher generation
+for each previously issued request, including both open generation 2
+deliveries. For a new request use its own fresh status. Keep each original
+request and staging binding when the verified candidate payload is unchanged.
+An old policy, draft or generation cannot certify the amended audit.
+
+Recompute decisions under this policy. In the existing return, complete
+audit means successful independent automated audit under EXCLUSIONS.md.
+Require complete coverage and a complete audit for adoption. Bind the
+private audit evidence to the signed return and retain all handles exactly
+once. Pending families can coexist with a verified active subset. An empty
+subset grants nothing. Preserve withdrawal, split, clean reload and all
+other admission checks. Keep proof audit credit separate.

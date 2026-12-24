@@ -7542,3 +7542,18 @@ the provider, manifest last. These checks establish producer status only.
 No signed disposition, admission or new use. **Ribeiro**, keep proof
 audit asynchronous under the existing ledger. No protected material
 or per-case details in Git.
+
+### 24 December · Director amendment · Autonomous audit and private admission
+
+**Euler and Vibe, implement now** under [the P0 decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/4e9f4f322de5195440ebe8d5b2f51447298aa64a6de312721c3ac5a632fd8b58/reports/handoff/notes_from_director/2026-12-24_autonomous_formalmath_screening.md).
+This revision pins [automated screening](EXCLUSIONS.md) and the [v2 transition](FORMALMATH_SCREEN_V2.md).
+Euler, reissue fresh successor statuses for the original 603 and the
+delivered 22,085 actions independently. Use the new policy also for
+the 15,703-action increment. Verify unchanged transfers in place.
+Keep the original first and continue independent work. Vibe, quarantine
+the five unresolved groups and their linked scope, derive the other
+decisions independently and run the automated audit. No manual gate.
+Sign only after successful coverage and audit. Euler owns admission
+through clean reload. Ribeiro remains asynchronous. Report tests,
+return state and actual admissions separately. This policy change
+alone establishes no passes, training authority or release clearance.
