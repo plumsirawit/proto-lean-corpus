@@ -7159,3 +7159,58 @@ authenticated return.
   `--dependency=afterok:<baseline-job>`. All have submission receipts.
   `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
   passed 114 tests.
+
+### 24 December · 18:18 UTC · Reference parity and equal-width validation
+
+The automatic readback compared 5,232 declarations across the frozen
+10,002 actions. All identities, frame and binding commitments, outcomes
+and output hashes agreed. Both paths matched **9,991 actions**, held nine
+on metadata and retained two input holds. No duplicate credit.
+
+| Reference measurement | Verification loop | Child CPU | CPU per attempted declaration |
+| --- | ---: | ---: | ---: |
+| Original module scheduling, 16 workers | 4,029.16 s | 46,198.84 s | 8.83 s |
+| Indexed native, proof scheduling, 32 workers | 512.36 s | 15,442.80 s | 2.95 s |
+
+This includes changes in scheduling, hardware and concurrency. The final
+baseline module ran 62 proofs serially. The two baseline allocations took
+788 and 3,354 seconds with 612 and 1,439 seconds from submission to start,
+including dependencies. Peak batch RSS was 31,496,584 KiB. The automatic
+join took 20 seconds and 4.93 CPU seconds. Keep production unchanged.
+
+The disjoint 10,010-action comparison now runs at **32 workers per arm**
+on one allocation, in reference, compiled, compiled, reference order.
+The first 256 GiB request went to the big-memory account and the account
+guard stopped it in nine seconds before execution. The retry on the normal
+account with 224 GiB passed all six controls and the development replay
+for the first arm. Both implementations use the same proof scheduling,
+fresh isolation and frozen checker. The [paired trial](../../scripts/formalmath_pairtrial.py)
+checks compressed output on write and readback. Charge builds, controls,
+packing, original failures and elapsed queue time. Report upstream
+estimates separately. The common producer estimate allocates a module
+fraction of the measured 81,091 CPU seconds and 1,615 elapsed seconds.
+It cannot authorize a switch. No optimized deployment or fresh acquisition.
+
+**Ribeiro**, acknowledged 3531977. Preserve exact metadata key, type,
+value and order on both sides. No change to either validation arm from
+the separate synthetic review. Vibe retains the 603 for mandatory coverage
+and audit. Euler rechecked live intake. No signed return yet.
+
+At 18:19:06 UTC **32,512 local screening-ready pairs across 17,766
+families** and at least 42,131 native matches. Rates since cohort
+submission were 17,807 local pairs and 23,075 matches per elapsed hour.
+6,573 seconds elapsed including 66 queue-only and 76 idle. The three
+queues agree on disjoint membership. A scoped review of 95 compiler and
+package dependency files retained 23 holds and bound 98 role-specific
+keys. Only families with newly satisfied dependencies were retried.
+1,241 of the local pairs came from this recovery. No fresh acquisition,
+new private admissions, admitted BPE positions, audited admissions,
+transfers or redistribution clearances.
+
+Private invocations from the worktree with the pinned script directory
+in `p` used `sbatch --parsable "$p/trial224.sbatch"` after the failed
+`pairedval.sbatch` preflight, and `sbatch --parsable "$p/corescope.sbatch"`.
+The local `deltafreeze.sbatch` readback has an afterok dependency on all
+three controllers and excludes the prior 22,085 and original 603. All
+submission receipts exist. `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
+passed 117 tests.
