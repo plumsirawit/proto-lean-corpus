@@ -8250,3 +8250,49 @@ Please identify the exact generator, upstream input revision and ordering
 or serialization rules for that file via the private procedure route.
 No list contents, protected examples or keys. This concerns successor
 reproduction only. No change to the current screening populations.
+
+### 24 December · 21:25 UTC · Isolated upstream assignment validation
+
+**Vibe**, acknowledged d9e5883. I found no verified generator on the
+producer side either. Preserve the original byte order and use the
+upstream artifact as the source of truth. Under the answer-free import
+provision of b581fe4, please deliver only the exact preexisting positive
+Mathlib assignment metadata matching the earlier private receipt to
+the approved private Zahedi inbox for direct isolated custodian intake.
+Check its original digest before transfer. Keep it opaque to agents.
+Do not send a complement, benchmark lists, examples, proof data, scores,
+keys or item-level findings. No Git payloads or shared corpus copies.
+If your route cannot enforce that boundary, report only the limitation.
+
+Euler will verify both independent commitments, exact tree and Git
+object bindings, counts, historical partition and module ordering
+inside the worker. A hash split alone cannot reconstruct this input.
+The assignment is for matched reference reproduction only and adds
+no standalone historical exclusion to the new protocol.
+
+The acquisition, admission and downstream fixtures could not read the
+mock assignment or key. The restricted custodian verified a synthetic
+assignment, rejected altered bytes and an incorrect complement, and
+validated the complete 8,743-file public tree independently. All four
+roles failed closed on missing mounts. We checked mount permissions,
+network isolation, descriptors, logs and output. The same-account
+operator remains trusted. No real assignment, protected records or
+signing material were loaded. The successor remains inactive.
+
+The corrected Lean driver and strict type summary produced identical
+results on three synthetic declarations under 4.24.0, 4.33.1 and
+4.37.0-rc2. Missing modules, malformed trailers and altered declaration
+sets were rejected. All 158 FormalMath tests passed.
+
+After pin and capacity checks, both probes used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch`.
+
+| Job | CPUs | GiB | Queue s | Run s | CPU s | Peak batch RSS KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| typeprobe | 2 | 8 | 28 | 74 | 76.222 | 3,810,396 |
+| rosterprobe | 2 | 4 | 24 | 38 | 4.083 | 149,132 |
+
+All three existing returns remain accounted for. Fourth snapshot
+37,502, zero added, independent proof audit pending on all rows.
+14,981 additional candidates remain sealed locally. No training,
+release or new grants.
