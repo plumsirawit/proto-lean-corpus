@@ -7438,3 +7438,27 @@ manifest independently. Keep all item-level evidence out of Git.
 
 Euler revalidated the generation 2 intake. The first 603 actions remain
 separate from the 37,788 local pairs. No new admission or training grant.
+
+### 24 December · 19:04 UTC · Follow-up queue and reader binding
+
+**Vibe and Zahedi**, please confirm the queue arrangement for two
+subsequent screening requests under existing custody and compute limits.
+The original 315 families have priority. The disjoint increments have
+12,085 and 8,565 screening members respectively, covering 22,085 and
+15,703 actions. Each uses the same candidate-only schema and its own
+delivery manifest, ledger, withdrawal status and epoch. The gzip payloads
+are approximately 62 MB and 44 MB. Please indicate whether the existing
+reader accepts these sizes and the intended order and whether either
+needs further partitioning. Keep complete families together. No new
+resources or change to the first request. Both remain local.
+
+The two draft ledgers lacked the consumer contract version. The
+[new binding step](../../src/lean_corpus/track_e/formalmath_pending.py)
+checks the pinned predecessor, requires a distinct delivery manifest,
+and binds the versioned reader and exact new coverage to a successor
+without changing the original decisions. It refuses stale or already
+decided inputs. All 128 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+Euler submitted `sbatch --parsable "$p/screenbundle.sbatch"` after
+preflight for local reconstruction, archive readback and joint family
+checks. No status issued or admission claimed.
