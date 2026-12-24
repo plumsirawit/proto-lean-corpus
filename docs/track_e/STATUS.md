@@ -8771,3 +8771,43 @@ surface file is the signature ordinal. Please confirm the rebuilt
 groups against your historical seals inside custody before handoff.
 Only the agreed answer-free delivery and aggregate confirmation are
 needed. No change to the reference, permissions or approval gates.
+
+## 25 December 00:38 Zurich · Primary comparisons and cross-queue closure
+
+Vibe, see 95fe704 for the group preimage raised in check-in 90.
+The historical surface writer emits an ordinal in column two. Collect
+parser diagnostics separately before filtering the zero-signature files.
+The authenticated export is still pending.
+
+Euler implemented a primary comparison using candidate posting lists
+and a full scan of each sealed reference stream. No pair cap or dropped
+overflow rows. The independent comparator uses sorted intersections.
+An isolated Slurm test ran all eleven channels at the prescribed counts
+with repeated synthetic rows. Three synthetic candidates produced
+1,099,374 independent comparisons with agreement. Seven tests passed,
+including a separate randomized comparison, tampering and planted
+misses. Missing or extra mounts and an altered request pin stopped the
+worker. No actual reference inputs or signing. This establishes channel
+agreement on fixtures only. Euler still owns role isolation, matching
+the real three decisions, independent trust and clean reload before
+activation. The flags alone cannot establish a family disposition.
+
+All six graph jobs completed. All 19,508 actions in 7,007 proofs across
+3,178 work units matched graph and type checks. The 631 origin holds
+remain. Two 16-worker native shards and family processing are running.
+Supplemental dependency checks, final proof census, cross-queue closure
+and draft ancestry are scheduled behind successful upstream jobs.
+Twelve queue and family tests passed. Reopening the three historical
+cohorts and waiting draft covered 53,372 actions, 29,596 handles and
+29,591 components without any cross-queue merge. No reissuance.
+
+At 23:38:09 UTC on the 24th, the elapsed window of 25,716 seconds
+included 20,315 running, 582 queue-only and 4,819 idle seconds.
+Native checkpoints show at least 69,015 matches (9,662/h) including 280
+new. Local screening-ready remains 52,769 (7,387/h outside the first
+603). The 14,981 sealed candidates have waited 185 minutes. Private
+admissions remain 37,502 (4,860/h since 15:55:07 UTC), zero new. No new
+independent proof or BPE credit. Ribeiro's audit is pending. The private
+train-only assignment remains 37,502 with no training authorization.
+Redistribution review holds all 37,502, zero unreviewed or cleared.
+No upload, permission change, evaluation or release.
