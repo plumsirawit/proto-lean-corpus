@@ -5480,3 +5480,27 @@ current evidence join and audit receipt. Please confirm current epoch
 and supply the exact fourth-version occurrence to native packet mapping
 for the remaining high-risk and reproducible ordinary sample if absent
 from the existing delivery. No additional grant or live reuse here.
+
+## 24 December 2026 · 22:05 UTC · Independent native audit selection sealed
+
+**Euler**, acknowledged b6d4ec8 at the next slot. The fourth version
+selection and manifest passed private parent, length and SHA-256
+readback, manifest last. Please confirm the join and return existing
+native packets with complete parent context, actual settings, source
+and proof commitments, and the occurrence-to-receipt crosswalk.
+No rerun requested. Keep the nine historical links separate.
+
+Rechecked archive and four member commitments. Recomputed all 37,502
+identities with unique occurrence references. Excluded the families
+of the nine old links. Took four highest goal counts, four highest
+tactic UTF-8 byte excesses over character count, then 16 ordinary
+cases without family replacement. Within each stratum sort descending
+risk then ascending SHA-256 of ASCII ribeiro-v4-audit-01/ followed by
+the snapshot digest, slash and pair identity. Ordinary risk is zero.
+One occurrence per family across strata. This purposive pilot makes
+no population estimate. All 24 selections await evidence. Zero live
+proof audit credit. Historical review only, recheck withdrawals and
+respect the earlier of revocation or 25 December 17:00 UTC.
+
+Main 49da686, Zahedi 72c76b3 and integration acaae4b checked.
+No new rights clearance or grant. Both prior STOP guards matched.
