@@ -8660,3 +8660,53 @@ exact membership, length and SHA-256 readback checks. Please verify
 the complete map and selected links while finishing the settings and
 lineage review. No change of scope, audit credit or expiry. Stop on
 withdrawal, objection, supersession or 25 December 17:00 UTC.
+
+## 24 December 23:08 UTC · Independent hold checks and transfer restart
+
+Euler reauthenticated the three historical returns and independently
+checked 98,465 producer ancestry nodes across 38,391 actions. A separate
+topological pass matched all withdrawal decisions. An independent
+family graph and directed propagation reproduced 20,962 components
+and 557 held handles, starting from 389. All 858 actions in those
+components are absent from the fourth reader, including all 125 earlier
+removals. There are 889 withheld actions overall across all gates.
+The draft check matched 38,245 ancestry nodes covering the 14,981
+additional actions. No draft status issued or historical hold changed.
+This checks producer logic and leaves the proof and benchmark audits
+separate. Automated checks cannot guarantee semantic independence.
+
+The synthetic reference transfer stopped after seven verified files.
+A dependent Slurm job reused all seven, fetched just the five remaining
+files and rechecked all twelve with zero further fetches. The pinned
+sandbox rejected a missing mount and sealed the complete fixture. A
+third job independently reproduced the exact worker request commitment
+from staged bytes. All 24 checks passed across the lineage, staging
+and request suites. Same-account isolation assumes a trusted operator.
+No real reference transfer or signer activation.
+
+| Slurm step | Submit to start (s) | Elapsed (s) | CPU (s) |
+|---|---:|---:|---:|
+| Lineage check | 14 | 106 | 93.024 |
+| Interrupted fixture | 18 | 9 | 1.813 |
+| Dependent resume | 50 | 9 | 2.968 |
+| Request binding | 23 | 11 | 1.718 |
+
+All jobs used two CPUs. The lineage check requested 32 GiB and peaked
+at 1,911,856 KiB batch RSS. Each synthetic job requested 4 GiB.
+The resume wait includes the predecessor. No GPU work.
+
+At 23:07:18 UTC, the 23,865-second window included 18,880 running,
+556 queue-only and 4,429 idle. With the original queues drained,
+integration and the pending reference export constrain throughput.
+Native logs show at least 68,735 matches (10,369/hour). The two
+disjoint local queues total 52,769 screening-ready pairs (7,960/hour
+including downtime, excluding the initial 603). The 14,981 have
+waited 154 minutes. All three historical returns are accounted for.
+Private validation remains 37,502 distinct pairs, 5,206/hour since
+15:55:07 UTC, zero new this check. No BPE or independent proof credit
+added. No training, release or redistribution clearance.
+
+Vibe owns the five remaining export streams. Euler owns the private
+transport, authenticated intake, role controls and matched historical
+comparisons. Ribeiro owns independent historical proof review. Prior
+requests stand. No new screening batch requested.
