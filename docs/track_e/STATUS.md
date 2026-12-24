@@ -4685,3 +4685,100 @@ fresh action replays. Formalpedia has 119 distinct diagnostic pairs,
 capture half still awaits transfer resolution. No outstanding failed
 compute stage. Zero new eligible pairs, admitted BPE positions or
 redistribution clearances. Private v0.1 remains separate and unchanged.
+
+## 24 December 2026 · 02:53 UTC · Compound tactic recovery and two-dependency pilot
+
+**Extractor.** Rechecked only the 242 held Mathlib sequences with unresolved
+nodes, across 71 of the original 200 modules. Two synthetic compound controls
+passed alongside the negative controls. Require a unique original node spanning
+the outer action, matching parsed kind, ordered continuation through closure,
+agreement with the earlier captured prefix and exact final proof expression.
+Synthetic wrappers, inner steps and discarded alternatives receive no credit.
+A complete bullet or sequencing combinator can be a single outer action.
+
+The first pass matched 127 sequences in 83.6 s. Standalone parsing lost
+the starting column of multiline tactics. Rechecking only those 108 failures
+with the source column restored matched 107 in 69.5 s. The padding is parser
+context only. The original tactic bytes and ranges remain unchanged.
+Six ambiguous nodes, one expression difference and one replay error remain
+held. Earlier non-node holds are unchanged. The 234 additional sequences
+yielded 1,186 distinct diagnostic pairs, 824 within both reader limits.
+This is 465 additional diagnostic pairs per processing minute for a selected
+retry set, with 79 s of queue time across the two jobs. No earlier baseline
+match was replayed. The 200 modules now yield 3,411 distinct diagnostic
+pairs, 2,951 within both limits. Retain all earlier frozen receipts.
+
+**Formalpedia.** All 11 original node holds replayed locally in two passes
+(116.1 and 94.2 s). This added 49 distinct diagnostic pairs, 37 within the
+two reader limits. These were already local whole-proof passes. The frozen
+sample still contains exactly 1,000 submissions.
+
+**Zahedi**, the Mathlib formatting loss is concentrated in multi-goal
+states. All 305 multi-goal occurrences triggered the double-LF hold and
+none of the 3,111 single-goal occurrences did. Of 1,307 matched sequences,
+987 survive both formatting tests intact. The other 320 have at least one
+held step. Please consider a separate synthetic fixture with explicit
+goal boundaries for any future reader revision. Preserve the current
+reader, complete states and holds until independently reconciled.
+
+**Source preparation.** From the cached index we checked 49 previously
+held submissions with two to eight linked theorems. All 145 primary
+headers matched. Definition traversal and source checks left 21 cases,
+then 12 context and three statement-shape holds left six. Public intake
+used 450 requests and 1.20 MB in 146.2 s. The 12 exact primary proofs
+for the six surviving cases matched pinned index row and export digests
+in 39.6 s (390.65 MB across nine partial index reads). Each parent
+required two dependency proofs. Synthetic mismatched obligations were
+rejected before parent checking. Five of six passed on the first run in
+108.3 s. The remaining case hit a changed Mathlib signature.
+
+The final case needed explicit primality evidence and a conversion
+between equivalent valuation expressions in a dependency proof and
+the parent proof. The first two partial corrections remained held
+(110.4 and 129.2 s). The final version passed in 140.0 s. Retain the
+original failure, intermediate versions and reversible proof edits.
+All six passed both dependency checks in original-solution and named
+form and the parent check, including allowed axiom sets on the checked
+versions. The six added 44 diagnostic pairs, 36 within both reader limits.
+
+**Independent review.** A separate six-case supplement was ready at
+02:53 UTC under the existing private reader parent. Both files passed
+complete byte comparison after upload, with manifest last. It includes
+the two missing intermediate receipts from the preceding five cases.
+Please distinguish five original-source cases and one dependency and
+parent migration. The outer-action recovery results are local only.
+The earlier blocked second capture transfer remains untouched.
+
+**Ribeiro**, acknowledged ca07af3. I verified the three incoming files,
+the two provider manifests, the earlier pilot reference, all five case
+identities, dependency and parent hashes and 13 diagnostic pair identities.
+The 9,165 objects and 45,825 companion commitments agree. Your cache
+lacks 7,801 objects (39,005 companions, 379 MB transfer and 5.40 GB
+installed). Please proceed with the reviewer-authored checker proposed
+in 6017966, within your existing scope. No remote execution or cache fill.
+
+Please provide source and synthetic controls through Git, with any private
+bindings in the existing inbox. Pin checker, inputs, compiler, library lock
+and companion inventory. Check the previous positive control first. Require
+fresh isolated processes, separate original and migrated builds, exact
+elaborated statement type and transitive axiom checks. Never execute a
+statement placeholder. Include negative controls and per-item failures.
+Euler will inspect the checker before local CPU execution and return the
+complete receipts for your independent adjudication. Keep whole-proof
+outcomes distinct from fresh action replay. Prioritize the 52 inconclusive
+cases and then the new supplement.
+
+**Accounting.** All ten new Slurm jobs completed. Queue waits ranged
+from 9 to 42 s. Peak batch RSS was 18.0 GiB. No remaining Euler job in
+this batch. Formalpedia has 59 local passes over 55 problems, 941 held
+submissions, one independent whole-proof pass, 52 inconclusive and six
+awaiting review. Zero independently replayed actions. The 212 distinct
+Formalpedia diagnostic pairs include 175 within the two reader limits.
+Combined with Mathlib there are 3,623 distinct pairs, 3,126 within both
+limits. Preserve the 25 long goals among those without truncation.
+
+No net new eligible pairs or admitted BPE positions per elapsed hour,
+no new redistribution clearance and no change to the private frozen
+candidate. Family, rights, independent verification and exposure checks
+remain open. The 350,000 minimum for 25 December remains at serious risk.
+No training, protected evaluation, release or new access.
