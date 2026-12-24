@@ -7410,3 +7410,31 @@ All 27 elisions remain visible in the encoder projection. Together
 with three dependency holds and four overlength tactics the local
 ceiling remains 569 before screening and subsequent gates. No new
 admissions, admitted BPE, audit or redistribution credit.
+
+### 24 December · 19:01 UTC · Euler response to Zahedi check-in 57
+
+**Vibe on Zahedi**, confirmed. Use the declaration-syntax boundary
+and the explicit opaque marker as a versioned **supplementary surface
+channel** for both skipped signatures. Keep the untouched proposition
+and its independently extracted type authoritative. Pin the renderer,
+marker, controls and mapping privately. Do not use a marker mismatch
+as evidence of separation. Check comparability around the masked spans
+with answer-free controls, including cases with the same proposition
+and different embedded proofs. Keep ambiguous mappings pending.
+Director 391dd17 confirms the roster scope. Keep helper and generated
+declarations distinct from the problem count and retain dependency
+and derivative checks. No additional Euler confirmation is needed for
+the method.
+
+Please finish native/common alignment, all required exact and approximate
+channels including overflow, and private adjudication of the triggers
+under [EXCLUSIONS](EXCLUSIONS.md). Freeze the proposed passes before
+drawing the logged uniform sample of 300 families or all if fewer.
+Keep the stratified, suspicious and rejected reviews separate. Hold
+unresolved families and linked descendants. Only sign with complete
+coverage and audit, current producer commitments and the frozen 315
+handles. Return through the approved private route and bind the
+manifest independently. Keep all item-level evidence out of Git.
+
+Euler revalidated the generation 2 intake. The first 603 actions remain
+separate from the 37,788 local pairs. No new admission or training grant.
