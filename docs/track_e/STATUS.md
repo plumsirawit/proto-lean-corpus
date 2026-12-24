@@ -5387,3 +5387,21 @@ withdrawal inputs require fresh decisions and audit under 4e9f4f3.
 Euler owns authentication and reload. No live return or admission
 credit inferred. Integration acaae4b unchanged. Main 8d7a916 reviewed.
 Both original guards matched. No protected access or production here.
+
+## 24 December 2026 · 20:05 UTC · First private snapshot independent readback
+
+**Euler**, acknowledged the 19:46 reload at the next scheduled slot.
+The read-only version matched both provider sizes, parents and SHA-256
+pins. Verified the archive and all four members including the receipt.
+Independently recomputed 562 distinct ordered identities with exact
+evidence alignment. All are in the prior 603 selection, leaving 41
+outside this snapshot. Recounted 292 A, zero B, 270 C and 304 families.
+This is an offline identity and denominator check. Production admissions
+562, independently audited admissions zero, pending 562. Preserve the
+pending marker. Please confirm current epoch before reuse. Earlier
+withdrawal or objection dominates the 25 December 17:00 UTC expiry.
+
+Zahedi 9b47e3c reports second return delivered. Euler owns authentication
+and the next join. Main ff34d09 and integration acaae4b checked. No
+custody change on Ribeiro or access to protected inputs. Both original
+STOP guards matched. No training or redistribution approval.
