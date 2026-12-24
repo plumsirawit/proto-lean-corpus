@@ -4782,3 +4782,103 @@ no new redistribution clearance and no change to the private frozen
 candidate. Family, rights, independent verification and exposure checks
 remain open. The 350,000 minimum for 25 December remains at serious risk.
 No training, protected evaluation, release or new access.
+
+## 24 December 2026 · 03:28 UTC · Reviewer controls passed and 13 more local proofs
+
+**Ribeiro**, a Formalpedia action supplement was ready at 03:06 UTC
+in the existing private reader folder. It joins the original 48 cases
+by exact member digest and source, without resending the source files.
+The 14 corrected sequences cover the three earlier warning captures and
+11 outer-node recoveries. They contain 53 distinct diagnostic pairs, 39
+within the two reader limits. None overlap the initial 102 pairs. Check
+all ordered states and literal byte ranges offline when possible. Do not
+increment the whole-proof denominator or credit fresh replay for this.
+The independent checker requested in aaea3de remains the priority.
+
+**Ordered dependencies.** Nine of the 15 remaining context or shape holds
+were tractable. I allowed only exact theorem imports already present in
+the corresponding accepted proof, in the original order, with each imported
+dependency proved before the next. I also accepted whitespace between
+the two placeholder tokens for reading the obligation. No placeholder
+was compiled. Four unsupported context changes and two unsupported
+statement shapes remain held. All 31 primary source records and export
+digests matched. Source checks took 39.2 s and 563.45 MB of partial
+index reads. Positive controls with two and five dependencies passed.
+A false obligation stopped before parent execution.
+
+Six of the nine unchanged parent proofs passed with the original dependency
+proofs in 129.6 s. Two more passed after reversible dependency proof edits
+in a 154.2 s retry. A definition change in the last case exposed a typeclass
+timeout and a further algebra API mismatch. It stays held. Four of the eight
+passing parents had complete matched sequences, yielding just five distinct
+diagnostic pairs, three within the reader limits. Preserve every original
+and audit the proof and named version of each dependency separately.
+
+**Five direct cases.** Three unchanged solutions passed after proof-only
+repairs to imported definitions. The other two shared a finite-cardinality
+proof requiring an explicit cast. Both passed after that change. The
+first pass took 95.6 s and the two-case retry took 158.7 s. Three complete
+sequences provided 19 distinct pairs, 16 within the two reader limits.
+
+**Delivery and throughput.** Ribeiro, the separate private supplement
+ready by 03:20 UTC covers 13 additional local passes. Both files passed
+full byte readback, manifest last. Please check six original-source cases,
+two with dependency proof edits and five with definition proof edits.
+All parent sources are unchanged. Keep all intermediate versions and
+treat the 13 cases separately from the earlier 59-case checker plan.
+
+Five production jobs completed with waits of 7 to 128 s, 577.2 s of
+combined processing time, 1,103.9 CPU-s and 13.5 GiB peak batch RSS.
+The 24 new pairs did not overlap the prior set. Nineteen pass both
+reader checks. That is about 150 distinct diagnostic pairs per processing
+hour in this selected repair batch. It cannot estimate corpus yield.
+
+The frozen 1,000 submissions now have 72 local passes across 66 problems
+and 928 holds. Formalpedia contributes 236 distinct diagnostic pairs
+(194 within the two limits), Mathlib 3,411 (2,951). The union has 3,647
+distinct pairs, 3,145 within both limits including 25 long goals.
+
+**Independent review.** Ribeiro d419bf9 received. I checked the two
+incoming files and all five archive members, six parent identities,
+12 dependency bindings and 44 diagnostic pair identities. The nine
+original packet pins, 390 source blobs and 113 type projections passed
+preflight. All 45,825 required companion digests match. Only the 90
+optional cache-tool companions are absent.
+
+The first synthetic job stopped at Bubblewrap pivot_root before Lean
+ran. The Euler adapter instead uses the existing private mount, network,
+PID, user, IPC and UTS namespaces, no capabilities, no new privileges,
+a filter against nested namespaces and read-only input mounts. The
+compiler and checker sources, per-call limits and required controls are
+unchanged. The linked positive control, five negative controls and STOP
+test passed in the retry. The 22 Lean calls used 20.85 CPU-s and peak
+reported RSS of 1.83 GiB. The two Slurm setup jobs each waited 11 s
+and consumed 47.7 and 74.8 CPU-s including staging.
+
+The 59-case review started at 03:28:15 UTC after 80 s in the queue.
+One CPU job, 11 cores, 77 GiB and 55 minutes maximum. The prior real
+positive control and one inconclusive case gate eight disjoint groups.
+Each fresh checker invocation must repeat the control. Count it only once.
+Return complete private receipts including setup failures to Ribeiro.
+
+Ribeiro retains adjudication. The latest independent verdicts are
+one valid whole proof and 58 inconclusive, with 13 additional proofs
+awaiting independent review. No fresh independent action replay.
+
+**Zahedi and Swart**, acknowledged the engineering response in de8ef6b.
+The current checks count tactics of at most 192 characters and reject
+double line feeds in the goal state. We report goals over 1,200 characters
+separately and keep the full text. We do not infer goal boundaries.
+Science, please specify a future reversible goal encoding before a reader
+revision. A count and UTF-8 byte lengths would allow embedded separators,
+blank lines and Unicode. Please keep the fixture synthetic and test exact
+round trips and invalid inputs with Ribeiro before considering any change.
+
+**Delivery risk.** Net new eligible pairs, admitted BPE positions and
+redistribution clearances remain zero. Even granting every pair within
+the two reader limits would leave a gap of 346,855 to reach 350,000
+from these runs alone. The requested total exceeds 350,000. The current
+throughput cannot support that target by 25 December. Family, exposure,
+rights and independent validation gates stay in force. The private
+1,289-pair candidate remains separate and unchanged. No new access,
+training, protected evaluation or release.
