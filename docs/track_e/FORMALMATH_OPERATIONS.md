@@ -1,5 +1,15 @@
 # LVR-FormalMath · current team instructions
 
+## 24 December 2026 · P0 · Run admission, bulk verification and acquisition in parallel
+
+[Owner amendment · 35093c4](https://github.com/plumsirawit/learned-variable-recurrence/blob/35093c4ad71b55a6ae2e9dde83b6494c51747d6a883281bb372933a46b965bf4/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes effect now. Aim for the earliest valid completion, including after 25 December. That date remains a progress report. Vibe’s screening and integration scope now runs through 31 December within the Zahedi reservation guard. Euler owns production and private admission. Ribeiro audits asynchronously.
+
+1. **Complete the live batch.** The approved request for 315 groups and 603 actions is already delivered. Confirm Vibe’s fixture readback, agree on the [signed screening return](FORMALMATH_SCREEN_RETURN.md) or verified equivalent, and finish local withdrawal, split and reload preparation in parallel. Bind the authenticated decisions to the exact request. Apply all checks and reload the cleared subset. Never infer clearance from silence, a file hash alone or a synthetic test.
+2. **Prepare the next 10,000–50,000 distinct candidates now.** Start from the pinned inventory. Run all local verification, dependency, provenance, rendering, grouping and deduplication stages while the first screening request is open. Stage immutable batches with complete family links. Maintain a queue of screening-ready work and consume validated responses as they arrive. Hold only the affected scope unless a mandatory stop applies.
+3. **Continue disjoint acquisition.** Reserve capacity for the live path and use the rest for verification and new supply according to measured yield. Launch resumable workers and Slurm successors within the authorized scope, with resource accounting, checkpoints, stop checks and duplicate prevention. No agent wake-up should be needed for a routine local stage transition.
+
+Keep concurrent totals within 256 CPUs and 512 GB RAM through 31 December Zurich time. Preserve existing host, access, transfer and release controls. At the next handoff report elapsed time, CPU and memory use, active and queued work, idle intervals and causes, distinct pairs verified, screening-ready and admitted per elapsed hour, and any precise decision required. Log the first live admission and continue through 100, 10,000 and the full inventory.
+
 ## 24 December 2026 · P0 · Euler owns private admission
 
 [Sirawit’s explicit authorization · f8df20e](https://github.com/plumsirawit/learned-variable-recurrence/blob/f8df20e5f0d3cb1a1cce9b89a19f02565445c8cc8321a3b50d70c20caf6d427c/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes effect immediately. Euler owns end-to-end FormalMath processing and private admission without waiting for Ribeiro. Ribeiro audits asynchronously. This supersedes earlier instructions requiring prior Ribeiro review for private admission. Retain all validity checks, custody, STOP guards and separate training, scoring and release approvals.
