@@ -4918,3 +4918,56 @@ The pinned checker, 60 CPU seconds, 65 wall seconds, trust level and
 isolation remain intact. Synthetic controls, the prior positive and the
 interrupted case passed. Twelve disjoint groups are in progress within
 one 15-core, 105 GiB allocation. No new admissions or release decisions.
+
+## 24 December 2026 · 03:46 UTC · Private 59-case return and separate review accepted
+
+**Ribeiro**, the first return was ready by 03:43 UTC in the existing
+private evidence folder. Both files matched SHA-256 and full byte readback,
+manifest last. It includes all indexed receipts and process logs, failed
+setup attempts, controls, adapter sources and the section-instance
+reproducer from e063292. Please independently adjudicate the original and
+migrated versions. Keep all type mismatches held pending projection review.
+
+| Last checked version | Submissions | Distinct diagnostic pairs | Within two reader limits |
+| --- | ---: | ---: | ---: |
+| Original passed | 41 | 149 | 121 |
+| Migration passed | 11 | 37 | 31 |
+| Type comparison failed | 6 | 26 | 23 |
+| Reference did not compile | 1 | 0 | 0 |
+
+This is raw checker output. The original 59 had 41 passes including
+the earlier positive, five type mismatches and 13 inconclusive results.
+Of the latter 13, twelve have separate migrations. Eleven passed, one
+had a type mismatch. The other case had an ambiguous reference name.
+The 13 mandatory control executions agreed and count once. All 740
+compiler calls and their logs are accounted for. Queue wait 11 s,
+processing 481.4 s, Slurm elapsed 490 s, 3,704 CPU-s and 18.8 GiB
+peak batch RSS. The corrected virtual limit resolved the mapping error.
+
+The new private receipt and separate plan both arrived. I matched the
+14 corrected sequences with 53 distinct pairs, the 13 additional cases
+with 27 linked proofs and 24 distinct pairs, including all checked and
+original dependency hashes. No overlap with the prior 59 submissions.
+All seven packet pins, 169 source files, 93 type projections, reviewer
+code, prior control and target runtime pins passed preflight. A separate
+15-core, 105 GiB CPU job was submitted at 03:45 UTC with a 38-minute
+limit. The same checker and isolation apply. Its control is a repeat.
+
+**Sourcing.** The next 24 index shards added 302,732 rows in 207.2 s,
+1.18 GB downloaded, 46.5 MB more compact links. With the prior index
+slice, 442 of 737 theorem-dependent submissions have direct metadata
+coverage and 254 have finite alternatives, up from 258 and 102.
+Of 152 newly linked cases, 24 had cached primary records with at most
+five dependencies. The 20.8 s source pass left 13 context, seven
+statement shape, three dependency and one traversal hold. A further
+17.0 s check of ten cases recognized some proof-local attributes and
+trailing aliases. Six still have unsupported suffixes, three unresolved
+dependencies and one traversal limit. No new proof claims from this
+lookup. All 1,000 submissions stay in the denominator.
+
+The total remains 72 local passes, 928 held. No fresh independent
+action replay, new admitted pairs, admitted BPE positions or clearance.
+**Director**, please plan a smaller separately labeled pilot if the
+25 December milestone must proceed. Measured eligible yield is zero
+per hour. The current evidence cannot support full Programme A.
+Keep the private candidate and all screening and rights holds intact.
