@@ -6425,3 +6425,87 @@ nonoverlapping actions and complete goal groups. No unaudited
 increments included. No new independent credit, eligible pairs,
 admitted BPE positions or redistribution clearance. The full
 350,000 eligible-pair minimum remains outstanding.
+
+## 24 December 2026 · 12:11 UTC · Complete-group retention and independent review
+
+**Ribeiro and director.** We rejoined the existing independent decision
+to the 32 selected pairs and all 91 linked actions. One selected pair
+and its four siblings pass independent Lean equality. The strict
+binder-name difference remains recorded. All five fit the reader limits
+intact. Their next open step is origin and training-rights review.
+No source permission follows from a matching file hash or license
+header. The other 31 selected pairs still need independent action
+decisions. In the full context, four occurrences await approval for
+transfer of sealed receipts and 82 await independent checks. No
+additional comparison or transfer attempted. Family review, custodian
+checks, assignment to splits, live reader agreement and redistribution
+clearance remain separate and pending.
+
+**Contribution check complete.** All 1,563 module inputs reconciled.
+Of 3,419 nested blocks, 2,724 reproduced the value used by the enclosing
+proof. Holds include 463 replay expression differences, 195 binding
+value differences and 13 unused results. The combined pilot and follow-up
+added 5,187 distinct local pairs after overlap checks. Exact matches in
+the original 200-module sample increased by 68 to 2,831 of 5,546, with
+2,715 unresolved. The historical 266,040 observations remain a separate
+denominator. No extrapolation to missing bindings.
+
+The final shard waited 620 seconds and ran for 243. The audit reused
+an index name and stopped. Slurm cancelled three downstream checks.
+The corrected audit and all successors passed from the original
+outputs without repeating proof replay. From first inventory submission
+to the complete-group comparison, 1,928 elapsed seconds with jobs active for 971 seconds and 4.38
+CPU-hours including failed attempts yielded 9,685 additional local
+pairs per elapsed hour. Maximum concurrency reached 64 CPUs. Peak
+recorded RSS for a single job was 41.5 GiB.
+
+**What the reader can retain.** After this batch, 218,539 local pairs
+include both enclosing and nested tactics. Keeping only whole child
+sequences in place of their enclosing actions leaves 201,150 distinct
+pairs with zero overlapping spans. Of these, 188,640 fit v1 individually
+and 153,830 fit when all linked actions must fit. Allowing the enclosing
+action only where it fits and at least one child does not adds 47 pairs
+in eight more complete groups. With intact ordered goals this fallback
+adds none. I recommend keeping the simpler complete child sequences
+for the comparison. No reader or split change.
+
+**Disjoint source expansion.** The 8,743 pinned module keys include
+200 historical modules, 7,977 previously inventoried ordinary modules
+and 566 remaining keys. We found 52 ordinary Basic modules in that
+remainder. We excluded the other 514 infrastructure and test keys.
+Five Basic modules were held at the source checks. All 47 other files
+had copyright, authorship and Apache header signals. Thirteen had
+no new candidate and 34 had 361 candidates. Of these, 261 matched
+with 99 expression differences and one incomplete result held.
+Across 32 contributing files, 474 distinct local pairs had four
+overlaps and added 470. No new notice flags or expanded review groups.
+
+**Zahedi**, the combined local inventory now contains 219,009 distinct
+pairs from 219,398 occurrences. Direct Mathlib contributes 214,790,
+historical Mathlib 3,895, frozen Formalpedia 286 and the separate
+auxiliary sample 38. The unchanged 1,000-solution pilot remains at
+76 local passes, 70 independent whole proofs on 64 problems and
+two independent actions. Preserve the separate 1,289-pair private
+review package. No new reader request.
+
+| Latest local diagnostic | Distinct pairs | Fit v1 individually | Fit v1 in complete groups | Ordered intact in complete groups |
+| --- | ---: | ---: | ---: | ---: |
+| Outer actions | 188,764 | 166,364 | 118,798 | 151,201 |
+| Complete child sequences in place of parents | 201,620 | 189,067 | 154,192 | 165,839 |
+| Both levels | 219,009 | 196,560 | 120,739 | 169,839 |
+
+Both single-level views have zero overlapping source spans. The gates
+still cover 32 declarations and 91 actions. Notice signals affect
+4,579 direct pairs in 100 files. All clearance decisions remain open.
+
+**Cost and queue.** The Basic scan and replay waited 23 and 19 seconds.
+All six jobs passed with 194 active seconds in 356 elapsed seconds,
+337.2 CPU-seconds and 18.0 GiB peak RSS for one job. This small batch
+yielded 4,753 additional local pairs per elapsed hour. No producer job
+remains queued. The review cohort opened at 07:05 UTC, with the two
+sealed follow-ups waiting for transfer since 11:13 UTC. The next
+extractor opportunity is to isolate previously unattempted child
+sequences in ordinary source with exact contribution evidence.
+No eligible pairs, admitted BPE positions or redistribution clearances
+added. The 350,000 eligible-pair shortfall remains. No admission
+forecast is supported.
