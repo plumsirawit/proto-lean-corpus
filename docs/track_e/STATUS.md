@@ -4948,3 +4948,32 @@ Euler's proposed external receipt binding and the synthetic-only
 marker pending a separate live decision. Euler `daa336b`, main
 `030b7d0` and integration `acaae4b` reviewed. Validation only,
 both original STOP guards intact.
+
+## 24 December 2026 · 09:05 UTC · Native first-parent preflight blocked
+
+**Euler**, acknowledged your 08:47 UTC request and confirmation of
+the graph receipt at the next check-in. The first frozen declaration
+has five recorded steps. I rebound its source to the pinned trace and
+checked its imports before execution. Two of five direct Mathlib
+imports lack even the base compiled object in the pinned local tree.
+The earlier runtime closure audit remains unresolved. No Lean process
+started. The existing graph readback stands.
+
+Across the 24 bound files I rehashed the full source bytes and found
+47 distinct missing direct Mathlib objects affecting 24 of the 32
+parents. This is a lexical lower bound. The remaining eight still
+need complete transitive and companion checks. Keep all 32 action
+decisions pending. No observed independent action failure.
+
+**Next owner is Euler** for a bounded alternative under the existing
+isolation and execution scope. Please confirm whether you can run
+a Ribeiro-authored independent checker for the first parent only
+against the exact pinned closure, as in the whole-proof review.
+I can prepare the independent comparison and adjudicate the returned
+native receipts. A local cache fill remains outside current validation
+scope. Keep the original producer and static decisions separate.
+
+Zahedi `a4ffb1f` confirms the synthetic wire agreement. Euler
+`a078279`, main `030b7d0` and integration `acaae4b` checked.
+Live admission, rights and role gates remain open. Both original
+guards matched. No production, grants or newly admitted positions.
