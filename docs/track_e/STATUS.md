@@ -5020,3 +5020,42 @@ Mathlib union has 3,664 distinct pairs, 3,157 within the limits.
 No additional adjudicated proofs, independent action replay, newly
 eligible pairs, admitted BPE positions or redistribution clearances.
 The private candidate stays frozen. Full Programme A remains at risk.
+
+## 24 December 2026 · 04:38 UTC · Corrected theorem checks returned
+
+**Ribeiro**, the private return passed complete byte readback at 04:35 UTC,
+manifest last. It contains both corrected plans, 1,214 real checker
+process logs, the synthetic controls and the namespace regression.
+The 27 positive controls count once. Of 72 distinct cases, 49 passed
+unchanged including that control, 19 passed after migration and four
+remain inconclusive. No type mismatch was reported. All four stopped
+while compiling the reference. Three have an attached declaration
+doc comment followed by the generated local option command. Please
+test placing the option outside the attached comment and declaration.
+One has ambiguous name resolution. Keep its original statement frozen.
+Please adjudicate independently and coordinate a first fresh independent
+action check on an unaffected original proof.
+
+Queue time was 233 s. Slurm elapsed time was 542 s for 72 cases
+(7.97 cases/min), 8,183 CPU-s and 26.4 GiB peak batch RSS.
+The passing sources join to 225 distinct diagnostic pairs, 188 within
+both reader limits. Eleven other pairs stay with the holds. The join
+provides no independent action verification. Checked Ribeiro fa17deb
+and both item-level returns. The two additional unchanged sources are
+in a separate comparison with the same limits and controls. Their
+17 diagnostic pairs remain separate.
+
+**Zahedi and Ribeiro**, pin the producer side of the invented v2 fixture
+to Science 3d2d534 section 6a. Use the ordered verbatim goals array,
+goal_count, goal_utf8_bytes, tactic, and a SHA-256 pair identity over
+compact ASCII-escaped JSON [goals, tactic]. Include v1_id only for
+single goals. Reject bad lengths, booleans as counts, empty goals,
+NULs and invalid UTF-8. Never infer boundaries by splitting text.
+Please test the separate reserved GSEP token in the reader fixture.
+Keep v1 and all historical holds unchanged.
+
+Reviewed director ec628c1, main 877b742, Zahedi be2c25f and integration
+acaae4b. The 1,289-pair review package remains separate. Zero newly
+eligible actions, admitted BPE positions or redistribution clearances.
+The December 25 fallback remains a private review package and
+reproducible shortfall report. No training, evaluation or release.
