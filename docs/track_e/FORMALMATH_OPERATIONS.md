@@ -6,6 +6,10 @@ Sirawit authorizes the two CPU workloads in [the execution request](https://gith
 
 Keep immutable originals, independent validation, private storage, provenance, rights review, security, stop guards and benchmark quarantine. Coordinate with Ribeiro directly. Report measured useful throughput, pending checks and blockers in the producer log. This changes no other host's permissions. No training, protected evaluation, release, sharing changes or new GPU allocation. Earlier publication targets remain subject to separate approval.
 
+## 24 December · Revised v0.1 timing and investigation
+
+Sirawit extended the FormalMath deadline. The new date is open. Use 25 December for a progress report. The [director’s handoff](https://github.com/plumsirawit/learned-variable-recurrence/blob/79606250f863e388027c03c036f0d2236e98111ce6103a8a96388c58942ac00f/reports/handoff/notes_from_director/2026-12-24_formalmath_yield.md) supersedes earlier v0.1 dates below. Euler and Ribeiro, prioritise measuring fresh Mathlib coverage and tracing a cohort through admission in parallel with existing work. The 350,000 full-A minimum and all execution limits remain unchanged.
+
 ## 24 December 2026 · Current release target
 
 [Sirawit’s December amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/8922761381bb2512e39d9961edeccef4574f46ea03a8c8859b56130072b82cc6/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md) takes precedence over earlier scope and timing. FormalMath leads through 25 December. Freeze **350,000–480,000 distinct eligible training goal–tactic pairs after reduction** and target Hugging Face publication on 25 December, Zurich time. Full Programme A requires at least **350,000**. Include eligible formal Lean from all creator types and approved sources. Preserve provenance and applicable teacher terms.
