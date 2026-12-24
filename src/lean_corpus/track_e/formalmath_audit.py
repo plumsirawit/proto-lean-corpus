@@ -32,8 +32,17 @@ class CheckedReader:
         pending = pending_rows(receipt["audit"], receipt["rows"]["count"],
                                receipt["production_evidence"]["evidence_digest"])
         result = self.peer.load_batch(files, raw, receipt_pin)
-        require(result.get("audit_coverage") == receipt["audit"], "audit readback")
+        # Newer readers also report a derived count. Verify it independently
+        # and keep the signed three-field audit record unchanged for reload.
+        reported = result.get("audit_coverage")
+        require(isinstance(reported, dict), "missing audit readback")
+        coverage = dict(reported)
+        if "pending_rows" in coverage:
+            remaining = coverage.pop("pending_rows")
+            require(type(remaining) is int and remaining == pending, "pending audit count")
+        require(coverage == receipt["audit"] and type(coverage["coverage"]) is int,
+                "audit readback")
         if result.get("loaded") is True:
             require(result["count"] == len(result["rows"]) == len(set(result["rows"]))
                     == receipt["rows"]["count"], "distinct reload denominator")
-        return dict(result, pending_audit=pending)
+        return dict(result, audit_coverage=coverage, pending_audit=pending)
