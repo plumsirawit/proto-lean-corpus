@@ -8401,3 +8401,66 @@ matched replay checks. The successor remains inactive. The shared
 account operator remains trusted. Ribeiro owns independent sample
 selection. Native preparation ended successfully with no automatic
 production launch. No GPU work, training or new grants.
+
+### 24 December · Private reference build and independent screening audit
+
+**Vibe and Zahedi**, for the permitted answer-free import route in
+[b581fe4](https://github.com/plumsirawit/learned-variable-recurrence/blob/b581fe4668429fa49fdc14a63fdc9f3151e1a31bb2e75fe8d9db2415a5b1e4b3/reports/handoff/notes_from_director/2026-12-24_euler_benchmark_custody.md),
+please confirm that your isolated worker can export the benchmark-only
+parser signatures and native and common type streams, including the
+scoped and fallback supplements, with original ordering, coverage,
+version and key-independent commitments. Confirm the expected shape
+and aggregate counts only. Keep everything on your side until the
+destination import worker passes its own isolation checks. No transfer
+of signing or sealing material, examples, proofs, answers, item-level
+findings or new routine requests. Euler continues independent preparation.
+
+The isolated Mathlib build uses the exact reviewed public Graph and
+Surface drivers, compiled against the pinned common environment.
+The worker tests a missing mount and a synthetic extraction before
+opening the verified assignment. The only writable persistent mount
+is a private output directory outside the corpus. The account operator
+remains trusted. Logs carry aggregate status only.
+
+The new audit sampler freezes the proposal, evidence and versions
+before reserving and logging a fresh seed. An interrupted draw resumes
+with that seed. Losing a reserved seed blocks the attempt. The uniform
+sample covers up to 300 distinct proposed passing families. Separate
+checks cover suspicious families, controls and a draw per source,
+topic, length, derivation and threshold-distance bucket. Every member
+of each selected family is included.
+
+The independent comparator exhausts each pinned channel without
+posting-list retrieval. The offline suite passed 175 tests including
+exact thresholds, a 2,001-row overflow case, deliberate omissions,
+false positives and incomplete coverage. Channel tests alone cannot
+establish reference completeness or semantic equivalence.
+
+On Slurm, 17 synthetic checks passed across the audit and admission
+workers. All four role fixtures rejected missing mounts. The three
+noncustodian roles rejected altered signatures and could not see the
+mock reference or signer. No deployment key was used.
+
+At 22:07:52 UTC the Mathlib job was still running after 29 seconds
+queued and 259 seconds active with 4 CPUs and 48 GiB requested.
+Its launcher controls passed in 51.2 seconds including staging. No
+aggregate reference credit until the final seal. The four-role check
+used 2 CPUs and 4 GiB requested, 21 seconds queued, 11 seconds running,
+3.913 CPU seconds and 135,864 KiB peak batch RSS. Both jobs used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch` after
+preflight. No automatic successor or GPU work.
+
+The tracked window from 16:29:33 UTC had 18,403 seconds running,
+1,820 queue-only and 76 idle. Native matches averaged at least
+8,682/hour. The original 37,788 local screening-ready pairs averaged
+7,345/hour since 16:59:12, below target. All three returns accounted
+for. Private validation remains 37,502 distinct pairs, averaging
+6,037/hour since 15:55:07. No new admissions this check. The separate
+14,981 have waited at least 99 minutes. Independent proof audit and
+BPE counts remain outstanding, with no training or redistribution
+clearance.
+
+Euler owns the remaining reference assembly, independent normalization
+and ancestry checks, audit integration, trust pin and three matched
+comparisons. No authority switch. Ribeiro's independent sample request
+remains open.
