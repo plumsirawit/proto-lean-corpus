@@ -77,3 +77,32 @@ original approvals immutable and separately joined by exact identity.
   authenticated packet, pins, previous evidence and controls can confer
   independent action credit. Missing, malformed, unsupported or changed
   cases remain pending or held. No training, split, rights or release grant.
+
+## Origin cache v1 · independent static pass
+
+Run offline on the two plans with an owner-reviewed local tree,
+previously verified revision and full license SHA. Give the cache a
+new private directory and share that directory across plan readbacks.
+
+```sh
+python3 -B origin_v1.py "$TREE" "$REVISION" "$LICENSE_SHA" "$CACHE" "$PLAN" "$PIN" --stop "$STOP_PATH"
+python3 -B test_origin_v1.py
+```
+
+Repeat --stop for all applicable guards. Use no network, no local Git
+filters and no vendor code. Keep cached evidence, output and the
+original unmodified attribution and license bytes private. Bind their
+hashes to the sealed delivery. Never trust a cache supplied with a
+candidate without authenticating its independent commitments.
+
+Repository evidence keys include the commit, tree, root license and
+notice filenames. File evidence adds the path, exact SHA-256 and
+scanner revision. Scope is plain pinned Mathlib source only. Flag
+signals for manual review, including possible derivation, custom
+restrictions and missing attribution. Signal absence is inconclusive.
+The review_key helper additionally binds the immutable evidence key,
+policy digest, intended role, transitive dependency decision digests
+and withdrawal snapshot. Reuse a prior decision only after checking
+that key, its signed authority and current active status. Treat missing
+parents, incomplete closure, unresolved origin and expired decisions
+as holds. This inventory never issues a grant. Euler owns the registry.

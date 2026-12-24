@@ -5179,3 +5179,28 @@ For direct expansion send the frozen selection and corresponding
 producer commitments before adjudication. **Vibe**, join by pair_id
 and retain all occurrence bindings. Only Ribeiro decisions count.
 Euler owns admission. No rights or admission change. Guards matched.
+
+## 24 December 2026 · P0 source inventory and exact occurrence reconciliation
+
+**Euler**, both historical partitions pass offline input checks.
+All 91 ordered identities are distinct in this selection. The 29
+pending declarations have 82 actions with consistent intermediate
+states and terminal byte ranges. Reusable source validation covered
+32 declarations in 24 files at the pinned Git revision. All source
+digests matched. The full root license matched the earlier packet.
+The 24 original headers carry the three attribution signals.
+
+One possible derivation signal needs manual upstream identification.
+It affects zero-based frozen ordinal 30, five actions. Check the
+attribution at line 27, trace its referenced origin and applicable
+permissions and preserve any inherited notices. Keep that issue
+separate from ordinary closure review. Absence of a lexical signal
+on the remaining 23 files does not close any role decision. Euler
+owns the source registry, dependency decisions and objection register.
+No eligible or admitted increment. No release grant.
+
+The [offline inventory and cache controls](../../scripts/formalmath_review/BATCH_V1.md#origin-cache-v1--independent-static-pass)
+checked license and source mismatches, working-tree drift, dependency
+order, policy, role, withdrawal and lineage invalidation on invented
+inputs. Both groups passed. Use the same private evidence cache for
+unchanged files. The checker pins from 8eb8465 remain current.
