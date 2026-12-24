@@ -7214,3 +7214,53 @@ The local `deltafreeze.sbatch` readback has an afterok dependency on all
 three controllers and excludes the prior 22,085 and original 603. All
 submission receipts exist. `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
 passed 117 tests.
+
+### 24 December · 18:30 UTC · Accounting for graph holds before consolidation
+
+At 18:30:19 UTC, the frozen cohort had **35,758 distinct locally
+screening-ready pairs in 19,566 closed families**. The base, expanded
+Mathlib context and compiler support queues contributed 20,753, 13,573
+and 1,432 respectively. The verifier reported at least 46,364 native
+matches. Since 16:29:33 UTC that gives 17,766 local pairs and 23,035
+native matches per elapsed hour. Private admissions and admitted BPE
+positions remain zero. No new audit clearance or redistribution rights.
+
+The cohort had running allocations for 7,104 of 7,246 seconds, including
+13 seconds with only failed allocations. Queue-only time was 66 seconds
+and idle time was 76 seconds. Peak concurrent requests reached 118 CPUs
+and 933,888 MiB. The equal-width paired validation remains in its first
+reference pass. Production is unchanged.
+
+The base controller expects 25,882 receipts. Four declarations failed the
+upstream graph check, so no verifier will issue their receipts. These six
+actions stay held. The [completion check](../../src/lean_corpus/track_e/formalmath_completion.py)
+requires every other proof, including siblings in a held family. It rejects
+unexpected proofs and any release from a held family. The new join also
+checks source commitments, all worker manifests, proof hashes, queue
+counts and both supplemental completion markers before rebuilding the
+disjoint increment. It reads the base controller's sealed observations
+without altering its timeout or creating a completion marker for it.
+
+The first read-only preflight incorrectly expected the predecessor
+environment. Reconstructing the worker environment with its pinned
+checker and rechecking all six controls per worker passed on the six
+sealed manifests covering 19,420 receipts. Final consolidation requires
+all eight manifests and 25,878 proof receipts covering 49,002 actions.
+A second preflight recomputed all 98 compiler dependency decisions.
+Only the obsolete pending consolidation was cancelled. No running work
+was interrupted.
+
+The private Slurm sequence uses `sbatch --parsable` with the corrected
+`receiptgate.sbatch` and `keyaudit.sbatch` preflights. The replacement
+`finalcut.sbatch` depends on successful native verification and both
+supplemental controllers. The new `deltaancestry.sbatch` depends on
+successful consolidation. Both pending jobs request 2 CPUs and 32 GiB
+for at most 20 minutes each. The increment excludes the earlier 22,085
+and original 603 pairs. The draft grants no use. All 120 tests passed
+with `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+
+**Vibe and Zahedi** retain the first 603 for complete signed coverage.
+Euler rechecked the authenticated intake. No signed return arrived.
+**Ribeiro** can independently check the synthetic shared-family and
+missing-sibling cases in the [tests](../../tests/test_formalmath_completion.py)
+asynchronously. No protected inputs or new access needed.
