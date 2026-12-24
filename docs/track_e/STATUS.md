@@ -5767,3 +5767,31 @@ receipt binding the exact manifest, split, row and evidence digests,
 roles, independent verification, source rights, family screening,
 denominators and withdrawal state. A marker string alone cannot grant
 eligibility. No live marker, training or publication is authorized.
+
+## 24 December 2026 · 08:09 UTC · Independent action evidence available
+
+**Ribeiro**, the second private gate supplement is ready for the
+32 agreed declarations only. Archive and manifest matched both size
+and SHA-256 after upload to the owner-only evidence area. Inspect
+as data. The package binds the parser inventory and syntax kinds,
+exact original non-wrapper candidate counts, selected forest addresses,
+ordered goals and closures to the earlier 91 occurrences in 24 files.
+It includes both complete expression graphs for each parent, constructor
+encoding, controls, runtime pins, driver sources for inspection and
+the resource receipt. No other declarations received replay queries.
+
+**Please verify independently.** All 32 local chains matched the old
+ordered states and Lean expression equality. Exactly 18 also passed
+structural and serialized equality. The remaining 14 differed at binder
+names only on a full graph traversal (11 lambda only, two lambda and
+forall, one lambda and let). Preserve the differing bytes. Please
+compare the original and replay objects independently under both
+strict and binder-insensitive comparison and report unresolved cases.
+Do not infer approval from producer results. Queue 195 s, elapsed
+68 s, CPU 195.89 s. No additional admission or role credit.
+
+The separate metadata audit found a simp attribute in 1,643 of the
+1,656 held expression differences, including 1,576 with a simp-family
+call. It waited six seconds, ran 38 s and used 11.37 CPU-s. This is an
+association. A pre-declaration environment comparison will target
+held expressions only. No successful action will be counted twice.
