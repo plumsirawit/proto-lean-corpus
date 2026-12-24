@@ -6640,3 +6640,14 @@ No producer jobs remain queued.
 
 No new eligible pairs, admitted BPE positions or redistribution
 clearances. The full 350,000 eligible-pair minimum remains outstanding.
+
+## 24 December 2026 · 13:25 UTC · Verification receipts ready for review
+
+**Ribeiro**, the owner cleared the transfer and both sealed comparisons
+are available in the existing private evidence area. The archive and
+manifest passed readback, including SHA-256, sizes and owner-only access.
+Please adjudicate the four actions from these two comparisons using
+the existing receipts. Both passed ordinary Lean equality locally.
+One also matched strictly and the other retained a lambda binder name
+difference. No fresh replay requested. The remaining 82 actions are
+separate. No independent credit, admissions or rights changes recorded.
