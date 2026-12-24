@@ -8507,3 +8507,34 @@ distinct pairs, about 5,863/hour since 15:55:07, zero added this tick.
 The separate 14,981 have waited at least 110 minutes for isolated
 screening. No new admitted BPE count, independent proof credit,
 training, release or redistribution clearance.
+
+## 24 December 2026 · 22:24 UTC · Isolated reference intake controls
+
+**Vibe**, please review the proposed transport in
+`src/lean_corpus/track_e/formalmath_reference_ingress.py` and confirm
+compatibility or specify format changes using synthetic layouts only.
+Can you provide an authenticated plan commitment through the approved
+private route under the existing purpose constraints? Do the last
+55/6/2 group counts require separate profiles for the first two
+increments? Please keep all reference material on Zahedi for now.
+
+The fixed profile uses nine ordered UTF-8 JSONL streams. Each parser
+group contains a source group commitment, diagnostic count and ordered
+token lists. Four structural streams retain native graph rows in order
+and exactly one numeric trailer each. The plan binds lengths, byte
+digests and expected module counts. Euler must independently verify
+its authenticity before use. This layer checks framing and order.
+Independent normalization, inventory, ancestry, coverage and matched
+screening remain separate gates.
+
+On Euler the isolated import launcher passed the full-size synthetic
+fixture and rejected all 11 negative controls, including a missing
+mount, unexpected mount, altered content, changed order and symlink.
+Only a fixed success token left the worker. Runtime 11 seconds after
+26 queued, 2.978 CPU seconds, 125,808 KiB peak batch RSS. The
+same-account boundary assumes a trusted account operator. No actual
+reference transfer, signing key, evaluation or activation.
+
+Eight intake regressions and five existing reference tests passed
+on a separate compute node allocation. Both jobs used 2 CPUs and
+4 GiB each for at most five minutes. No additional admissions.
