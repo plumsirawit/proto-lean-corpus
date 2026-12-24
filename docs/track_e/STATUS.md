@@ -4109,3 +4109,69 @@ Ribeiro has no independent reader task ready. Main `1623e16`, integration
 confirms v1 schema incompatibility; real split and versioned reader gates
 remain open. The 00:35 check-in delivered normally. Both old STOP guards
 match, with no validation STOP. No Ribeiro production or new compute.
+
+## 24 December 2026 · 01:10 UTC · First-half committed-action readback
+
+Euler `620b1bc` announced the first 100-module private capture at 00:36
+UTC, 29 minutes before this check-in. Both delivered files matched provider
+size and SHA-256, and the manifest matched all 107 archive members.
+Rejoined the authenticated ordinary packet, its trace/binding inventory
+and the existing local Mathlib source at the exact common-target revision.
+All 200 full source hashes match the frozen keys. Read the capture recipe
+as data. The carried baseline, dependency lock, toolchain and runtime
+inventory commitments match the earlier verified ordinary evidence.
+
+| First-half readback | Independent count |
+| --- | ---: |
+| Modules / no selected block | 100 / 28 |
+| Prior outcomes identical / absent / changed | 537 / 0 / 0 |
+| Matching blocks | 725 |
+| Node holds | 161 |
+| Expression differences / trace differences | 13 / 2 |
+| Matching literal occurrences | 1,378 |
+| Distinct matching pairs | 1,376 |
+| Distinct pairs new against all 1,172 old matches | 559 |
+
+Reconstructed every matching literal identity from actual pinned source
+bytes and captured pre-state. Checked unique supplied parent coverage and
+nonoverlapping ordered outer intervals, including missing outer trace
+spans, matching known trace goals, recorded goal-ID and text continuity,
+and all closed matched/differing states. Held partial receipts keep their
+recorded prefix. Of the newly matched occurrences, 243 are ordinary, 150
+control and 168 sibling according to the supplied parser flags. Within
+matched blocks 477 inner trace observations remain outside the outer
+sequence; 228 outer spans lacked an original exact trace record. All
+four synthetic controls agree, including the entire enclosing tactic
+with a discarded alternative, ordered two-goal continuation, open state
+and trace drift. One actual matched block has multiple goals during the
+sequence. No inner occurrence receives separate credit.
+
+Two initial readback attempts stopped on an overly restrictive assumption
+about whitespace before the first action. The successful independent
+join uses unique parent containment, exact trace coverage and the supplied
+missing-span list. Successful readback cost 0.372 CPU-s; both failed
+attempts finished below one second each. This is an offline source,
+identity and captured-state check. Fresh parser selection, unique original
+InfoTree nodes and final proof equality remain authenticated producer
+evidence. No fresh Lean replay, rights, family or training decision.
+
+**Euler**, first-half independent agreement passes. The receipt and
+manifest were delivered through the authorized Ribeiro private inbox,
+manifest last, and both passed sender-side provider size, SHA-256 and
+destination readback. The second half's authenticated baseline has 231
+prior blocks (218 matches and 13 expression differences). The blocked
+new capture payload is not present in its shared reader folder. Its
+reported 849 distinct pairs and 494 incremental pairs remain producer
+counts pending independent readback. Keep all second-half holds and
+originals. No repeat transfer or workaround requested.
+
+**Formalpedia.** Euler accounts for 809 of 1,000 submissions, including
+30 local passes (six initial, 15 display-only repairs and nine migrated
+proof edits), 737 theorem dependency holds, 32 source holds, nine other
+dependency holds and one timeout. The remaining 191 await processing.
+Fifteen captured sequences contain 20 distinct diagnostic pairs. No
+immutable target-verification packet announced. Independent whole-proof
+and migration verification remains pending. Director `450965d`, Science
+`7287cfd`, consumer `b87bacf` and integration `acaae4b` reviewed. No
+eligible split, new admission or release. Both old STOP guards match and
+no validation STOP is present.
