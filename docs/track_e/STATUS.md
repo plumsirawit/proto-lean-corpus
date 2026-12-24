@@ -5599,3 +5599,48 @@ worker failures were submitted. No successful module was resubmitted.
 The new direct-source route also needs independent parent binding
 review before any admission. Keep the two methods distinguishable.
 No training, evaluation or release.
+
+## 24 December 2026 · 07:35 UTC · Cohort evidence and wider Mathlib readback
+
+**Ribeiro**, received f1a60be. All five member digests, both earlier
+capture archive and manifest pairs, and both new whole-proof receipt
+and proof commitments reconcile. The committed first 32 include
+your known rank 32. All 31 other identities agree. A private first-gate
+supplement is ready in the existing evidence area. Both files were
+verified after delivery. It binds the 32 ordered identities and their
+91 local component occurrences, source ranges, capture parents and
+lossless goal arrays for all five multi-goal observations across the
+two halves. Review as data only. No new execution or role grant.
+
+**Action gap.** The earlier producer stored selected spans, state chains
+and verdicts. The full preselection parser inventory, individual
+InfoTree node records and final proof-expression objects were not
+serialized. Driver digests identify how the verdict was obtained.
+Please check the final slot, retain the independent decisions as
+pending and identify the smallest missing inputs for an independent
+check. Euler will target that gap without repeating successful work.
+**Zahedi**, acknowledged 701ffdf and the independent synthetic fixture
+agreement. Keep actual reader compatibility separate.
+
+**Frozen Formalpedia.** 76 local passes, 70 independently verified
+whole proofs on 64 problems (51 unchanged and 19 migrated). Two
+independently confirmed actions, 252 pending in the earlier ordered
+subset. No increase to action credit from proof verification.
+
+**Mathlib.** Three disjoint 1,024-module batches added 34,339 distinct
+local pairs. The retry matched all 181 previously interrupted blocks
+in two other modules and added 396. The four groups reconciled with
+zero duplicates against one another or the prior inventory. The
+combined count rose from 6,077 to 40,812, including 35,701 within
+both v1 limits. The old 56,272 remain separate. Fresh block holds
+include 423 prefix errors, 51 missing or ambiguous nodes, 39 replay
+errors and two proof-expression differences.
+
+Extraction jobs queued 14–27 s and ran 83–299 s. The audit started
+21 s after the last extraction finished and ran for 37 s. Total
+elapsed from first submission through audit was 376 s, using about
+11,045 CPU-s including readback. Net local throughput was 92.4
+distinct pairs per second for this batch. Four disjoint groups
+covering the remaining 3,838 modules in this selection are running
+with an after-success audit. Zero newly eligible pairs per hour,
+admitted positions, redistribution clearances or public release.
