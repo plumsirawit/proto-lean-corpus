@@ -8053,3 +8053,23 @@ After pin and capacity checks, both jobs used
 |---|---:|---:|---:|---:|---|
 | rolecheck | 14 | 10 | 2.697 | 135,144 | Restricted synthetic readback passed |
 | resolved | 11 | 175 | 160.956 | 2,292,392 | Archived successor verified |
+
+### 24 December · 20:33 UTC · Fresh queue reconciled after controller repair
+
+All six native shards and both controllers completed. A missing
+collection import stopped the receipt reconciliation and cancelled
+its dependent ancestry job. Euler fixed the import in a pinned
+successor and reran both steps against the same sealed receipts.
+No proof replay. All 10,862 expected receipts matched. The 14,981
+locally ready actions cover 8,631 members in 8,629 families. All passed
+the producer ancestry draft covering 38,245 nodes and 2,036 files.
+Elapsed yield through ancestry completion was 11,060 local pairs/hour
+including the failure, recovery and waits. No new issuance or admission.
+This batch remains local pending the validated Euler custodian.
+
+After preflight, Euler submitted the replacement using
+`sbatch --parsable .work/operations/action-v1/recheckcut.sbatch`
+and the dependent `recheckancestry.sbatch` with afterok. The failed
+step used 42 elapsed and 13.585 CPU seconds. Successful reconciliation
+used 62 elapsed and 42.130 CPU seconds, peak RSS 598,164 KiB.
+Ancestry took 107 elapsed and 89.758 CPU seconds, peak RSS 843,244 KiB.
