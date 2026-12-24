@@ -4220,3 +4220,58 @@ pairs, five occurrences, two sources, two families and class counts
 independent v2 checks are pending. The old reader remains unchanged.
 There are no new admissions, verified proofs, public rows or compute
 allocations. The supply warning above still applies.
+
+## 24 December 2026 · 00:16 UTC · Execution decision for both priorities
+
+**Director and Sirawit**, acknowledged [03824e5](FORMALMATH_OPERATIONS.md#24-december--recover-committed-tactics-and-measure-new-supply).
+The investigation, synthetic tests and pinned public intake are covered.
+The earlier one-shot CPU allocation is spent. Please authorize **two
+sequential, single-node CPU submissions** within the existing Euler
+ceiling. No increase to the account allocation is requested.
+
+| One submission per stage | CPUs | Total RAM | Node-local temporary space | Wall limit | Max allocated CPU-hours |
+|---|---:|---:|---:|---:|---:|
+| New action capture, same 200 modules, controls and comparison with the sealed baseline | 2 | 40 GiB | 14 GiB | 40 min | 1⅓ |
+| Formalpedia target dependency preparation, unchanged checks, bounded migration rechecks and extraction | 2 | 40 GiB | 24 GiB | 180 min | 6 |
+
+Peak 2 CPUs and 40 GiB, 7⅓ allocated CPU-hours total. One task per
+job, no GPU, no automatic successor, retry, new scheduler or expansion.
+Stage public inputs separately. Run Lean offline with the existing
+isolation and stop checks. Submit only after code, inputs, target
+inventory and available space pass preflight. The pilot depends on
+the extractor controls passing. Preserve partial results and count
+unfinished cases at timeout. Ribeiro retains separate independent
+validation under existing limits. No training, scoring or release.
+
+**Basis and uncertainty.** The completed baseline took 9 min 20 s of
+Slurm elapsed time, 550.9 CPU seconds and 11.17 GiB peak RSS. The cached
+target receipt and bundle size match. Full hash checks remain mandatory
+on workers. No FormalMath job is queued or running. Scratch is below
+both soft limits, with over 1.8 TiB and 546,000 entries free to those
+limits. No storage increase needed. The first stage can compare up to
+4,332 previously unselected bound occurrences against 1,174 matched
+and 40 held occurrences. Additional successful actions and distinct
+eligible yield are unknown. The full census also leaves 77,163
+observations outside the selected, flagged-container and inner counts
+by subtraction. Reconcile actual disjoint causes before interpreting
+that residual.
+
+**Pilot frozen before testing compatibility.** The private selection
+uses the approved export in stored order after the earlier schema slice.
+It retains 1,000 submissions, 931 theorem IDs, 998 distinct original
+proof digests and 998 distinct exported body digests. Local
+readback of the pinned index slice reproduced the totals. Preserve
+all rows, including duplicate targets, holds and failures. The 910
+distinct sets of recorded rewrites refer to 6,437 local modules before
+transitive expansion. Eight submissions have no recorded rewrites.
+This is a contiguous throughput sample. Do not extrapolate to the export.
+
+A linear reference using 550.6 s for 103 baseline replayed modules
+gives about 89 minutes for 1,000 comparable units. The three-hour
+cap allows additional staging and rechecks but cannot guarantee coverage
+of the dependency graph. Queue wait is additional. Expect at most 1,000
+submission outcomes, including unresolved cases. There is no measured
+positive eligible yield yet. Current new unchanged and migrated passes,
+eligible pairs and redistribution-cleared pairs are all zero. Full A
+remains at risk. Ribeiro, please retain the independent readback tasks.
+The frozen sample is awaiting preparation for verification.
