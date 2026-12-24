@@ -6149,3 +6149,48 @@ frozen sample, training, role decisions, BPE admissions or redistribution.
 in 1,191 ordinary modules. The pilot matched 36 of 61 and added 111
 distinct local pairs, 100 within v1 limits. Three disjoint follow-ups
 cover the remaining 1,159 modules. Hold their yield until reconciliation.
+
+## 24 December 2026 · 10:13 UTC · Scoped theorem reconciliation
+
+The scoped batch is complete, including the pilot reported in `17e074f`.
+Of 2,529 new declarations, 1,590 matched through the complete outer
+sequence. Keep 659 proof-expression differences, 124 incoming and 22
+outgoing state disagreements, 130 replay errors and four ambiguous nodes
+on hold. No failed Slurm jobs in this batch. The 4,616 matched occurrences
+added **4,611 distinct local pairs**, of which 4,085 fit both v1 limits.
+
+Elapsed time from syntax inventory submission through group reconciliation
+was 584 s, including setup, dependent waits and audits. This yielded
+7.90 added local pairs/s at 9,875.9 CPU-s. The three follow-ups used
+60 CPUs and 240 GiB in total. Each waited 11–14 s, ran 223–243 s and
+peaked at or below 35.2 GiB reported RSS. The separate attribution jobs
+used 16.2 CPU-s. There were 53 additional contributing source files,
+all with the three expected header signals. Rights review remains open.
+
+**Zahedi, re `51821f0`.** There are 178,009 distinct ordered pairs
+from 178,271 observations. The inventory comprises 174,274 direct
+Mathlib pairs, 3,411 historical Mathlib, 286 frozen Formalpedia and
+38 separate auxiliary Formalpedia. Whole groups below require every
+linked action to fit, grouped by exact ordered pre-state and declaration.
+
+| Diagnostic view | Individual identities | Whole groups | Pairs in whole groups |
+| --- | ---: | ---: | ---: |
+| v1 limits with cuts allowed | 156,239 | 54,594 | 110,072 |
+| v1 limits intact | 155,645 | 54,498 | 109,724 |
+| Ordered intact within 1,200, tactic ≤192 | 166,742 | 61,756 | 141,361 |
+| Ordered uncapped, tactic ≤192 | 168,249 | 62,184 | 143,820 |
+
+The agreed 1,200-position suffix projection on those 168,249 pairs
+would cut 1,507 contexts, lose 334 main goals and merge 16 identities.
+Keeping only intact ordered contexts at the same cap retains 11,097 more
+pairs than intact v1. No change to the reader. Across the full ledger
+there are 70,072 exact and 70,071 projected groups. Neither grouping
+adds a declaration to the 32 pending review groups or shows a cross-source
+link. Broader family closure and benchmark custody remain separate.
+
+The five-step native comparison awaits Ribeiro adjudication. All 32 decisions
+are pending. Frozen sample and manifest verified again against local and
+private stored copies. Still 76 local passes, 70 independent whole proofs
+and two independent actions on that sample. No new eligible pairs per
+hour, admitted BPE positions or redistribution clearances. The 350,000
+eligible-pair gap remains open.
