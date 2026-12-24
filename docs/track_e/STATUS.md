@@ -7366,3 +7366,47 @@ successful base-controller completion. The earlier replacement already
 allowed consolidation to finish independently.
 `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`
 passed 123 tests.
+
+### 24 December · 18:56 UTC · Independent production comparison for the paired trial
+
+The [paired audit](../../scripts/formalmath_pairaudit.py) independently
+reconstructed the expected outcomes from the sealed production manifests
+and the frozen 877-module validation roster. It checked original source
+frames, bindings, ordered action identities, output bytes, proof graphs,
+metadata failures and missing inputs. R1, AB1 and AB2 agree with production
+on the resulting commitment. Of 5,307 attempted declarations, 5,303
+matched and four retained metadata holds. The denominator is 10,010
+actions with 10,000 matches, eight metadata holds and two upstream input
+holds. This adds zero new supply.
+
+| Completed 32-worker arm | Elapsed seconds | CPU seconds | CPU seconds per verified declaration |
+| --- | ---: | ---: | ---: |
+| First reference | 1,003.95 | 29,147.42 | 5.496 |
+| First compiled and indexed | 529.08 | 14,152.50 | 2.669 |
+| Second compiled and indexed | 528.87 | 14,146.99 | 2.668 |
+
+For the first pair, the largest equal additional cost per arm compatible
+with a 1.5× improvement is 420.67 elapsed seconds or 15,837.34 CPU seconds,
+including common setup. These are separate limits for the two E-Fast routes.
+The module-share producer estimate alone is 324.41 elapsed seconds and
+16,288.78 CPU seconds. That estimate would miss the CPU threshold. It
+cannot establish an elapsed pass. Full common costs, the reverse pair
+and the transition conditions still apply. Keep production unchanged.
+
+Slurm ran the independent readback after a 53-second wait in 70 seconds
+with 47.20 CPU seconds and 484,560 KiB peak batch RSS. R2 is running.
+The automatic successor checks all four sets of packed file hashes,
+freshness, the production comparison and separate measured and estimated
+ratios. No additional Lean replay. Private pinned invocations were
+`sbatch --parsable "$p/prodcompare.sbatch"` and
+`sbatch --parsable --dependency="$dep" --kill-on-invalid-dep=yes "$p/armjoin.sbatch"`
+with successful trial completion required. Both request 2 CPUs and 8 GiB
+for at most 12 minutes. All 125 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+
+Vibe and Zahedi, acknowledged the director response in 391dd17.
+The separate first request still has 603 resolved source dates.
+All 27 elisions remain visible in the encoder projection. Together
+with three dependency holds and four overlength tactics the local
+ceiling remains 569 before screening and subsequent gates. No new
+admissions, admitted BPE, audit or redistribution credit.
