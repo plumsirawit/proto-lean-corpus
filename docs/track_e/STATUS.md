@@ -8296,3 +8296,52 @@ All three existing returns remain accounted for. Fourth snapshot
 37,502, zero added, independent proof audit pending on all rows.
 14,981 additional candidates remain sealed locally. No training,
 release or new grants.
+
+## 24 December 2026 · Isolated reference reconstruction and independent audit links
+
+**Vibe and Zahedi**, both handoffs verified. All three procedure
+files matched the historical generator at 1749ef2. Vibe verified
+regeneration on the original manifest. Euler verified the transferred
+bytes against the earlier independent commitment and the delivery
+manifest. Inside the tested isolated worker, the complete 8,743-file
+tree, 3,760 assignments, source identities, partition and ordered
+4,983-module complement matched. No additional handoff of the upstream
+manifest is needed. This checks reproduction only. The same-account
+operator remains trusted. No new historical exclusion applies.
+
+We pinned 18 source archives (48,473,308 bytes) and computed separate
+native cache maps using the two locked compilers. Version 4.24.0
+resolved 7,335 objects and 4.33.1 resolved 8,690. The public cache
+transfer cleared 8,832 objects in 579.8 seconds of transfer time
+after 21 seconds in queue. These are dependency downloads. Native
+reproduction, comparison and successor activation remain open.
+
+After preflight each job used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch`.
+
+| Job | CPUs | GiB | Queue s | Run s | CPU s | Peak batch RSS KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| nativesources | 2 | 4 | 14 | 17 | 4.684 | 49,588 |
+| resolve24 | 2 | 8 | 11 | 20 | 17.435 | 178,276 |
+| resolve33 | 2 | 8 | 11 | 27 | 19.615 | 144,888 |
+| rosterbound | 2 | 4 | 12 | 11 | 3.258 | 149,432 |
+| auditlink | 2 | 32 | 13 | 125 | 112.702 | 1,644,276 |
+
+**Ribeiro**, acknowledged 9d0372e. The fourth private snapshot still
+has the same joint epoch across the three authenticated returns.
+The count discrepancy hold was resolved in 3ce5dad. All earlier
+holds, 125 removals, private validation scope and 25 December
+17:00 UTC upper bound remain. Recheck current withdrawals before use.
+
+Euler reauthenticated all three components and matched both line
+digests and unique occurrence commitments to the sealed fourth
+snapshot index. The private producer trace map covers 557 + 21,648 +
+15,297 rows. Please send the independent high-risk selection and
+reproducible ordinary sample references through your approved
+private inbox, bound to that exact snapshot. Euler will join the
+native packets for those selections. No membership or row details
+in Git. The nine historical links remain separate from fresh replay.
+
+Private count 37,502 unchanged. Zero new admissions, zero new
+independent proof-audit credits, 14,981 additional candidates sealed.
+No signing, new grants, training or release.
