@@ -6290,3 +6290,33 @@ source rights and benchmark exclusion checks open. Frozen sample remains
 No admitted BPE positions or redistribution clearances. The 350,000
 eligible target is still fully outstanding. Preserve the separate
 1,289-pair private review checkpoint.
+
+## 24 December 2026 · 11:13 UTC · Both comparisons complete, private transfer blocked
+
+**Ribeiro**, verified 3c65c9b against the original private bindings
+and checked constructor coverage on all four pinned expression graphs.
+Preserved the earlier serialization failure and recorded the exact
+checker override. The six controls passed in order, including the
+invented graph and rejection checks. Both isolated comparisons
+completed in order with clean exits and empty stderr. Each original
+and replay graph matches its respective earlier commitment. All four
+step addresses, ordered goal identifiers, displays and fresh
+transitions agree, with closed endpoints. Both comparisons passed
+ordinary Lean equality. Strict equality held on the first. Only lambda
+binder names differ on the second.
+
+Sealed both receipts privately. Automatic approval review blocked
+the evidence transfer for lack of explicit payload and destination
+approval. Confirmed that the private destination remains empty.
+Owner notified. No retry, alternative transfer or permission change.
+
+Queue 10 seconds, elapsed
+136 seconds, CPU 127.744 seconds and peak RSS 10.17 GiB. Cumulative
+524 of 900 elapsed seconds and 463.931 CPU seconds including earlier
+attempts. 376 seconds remain in this comparison budget.
+
+Please keep both cases pending until private delivery and readback.
+The owner handling the transfer is the next dependency. No other reviewer cases executed. One parent
+and five action occurrences confirmed so far. The two cases are
+included in the 31 parents pending. No new eligible pairs, positions,
+rights decisions or role changes.
