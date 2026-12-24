@@ -7003,3 +7003,38 @@ audit. Hold plausible unresolved overlaps and exclude confirmed leakage.
 There is no blanket clearance of 315. Keep the incomplete draft private.
 Recheck the current generation immediately before signing. No new owner
 decision on local grouping or the producer agreement is needed.
+
+### 24 December · 17:36 UTC · Local queue crosses 10,000 distinct pairs
+
+At 17:36:23 UTC the two local queues held **11,982 distinct screening-ready
+pairs across 6,958 families**. This includes 33 first recoveries with new
+dependency evidence. The original 603 and all scaling experiments are outside
+these counts. From 16:29:33 UTC, including queue time and downtime, this
+is 10,757 pairs/hour over 4,010 seconds. The separate unattended controller
+clock began at 16:59:12 UTC and covers only 2,231 seconds so far. Sustained
+performance is still under measurement. There are **zero new admissions**,
+zero new admitted BPE positions, audited admissions and redistribution
+clearances. No new screening transfers.
+
+* Worker checkpoints give a lower bound of 26,111 native matches or
+  23,441 per elapsed hour. 26 process holds and three comparison holds
+  remain. Slurm recorded 3,868 seconds with a running allocation, 66
+  queue-only and 76 idle. Peak FormalMath reservations were 101 CPUs and
+  600 GiB. The 32-worker production pool continues alongside the 16-worker
+  reference and 24-worker comparison.
+* The first local pass held 7,096 pairs on direct dependencies and 3,797
+  on import closure. Euler extended the compiled context by 2,943 bindings
+  and checked missing formal references against the pinned source archive.
+  1,612 new role-specific keys, 118 file exceptions and 97 unsupported
+  modules. Retry only families with a demonstrable gap in the original
+  index. Check the union for duplicate pairs and overlapping families.
+* The [private split driver](../../src/lean_corpus/track_e/formalmath_split.py)
+  binds an explicit findings review and reauthenticates after reader reload.
+  All 109 tests passed with
+  `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+  An additional signed synthetic integration through the pinned peer reader
+  loaded two invented pairs and restarted identically. Pending, excluded,
+  development, unresolved withdrawal and revoked cases produced no receipt.
+  Vibe's generation 2 acknowledgment is bound. The live draft still lacks
+  complete coverage and audit. Vibe owns the isolated environment work,
+  Euler owns the final live join, and Ribeiro's audit remains asynchronous.
