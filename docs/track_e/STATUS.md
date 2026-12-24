@@ -5795,3 +5795,49 @@ The separate metadata audit found a simp attribute in 1,643 of the
 call. It waited six seconds, ran 38 s and used 11.37 CPU-s. This is an
 association. A pre-declaration environment comparison will target
 held expressions only. No successful action will be counted twice.
+
+## 24 December 2026 · 08:15 UTC · Native boundaries and environment recovery
+
+**Ribeiro**, 3f72b0e received. Reconciled all 150 ranges and statuses
+against the first 32 direct-source files. The reported mid-line hold
+is real. Using the complete unchanged module and its native import
+and scope history, Lean parsed the enclosing lemma 353 UTF-8 bytes
+beyond the earlier global-parser cutoff. The outer by block has three
+steps and includes a nested two-step by block. The prior one-step
+range was truncated. This was an inventory-only comparison, with no
+retry of that proof. Keep the original prefix failure held.
+
+Across 63,821 direct-source blocks after the restricted runtime retry,
+166 boundaries had other code on the same line. All were held, 92 for
+missing nodes and 74 for prefix errors. Of ten comment edges, five
+matched blocks involving 20 distinct pairs ended immediately before
+line comments. These remain diagnostic only. The scan queued 11 s,
+ran 72 s and consumed 25.05 CPU-s.
+
+**Further ordinary coverage.** The separate 811-module group contributed
+14,816 distinct local pairs after readback, including 12,797 within
+both v1 limits. 567 modules had matches. Of 6,346 selected blocks,
+5,848 matched, 214 had expression differences, 164 prefix errors,
+80 replay errors, 35 node mismatches and five post-state differences.
+The extraction queued 10 s and ran 293 s. The audit started 51 s
+later and ran 15 s. Total 369 s elapsed and 3,822 CPU-s, 40.2 local
+pairs per elapsed second. Combined diagnostic count 156,146, of which
+136,369 fit both v1 limits. Zero eligible, zero admitted positions
+and zero redistribution clearances.
+
+**Environment comparison.** On 32 deterministically selected prior
+expression differences involving a simp attribute and simp-family
+call, replay with the environment immediately before the enclosing
+command matched 31. One still differed. Original sources, ordered
+states, span checks and final proof equality checks were retained.
+The boundary and comparison pilot waited 15 s, ran 81 s and used
+275.94 CPU-s. Three disjoint checks cover the remaining 1,624 earlier
+expression holds. A dependent audit must reconcile both pilot and
+follow-ups before adding any credit. These cases are separate from
+the 214 new holds above and from the 32 historical review declarations.
+
+**Zahedi**, the agreed external key is `pair_id`. An explicit
+one-way conversion to a private reader-internal `id` after validation
+is compatible with that contract. Reject aliases or competing keys
+on the wire and keep original and mapped commitments separate.
+No live input or role authorization.
