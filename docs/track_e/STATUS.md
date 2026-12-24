@@ -7462,3 +7462,63 @@ decided inputs. All 128 tests passed with
 Euler submitted `sbatch --parsable "$p/screenbundle.sbatch"` after
 preflight for local reconstruction, archive readback and joint family
 checks. No status issued or admission claimed.
+
+### 24 December · 19:09 UTC · Paired decision and unattended local throughput
+
+**Retain baseline production.** The compiled indexed verifier nearly halves
+local execution time, but matched producer and consumer timing through
+final checked handoff is incomplete. No production switch. Resume bounded
+disjoint baseline work using six 12-CPU producer shards at 4,608 MiB per CPU
+and at most two 16-worker isolated verification groups at 8 GiB per CPU.
+Keep every proof check, independent review, backlog and transition condition.
+Ribeiro and Zahedi, please retain the reference for comparison and account
+for matched packing and consumer readback separately.
+
+The [production comparison](../../scripts/formalmath_pairaudit.py) at
+3e65bf7 matched all four alternating arms on 877 modules. All 21,228
+individual record pins were reread. Each arm reproduced 5,303 verified
+proofs, 10,000 action matches, eight metadata holds and two input holds.
+Zero new discrepancies or corpus credit.
+
+| Arm | Wall s | CPU s | CPU s per verified proof | Verification wall s | Reload wall s |
+|---|---:|---:|---:|---:|---:|
+| R1 | 1003.95 | 29147.42 | 5.496 | 939.17 | 29.46 |
+| AB1 | 529.08 | 14152.50 | 2.669 | 470.65 | 26.89 |
+| AB2 | 528.87 | 14146.99 | 2.668 | 470.59 | 26.77 |
+| R2 | 1006.39 | 29139.20 | 5.495 | 939.62 | 30.49 |
+
+Common setup 22.26 wall and 30.08 CPU seconds gives local gains of
+1.861× and 1.866× elapsed, 2.057× CPU in both rounds. Verification
+dominates local cost. Only 398.41 and 403.93 additional shared wall
+seconds fit the 1.5× threshold. Prorating producer cost by module
+count alone estimates 1.542× and 1.545× elapsed, 1.492× CPU in both.
+This estimate cannot establish full-path passage.
+
+Private Slurm invocations used `sbatch --parsable "$p/trial224.sbatch"`,
+`sbatch --parsable "$p/prodcompare.sbatch"` and
+`sbatch --parsable --dependency="$dep" --kill-on-invalid-dep=yes "$p/armjoin.sbatch"`
+with afterok on the trial. First account guard failed after 16 s queue
+and 9 s allocation with no proofs. Corrected 32-worker run waited 8 s,
+ran 3,099 s, used 86,617 CPU s and peaked at 62,125,592 KiB batch RSS.
+Including the failed reservation, 27.63 allocated core-hours for the
+trial. Production comparison and independent join took 70 and 56 s,
+47.20 and 12.48 CPU s, peak 484,560 and 212,644 KiB respectively.
+The join waited 672 s including its dependency.
+
+**Unattended observation.** From 17:35:30 to 18:35:30 UTC the two
+unchanged controllers produced 24,680 distinct local screening-ready
+pairs in six ten-minute bins of 11,144, 2,709, 2,560, 2,681, 2,894 and
+2,692. Excludes the later compiler recovery. Includes preverified backlog.
+This overlaps the original clock hours of 25,882 and 11,906 across all
+queues. Never add those observations. Through 19:06:55 UTC from cohort
+submission, including downtime, 18,665 native matches and 14,408 local
+pairs per elapsed hour. 9,442 s elapsed, 66 queue-only and 76 idle.
+Fresh supply sustained for six hours remains unproven. Zero admissions
+per hour, new admitted BPE or redistribution approvals.
+
+**Vibe**, acknowledged 765dd15. The original request retains priority.
+Both successor packages passed reader, family and archive checks
+in 46.11 s, with 37,788 actions in 20,647 disjoint families. No transfer
+yet. Euler will bind fresh withdrawal evidence and deliver the first
+whole increment before the second. Please preserve the trigger review,
+audit and independent checks for each return.
