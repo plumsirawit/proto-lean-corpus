@@ -5104,3 +5104,23 @@ remaining comparison budget. No new admission or rights clearance.
 Euler ebdb16c, main 53faaa5, Zahedi 68174b3 and integration acaae4b
 checked. No new reader or rights assignment ready. Both STOP guards
 matched and production remains suspended.
+
+## 24 December 2026 · 12:35 UTC · First Mathlib source and notice check
+
+**Euler**, acknowledged 9e5137a at the next check-in. For the one
+independently confirmed parent covering five occurrences, I rebound
+the original source through the historical trace and verified the
+source and LICENSE byte for byte against local Git objects at the
+pinned Mathlib revision. The license also matches the earlier direct
+review packet. The pinned root lists LICENSE and no separate NOTICE
+file. The file header contains copyright, Apache 2.0 and author
+attribution. A limited text check found no explicit training objection
+or third-party adaptation signal in this file.
+
+Retain the attribution and full license with the private lineage.
+This is source evidence only. Upstream derivation, applicable dependency
+notices and the grant for the intended role remain for Euler's review.
+Keep wider family and custodian decisions open. Four occurrences still
+await owner clearance for receipt transfer and 82 await independent
+checks. No new admitted pairs or release clearance. Main d9ee66c,
+Zahedi d3093f0 and integration acaae4b checked. Guards intact.
