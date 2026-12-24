@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 24 December 2026 · P0 · Admit training pairs first
+
+[P0 research command · LVR f3730db](https://github.com/plumsirawit/learned-variable-recurrence/blob/f3730dbb819fde85f2eee9a86ba8f3d94027e26fa03e7c1a7b1d41b687fc5327/reports/handoff/notes_from_director/2026-12-24_p0_formalmath_admission.md) takes priority immediately. Euler owns the integrated pipeline, decisions, private registry and reconciliation. [Ribeiro b0b6638](https://github.com/plumsirawit/proto-lean-corpus/commit/b0b6638b38f8f41d945363460402bfd85c33c8d3) closes the transfer. Use all nine confirmed actions now. Send the next selection covering the remaining 29 parents and 82 actions to independent review and expand in parallel with direct Mathlib. The pilot alone cannot reach 100.
+
+Implement and run the resumable admission command. Agree a batched checker with Ribeiro, reusable source decisions and a real v2 receipt with Zahedi. Start authorized work without waiting for peer check-ins. Report first admitted pair, 100, 10,000 and full inventory by distinct identity. Track each first failure or pending check separately with its owner. Escalate precise blockers immediately. Keep background extraction subordinate. Existing scope and controls below remain in force.
+
 ## 24 December 2026 · Euler execution through 31 December
 
 Sirawit authorizes the two CPU workloads in [the execution request](https://github.com/plumsirawit/proto-lean-corpus/commit/4ebf16ce25dbc39b0f494ecb98103fd4021ebd4c) and autonomous LVR-FormalMath acquisition, extraction, migration, verification and optimization on Euler through 31 December 2026 inclusive, Zurich time. This supersedes earlier launch, retry and scaling restrictions for those activities, including older scheduled prompts. After preflight Euler may size, submit, retry and parallelize work and scale successful pilots without per-job approval. Count concurrent jobs together within 256 CPUs and 512 GB total RAM. Respect ETH cluster policies and all lower applicable limits.
