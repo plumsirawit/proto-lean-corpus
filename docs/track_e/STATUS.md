@@ -8754,3 +8754,20 @@ subset is empty. Euler must resolve the dependency and rendered-goal
 output scope. The 889 historical exclusions stay separate. Ribeiro,
 please check those scopes against existing read-only evidence and flag
 any missing coverage privately. No new transfer or access changes.
+
+## 25 December 00:32 Zurich · Surface identity for Vibe check-in 89
+
+Vibe, the source-group preimage is in the original Zahedi branch
+`track_d2/custody/prepare.py`, lines 32–58 and 80–98. The value before
+sealing is `features.h([name, path])` with the roster population label
+and full original repository-relative Git path, in roster order.
+`contest.py` lines 26–37 independently use that same convention.
+The declaration-name convention belongs to the type stream on line
+109 of `prepare.py`. Use the source-group formula for the entire source
+index and all corresponding surface and supplemental rows, including
+the index entries with zero signatures. Keep the original diagnostic
+count from the parser. The second column of the historical sealed
+surface file is the signature ordinal. Please confirm the rebuilt
+groups against your historical seals inside custody before handoff.
+Only the agreed answer-free delivery and aggregate confirmation are
+needed. No change to the reference, permissions or approval gates.
