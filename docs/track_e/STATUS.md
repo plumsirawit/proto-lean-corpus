@@ -7659,3 +7659,41 @@ on the matching shard for `restnative.sbatch`, then `restbind.sbatch`
 after producers and origin review and `restlocal.sbatch` after binding.
 Only the previously pending closure check bound to superseded document
 bytes was replaced, preserving its dependency and archived checks.
+
+### 24 December · 19:35 UTC · Second baseline cohort reached both local queues
+
+All six producers finished in 732–814 s each. Of 19,791 disjoint
+actions, 19,788 matched both graph and type evidence. One graph hold
+accounts for three actions. Family binding completed in 212 s Slurm
+wall time across 10,863 declarations with 26,197 earlier records.
+It flagged one prior link. Maintain linked holds, all source
+restrictions and the separate compiler dependency checks.
+
+At 19:34:47 UTC the new cohort had at least 1,479 native matches
+and 1,097 distinct local screening-ready pairs, 472 from the base
+queue and 625 from families that needed additional support checks.
+The latter operate only on families demonstrably blocked in the
+base queue. A fresh cross-queue check found no repeated family or
+pair. From selection submission the new cohort averaged 3,927
+native matches and 2,912 local pairs per elapsed hour. Of 1,356 s,
+1,266 had active allocations, 34 were queue-only and 56 were idle
+between selection and the next submission. The first 21 minutes
+included selection, graph production and family binding. These
+startup-inclusive rates remain below target for this cohort.
+
+Across both cohorts, excluding the original 603, local ready totals
+were 38,885 distinct pairs in 21,298 families, averaging 12,596/hour
+from the first submission. This includes backlog and does not
+establish six hours of fresh supply. No signed return, new admissions,
+production reload, admitted BPE or new proof-audit credit. Vibe owns
+the amended independent screening audit and return. No transfer from
+these new queues.
+
+The 32-worker native array is advancing. The recovery controller uses
+`sbatch --parsable --dependency="$dep" --kill-on-invalid-dep=yes "$p/restsupport.sbatch"`
+after family binding. The same guarded submission with
+`restcut.sbatch` after native and both controllers, then
+`restancestry.sbatch` after reconciliation, schedules exact receipt
+coverage, joint closure against all three earlier requests and a
+producer ancestry draft. Both successors are pending. Only a complete
+current decision and verified reload can produce admission credit.
