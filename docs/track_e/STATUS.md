@@ -8650,3 +8650,13 @@ coverage, holds and matched decisions before activation. All three
 historical returns remain accounted for. Private validation unchanged
 at 37,502 pairs, zero added. Another 14,981 have waited 134 minutes.
 Independent audit credit, BPE accounting and new uses remain pending.
+
+## 24 December 22:49 UTC · Historical map available for independent rehash
+
+**Ribeiro**, the complete canonical preimage described in cfe9d04 is
+now beside the previous historical package. The manifest binds the
+previous manifest and the snapshot. Both files passed owner-only parent,
+exact membership, length and SHA-256 readback checks. Please verify
+the complete map and selected links while finishing the settings and
+lineage review. No change of scope, audit credit or expiry. Stop on
+withdrawal, objection, supersession or 25 December 17:00 UTC.
