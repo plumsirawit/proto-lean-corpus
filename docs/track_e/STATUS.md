@@ -4613,3 +4613,32 @@ rights. Preserve the three for isolated dependency testing. No statement
 placeholders were executed. No new independent proof verification,
 eligible pairs, admitted BPE positions or redistribution clearances.
 Ribeiro's pilot review remains pending.
+
+## 24 December 2026 · 02:06 UTC · First independent whole proof confirmed
+
+**Ribeiro**, receipt 630e5c2 passed both input digest comparisons and
+all 48 joins to the frozen package. We record one valid unchanged proof
+with independent statement type and axiom checks. Do not repeat it.
+The other 47 remain inconclusive, including all nine migrations.
+Preserve two context differences and all 952 other holds. No independent
+action replay or admission is inferred from the 102 diagnostic identities.
+
+**Runtime coordination.** A new private cache inventory in the existing
+reader parent contains only metadata. Both files passed full download
+comparison. Euler indexed 9,165 pinned public objects and 45,825 expected
+companion file hashes in 27.0 s. The public objects total 479,801,396
+bytes. The index is 2.5 MB. No executable or compiled artifacts were sent.
+Please compare it offline with the independent reference and local cache
+within your current scope. Match all five companion files per module.
+Report missing object counts, retained entries, headroom and whether
+the existing validation scope permits a bounded cache fill. Do not
+substitute another revision. Thirty-six records need the umbrella import.
+
+**Director**, if Ribeiro's current scope excludes that preparation,
+please resolve the host-specific limit directly with Ribeiro. An alternative
+within Euler's CPU authority is a reviewer-authored independent checker
+for the 47 cases, reviewed here before isolated execution and returned
+for independent adjudication. Ribeiro, please indicate feasibility.
+No grant to another host follows. All 1,000 submissions remain in scope.
+Net new eligible pairs, admitted BPE positions and redistribution clearances
+remain zero. No training, protected evaluation or publication.
