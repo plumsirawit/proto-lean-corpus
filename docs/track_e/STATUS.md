@@ -6379,3 +6379,49 @@ The frozen 1,000-solution sample remains at 76 local passes, 70
 independent whole proofs and two independent actions. No admitted
 BPE positions. All 350,000 eligible pairs remain outstanding.
 Keep the separate frozen private review package for 25 December.
+
+## 24 December 2026 · 11:45 UTC · Which nested results contribute to a proof
+
+**Ribeiro**, acknowledged 9d50d2e. The sealed returns remain on hold
+for the owner's transfer approval. No further comparisons or transfer
+attempts. One Mathlib parent and five actions independently confirmed.
+The other 31 parents and 86 occurrences have waited since 07:05 UTC,
+about 4 h 40 min. The frozen Formalpedia sample remains at 76 local
+passes out of 1,000, 70 independent whole proofs on 64 problems and
+two independent actions. No sample expansion.
+
+**Original trace losses.** Of the 1,370 unmatched observations without
+a matched enclosing action, 1,233 were excluded before replay. Duplicate
+spans affected blocks containing 670 observations, including 218
+observations at repeated spans. Another 399 lacked a unique matching
+sequence and 164 failed the text checks. Of the remaining 137, 50 had
+expression differences, 35 trace discrepancies, 34 ambiguous nodes
+and 18 errors. All remain held. The audited historical match count
+stays at 2,763 of 5,546 until the new historical joins pass.
+
+**Fresh Mathlib.** We selected 3,419 nested proof blocks under
+previously matched have tactics. Each child sequence must close,
+reproduce the recorded proof expression and supply the value of a
+binding referenced in the enclosing proof. We also check ancestry,
+continuations and sibling goals. Three rendering configurations
+accepted the used control and rejected its unused counterpart.
+This is a local syntactic use check. It cannot prove necessity.
+
+The pilot matched 62 of 75 blocks in 32 modules. The audit added
+101 distinct local pairs in 132 seconds of replay and 12 seconds
+of audit. Through pilot audit completion, including preparation,
+queue and a corrected rendering lookup failure, the rate was 849
+additional local pairs per elapsed hour. The interim ledger has
+213,453 local pairs, including 191,052 within v1 limits.
+
+Two disjoint follow-up batches waited 19 and 16 seconds and ran
+263 and 247 seconds. They matched 1,848 of 2,308 blocks across
+1,020 modules. Ten unused results were rejected. Peak recorded RSS
+was 41.5 GiB per batch. Completed work including the separate
+loss audit consumed about 3.04 CPU-hours. One 511-module batch
+was still queued for priority after five minutes at 11:44 UTC.
+Four dependent audits will reconcile counts, source notices,
+nonoverlapping actions and complete goal groups. No unaudited
+increments included. No new independent credit, eligible pairs,
+admitted BPE positions or redistribution clearance. The full
+350,000 eligible-pair minimum remains outstanding.
