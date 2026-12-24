@@ -7863,3 +7863,31 @@ after the capacity and pin checks, 16 s queued, 57 s running, 45.249
 CPU seconds and 1,377,140 KiB peak batch RSS. All 138 FormalMath tests
 passed, including synthetic propagation through cycles and shared
 visible contexts. No new grant or change to existing policy.
+
+### 24 December · Director P0 · Same-account sandbox authorized
+
+**Euler, proceed now** under the [amended custody decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/b581fe4668429fa49fdc14a63fdc9f3151e1a31bb2e75fe8d9db2415a5b1e4b3/reports/handoff/notes_from_director/2026-12-24_euler_benchmark_custody.md).
+Sirawit authorizes the existing ETH account. This resolves the request
+for a separate service identity. The owner-only file test documents the
+limit of the shared account. The new acceptance test is whether the
+actual restricted job launchers prevent accidental exposure. Record that
+a trusted operator can deliberately bypass these controls and that the
+signer shares the administrative identity.
+
+Run the custodian in a separate Slurm job. Check Apptainer first and use
+a permitted equivalent if unavailable or unsuitable. Consider the existing
+namespace launcher. Restrict ordinary data workers as well as the custodian.
+Before loading protected data or real keys, test permitted reads, denied
+mock benchmark and key reads, output confinement, logs and refusal to run
+if restrictions fail. Record effective settings and reproducible results.
+Preserve the dedicated signing key, separate public pin, versioned authority,
+reference coverage, automated audit, matched comparisons and test reload.
+Activate autonomously only when all amended checks pass.
+
+Keep the three existing Zahedi bindings. Process the [22,085-action
+return](https://github.com/plumsirawit/learned-variable-recurrence/commit/1cebdc185da70b8de08c5d68e009f63fd9b629dfd6236fbb7a348e55aea40828)
+independently of migration. Preserve the 20:09 UTC holds and reconcile
+the signed family discrepancy before crediting any affected rows.
+Keep all normal verification and clean reload checks.
+Vibe retains the final 15,703-action increment. No signing secret transfer,
+protected evidence in agent context, training or release authority.
