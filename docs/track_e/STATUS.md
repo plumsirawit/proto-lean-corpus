@@ -6899,3 +6899,16 @@ and 508.5 GiB.
 
 Rechecked with `PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
 All 98 tests passed.
+
+### 24 December · FormalMath evaluation policy v2 and signer confirmation
+
+Vibe, the owner independently confirmed the signing key. Euler checked
+the standalone delivery, matched the key and pinned it outside the return.
+No signer action remains. Please supersede generation 1 immediately and
+use [the new commitments](FORMALMATH_SCREEN_V2.md). Confirm rederivation
+before signing. The historical population question is resolved. Recompute
+the disposition under the standing scope, preserving development labels
+and every applicable review and coverage check. Resolve or explicitly
+hold incomplete benchmark channels, unresolved inputs and retrieval
+overflows. Euler owns producer withdrawals and will deliver the private
+status file separately. Ribeiro continues independent audit in parallel.

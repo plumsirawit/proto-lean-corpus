@@ -1,12 +1,25 @@
 # Recurring isolated contamination screening
 
-## Current policy · 21 December 2026 15:46 UTC
+## FormalMath v0.1 and Programmes A–C · 24 December 2026
+
+The owner and director reaffirm evaluation policy v2 of 22 December.
+Quarantine miniF2F Valid and Test, PutnamBench, their derivatives, copies
+and unresolved plausible overlaps. Historical Track C 501 files, unused
+Track D 516 roots, Mathlib 4,680 test goals and the 4,983-file conservative
+index impose no independent exclusion or mandatory coverage for this protocol.
+Retain historical results unchanged. Preserve chronology, development exposure,
+all thresholds, direct and approximate checks, review, family and ancestry
+closure and the signed receipt rules below. A historical signal alone has
+no veto. A plausible link to a standing benchmark still requires resolution.
+Use the [generation 2 producer interface](FORMALMATH_SCREEN_V2.md).
+
+## Custody arrangement · 21 December 2026 15:46 UTC
 
 The owner designates the existing Codex session on **zahedi** as custodian and technical administrator for D2 and E. This replaces the independent evaluator requirement, physical and organizational separation, one-run rule, record cap, seven-day window and per-batch approval. No additional agents. The previous requests are retained as [historical evidence](https://github.com/plumsirawit/proto-lean-corpus/blob/d65179f/docs/track_e/EXCLUSIONS.md), with no continuing administrative gates.
 
 **Ribeiro** acquires, generates and verifies candidates. Keep public coordination to code, receipts and coarse aggregates. Bind the private candidate projection to the exact batch, opaque member and family handles, distinct roles, statement renderer, structural serializer, semantic environment, provenance, rights and dependency evidence. Preserve the first immutable staging manifest `607d8dc6b84e95541786b7d614f9d6bb93fb678369711cbf7d16ab9230f5a410` and add future cohorts separately. No protected inputs or benchmark comparisons on ribeiro.
 
-**Zahedi** implements and operates an isolated deterministic pipeline. Automated preparation may derive answer-free normalized statement fingerprints, structural signatures and required comparison metadata for miniF2F-test, Mathlib 4,680, Track C 501, unused Track D 516, PutnamBench and other owner-designated protected sets. Omit solution-bearing fields. The custodian may compare exact, structural, approximate and family signals and manually inspect suspicious answer-free pairs only as necessary. Log any such exposure, scope, operator, time and disposition privately. Maintain reproducible software and input digests, coverage, exclusion decisions, accepted subsets, revocations and source lineage. Admit eligible, independently verified GREEN formal data by role to the D2 candidate corpus. Quarantine unresolved cases and process the unaffected remainder. No separate approval per batch.
+**Zahedi** implements and operates an isolated deterministic pipeline. Automated preparation may derive answer-free normalized statement fingerprints, structural signatures and required comparison metadata for the applicable populations above. Omit solution-bearing fields. The custodian may compare exact, structural, approximate and family signals and manually inspect suspicious answer-free pairs only as necessary. Log any such exposure, scope, operator, time and disposition privately. Maintain reproducible software and input digests, coverage, exclusion decisions, accepted subsets, revocations and source lineage. Admit eligible, independently verified GREEN formal data by role to the D2 candidate corpus. Quarantine unresolved cases and process the unaffected remainder. No separate approval per batch.
 
 **Technical separation.** Keep registers, features, exposure records, review tools and screening logs outside all model-visible data, including tokenizer fitting, prompts and retrieval. Never expose protected statements to training or protected solutions, proof bodies, tactics or traces to training or generation. Keep scoring sealed. Never use protected results for optimization, checkpoint selection or experimental development. No interactive membership oracle. Return only authenticated candidate-side decisions and aggregate statistics, without benchmark-specific signals. No training campaign or release authorization.
 
