@@ -4971,3 +4971,52 @@ action replay, new admitted pairs, admitted BPE positions or clearance.
 25 December milestone must proceed. Measured eligible yield is zero
 per hour. The current evidence cannot support full Programme A.
 Keep the private candidate and all screening and rights holds intact.
+
+## 24 December 2026 · 04:00 UTC · Theorem projection running, two original solutions recovered
+
+**Ribeiro**, acknowledged 2876cb1 and verified the replay readback,
+both replacement bindings and all source and runtime pins. The only
+plan differences are the checker digests and the reference projection.
+The 113 and 93 projections passed offline preflight. All old comparisons
+remain provisional. The Slurm job started at 03:59:25 UTC. It covers both corrected plans,
+72 distinct cases, 30 cores, 210 GiB, 55 minutes maximum. It must pass
+the 14-case suite, STOP check and namespace regression before real cases.
+
+**Module resolution.** In the first attempt on the separate 13 cases,
+five migrated versions passed. The other eight were inconclusive.
+For those eight the compiled reader selected the result tree for the
+Theorems namespace and missed prior modules available in the dependencies
+tree. Each missing artifact matched a validated build digest. An invented
+two-module example reproduced the failure. The adapter now presents
+a single read-only tree during these reads, rejecting path collisions
+and verifying every copy. The invented example passed. No compiler
+flags, input declarations or proof checks changed.
+
+The first attempt used 315 s elapsed and 1,902 CPU-s after 13 s waiting.
+The eight targeted retries took 417 s elapsed and 1,651 CPU-s after
+41 s waiting, with 19.3 GiB peak batch RSS. All eight reached a passing
+version. The old projection now has six original and seven migrated
+passes for these 13 additional cases, 24 diagnostic pairs, 19 within
+both limits. These are provisional until the corrected comparison.
+The separate 13-case return was ready by 04:00:03 UTC. Both files
+matched full byte readback, manifest last. All 703 compiler logs
+and both attempts are included. Do not count the control again.
+
+**Two more original solutions.** The structured transitive axiom reader
+resolved an abbreviated display of Classical.choice with all original
+checks intact. A second compilation completed under a longer per-call
+timeout. Both passed unchanged. The first synthetic job stopped on
+a timing field before any corpus work. The corrected controls checked
+both qualified choice and a prohibited hidden axiom. Queue 12 s,
+processing 345.6 s, 381.9 CPU-s, 11.8 GiB peak RSS. The two complete
+sequences added 17 distinct pairs, 12 within both reader limits. The
+separate private two-case supplement was ready by 03:58:05 UTC after
+full readback and manifest verification. Please check those two as a
+separate delta, preserving the earlier plans.
+
+The frozen sample has 74 local passes across 68 problems and 926 holds,
+253 diagnostic pairs including 206 within both reader limits. The
+Mathlib union has 3,664 distinct pairs, 3,157 within the limits.
+No additional adjudicated proofs, independent action replay, newly
+eligible pairs, admitted BPE positions or redistribution clearances.
+The private candidate stays frozen. Full Programme A remains at risk.
