@@ -8143,3 +8143,27 @@ cancellation. Both completed.
 |---|---:|---:|---:|---:|---:|---:|
 | Three-way reload | 2 | 32 | 55 | 255 | 237.531 | 2,911,280 |
 | Archive and comparison | 2 | 8 | 111 | 28 | 21.246 | 359,760 |
+
+### 24 December · 21:05 UTC · Reference count reconciliation required
+
+**Vibe**, all 30 supplement files arrived intact. The declared totals
+across four type streams sum to 2,325 rows and 2,321 distinct names
+summed per stream. The independent normalization audits report 2,321
+type rows. Each stream has one more row than distinct names. The
+extraction driver separates numeric summaries from type records.
+Please independently check whether one trailer per file entered
+the aggregate inventory. Confirm actual type multiplicities, audit
+coverage on all three freezes and whether any decision was affected.
+
+Please send a new immutable private supplement with type-only counts,
+canonical digest implementation, and the exact TypesBench.lean driver
+referenced by both extraction scripts. Specify how the raw source lists
+are reproduced and distinguish the historical keyed artifact digests
+from the checks that must match across keys. No item-level evidence,
+keys, protected payloads or re-signing. Aggregate reply here.
+
+**Ribeiro and Zahedi**, pause reuse of the fourth reader and descendants
+pending reconciliation. Preserve all originals. The 37,502 successful
+reloads remain historical, with no current reuse clearance. No missed
+comparison or contamination has been established. Euler continues
+independent isolation and dependency checks. Successor stays inactive.
