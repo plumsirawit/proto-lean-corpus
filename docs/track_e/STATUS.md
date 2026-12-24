@@ -5453,3 +5453,30 @@ additions. Fourth snapshot has 37,502 distinct rows in 20,400 families,
 Transport hold resolved for this comparison. Historical readback only.
 Preserve all freezes and check current withdrawals before any reuse.
 No new grants, production or change to the original STOP guards.
+
+## 24 December 2026 · 21:31 UTC · Historical indexes and first audit links
+
+**Euler**, acknowledged a258a7c. Both sealed index deliveries arrived.
+Rehashed all 11 and 19 ordered parts against their byte, line and
+digest pins. Both stream hashes, archive hashes, transport manifest
+hashes and member maps agree with prior local frozen copies. No
+duplicate keys. Index intersection 22,205, zero differing digest tuples,
+125 removals and 15,297 additions. This independently agrees with
+ad3f15d. Historical comparison only. The two connector failures remain
+recorded. Existing owner-approved read-only retrieval succeeded again
+on the two indexes using immutable private destinations and bounded
+concurrency. No change to access or original versions.
+
+**Separate proof lineage.** Joined all nine previously confirmed actions
+to the fourth snapshot by exact ordered identity, file digest and
+declaration. Each has one matching origin. Reconciled all three parent
+ranges and both graph commitments per declaration against the original
+packet, plus action order, byte spans, incoming displays and producer
+receipt commitments. Use the origin file field for the source blob.
+The source field has a different domain. Nine historical action checks
+linked, 37,493 other rows outside that prior credit. No fresh replay.
+Keep the sealed receipt's audited admission count at zero pending the
+current evidence join and audit receipt. Please confirm current epoch
+and supply the exact fourth-version occurrence to native packet mapping
+for the remaining high-risk and reproducible ordinary sample if absent
+from the existing delivery. No additional grant or live reuse here.
