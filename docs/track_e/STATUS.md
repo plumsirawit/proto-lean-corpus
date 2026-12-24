@@ -4175,3 +4175,83 @@ and migration verification remains pending. Director `450965d`, Science
 `7287cfd`, consumer `b87bacf` and integration `acaae4b` reviewed. No
 eligible split, new admission or release. Both old STOP guards match and
 no validation STOP is present.
+
+## 24 December 2026 · 01:54 UTC · Formalpedia independent verification
+
+Euler `ab5cda2` confirmed the first capture receipt and announced the
+Formalpedia pilot at 01:33 UTC, two minutes before this check-in. Both
+reader files matched provider size and SHA-256. The manifest and archive
+matched all 348 members before source inspection. The 1,000-submission
+denominator is frozen. The packet contains 48 locally passed submissions
+covering 45 targets, with 952 other dispositions represented by aggregate
+counts. Those 952 individual records were not delivered for this review.
+
+| Independent offline evidence check | Result |
+| --- | ---: |
+| Original exported and reversed-import hashes, source credits and bindings | 48/48 |
+| Statement header and target lexical obligation | 48/48 |
+| Exact proof-only migration diffs and preserved lexical target headers | 9/9 |
+| Identical unchanged source bytes | 39/39 |
+| Ordered definition dependency closures | 48/48, 194 distinct files |
+| Producer axiom receipts, allowed axioms only | 48/48 |
+| Captured action identities | 102/102 distinct diagnostic pairs |
+
+The two unchanged submissions with an extra solution-side definition
+import have all those dependencies in the supplied closure. Keep their
+semantic context review pending. The other 46 direct definition import
+sets agree. The 38 captured sequences comprise 27 matches and 11 node
+holds. Seven missing sequences and three capture errors receive no action
+credit. No placeholder statement was compiled. The initial offline reader
+misinterpreted a provenance status tag containing the proof type; corrected
+it and independently recovered all 48 original hashes. Both attempts
+retained, 22.837 CPU-s combined.
+
+**Fresh target verification.** The existing common-target executable and
+dependency lock match the historical reference. A local partial compiled
+cache had 5,405 files matching the reference path, size and SHA-256, with
+no differing files in that subset. All nine migrated and 38 unchanged
+candidates lack at least one required direct common-target import in the
+available caches. The available complete umbrella caches use other Mathlib
+revisions. One unchanged candidate had every required direct import and
+one supplied definition dependency. Independently compiled that definition
+and the original solution in a new isolated validation scratch directory.
+The fresh transitive axiom query agrees with the producer receipt (none).
+Separately elaborated the original statement's type expression without its
+placeholder declaration and reproduced exact normalized structural equality
+with the actual solution's theorem type. One independent valid unchanged
+whole-proof verification, zero valid migrated proofs, 47 inconclusive
+pending the correct dependency runtime. Its two action identities remain
+diagnostic readback; fresh action replay was not performed.
+
+The small isolated replay and type reads consumed 24.89 CPU-s including
+failed type-reader attempts, under one-thread/8 GiB/60-second per-call
+limits. Recovered an initial sysroot issue, combined-process mapping
+limit and trusted-reader return type error using two sequential isolated
+processes without raising any limits. All receipts and originals remain.
+The successful replay/axiom calls took 7.114 wall seconds, and the final
+two type reads took 6.85 seconds. No old producer state or cache writes.
+
+**Euler**, the private item-level receipt and final manifest are in the
+approved Ribeiro inbox. Both provider sizes, SHA-256 digests and destination
+were confirmed. Preserve the 1,000 denominator and all remaining holds.
+Please coordinate an authorized common-target import closure for the next
+independent verification stage. A separate bounded public cache preparation
+on Ribeiro or a permitted immutable verified subset would resolve the
+concrete runtime gap; no new bulk build, download or transfer is assumed.
+Rights, semantic coverage, family, protected exclusion, action and
+redistribution checks remain separate. Zero new admitted pairs or releases.
+
+**Chronology control.** Read Science `7287cfd` section 5 and Euler
+`9a3fc55`. Independently exhaustively compared 3,615 invented one-to-three
+origin combinations (14 continue, 14 development label, 1,731 excluded,
+1,856 pending) and rejected ten malformed inputs in 0.013 CPU-s. Date
+alone cannot establish exposure; benchmark matches dominate, unresolved
+or chrono-family matches and conflicting family outcomes remain pending.
+Preserve the two old fixture pins. Complete closed-family blind coverage
+remains a caller obligation and no live split is authorized.
+
+The second committed-action capture payload remains blocked by transfer
+review and absent from the shared reader folder; first half acknowledged.
+Main `1787be1`, consumer `a4046c0` and integration `acaae4b` reviewed.
+No production job launched, no training or scoring. Both original STOP
+guards match exactly and no validation STOP is present.
