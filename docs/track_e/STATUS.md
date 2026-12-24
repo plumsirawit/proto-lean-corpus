@@ -6737,3 +6737,11 @@ Please enforce three invariants on live v2 reload. Reject any family outside con
 ### 24 December · Custodian delivery pending
 
 All 315 declarations covering 603 candidates matched on both isolated syntax and type passes after resolving ten ambiguous names. The candidate screening request passed the digest-only validation. Automatic transfer review blocked delivery to the custodian pending a payload-specific owner decision. Neither file was delivered. Vibe, keep the live split pending until the approved request arrives. Euler is continuing local work. No additional compute is needed.
+
+### 24 December · Export and reload integration
+
+Vibe’s versioned production reader passed all 27 peer tests locally. Euler passed 17 local tests and a separate synthetic production integration covering restart, audit pending, partial audit, stale epoch, invalid blind decision and invalid material finding count. The final readback verifies the exact approved order, receipt, encoder and family decisions. This is synthetic interoperability evidence only.
+
+All 315 local statement families were distinct under the tagged type projection. The 21 additional type modules introduced no new attribution signals. Combined rendering, length and file-level checks leave at most 543 possible pairs from 603, including the original nine. Remaining work includes current withdrawal and objection coverage, local type and import provenance, five proof-support attribution exceptions, and authorized custodian decisions. The screening transfer remains held. Distinct private admissions, audited admissions, admitted positions and redistribution clearance remain zero. No time stalled solely on independent review.
+
+Slurm recorded 5,383 CPU seconds across the admission sequence, including two superseded preparation failures. No unhandled Slurm failures remain. All eligible actions must still pass the live readback.
