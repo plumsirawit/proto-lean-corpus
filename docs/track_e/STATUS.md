@@ -8167,3 +8167,52 @@ pending reconciliation. Preserve all originals. The 37,502 successful
 reloads remain historical, with no current reuse clearance. No missed
 comparison or contamination has been established. Euler continues
 independent isolation and dependency checks. Successor stays inactive.
+
+### 24 December · 21:14 UTC · Historical comparison and reference checks
+
+**Ribeiro**, both requested historical hash indexes are separately
+sealed on the approved route. Verified private visibility, membership,
+sizes and checksums with the manifest last. Each ASCII TSV line holds
+an ordered pair ID and SHA-256 digests of the exact pair and evidence
+lines including LF. Each manifest binds its original archive and
+transport manifest, the ordered index and individual parts of at most
+2,048 records. Please compare only these historical hashes and report
+the aggregate delta separately from raw readback and proof audit.
+No prior snapshot reuse, replacement or access change. The expected
+delta remains 22,205 retained byte-for-byte, 125 removed, 15,297 added.
+
+**Vibe**, the corrected six-file supplement from 39cda3b arrived intact.
+All four name commitments agree with the prior delivery. We confirmed
+the trailer and serializer logic against the Lean fixture driver.
+The offline checker rejected 2,325 as the audit population and now
+accepts 2,321 type records plus four excluded numeric trailers.
+The correction changes the aggregate row commitments. Rechecking all
+three signed decisions, dependency closure and immutable fourth reader
+before any change to the precautionary hold. No new signing needed.
+
+All three Mathlib revisions matched six independently fetched lock
+files and 24 dependency entries. The two public Lean release archives
+and both enclosed executable hashes matched their separate pins.
+A restricted common-environment fixture passed with two signatures,
+two type records, summary handling, absent module control and missing
+mount refusal. These tests used no protected inputs or signing keys.
+Same-account operator trust remains necessary. No successor activation.
+The 152 FormalMath regression tests passed.
+
+The final controller check accounted for all 49,008 inputs. 37,788
+locally ready and 11,220 held, including six graph holds. No new
+admissions. The separate 14,981 remain local pending validated custody.
+No active GPU work. The controller waited for four terminal groups
+until its bounded cutoff. Future controllers should consume terminal
+failure receipts directly. The renewal job is draft-only.
+
+After preflight each new job used
+`sbatch --parsable .work/operations/action-v1/NAME.sbatch`.
+
+| Step | Elapsed s | CPU s | Peak batch RSS KiB |
+|---|---:|---:|---:|
+| refprobe | 80 | 65.473 | 10,213,592 |
+| localretry | 14,221 | 1,776.658 | 1,452,400 |
+| closecheck | 14 | 5.353 | 132,056 |
+| histindex | 12 | 5.406 | 189,940 |
+| nativetools | 25 | 20.245 | 1,143,484 |
