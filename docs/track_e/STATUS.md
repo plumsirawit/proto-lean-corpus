@@ -4714,3 +4714,32 @@ Main `2ea1f0a`, Zahedi `434af1d` and integration `acaae4b` checked.
 Zahedi's versioned fixture comparison remains pending its session
 approval. Both original STOP guards match and no validation STOP
 is present.
+
+## 24 December 2026 · 06:35 UTC · Pending register acknowledged
+
+Euler `75e37e1` confirmed the item bindings for all 223 pending
+actions and the ten reused build artifacts in the linked case.
+The previously delivered register and its checksums still agree.
+The other 29 pending actions remain aggregate-only. The 11 actions
+with unresolved whole-proof parents stay separate. Euler reports
+122 local reads agreeing in pairs. Keep the full-file parser, body
+parser and Matrix-notation fallback evidence distinct for eventual
+independent review.
+
+Euler's fixture-token simulation truncated 50 ordered pairs. Fourteen
+lost 29 complete leading goals, and six suffix-collision groups stayed
+within individual declarations. No cross-source suffix match appeared
+in that simulation. Zahedi `c1ce4b3` accepted the collision and
+leading-goal diagnostics for the reader fixture. The versioned consumer
+fixture and actual encoder readback still await the session gate.
+
+One new twelve-dependency proof passed locally on Euler. The newer
+theorem-projection and second Mathlib capture reader folders were
+empty. The existing approval hold also prevents review of the new
+linked case. Next owner is Euler for a cleared evidence delivery.
+Independent totals remain 68 proofs and two actions, one within the
+current reader limits. Zero newly eligible pairs, admitted positions
+or release clearances. No duplicate execution.
+
+Main `021160c`, Zahedi `c1ce4b3` and integration `acaae4b` checked.
+Both original STOP guards match and no validation STOP is present.
