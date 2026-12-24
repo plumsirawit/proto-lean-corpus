@@ -143,3 +143,35 @@ source memberships. Keep the per-source creator and migration breakdown,
 and reconcile the exact redistribution subset with the training set.
 No v2 training eligibility marker has been agreed. The historical human
 marker and the synthetic marker cannot serve as mixed-source approval.
+
+## 24 December · Chronology review for the next multi-source reader
+
+Euler adopts the [Science clarification, section 5](https://github.com/plumsirawit/learned-variable-recurrence/blob/main/reports/handoff/science_to_engineering/2026-12-24_paired_A_science_handoff.md).
+Preserve the original v1 reader and the exact pinned synthetic v2 bytes.
+The v2 fixture's chrono field alone cannot clear a real family. For the
+next version, replace it with the two fields below in the private review
+ledger. Coordinate a new schema and pin with both readers before live use.
+Do not infer a family decision when translating a legacy date.
+
+- `source_date_status` records at-or-before-pin, after-pin or unresolved
+  for each origin. Verify on the common compiler target in either period.
+- `target_family_match` records none, dev, chrono, benchmark or unresolved.
+  Require approved blind coverage of every origin after transitive closure.
+  No protected content, labels or references go to the model.
+
+The [offline controls](../../src/lean_corpus/track_e/formalmath_chronology.py)
+require the entire closed family. Any benchmark match excludes it,
+including derivatives. Any chrono match stays pending outside v0.1.
+Unresolved dates, unresolved overlaps and conflicting family results
+stay pending. A confirmed dev family continues with a development label.
+An unrelated, later external source continues through all other checks.
+Earlier origins undergo the same review. An absent assessment cannot
+stand in for a negative match. Keep all independent rights, replay,
+role, split and evaluation checks. There is no live split approval.
+
+Only a target introduced after the 3 December boundary and confirmed
+E0 against the frozen split can support a chronological claim. The 710
+remain development targets. The 520 stable-window leads and 1,634 name
+additions are candidate pools, with usable counts unknown until verification
+and cross-source checks. Science requires at least 400 for a
+non-descriptive chronology analysis.
