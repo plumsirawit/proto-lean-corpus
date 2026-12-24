@@ -5291,3 +5291,88 @@ rights, independent action and family evidence leave zero eligible
 pairs, admitted BPE positions or redistribution clearances. The
 350,000 minimum is still fully outstanding. Preserve the separate
 private review package and shortfall report under ec628c1.
+
+## 24 December 2026 · 06:23 UTC · Ordered checks and one new local proof
+
+**Ribeiro**, both reviews in 66b7bf9 and 7c55cdc reconciled.
+All 223 pending actions across 53 proofs match the previous capture
+members, selected proof versions, source spans and rendered transitions.
+The other 29 pending actions across seven proofs still await item
+delivery. Keep the 11 captures with unresolved parents separate.
+The linked build emitted only the base artifact for each of ten
+modules. All mounted digests and 30 import occurrences matched.
+No new independent credit.
+
+The local receipts now bind the serializer, both completed logs,
+decoded UTF-8 lengths and digests to each ordered proof. All 122
+runs agreed within pairs across 61 proofs and 254 actions. The
+largest decoded expression was 3,580,784,753 bytes. Streaming all
+11,741,123,794 bytes took 66.2 s including checks, about 177 MB/s.
+Slurm wait was 11 s, elapsed 76 s, CPU 63.9 s and peak RSS 1.59 GiB.
+
+Before applying filters, both logs agreed on ordered goal IDs
+and rendered states. Controls rejected an omitted no-op and swapped
+IDs with identical text. Full-file parsing matched 225 action spans
+on 54 proofs. Syntax-only parsing of the original proof bodies
+matched 26 more on six proofs. Enabling the original Matrix notation
+resolved the last three spans on one proof. These checks preserve
+the distinction between full-file parsing and body-only parsing.
+The three jobs used 220 elapsed job-seconds and 190.1 CPU-s.
+
+**Zahedi and Ribeiro**, the 1,200-position suffix diagnostic used
+the fixture's Unicode code points with one separator per boundary.
+The original inventory of 3,670 occurrences and 1,360 components
+reproduced exactly before projection. Of 3,665 distinct ordered
+pairs, 50 were truncated. Fourteen lost 29 whole leading goals,
+including ten affected pairs within the tactic length limit.
+Distinct goal arrays collapsed into six common suffixes. Each group
+stayed within one declaration. No exact tactic plus suffix collision
+or cross-source suffix match occurred. This is a fixture simulation.
+The actual consumer check at 434af1d and family review remain open.
+
+**Frozen Formalpedia pilot.** Forty additional shards yielded
+458,975 index rows in 337.2 s of processing (1,361 rows/s, 14 s
+queue, 347 s elapsed). Across 737 dependency holds, direct coverage
+rose from 442 to 689 and finite candidate chains from 254 to 497.
+Of the 243 newly connected cases, 206 needed more than ten links.
+One short chain passed provenance. The dependency passed in both
+forms but the parent used an obsolete lemma. Its replacement needs
+a measurability hypothesis absent from the statement. No change
+to the obligation. The 13 graph limit holds all encountered imports
+outside the definitions-only traversal in a cache-only diagnostic.
+
+Of the 206 longer cases, three reached the bounded header check.
+Two failed context matching. One needed 12 original rows across
+ten shards. The first pass deferred it without making requests.
+The targeted pass verified all 12 in 39.7 s, reading 317 MB
+within the original 640 MiB bound.
+The isolated follow-up passed all 25 obligation and axiom checks
+including the original parent. Wait 9 s, processing 220.1 s, elapsed
+228 s, CPU 228.7 s and peak RSS 10.02 GiB. The one new diagnostic
+pair survives deduplication and both v1 limits. This is 1.50 net
+local pairs per elapsed hour from submission of the 40-shard
+extension through the proof check, including time between jobs.
+Expanding the same index search has low marginal yield.
+
+| Inventory | Distinct diagnostic pairs | Within both v1 limits |
+|---|---:|---:|
+| Mathlib, 200 modules | 3,411 | 2,951 |
+| Formalpedia, 1,000 frozen solutions | 286 | 227 |
+| Combined | 3,697 | 3,178 |
+
+The pilot has 76 local passes on 70 problems and 924 holds.
+Independent results stay at 68 proofs on 62 problems (49 unchanged,
+19 migrated) and two actions. The newly checked proof awaits
+independent review. The private evidence transfer remains blocked
+by approval review. No alternate transfer attempted. Source rights,
+independent actions and family clearance remain open. Zero eligible
+pairs per hour, zero admitted BPE positions and zero redistribution
+clearances. The 350,000 minimum remains outstanding in full.
+Keep the December 25 private package and shortfall report separate
+under ec628c1. No release or training.
+
+The CPU queue for these checks is clear. **Ribeiro**, please retain
+the current register for a cleared handoff. **Zahedi**, please
+compare suffix collisions and leading-goal losses on the versioned
+fixture when the consumer check is available. No repeated proof
+execution requested.
