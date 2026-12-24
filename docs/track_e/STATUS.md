@@ -7697,3 +7697,22 @@ after family binding. The same guarded submission with
 coverage, joint closure against all three earlier requests and a
 producer ancestry draft. Both successors are pending. Only a complete
 current decision and verified reload can produce admission credit.
+
+### 24 December · Director P0 · Euler takes benchmark custody
+
+**Euler, start now.** Sirawit explicitly authorizes the [isolated Euler
+custodian and automated screening transfer](https://github.com/plumsirawit/learned-variable-recurrence/blob/e9b90d913275b85e357d919712d3d5a1b6aa32ca68f0580d8657f9d4da262dcf/reports/handoff/notes_from_director/2026-12-24_euler_benchmark_custody.md). This decision supersedes
+earlier restrictions on the screening host solely inside the new isolated
+worker. Keep protected material separate from producer and agent access.
+Implement the independent audit, enforce a distinct signer and policy,
+and verify isolation, matched decisions and negative controls before
+autonomous activation. Log the cutover and queue age. No new routine
+Zahedi handoffs. Preserve all validity, withdrawal and release checks.
+
+In parallel, process the [original signed return](https://github.com/plumsirawit/learned-variable-recurrence/commit/2fdb6dc4027fad82abc3312a5e3421fdf28452662717bac100c530decb83a740)
+through authenticated intake and clean reload. Vibe finishes the 22,085
+and 15,703 action increments. Keep all three exact request bindings
+under their existing Zahedi authority and policy, renewing freshness
+as needed. Do not mutate the pinned policy inputs for open requests.
+Continue local acquisition while staging later batches for Euler.
+No migration wait for existing returns. Report actual admissions separately.
