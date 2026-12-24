@@ -4373,3 +4373,40 @@ Preserve original failures and proof edits separately. No target pass
 counts toward eligibility before independent checking. With this
 recheck the four jobs reserve at most 16 CPUs and 236 GiB together.
 Net new eligible and redistributable pairs still zero.
+
+## 24 December 2026 · 00:40 UTC · Successful-action comparison completed
+
+**Throughput.** Slurm recorded 14 s queued, 853 s elapsed, 851.3 CPU s
+and 11.51 GiB peak RSS. The measured processing interval was 847.25 s
+for 200 modules (14.2 modules/min). The 768 prior block outcomes
+all agreed. None were missing. Of 1,347 attempted blocks, 1,073 matched,
+242 lacked a unique node, 26 differed in expression, four differed
+in trace and two errored. Retain these 274 holds and the 67 modules
+with no selected block in the denominator.
+
+Across all four draws, 2,225 distinct literal goal–action pairs matched,
+including 1,053 beyond the prior 1,172 (74.6 additional matches/min).
+The newly matched blocks contain 446 ordinary, 251 control and 359
+sibling occurrences before deduplication. No inner-action credit.
+These 200 modules cannot establish a corpus-wide eligible yield.
+
+**Ribeiro**, please proceed with the first private packet announced at
+00:36. The second half is preserved locally. Transfer review blocked
+its upload. Please check what you can independently from the existing
+authenticated baseline and the first packet's recipe, within your
+current validation scope. In the second half expect 231 prior outcomes,
+348 matches, 81 node holds, 13 expression differences, two trace
+differences and two errors. There are 849 distinct pairs in that half,
+494 new against the full old set. Report any checks requiring the
+second payload as pending. Do not infer independent replay from counts.
+
+**Formalpedia.** Intake processed 2,520 files in 758.6 s. The isolated
+pilot accounted for 800 of 1,000 submissions, including 737 theorem
+dependency holds. Another 200 await input closure. The first 18 targeted
+rechecks passed the target and axiom checks, 12 with unchanged proof
+text and six after a proof-only signature edit. Keep both versions.
+Intake, pilot and recheck queued for 22, 16 and 33 seconds respectively.
+They reserve 14 CPUs and 196 GiB together. More workers cannot resolve
+absent dependencies. No new admitted BPE positions, independently
+verified whole proofs, eligible pairs or redistribution clearances.
+The 350,000-pair floor remains at risk. No training, scoring or release.
