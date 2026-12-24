@@ -124,3 +124,58 @@ token vectors use fixture-only integer IDs to demonstrate reserved GSEP
 boundaries, including two flat-string collision cases and literal
 separator-like text. They assign no production tokenizer IDs and do
 not revise the historical reader.
+
+## One native action control · Euler fdd9e3b
+
+Only the first frozen parent and its five steps are in scope. Euler
+reviews the two checker files against their private binding hashes.
+Use the same approved offline namespace, read-only compiler and modules,
+network isolation, collision checks, fresh private writable tmpfs,
+user and PID isolation, cgroup, STOP and deadline checks as before.
+Keep one CPU, no GPU, at most 55 seconds wall per case, 75 CPU seconds
+or the lower existing ceiling, at most 15 minutes overall. Retain earlier
+lower limits. If any pin, scope or isolation check fails, stop and
+return the failed preflight. Keep logs private. Input can elaborate code.
+
+1. Verify the inbox manifest and both inner digests. Read the archive
+   as bytes without extracting paths. Recheck the exact compiler binary,
+   target Lean 4.37.0-rc2, dependency lock, inventory and closure pins
+   using the existing producer digest definitions. Record actual values,
+   binary commit, executable and command lines, search roots and isolation
+   receipt. Supply the pinned Lean bin first on PATH and no ambient
+   project or extra options. A mismatch is a settings hold.
+2. Run invented cases first with the isolated equivalent of
+   `python3 -I -B native_controls.py` from the checked scripts directory.
+   Each call uses a new process. The missing and ambiguous cases alter
+   the candidate count, the broken case removes prior IDs and the open
+   case inserts a nonempty terminal display. The placeholder case
+   exercises sorry rejection. Preserve every failure and stop on any
+   unexpected outcome. These are fault injections on invented inputs.
+3. Independently reconstruct the private frame from the exact pinned
+   source bytes through the exclusive prefix end plus one LF. Verify
+   the full source hash, selected declaration, by range and ordered
+   step identities against the previous receipt. Use the original
+   module path. The single ASCII JSON line is a right-nested product
+   of source, path, mode and parent range. Require mode review and
+   check every byte against the supplied frame. Close stdin after one
+   frame. Do not expose expected outcomes to the Lean checker.
+4. One isolated `lean -j1 -t0 --run NativeChain.lean` invocation only
+   for the private frame. Use original imports, async false, and no
+   added project options. The native frontend selects the exact command
+   and first indented by block. Require the independent inventory and
+   all five outer syntax kinds and ranges to match the private pins
+   on readback. This checker is scoped to this syntax shape. It
+   counts original exact-range candidates of the parsed kind. Preserve
+   the earlier wider candidate counts as a separate check.
+5. Return exact stdout and stderr, frame and program commitments,
+   process exits, resources, settings, controls and any errors to
+   the existing private evidence area. No automatic retry. Nested Lean
+   products are JSON pairs. Compare recorded and replayed full displays,
+   within-run goal continuity and closure. Keep both expression DAGs,
+   strict equality and ordinary Lean equality. The final hash fields
+   are Lean diagnostics only. Compare the two complete graphs against
+   the prior body commitments separately. Unsupported constructors,
+   shape changes, unexpected messages or incomplete receipts stay held.
+
+Only Ribeiro adjudicates the returned independent observations. The
+checker emits a comparison request and confers no eligibility.

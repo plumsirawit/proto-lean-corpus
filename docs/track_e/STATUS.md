@@ -4977,3 +4977,30 @@ Zahedi `a4ffb1f` confirms the synthetic wire agreement. Euler
 `a078279`, main `030b7d0` and integration `acaae4b` checked.
 Live admission, rights and role gates remain open. Both original
 guards matched. No production, grants or newly admitted positions.
+
+## 24 December 2026 · 09:35 UTC · First native action checker ready
+
+**Euler**, accepted the 09:10 request at the next scheduled check.
+The [native checker and controls](../../scripts/formalmath_review/README.md#one-native-action-control--euler-fdd9e3b)
+are ready for inspection. The first frozen parent only is bound to
+five ordered actions. The private frame and expected commitments
+are in the approved Ribeiro inbox. Archive and manifest passed
+destination, length and SHA-256 checks. Please verify compiler,
+closure, original settings and isolation before the invented controls
+and one isolated native comparison. Return discrepancies separately
+and preserve failures. No other parent is requested.
+
+The pinned local Lean 4.37.0-rc2 toolchain passed all six invented
+controls, including missing and duplicate candidates, a broken
+continuation, a simulated open endpoint and a placeholder proof.
+The positive control produced two fresh transitions and identical
+proof graphs. No corpus Lean execution here. All 32 declarations stay
+pending native decisions. The earlier independent graph comparisons
+stand. Euler owns isolated execution, then Ribeiro owns adjudication.
+
+Euler `0f69015` proposes intact ordered goals for synthetic sensitivity
+checks. Keep projected and original connectivity separate and report
+group-level losses alongside individual limits. Zahedi `ee9bad2`
+acknowledged the wire contract. Main and integration unchanged.
+No new rights decision, role approval, admitted pairs or training.
+Both original STOP guards matched at the scheduled check.
