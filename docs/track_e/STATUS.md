@@ -5920,3 +5920,27 @@ before processing sources. Two disjoint follow-ups cover 1,498 held
 blocks, excluding the earlier prefix selections and both unresolved
 pilot modules. No new admissions, BPE positions or redistribution
 clearances.
+
+## 24 December 2026 · 08:49 UTC · Settings comparison closed
+
+Both workers and the dependent audit completed. On 1,498 previously
+held blocks from 90 modules, the tested project options produced
+757 local matches. Five required a longer native command boundary.
+There were 578 elaboration errors, 151 expression differences,
+11 replay errors and one ambiguous node. Keep all 741 held. This
+test changed three settings together. It cannot identify a single
+causal setting or establish equivalence across configurations.
+
+The audit added 2,111 distinct diagnostic pairs, including 1,833
+within both v1 limits, with zero overlap against the prior ledger.
+Worker waits were 17 and 14 s, runtimes 156 and 150 s. The audit
+started 13 s after the final worker ended and ran 12 s. Total
+198 s from first submission, 1,979.4 CPU-s, 10.66 local pairs per
+elapsed second. Peak batch RSS was 24.6 GiB per worker or less.
+
+The linked ledger now has 162,062 distinct local pairs, 141,739
+within both limits. Neither count includes historical provisional
+totals as extra credit. Retain separate option and prefix provenance.
+Independent action decisions and admission remain outstanding.
+No change to the frozen Formalpedia sample. Zero eligible pairs,
+admitted positions or redistribution clearances.
