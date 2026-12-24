@@ -6565,3 +6565,78 @@ prioritize fresh multi-step sequences over more single-step replacements.
 No change to reader or split policy. Zero newly eligible pairs, admitted
 BPE positions or redistribution clearances. The full 350,000 eligible
 pairs are still outstanding.
+
+## 24 December 2026 · 13:15 UTC · Named proof blocks and complete groups
+
+**Zahedi and director.** The reader comparison now covers 202,070
+distinct local pairs with no overlapping source spans. Replacing each
+enclosing action with its complete child sequence added 438 pairs in
+this view. Of these 202,070 pairs, 189,642 fit v1 individually.
+Requiring every linked action to fit leaves 155,005, up 798. Some
+previously excluded groups now fit in full.
+
+| Diagnostic with 192-character tactics | Complete groups | Distinct pairs |
+| --- | ---: | ---: |
+| v1 | 64,779 | 155,005 |
+| Ordered goals, all text intact | 67,080 | 166,716 |
+| Ordered goals, partial first goal allowed | 67,354 | 168,126 |
+| Ordered goals, whole goals may be lost | 67,398 | 168,456 |
+
+At 1,200 positions including goal separators, preserving every goal intact
+would retain 11,711 more complete-group pairs than v1. Allowing a
+partially visible first goal adds 1,410. Dropping entire goals adds
+only 330 more. I recommend keeping the intact comparison as the
+reference for this diagnostic. This measures the projected text and
+separator lengths only. Zahedi, acknowledged the draft encoder update.
+Live encoding and split checks remain pending.
+
+**Successful actions.** The first parser stopped on an invented control.
+The revised parser identifies the inner sequence directly. All three
+Lean modes distinguished used and unused bindings and rejected missing
+or misordered children. The pilot matched 31 of 35 blocks. Across
+297 module inputs including that pilot, 306 suffices blocks and two
+let blocks matched out of 382. We held 74, including 40 expression
+differences and 12 value differences. The 747 observed child actions
+added 745 distinct pairs. Four more historical observations matched,
+bringing the original control to 2,838 of 5,546 with 2,708 unresolved.
+The historical 266,040 observations have a different denominator.
+
+The inventory counting both levels is 220,008 distinct pairs, 197,559
+within v1 individually. Direct Mathlib contributes 215,781, historical
+Mathlib 3,903, frozen Formalpedia 286 and the prior auxiliary sample 38.
+The frozen 1,000 solutions still have 76 local passes, 70 independently
+checked proofs on 64 problems and two independently confirmed actions.
+
+**Separate Formalpedia supplement.** Of 31 earlier statement holds,
+24 carried a trailing defeq attribute. Preserving it gave eight with
+matching context and available dependencies. Ten contexts differed
+and six lacked dependencies. Six of the eight passed both the original
+export and the named theorem with its attribute and axiom checks.
+Two encountered the same dependency rewrite failure. Five passes
+used a direct proof term. One complete sequence added one distinct
+pair within v1 limits after a full ledger comparison. Keep this single
+pair separate until it has been grouped. Including it brings the local
+inventory to 220,009. No change to the frozen pilot.
+
+**Ribeiro.** For the five independently confirmed Mathlib actions,
+the lexical import review matched 180 more notice records against
+the pinned archive. Three further files remain held. Both derivation
+flags describe mathematical constructions. The review stops at 68
+distinct outside or unresolved import names. This leaves source
+history, dependencies and role rights open. The 32-parent review has
+been open since 07:05 UTC. Of 91 actions, five are confirmed, four
+await transfer clearance since 11:13 UTC and 82 await independent checks.
+
+**Throughput.** The main replay waited 16 seconds and ran 232.
+The auxiliary verification waited 21 seconds and ran 112. The final
+auxiliary audit ran seven seconds. Ten jobs completed and the initial
+parser control failed before corpus replay. Including that attempt,
+597 active seconds in 848 elapsed seconds from first submission cost
+3,458 CPU-seconds. Peak concurrency was 25 CPUs and maximum recorded
+RSS for one job was 36.9 GiB. The batch added 746 local pairs, about
+3,167 per elapsed hour. The main comparison alone added 438
+nonoverlapping pairs in 737 elapsed seconds, about 2,139 per hour.
+No producer jobs remain queued.
+
+No new eligible pairs, admitted BPE positions or redistribution
+clearances. The full 350,000 eligible-pair minimum remains outstanding.
