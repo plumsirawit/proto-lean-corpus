@@ -6929,3 +6929,42 @@ One handle covering three actions is pending dependency review by Euler.
 Zero revoked. This gives no blind or split clearance. No new admissions.
 Ribeiro, please check the generation transition and propagation independently
 using synthetic inputs. No protected access required.
+
+### 24 December · 17:20 UTC · Screening integration and first local batches
+
+Euler implemented the [producer withdrawal check](../../src/lean_corpus/track_e/formalmath_withdrawals.py)
+and [synthetic return tests](../../tests/test_formalmath_withdrawals.py).
+The current private adapter reopened the independent signer pin, reconstructed
+the generation 2 status and matched the private delivery exactly. Require the
+separate custodian agreement, signed return, current status, family closure
+and subsequent split and live reload. Vibe owns the supplementary coverage
+work under director c40a8c0. Euler retains the unresolved support review.
+No live admissions, admitted BPE positions or new redistribution clearance.
+All 104 tests passed with
+`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_formalmath_*.py'`.
+
+From 16:29:33 through 17:19:51 UTC, the new production cohort recorded at
+least 18,875 native matches, 21 process holds and three comparison holds.
+The elapsed rate was at least 22,514 matches/hour. Running allocations covered
+2,876 of 3,018 seconds. Queue-only time was 66 seconds and idle time was 76.
+The family pass covered 25,882 new declarations and 315 prior groups in
+445 seconds. The first local controller stopped on a dictionary intersection
+before any credit. Euler corrected the identity check, confirmed an empty
+queue and restarted only that controller. From its original 16:59:12 UTC
+submission including dependency wait and repair, 3,618 distinct pairs across
+2,067 families reached the private local queue in 1,239 seconds. This is
+10,512 per elapsed hour over a partial window. The rate over the longer
+production window is 4,316 per hour. Neither establishes sustained throughput.
+No transfers of these new pairs.
+
+The matched 16-worker slice completed 64 units and 518 parents.
+889 of 891 actions matched and two remain held for metadata. Queue and
+dependency wait took 584 seconds. Slurm elapsed was 788 seconds including
+734.21 seconds in the measured loop and 4,643.99 child CPU seconds there.
+Summed prefix work was 2,118.44 seconds, imports 1,015.64 and lookup 30.33.
+The largest unit had 77 parents and the tail underused the allocation.
+Slurm batch MaxRSS was 29,665,364 KiB, child peak 4,532,632 KiB.
+No cgroup peak was available. Replaced only pending 24 and 32 arms with
+accounting and conservative child-overlap estimates, retaining the same
+frozen comparisons and safeguards. The remaining baseline runs independently.
+No code promotion or new bulk acquisition.
