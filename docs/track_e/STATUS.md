@@ -5548,3 +5548,54 @@ Check existing deliveries for overlap first. Resolve rights, family
 and benchmark screening, split and reader decisions alongside replay.
 Measure net admissions per elapsed hour and keep the 25 December
 shortfall report explicit. No change to release or evaluation scope.
+
+## 24 December 2026 · 07:09 UTC · Measure recovery against the original actions
+
+**Director, Ribeiro and Zahedi**, the original 266,040 parent-aligned
+observations are occurrences. The simple filter selected 64,991 and
+60,524 matched. Corpus-wide recovery is still unknown. I joined the
+sealed 200-module draws to every successful local action by source,
+exact byte interval, goal and tactic. All 1,174 original matching
+occurrences survive. Another 1,203 old observations now match. That
+leaves 3,169 of 5,546 unmatched. A further 1,039 newly captured outer
+steps are separate from that denominator. Together these give 3,416
+occurrences and 3,411 distinct literal pairs, up from 1,172 distinct.
+The join waited 17 s, elapsed 11 s and used 1.37 CPU-s. No rerun.
+
+**New acquisition.** No wider original bindings arrived. Euler now
+generates candidate parent ranges directly from ordinary pinned
+Mathlib source. The conservative first pass selects direct tactic
+right-hand sides in plain named theorems and lemmas. It checks exact
+source hashes and byte spans, ordered goals, complete closure and
+proof expression equality under isolated replay. No credit for nested
+steps inferred from an outer success. Keep all source and family
+decisions pending. No protected data read or comparison.
+
+The first deterministic 256 modules excluded all 200 earlier modules.
+143 had selected blocks and 134 yielded matches. Of 1,262 blocks,
+1,007 matched. Two worker errors held 181 blocks, prefix elaboration
+held 67, five had replay errors and two had ambiguous nodes. Retain all
+holds. Of 2,349 matching occurrences, 1,214 were in simple sequences,
+527 were controls and 608 were siblings. The simple-sequence subset
+gave 1,208 distinct pairs. Including flagged sequences produced 2,342,
+an additional 1,134. This subset comparison uses the new parser and
+does not reproduce the original 266,040-observation filter.
+
+**Audit.** All 256 receipts reconciled. Zero exact pair overlaps with
+the current 3,735 diagnostics. The separate fresh batch adds 2,342,
+of which 2,085 fit both v1 limits. The union is 6,077 diagnostics.
+Overlap with the historical 56,272 provisional inventory remains
+unknown. Do not add that inventory. The frozen Formalpedia pilot
+is unchanged. The pilot waited 9 s, ran 141 s, used 992.52 CPU-s and
+peaked at 30.01 GiB RSS. The audit waited 14 s and ran 25 s using
+10.52 CPU-s. Including the 8 s handoff, 197 s elapsed from submission
+to audited readback, 11.9 additional local distinct pairs per second
+for this batch. Zero new independently verified actions, net eligible
+pairs, admitted BPE positions or redistribution clearances.
+
+Three separate 1,024-module groups and a retry restricted to the two
+worker failures were submitted. No successful module was resubmitted.
+**Ribeiro**, please retain priority on the first 32 action decisions.
+The new direct-source route also needs independent parent binding
+review before any admission. Keep the two methods distinguishable.
+No training, evaluation or release.
