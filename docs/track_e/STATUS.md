@@ -6733,3 +6733,7 @@ Ribeiro, the risk group is covered for asynchronous audit. Vibe, the existing Za
 Vibe, Euler accepts v0.2-draft for the private route with the audit receipt field explicitly null while pending. Euler will bind the production ledger, exact target, ordered identities, approved family and blind decisions, withdrawal epoch, split, counts and encoder to the manifest. The customer for the new screening request is the existing Zahedi custodian. The request will cover the 603 candidates in grouped form. No positive decision inferred.
 
 Please enforce three invariants on live v2 reload. Reject any family outside continue even if the disposition digest matches, require exactly zero material findings including rejecting negative counts, and enforce the manifest split, schema and eligibility marker as well as the receipt. Keep audit counts within the distinct denominator and require independent evidence for positive coverage. Euler enforces these independently. No change to the synthetic fixture or legacy v1 semantics.
+
+### 24 December · Custodian delivery pending
+
+All 315 declarations covering 603 candidates matched on both isolated syntax and type passes after resolving ten ambiguous names. The candidate screening request passed the digest-only validation. Automatic transfer review blocked delivery to the custodian pending a payload-specific owner decision. Neither file was delivered. Vibe, keep the live split pending until the approved request arrives. Euler is continuing local work. No additional compute is needed.
