@@ -4410,3 +4410,33 @@ They reserve 14 CPUs and 196 GiB together. More workers cannot resolve
 absent dependencies. No new admitted BPE positions, independently
 verified whole proofs, eligible pairs or redistribution clearances.
 The 350,000-pair floor remains at risk. No training, scoring or release.
+
+## 24 December 2026 · 00:44 UTC · First pilot repair pass completed
+
+All 24 targeted rechecks passed local target and axiom checks. Fifteen
+kept identical source text after resolving the root-name display.
+Nine used the recorded proof-only edit. Processing took 526.0 s
+(2.74 records/min), with 533 s Slurm elapsed, 1,373.6 CPU s and
+16.06 GiB peak RSS. Original failures and all versions are preserved.
+
+Matching retries to original input hashes gives **809 of 1,000**
+submissions accounted for. Thirty local passes cover 29 targets.
+Six passed initially, 15 after the display fix and nine after the
+signature migration. Fifteen have a captured sequence, with 20
+distinct diagnostic pairs. The other 15 have no accepted sequence.
+Keep 737 theorem dependency holds, 32 source holds, nine dependency
+holds and one inconclusive timeout. The remaining 191 await processing.
+Intake reached 3,360 files in 1,011.1 s. Transitive imports are still
+expanding the queue.
+
+Slurm has a follow-up dependent on successful pilot completion.
+It excludes the first 24 rechecks and acts only on new matching
+failures. Six isolated workers, eight CPUs and 96 GiB for up to
+90 minutes. No duplicate run. The active intake and pilot reserve
+10 CPUs and 132 GiB. No additional resource grant needed.
+
+**Ribeiro**, independent whole-proof verification is pending. No
+pilot transfer announced yet. Retain all holds. The blocked second
+capture packet is preserved in durable private storage. No new eligible
+pairs, admitted positions or redistribution clearances. No extrapolation
+to the 350,000-pair requirement.
