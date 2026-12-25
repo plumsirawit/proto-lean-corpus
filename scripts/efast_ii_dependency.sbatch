@@ -14,6 +14,10 @@ set -euo pipefail
 # No production path, queue, credential or SSH forwarding is used here.
 export PATH="$HOME/.elan/bin:/usr/local/bin:/usr/bin:/bin"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
+EOPT_STAGE_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}-stage.json"
+EOPT_STAGE=preflight
+trap 'status=$?; trap - EXIT; if [[ ! -f "$EOPT_RECEIPT" ]]; then printf "{\"schema\":\"efast-ii-dependency-stage/v1\",\"ok\":false,\"stage\":\"%s\",\"exit_code\":%d,\"proxy_only\":true}\n" "$EOPT_STAGE" "$status" > "$EOPT_STAGE_RECEIPT"; fi; exit "$status"' EXIT
 
 [[ "$(git -C "$EOPT_ROOT" branch --show-current)" == "lvr-formalmath-euler-opt" ]]
 [[ "$(git -C "$EOPT_ROOT" rev-parse HEAD)" == "$EOPT_REVISION" ]]
@@ -28,6 +32,7 @@ now=$(date -u +%s)
 (( now < cutoff ))
 
 # Verify the actual request, rather than relying only on the wrapper defaults.
+EOPT_STAGE=allocation
 python3 -B - "$SLURM_JOB_ID" <<'PY'
 import re
 import subprocess
@@ -49,5 +54,5 @@ PY
 
 export EOPT_JOB_LOCAL
 EOPT_JOB_LOCAL=$(mktemp -d "${TMPDIR:-/tmp}/eopt-dependency.XXXXXX")
-export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
+EOPT_STAGE=checker
 python3 -B "$EOPT_ROOT/scripts/efast_ii_dependency_check.py"
