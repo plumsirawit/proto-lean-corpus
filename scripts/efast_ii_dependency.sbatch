@@ -9,16 +9,19 @@
 set -euo pipefail
 : "${EOPT_ROOT:?set EOPT_ROOT to the dedicated public clone}"
 : "${EOPT_REVISION:?set EOPT_REVISION to the pinned commit}"
+: "${EOPT_ORDER:?set EOPT_ORDER to forward or reverse}"
 : "${SLURM_JOB_ID:?this wrapper must run under Slurm}"
+[[ "$EOPT_ORDER" == forward || "$EOPT_ORDER" == reverse ]]
 
 # No production path, queue, credential or SSH forwarding is used here.
 export PATH="$HOME/.elan/bin:$PATH"
+export EOPT_ORDER
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 mkdir -p "$EOPT_ROOT/.work"
 export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
 EOPT_STAGE_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}-stage.json"
 EOPT_STAGE=preflight
-trap 'status=$?; trap - EXIT; if [[ ! -f "$EOPT_RECEIPT" ]]; then printf "{\"schema\":\"efast-ii-dependency-stage/v1\",\"ok\":false,\"stage\":\"%s\",\"exit_code\":%d,\"proxy_only\":true}\n" "$EOPT_STAGE" "$status" > "$EOPT_STAGE_RECEIPT"; fi; exit "$status"' EXIT
+trap 'status=$?; trap - EXIT; if [[ ! -f "$EOPT_RECEIPT" ]]; then printf "{\"schema\":\"efast-ii-dependency-stage/v2\",\"ok\":false,\"stage\":\"%s\",\"exit_code\":%d,\"order\":\"%s\",\"proxy_only\":true}\n" "$EOPT_STAGE" "$status" "$EOPT_ORDER" > "$EOPT_STAGE_RECEIPT"; fi; exit "$status"' EXIT
 
 [[ "$(git -C "$EOPT_ROOT" branch --show-current)" == "lvr-formalmath-euler-opt" ]]
 [[ "$(git -C "$EOPT_ROOT" rev-parse HEAD)" == "$EOPT_REVISION" ]]

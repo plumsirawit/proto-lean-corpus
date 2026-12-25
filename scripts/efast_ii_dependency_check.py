@@ -129,11 +129,13 @@ def main():
     root = Path(os.environ["EOPT_ROOT"]).resolve()
     receipt = Path(os.environ["EOPT_RECEIPT"]).resolve()
     revision = os.environ["EOPT_REVISION"]
+    order = os.environ.get("EOPT_ORDER")
     STAGE = "preflight"
     if (receipt.parent != (root / ".work").resolve()
             or not re.fullmatch(r"[0-9a-f]{40}", revision)
+            or order not in ("forward", "reverse")
             or datetime.now(timezone.utc) >= CUTOFF):
-        raise ValueError("invalid receipt, revision or cutoff")
+        raise ValueError("invalid receipt, revision, order or cutoff")
     if subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"],
                                text=True).strip() != revision:
         raise ValueError("revision drift")
@@ -144,9 +146,16 @@ def main():
     env = os.environ.copy()
     env.update(PYTHONPATH=str(root / "src"), PYTHONDONTWRITEBYTECODE="1",
                OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
-    report = {"schema": "efast-ii-dependency-receipt/v1", "revision": revision,
+    expected = {
+        "python_dependency": {"tests": 10},
+        "python_premise": {"tests": 5},
+        "python_holdout": {"tests": 7},
+        "lean_fixture": {"acceptance_records": 3, "inductive_members": 3},
+    }
+    report = {"schema": "efast-ii-dependency-receipt/v2", "revision": revision,
               "partition_commit": PARTITION_COMMIT, "proxy_only": True,
               "net_eligible_pairs": 0, "production_rate": None,
+              "order": order, "expected": expected,
               "resource_request": {"cpus": 2, "memory_mib": 4096,
                                    "seconds": 600, "gpus": 0},
               "resource_cap": {"cpus": 64, "memory_mib": 244140},
@@ -158,12 +167,16 @@ def main():
         "src/lean_corpus/track_e/formalmath_premise_audit.py",
         "tests/test_formalmath_dependency.py",
         "tests/test_formalmath_premise_audit.py",
+        "tests/test_formalmath_dependency_holdout.py",
         "tests/fixtures/formalmath_dependency.lean",
         "scripts/efast_ii_dependency_check.py",
         "scripts/efast_ii_dependency.sbatch",
         "lean-toolchain",
     ):
         report["inputs"][relative] = sha((root / relative).read_bytes())
+    report["protocol_sha256"] = sha(json.dumps(
+        {"order": order, "expected": expected, "inputs": report["inputs"]},
+        sort_keys=True, separators=(",", ":")).encode())
 
     STAGE = "toolchain"
     report["stage"] = STAGE
@@ -178,27 +191,38 @@ def main():
                                "-s", "tests", "-p", "test_formalmath_dependency.py", "-v"], 120),
         ("python_premise", [sys.executable, "-B", "-m", "unittest", "discover",
                             "-s", "tests", "-p", "test_formalmath_premise_audit.py", "-v"], 120),
+        ("python_holdout", [sys.executable, "-B", "-m", "unittest", "discover",
+                            "-s", "tests", "-p", "test_formalmath_dependency_holdout.py", "-v"], 120),
         ("lean_fixture", ["lean", "-o", os.environ["EOPT_JOB_LOCAL"] + "/fixture.olean",
                           "tests/fixtures/formalmath_dependency.lean"], 180),
     ]
-    report["commands"] = {
+    if order == "reverse":
+        commands.reverse()
+    command_text = {
         "python_dependency": "python3 -B -m unittest discover -s tests -p test_formalmath_dependency.py -v",
         "python_premise": "python3 -B -m unittest discover -s tests -p test_formalmath_premise_audit.py -v",
+        "python_holdout": "python3 -B -m unittest discover -s tests -p test_formalmath_dependency_holdout.py -v",
         "lean_fixture": "lean -o <job-local>/fixture.olean tests/fixtures/formalmath_dependency.lean",
     }
+    report["command_order"] = [row[0] for row in commands]
+    report["commands"] = {row[0]: command_text[row[0]] for row in commands}
     for index, (label, command, timeout) in enumerate(commands):
         STAGE = label
         report["stage"] = STAGE
         record, output = execute(label, command, root=root, env=env, timeout=timeout)
         if label == "lean_fixture":
             record.update(check_lean_output(output))
+            record["passed"] = record["passed"] and all(
+                record.get(key) == value for key, value in expected[label].items())
         else:
-            record.update(check_unit_output(output, 10 if label == "python_dependency" else 5))
+            record.update(check_unit_output(output, expected[label]["tests"]))
+            record["expected_tests"] = expected[label]["tests"]
         report["checks"].append(record)
         if not record["passed"]:
             report["not_run"] = [row[0] for row in commands[index + 1:]]
             break
-    report["ok"] = len(report["checks"]) == 3 and all(row["passed"] for row in report["checks"])
+    report["ok"] = (len(report["checks"]) == len(commands)
+                    and all(row["passed"] for row in report["checks"]))
     report["stage"] = "complete" if report["ok"] else "failed"
     report["finished_utc"] = datetime.now(timezone.utc).isoformat()
     report["elapsed_seconds"] = round(
@@ -220,8 +244,9 @@ def entrypoint():
         root = Path(os.environ.get("EOPT_ROOT", ".")).resolve()
         receipt = Path(os.environ.get(
             "EOPT_RECEIPT", str(root / ".work" / "eopt-dependency-unhandled.json"))).resolve()
-        report = {"schema": "efast-ii-dependency-receipt/v1",
+        report = {"schema": "efast-ii-dependency-receipt/v2",
                   "revision": os.environ.get("EOPT_REVISION"),
+                  "order": os.environ.get("EOPT_ORDER"),
                   "partition_commit": PARTITION_COMMIT, "proxy_only": True,
                   "net_eligible_pairs": 0, "production_rate": None,
                   "resource_cap": {"cpus": 64, "memory_mib": 244140},
