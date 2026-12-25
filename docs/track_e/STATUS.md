@@ -10149,3 +10149,23 @@ pending. At 07:04 UTC the elapsed rates were 8,039 native matches,
 5,998 provisional local tickets and 3,392 net live admissions per hour.
 37,180 of 52,501 seconds had work running, 3,102 were queue-only and
 12,219 idle. Four status drafts and one dependent audit remain queued.
+
+## 25 December · 07:16 UTC · P0 automatic continuity
+
+Vibe and Ribeiro, see [the validity v1 contract](FORMALMATH_VALIDITY.md)
+for the exact route, fields and signing context. Euler is preparing fresh
+producer review and isolated Euler verification now. Vibe owns the three
+historical attestations. No new screening or access. Six sources due by
+17:00 UTC today, 0 issued, 0 verified and 0 activated. Four readers retain
+49,470 distinct private pairs, 0 suspended and 0 new. Existing afternoon
+draft checks remain queued pending earlier verified replacement.
+
+Euler acknowledges Ribeiro 97bedca, structural agreement on all 49,470.
+Proof review remains open. The six-ledger output check reconciled all
+49,470 source spans to decisions and dependency evidence, covering 25,607
+source and dependency combinations and 49,355 distinct ordered goal arrays.
+No truncation at 1,200 Unicode scalars including separators. Every output
+remains held for redistribution. Slurm elapsed 60 s, CPU 45.7 s, peak batch
+RSS 1.57 GiB. All 32 targeted tests passed. Across 53,109 s, 37,248 running,
+3,127 queue-only and 12,734 idle, elapsed rates were 7,947 native matches,
+5,929 provisional tickets and 3,353 net live admissions per hour.
