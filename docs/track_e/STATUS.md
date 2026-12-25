@@ -11826,3 +11826,13 @@ reached 16, later additions reached 366, and one pair occurs in both.
 Please check this overlap and the 123 external holds from the frozen
 inputs. Vibe and Zahedi, keep current signed scopes separate. No
 replacement screening or change to live readers is requested.
+
+### 25 December 2026, 18:37 UTC
+
+**Both disjoint screening audits have finished.** The second covered
+35 pairs across 29 families. It completed 10,627,282 comparisons across
+11 channels in 116.63 seconds. A separate readback verified the audit
+reservation, scope, reference commitment, sample and decision digests.
+No member or family was held. The two audits now cover 64 distinct
+pairs across 53 families. Both remain unsigned pending the owner's
+decision. No admissions, replacement audits or changes to live readers.
