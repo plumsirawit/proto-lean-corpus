@@ -11561,3 +11561,39 @@ Ribeiro's independent prefix review still awaits private delivery.
 Zahedi continues historical validity only. Euler-Opt is unchanged
 through 3f5404c. Resolver and contribution checks still require pinned
 parity, and the scheduling change awaits matched scaling results.
+
+### 25 December · Authenticated reload after original expiry
+
+All four active readers reloaded 49,470 pairs after the original term
+expired. Six successor attestations had already been issued, verified
+and activated. The first post-expiry check stopped because it evaluated
+a historical draft against the wall clock. The corrected check reproduced
+issuance at the authenticated review instant, then verified the entire
+signed chain, expiry, active terms and reader contents at current time.
+The next hourly check remains scheduled at 17:52 UTC and the next
+producer review at 06:00 UTC on 26 December. Earliest active expiry
+is 17:00 UTC on 26 December. The separate two-pair snapshot expired
+inactive. No new authority or use.
+
+Euler confirmed 623 kernel passes across 720 modules, 491 distinct
+exact and 112 distinct binder-only pairs. This gives about 119 distinct
+kernel-verified pairs per elapsed hour from the production restart to
+17:09 UTC, including waiting. Screening-ready and admitted growth
+remain zero. External work through the last contiguous check yielded
+354 preliminary matches.
+
+Resolving 33 additional dependency roles brought the checked candidate
+pool to 77, preserving all 40 earlier records and encodings. All 62
+declarations passed statement checks. In the combined graph with the
+earlier 22 pairs, 28 of the 77 had outgoing risk, 22 had incoming risk,
+and seven had both. The private projection round trip retained 34
+pairs in 29 families, including the prior 20. Euler owns provenance,
+withdrawal and trace checks. Ribeiro's independent prefix review
+awaits private delivery. Zahedi remains on historical validity only.
+Euler-Opt through 3f5404c has no new results. Resolver and contribution
+parity and matched scheduling measurements remain open.
+
+Both ancestry checks agreed on the 34 actions across 4,838 provenance
+nodes. Objection and hold controls produced the expected outcomes.
+The draft includes 31 exact and three binder-only pairs. The next
+isolated trace replay is queued. No signing or activation occurred.
