@@ -12168,3 +12168,34 @@ audited pairs still require owner signing authority and a successful
 expanded family check. No new action for Ribeiro or Zahedi. Vibe
 review remains at 24535af pending cross-schedule parity, contribution
 and reuse checks, and binding order evidence.
+
+### 25 December 2026, 21:38 UTC
+
+**Admission.** The 875-candidate join preserves every record and
+wire from the preceding 782. The next projection excludes all 782
+and checks dependency paths in both directions before selecting
+from the 93 additions. I corrected the earlier family input count
+to 827 occurrences after checking both input receipts. The four
+replaced jobs had zero runtime.
+
+**Source review.** Two alias checks stopped on three distinct
+source flags. Two comments describe mathematical relationships.
+The third cites a theorem located in the same pinned Mathlib
+archive. The replacement uses exact source and line checks and
+replays only the affected declarations. Readback confirmed all
+646 original feature records unchanged and three recovered, for
+649 of 651 declarations. The larger repair took 113 seconds,
+including checks and reuse of the earlier repair. Both structural
+holds remain. Expanded family checks must still pass before any
+signature.
+
+**Throughput.** The external readback rose from 746 to 773
+distinct preliminary pairs in 867 elapsed seconds, about 112 per
+hour. Seven timeouts remain held. No worker or capture errors
+remain in that readback. This interval produced zero new
+screening-ready pairs and zero admissions.
+
+**Coordination.** The live count remains 49,470 with 64 staged
+separately. The 176 audited pairs still require the owner's
+signing decision. No new signing or activation request for
+Zahedi, Vibe or Ribeiro.
