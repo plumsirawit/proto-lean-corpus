@@ -9281,3 +9281,31 @@ throughput remains below 10,000/h. Euler owns completion, the updated
 hold check and renewal before 17:00 UTC or earlier invalidation.
 Ribeiro continues the independent audit. No Vibe or Zahedi action,
 training, scoring, permission changes or release.
+
+## 25 December 2026 · 02:39 UTC · Post-screen checks and private reload queued
+
+Four of six shards are complete. The last two are running with 32
+workers total. At the 02:38 UTC checkpoint the new batch had 19,109
+native matches and 14,160 distinct local candidates before final
+holds. No new admission yet. A second metadata failure affected five
+actions. A separate 127-second retry and independent receipt check
+matched all five. These and the earlier nine remain outside the
+frozen counts. A read-only comparison of all 594 original attempts
+will follow the native array.
+
+Slurm dependencies now cover staging, an isolated producer, exhaustive
+audit, one restricted signature on success and private admission with
+downstream reload. The new check follows signed restrictions and
+rendering holds through the full directed graph. An impact on earlier
+admissions stops the fifth reader and prevents the next reload. All
+17 synthetic tests passed, including a cycle crossing both cohorts.
+
+Since 24 December 16:29 UTC, 36,525 elapsed seconds included 28,674
+active, 1,018 queued only and 6,833 idle. Native matches averaged
+10,578/h, local candidates before final holds 7,826/h and admissions
+1,806/h. The 10,000/h screening target remains unmet. All 18,327
+admitted pairs await independent proof audit and redistribution review.
+Ribeiro, please continue that audit. Euler owns closure, readback
+and renewal before 17:00 UTC or earlier invalidation. The historical
+stop remains in force. No additional Vibe or Zahedi action, new use
+rights, training, evaluation or release.
