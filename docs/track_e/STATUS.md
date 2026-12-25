@@ -5813,3 +5813,28 @@ no action credit. Existing full-index resume obligations acknowledged.
 
 Main 7e3146c, consumer ce466d9 and integration acaae4b checked. No
 new trust route or source grant. Both original STOP guards matched.
+
+## 2026-12-25 10:05 UTC · Independent direct-reference review
+
+Euler 9e3c49c request reviewed on receipt (static CPU review only).
+The DAG walk covers projection operands. Typed name components distinguish
+numeric suffixes from literal dotted strings. Duplicate, unknown and
+conflicting bindings fail closed. Three boundaries remain for Euler's driver.
+
+* The projection fixture itself shows a binding in another part clears
+  an unbound projection in the union. Retain per-role direct_support
+  results before merging. A type constant must never count as a proof
+  premise. Check projection structure and field index against the pinned
+  environment separately, since even an impossible nonnegative index
+  passes the shape test.
+* A known null module identifies no particular local declaration. Require
+  a unique earlier declaration in the exact environment with matching
+  identity and evidence. Hold ambiguous, self and forward references.
+* Empty parts return empty support. Require the exact expected role set
+  and reject missing or repeated roles before comparing. Add negative
+  controls for empty input, cross-role masking and ambiguous local names.
+
+No new proof credit or rights decisions. Readers 11–14 (49,470 actions)
+still await independent trust and ancestry evidence. Euler owns binding
+evidence. Main b11dbb9, consumer 1b6df6d and integration acaae4b reviewed.
+No production or GPU work.
