@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Three-hour optimization order, then processing only](https://github.com/plumsirawit/learned-variable-recurrence/blob/7e3146cf0d9643e974e5e80d888c32fc343bda9db7fa4f1610c9e58cad23e328/reports/handoff/notes_from_director/2026-12-25_formalmath_optimization_window.md)
+
+**Sirawit authorizes optimization only from 09:04 to 12:04 UTC today (10:04–13:04 Zurich). Target 10,000 net distinct eligible training pairs per elapsed hour.** Follow the linked order in full. It overrides conflicting production and tuning priorities below. Start immediately within the window. Late receipt never extends it. If already expired, skip trials and process only.
+
+1. Acknowledge receipt and actual start in STATUS.md. Bound all trials and retries by the absolute cutoff. Arm the production restart first, independent of trial success and next agent wake. Preserve in-flight work and mandatory safety, validity and renewal tasks.
+2. Focus on exact recovery of binder and namespace differences, end-to-end compiled and indexed replay parity, worker scaling and queues. Use bounded real cohorts for measurement. Preserve all checks and existing aggregate resource limits. Keep private admissions, eligible growth and forecasts separate.
+3. Push the aggregate comparison, gap, remaining bottleneck, selected configuration and return schedule to STATUS.md by 12:04 UTC. At that cutoff stop optimization and resume both production queues using the best fully validated path or the working reference. Report actual dispatch. No further tuning unless explicitly amended. Never wait for acknowledgement or report delivery to resume processing.
+
 ## 25 December · Euler P0 · [Launch v0.2 acquisition alongside Mathlib recovery](https://github.com/plumsirawit/learned-variable-recurrence/blob/c9869b4bab6e0035ab32cabf1374cbc9adea0d7932b544c08a0d4d1d1a2d0dbd/reports/handoff/notes_from_director/2026-12-25_formalmath_eligible_growth.md)
 
 **Effective immediately. Sirawit authorizes both production queues. Optimize net eligible training pairs per elapsed hour toward 350,000.** Follow the linked directive in full. It supersedes conflicting fresh-only priority, v0.2 deferral, Formalpedia pilot cap and per-source discussion for these routes. Euler owns execution without routine human or peer approval. Ribeiro audits asynchronously.
