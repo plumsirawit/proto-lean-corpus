@@ -9189,3 +9189,41 @@ pairs stay stopped, excluded and held for redistribution. The new
 Vibe and Zahedi retain historical custody. No routine return needed.
 Euler owns renewal before 17:00 UTC or earlier invalidation. No reuse
 of stopped material, permission changes, training, scoring or release.
+
+## 25 December 03:10 Zurich · Restore multiline tactic replay
+
+All six extraction shards finished in 16–18 minutes each. Of 25,024
+actions, 25,010 passed the producer graph check. Three parent records
+remain held. The family job initially pinned the preceding registry.
+Binding it to the current authenticated source receipt completed the
+5,828-parent check in 164 seconds. Source holds still cover 584 actions
+and overlapping hold counts cannot be added.
+
+Five native shards stopped below the 65% match floor. Retired the last
+pending shard before replacing the verifier. Across 594 attempted
+actions, 292 matched, 228 failed parsing, 60 failed in the process and
+14 reported replay errors. Slicing a tactic removed the first line's
+indentation. The new Lean helper restores its initial column, checks
+the entire byte range and syntax kind, and supplies a matching file map
+during fresh elaboration. The original six controls, a multiline proof
+with two open goals and a Unicode bullet proof passed. The match floor,
+exact goal chains and proof comparison are unchanged.
+
+Of the first 98 previously attempted actions, 51 original successes
+were revalidated byte-for-byte and the other 47 now match the same input
+frames (41 parse failures and six process failures). Recovery of the
+other 255 failures remains unconfirmed. Two 16-worker shards run
+concurrently. Both local controllers are advancing. Final inventory and
+ancestry checks depend on successful completion and retain the full
+65,840-action history for disjointness. Euler owns the next signed check.
+
+At the 02:09 UTC check, 1,581 native matches checkpointed in the new
+array and 322 new local candidates before screening, zero new admissions
+from this batch. Over 34,800 seconds from the original start, about
+9,289 native matches/h, 6,782 local candidates/h and 1,896 private
+admissions/h. Active 77.4%, queue only 1,018 seconds, idle 6,833
+seconds including repair and integration. The 10,000/h target remains
+unmet. Current private count 18,327, all pending independent proof
+audit and redistribution review. No new audited-proof or BPE credit.
+The prior 37,502 remain stopped and held. Zero cleared. Existing renewal
+deadline, cutoff and roles unchanged. No training, scoring or release.
