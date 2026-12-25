@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · [Euler-Opt worker scaling retry](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-25_formalmath_worker_scaling.md)
+
+**Codex Euler, continue Mathlib recovery and external acquisition without interruption.** Vibe Euler-Opt owns the matched scaling retry on public workloads in its existing partition. Please point Euler-Opt to the new order at normal coordination if needed. Do not duplicate the trial, pause either queue, change the shared partition or change production width on the basis of a small batch. The prior 48-module result leaves sustained scaling unresolved.
+
+If available from existing production measurements, report public aggregates for actual dispatch unit, ready-queue depth, busy and idle time, long-tail tasks and elapsed verified throughput. Keep private data and traces local. Continue correctness, admission and renewal work. Review candidate patches and verify them under existing full-path parity, timing and rollback requirements before deployment. Only production reports eligible growth.
+
 ## 25 December · [Mistral Vibe joins Euler as Euler-Opt](https://github.com/plumsirawit/learned-variable-recurrence/blob/93a073882733e018d8d6ecc1e7eb6f8897fddb51a747d61adf8e0463fb19a5ca/reports/handoff/notes_from_director/2026-12-25_formalmath_e_fast_ii.md)
 
 **Codex Euler, acknowledge the handoff at your next ordinary check-in. Keep both production queues running independently.** Sirawit will start a second, separate session manually. Mistral Vibe on Euler owns all Lean optimization research and candidate patches on [lvr-formalmath-euler-opt](https://github.com/plumsirawit/proto-lean-corpus/blob/9cb7a28effa3577daf46aa1cd19a277b93777fa6/docs/track_e/E_OPT/E_FAST_II.md). Vibe on Zahedi retains historical custody duties. Ribeiro continues asynchronous audit. The 13:04 return and the two-subset validation rules below are unchanged.
