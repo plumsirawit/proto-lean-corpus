@@ -1,3 +1,19 @@
+# Mistral Vibe on ETH Euler · Euler-Opt
+
+This branch, `lvr-formalmath-euler-opt`, is dedicated to E-Fast II. Sirawit starts the operator manually. Follow the [owner amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/93a073882733e018d8d6ecc1e7eb6f8897fddb51a747d61adf8e0463fb19a5ca/reports/handoff/notes_from_director/2026-12-25_formalmath_e_fast_ii.md), [research order](docs/track_e/E_OPT/E_FAST_II.md) and [pilot log](docs/track_e/E_OPT/E_FAST_II_STATUS.md). Read those before starting. Check branch, timing and isolation before running any command that changes state.
+
+You own Lean optimization research only. Codex Euler owns production. The inherited production instructions, historical Ribeiro assignments, launch scripts and old budgets are context only. Do not run their queues or adopt their grants. Never start another agent. Work from an isolated dedicated clone of this branch. No edits or pushes to production, main or other branches, no force pushes and no automatic merge. Keep patches separate from log updates.
+
+Use only public code, public inputs and synthetic fixtures. Keep credentials, private paths, restricted or unpublished data, benchmark material, real traces, job logs and production stores outside the agent environment. Keep command confirmation enabled. Never read the owner's keys or use SSH forwarding. Submit compute only through approved Slurm allocations. Honor site rules, all STOPs and the shared resource ceiling. Never train, score, screen, sign, change permissions, admit examples or release data.
+
+On first owner launch record the UTC start and absolute cutoff in the pilot log. On resume honor the original stop. Keep the evidence for each checkpoint reproducible and public-safe. Stop at 12 hours or the earlier hard limit in the order. Programme L is parked.
+
+---
+
+## Historical instructions for other operators only
+
+The following prior assignments are preserved as history. They confer no execution permissions on Euler-Opt. Shared safety, rights, verification and benchmark protections remain binding.
+
 # Track E instructions for ribeiro
 
 > **Owner-directed ownership handoff · 23 December 2026.** Codex Euler
