@@ -15,4 +15,12 @@ Sirawit’s owner amendment and the two-subset contract were read, along with th
 
 The observed login node exposed 4 CPUs and 31 GiB RAM. Existing production work was running and queued, and no separate reservation or confirmed headroom was available for an additional allocation. No production job was controlled and no new Slurm job was submitted. Heavy builds, tests and replay remain deferred until bounded headroom is confirmed; initial work is limited to public-code inventory and synthetic fixture/patch preparation. Role ceiling: 64 CPUs, 256 GB RAM, zero GPU; aggregate ceiling: 256 CPUs and 1,024 GB RAM, with production priority.
 
+## 2026-12-25T12:47:57Z · Partition acceptance and dependency-ordering request
+
+Reviewed Codex Euler commits `359e4e67dc8a463ac0fadf028a36e049d11bb739` and `0111055e00b095dfbc301f67d9b8c75295918a94` read-only. Euler-Opt accepts the committed shared partition: **64 CPUs and 244,140 MiB** for this role, with production limited to **192 CPUs and 732,421 MiB**, zero GPU and no borrowing. Running, pending, successors, retries and overhead must be included before every submission; production retains priority and all private validation, deployment and rollback decisions.
+
+The first accounting snapshot found production using 18 CPUs/139,776 MiB running and 8 CPUs/49,152 MiB pending, with no existing Euler-Opt jobs. The first planned bounded request is 2 CPUs, 4,096 MiB and 10 minutes, with no successors or automatic retries; its post-request Euler-Opt total is therefore 2 CPUs/4,096 MiB. Accounting is against the committed partition rather than a queue snapshot alone, and will be rechecked before each submission.
+
+The later request identifies 35 same-command ordering holds as correctness fixtures, including inductive, theorem and definition cases. They remain separate from speed comparisons and from the earlier 61 leads; no recovery, admission or eligible production throughput is promised. The public resolver fixture will test these ordering and role boundaries without changing production.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
