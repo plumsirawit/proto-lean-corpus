@@ -350,7 +350,6 @@ def _receipt(value, *, original):
             and all(isinstance(hold, str) and hold for hold in value["holds"]),
             "receipt holds")
     require(type(value["reference"]) is list, "reference term")
-    classification = None
     if value["continuation"] == "complete":
         require(type(value["term"]) is list, "complete proof term")
         classification = compare_closed(value["term"], value["reference"])
@@ -358,7 +357,7 @@ def _receipt(value, *, original):
                 "subset classification")
     else:
         require(value["term"] is None, "incomplete proof term")
-    return value, classification
+    return value
 
 
 def _trace_binding(value):
@@ -378,8 +377,8 @@ def _trace_binding(value):
 
 def assess_contribution(original, noop, traced):
     """Assess one synthetic action without granting admission or eligibility."""
-    original, original_class = _receipt(original, original=True)
-    noop, noop_class = _receipt(noop, original=False)
+    original = _receipt(original, original=True)
+    noop = _receipt(noop, original=False)
     traced = _trace_binding(traced)
     base = {"subset": original["subset"], "admission": "not_granted",
             "holds": list(original["holds"]) + list(noop["holds"])}
@@ -399,9 +398,12 @@ def assess_contribution(original, noop, traced):
         return dict(base, status="hold", reason="trace_root_binding")
     if original["continuation"] != "complete":
         return dict(base, status="hold", reason="original_incomplete")
+    original_class = compare_closed(original["term"], original["reference"])
     if original_class["classification"] != original["subset"]:
         return dict(base, status="hold", reason="original_subset_mismatch")
+    noop_class = None
     if noop["continuation"] == "complete":
+        noop_class = compare_closed(noop["term"], noop["reference"])
         if noop_class["classification"] != noop["subset"]:
             return dict(base, status="hold", reason="noop_subset_mismatch")
     if base["holds"]:
