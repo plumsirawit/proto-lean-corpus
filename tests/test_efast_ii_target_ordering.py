@@ -26,7 +26,7 @@ def valid_records():
         if kind == 'accept':
             after = previous | set(names)
         else:
-            after = set(previous)
+            after = previous | witness.HELD_DELTAS[label]
         row = {'kind': kind, 'label': label, 'names': names,
                'beforeKnown': membership(before), 'afterKnown': membership(after)}
         if kind == 'accept':
@@ -44,8 +44,13 @@ class TargetOrderingParser(unittest.TestCase):
         self.assertEqual(result['accepted'], 3)
         self.assertEqual(result['held'], 3)
         self.assertEqual(result['next_ordinal'], 3)
-        self.assertEqual(result['final_present'], sorted([
+        self.assertEqual(result['final_present'], sorted(witness.NAMES))
+        self.assertEqual(result['accepted_present'], sorted([
             witness.NAMES[0], witness.NAMES[1], witness.NAMES[3]]))
+        self.assertEqual(result['held_but_present'], sorted([
+            witness.NAMES[2], witness.NAMES[4]]))
+        self.assertEqual(result['held_membership_changes']['duplicate'], [])
+        self.assertEqual(result['held_membership_changes']['forward'], [witness.NAMES[2]])
         forward = result['records'][3]
         self.assertEqual(forward['kind'], 'hold')
         self.assertIn(witness.NAMES[3], result['final_present'])

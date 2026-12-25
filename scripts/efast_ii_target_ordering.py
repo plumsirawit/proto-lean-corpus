@@ -22,6 +22,11 @@ EXPECTED = [
     ('accept', 'later', [NAMES[3]]),
     ('hold', 'self', [NAMES[4]]),
 ]
+# Observed Lean 4.37.0-rc2 adverse behavior: failed addDecl attempts for forward
+# and self references threw but still added their names to the environment.
+# Membership is therefore evidence of poisoning, never proof of acceptance.
+HELD_DELTAS = {'duplicate': frozenset(), 'forward': frozenset({NAMES[2]}),
+               'self': frozenset({NAMES[4]})}
 CUTOFF = datetime.datetime.fromisoformat('2026-12-26T00:35:11+00:00')
 
 
@@ -91,6 +96,7 @@ def check_records(records):
     previous = set()
     ordinal = 0
     normalized = []
+    held_changes = {}
     for row, (kind, label, names) in zip(records, EXPECTED):
         if set(row) != {'kind', 'label', 'names', 'beforeKnown', 'afterKnown'} | (
                 {'ordinal'} if kind == 'accept' else set()):
@@ -107,16 +113,20 @@ def check_records(records):
                 raise ValueError('acceptance membership')
             ordinal += 1
         else:
-            if after != previous:
-                raise ValueError('held attempt changed environment')
+            if after != previous | HELD_DELTAS[label]:
+                raise ValueError('held membership transition')
+            held_changes[label] = sorted(after - before)
         previous = after
         normalized.append({'kind': kind, 'label': label, 'names': names,
                            'ordinal': row.get('ordinal'),
                            'before_present': sorted(before), 'after_present': sorted(after)})
-    if ordinal != 3 or previous != {NAMES[0], NAMES[1], NAMES[3]}:
+    if ordinal != 3 or previous != set(NAMES):
         raise ValueError('final environment or acceptance count')
     return {'accepted': 3, 'held': 3, 'next_ordinal': ordinal,
-            'final_present': sorted(previous), 'records': normalized}
+            'final_present': sorted(previous),
+            'accepted_present': sorted({NAMES[0], NAMES[1], NAMES[3]}),
+            'held_but_present': sorted({NAMES[2], NAMES[4]}),
+            'held_membership_changes': held_changes, 'records': normalized}
 
 
 def run_command(command, cwd, env, timeout):
@@ -164,7 +174,7 @@ def main():
         assert data['production_accessed'] is False and data['production_validated'] is False
         assert all(row['clean'] and not row['status'] for stage in data['source_cleanliness']
                    for row in stage['repositories'])
-    report = {'schema': 'efast-ii-target-ordering/v1', 'ok': False, 'stage': 'initialize',
+    report = {'schema': 'efast-ii-target-ordering/v2', 'ok': False, 'stage': 'initialize',
               'started_utc': utc(), 'job_id': os.environ.get('SLURM_JOB_ID'), 'revision': revision,
               'target_root_relative': str(target.relative_to(root)),
               'submitted_utc': submitted, 'allocation_start_utc': allocated,
@@ -263,6 +273,7 @@ def main():
         report['ok'] = all(row['passed'] for row in report['checks'])
         report['target_validated'] = report['ok']
         report['same_command_kernel_witness'] = report['ok']
+        report['failed_add_membership_observed'] = bool(report['ok'] and metrics['witness']['held_but_present'])
         report['stage'] = 'complete' if report['ok'] else 'failed'
         save()
         print(json.dumps({'ok': report['ok'], 'stage': report['stage'],
