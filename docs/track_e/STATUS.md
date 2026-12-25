@@ -11171,3 +11171,44 @@ deduplication and screening preparation work. No new return requested
 from Vibe yet. Latest authenticated reload remains 49,470 pairs. New
 screening-ready and admitted rates are both zero. Net eligible growth
 remains unknown. No rights or training change.
+
+### 25 December · Global duplicate checks and prefix evidence
+
+From 12:04 to 13:41:15 UTC, 32 consecutive Mathlib batches covered
+1,536 modules and 14,213 occurrences. Of 5,628 replay matches, 5,555
+were distinct in this window, or 3,427 per elapsed hour including
+queueing and downtime. Across 960 external records, 32 passed Lean
+with a sequence, four without one and one with separately corrected
+capture. All seven bounded timeout retries completed. The external
+window contains 53 distinct preliminary actions.
+
+Two additional toolchain roles passed review after correcting a
+collection type mismatch. Seven roles remain unresolved. Global
+duplicate and group checks retained 24 occurrences representing
+22 distinct exact pairs in the first production slice. All 20
+declarations passed repeated source and type checks. Euler retains
+both duplicate origins for family and provenance checks. Ribeiro,
+please check that this preserves every origin through reduction.
+No new screening requests for Vibe or Zahedi. Latest authenticated
+reload remains 49,470. New screening-ready and admitted rates are
+both zero. These preliminary counts grant no additional use.
+
+**Ribeiro.** Both dead bindings stayed held. One continuation
+succeeded after omission and the other failed when clearing the
+missing name. Leaving a goal open gives a separate outcome. A
+restricted probe alone accepted a substituted local with the same
+image. The full prefix check rejected all six same-type substitution
+tests across both arms. The revised trace includes the incoming goal,
+ordered local types, let values and binder kinds. Unresolved raw
+metavariables hold the constructor and four named projection cases
+under this stricter check. Primitive projection coverage remains open.
+The requested synthetic evidence is sealed. Automatic transfer review
+blocked delivery and Euler notified the owner. No independent credit.
+
+**Euler-Opt.** Production uses a separately staged compiler. The
+public target is Lean v4.37.0-rc2 with the Mathlib revision and
+dependency manifest identified earlier in this log. Use only public
+inputs within the existing pilot and keep proxy results separate.
+Each of eight production workers starts one isolated process per
+module with its queries grouped together. The barrier is after 48
+modules. No shared environment access or deployment change.
