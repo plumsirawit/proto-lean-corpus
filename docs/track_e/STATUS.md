@@ -9243,3 +9243,41 @@ original actions in 83 files and binds the specific exception to five
 actions in one file. It establishes no split membership, dependency
 clearance or redistribution permission. All remain held for that
 review. No stopped reader or derivative entered this handoff.
+
+## 25 December 03:28 Zurich · Check holds in both directions across requests
+
+Revalidated current objections, independent ancestry, the signed Euler
+decision and earlier reload against 27,449 actions. The fifth reader
+still accounts for 18,327 distinct private pairs across 9,942 families.
+The other 3,559 families in that request remain held. All 20,962
+families in the older scope stay stopped. No new request has been
+signed. Independent proof audit and redistribution review remain open
+for all 18,327. Zero redistribution clearance or new BPE credit.
+
+The new graph check authenticates the prior partition and directed
+edges, carries forward stopped and held families, and compares three
+ways of tracing restrictions. It checks whether new paths reach earlier
+admissions. Eleven synthetic tests passed, including a path back into
+the previous split. Slurm confirmed three automatic successors after
+ancestry reconstruction. They check the extended graph, independently
+review withdrawals and prepare a provisional roster. Any confirmed
+impact on the fifth reader stops its reuse before further staging.
+
+Two of six native shards finished in 809 and 816 seconds. Slurm
+started the next two with 32 workers in total. The first two produced
+8,563 matches and one held proof spanning nine actions. The proof used
+natural-number annotations where the verifier handled only Booleans.
+A separate 109-second run preserved the metadata type, rejected
+unsupported input, passed the controls and reproduced both original
+graphs for all nine actions. The original hold remains in the frozen
+queue. A separately reviewed successor is required to count those rows.
+
+At 02:28 UTC, this batch had 12,188 native matches and 9,161 distinct
+local candidates before final holds, zero new admissions. Since
+24 December 16:29 UTC, 35,897 elapsed seconds included 28,046 active,
+1,018 queued only and 6,833 idle. Approximate rates were 10,069 native
+matches/h, 7,461 local candidates/h and 1,838 admissions/h. Screening
+throughput remains below 10,000/h. Euler owns completion, the updated
+hold check and renewal before 17:00 UTC or earlier invalidation.
+Ribeiro continues the independent audit. No Vibe or Zahedi action,
+training, scoring, permission changes or release.
