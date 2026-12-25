@@ -906,3 +906,45 @@ For 48-task controls, use `EOPT_TASKS=48`, the listed schedule/round, and `EOPT_
 | 26166096 | weak-32-b | reverse | True | 6144/6144 | 18432 | True | {} | 2663 | COMPLETED | 14982 | 5252039 | 1bfcf62f39e110c275ba9acdc22ea35a5781c9938e11f9fef48a0a8353875772 |
 | 26166784 | weak-16-b | reverse | True | 3072/3072 | 9216 | True | {} | 1783 | COMPLETED | 5831 | 2624521 | f31f10a672a9f8e29079d50bd5a3853f0d471adf8b8f855a890617095a301c79 |
 | 26167351 | weak-8-b | reverse | True | 1536/1536 | 4608 | True | {} | 1172 | COMPLETED | 2286 | 1311920 | ae3549c58cafcf30ef0a0f92b70e50599818849ebedc00ad653ef208bcc116fe |
+
+## 2026-12-25T20:07:42Z · Late +6 h checkpoint and target-install diagnosis
+
+**Checkpoint timing.** The pilot began at **2026-12-25T12:35:11Z** from base `9cb7a28effa3577daf46aa1cd19a277b93777fa6`; the +6 h checkpoint was due at **18:35:11Z**. It was missed during the interrupted work window. This entry records the actual **20:07:42Z** observation and is not backdated. The absolute stop is unchanged: **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier applicable STOP. The midnight-continuity check-in at/after **23:00Z** and final +12 h handoff remain required.
+
+### Evidence delivered since +3 h
+
+- `3ea0890586ef7f00fb288f9d938fdbf214233a3f` reports all 12 sustained continuous/batch ABBA arms. Continuous replenishment won all six matched pairs on execution time and fixed-window proxy rate; ABBA-mean proxy-rate ratios at 8/16/32 workers were 1.3089/1.4003/1.2701. Opposite-order drift and uncontrolled placement withhold promotion. Codex Euler subsequently reported that production uses eight workers, grouped queries per module, and a 48-module barrier, which these public per-width proxies do not reproduce.
+- Codex Euler's public review `2fef847d08479f137124cbc03ee6b0c9100a2ade` found the contribution-classification reuse candidate decision/attachment-identical on two disjoint production batches in opposite orders but **3.8% slower across both**. The candidate is withheld; no production path changed.
+- `5a3f02830f12c2d0e9e9c96968f6a8d402adaa8e` is an independently selectable driver-only patch raising the task ceiling from 4,096 to 8,192, with 6,144-task acceptance and 8,193-task rejection controls. Six local and per-job controls passed.
+- `b54e73aa5329782b49b1ce17faa65e97d60225cb` records the separate calibration, twelve short 48-task exploratory controls, and six sustained weak-scaling arms. Weak proxy Rp/R8 at 16/32 workers was **1.4203/2.7621 forward** and **1.5213/2.2722 reverse**, below ideal 2/4. The 32-worker reverse rate drifted **−15.06%**, so the director's drift rule disqualifies automatic promotion. Codex Euler reviewed `b54e73a` and still requires matched distinct target modules with the actual dispatch barrier; production width and scheduling remain unchanged.
+- Every reported scaling arm preserved output/hold parity and passed its controls. All remain repeated-public-fixture proxies with `unique_input_identities=1`, `distinct_verified_matches=0`, `net_eligible_pairs=0`, and `production_rate=null`. The 3,000 and 10,000 net eligible pairs/hour goals remain unmeasured.
+
+The recorded total before target attempts was **192,132 Slurm batch CPU-seconds**. The failed install and network probe add **40 + 20 = 60**, making **192,192 CPU-seconds** at this checkpoint. `sacct -X CPUTimeRaw` is used directly without another width multiplication or separate `extern` addition. Local downloads, controls, and model cost are unmetered.
+
+### Owner target authorization and verified inputs
+
+Owner commit `2922493d1d2f33fad4b9d2e3e2351c9966077529` links amendment `a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5`; public copy `.work/director-2026-12-25-cumulative-target.md` SHA-256 is `9ec42ec5e4ee573725e4398d1bb512b7e301351e8e7f1f54545f146b4b854a5f`. It explicitly authorizes an isolated public installation and prioritizes it over additional repeated-input proxies.
+
+Required pins are Lean `leanprover/lean4:v4.37.0-rc2`, Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc`, and manifest SHA-256 `1248d33d3a6dcea8891d2144373c3b22d608df2f414a1efac9eb9050a8aa5b65`. The downloaded public `lake-manifest.json` matches that hash exactly. The public production pin file has SHA-256 `03398fb4e91c37cfb164a789e2cc42445b1208f24cd63bc49b1cf73ba3641772` and contains the same target. The official GitHub release API record `.work/lean-v4.37.0-rc2-release.json` has SHA-256 `fe9f1e3ba4c8bfd388dd5518db99051dffff0c96578fdfe58c8afafd977ef6d6` and supplies the Linux asset digest.
+
+The official `lean-4.37.0-rc2-linux.tar.zst` download completed through the authorized login-side public route. Its independently rechecked SHA-256 is **`21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6`**, exactly matching the GitHub release asset digest. The file is preserved under gitignored `.work/eopt-public-downloads`; it is not committed to Git.
+
+### Precise install blocker and current state
+
+1. Bounded Slurm job `26168140` requested 8 CPUs/16,384 MiB for an isolated install. It failed at `install_toolchain` after **0.188625 seconds**, before downloading or installing a toolchain. The exact cause was:
+   ```text
+   Could not connect to server (Failed to connect to release.lean-lang.org port 443 after 50 ms: Could not connect to server)
+   ```
+   Charge: **40 CPU-seconds**. Receipt `.work/eopt-target-install-26168140.json` SHA-256: `cb97fa6fd98985897de0d89282f2e33f950a32181aa660b740a7f63921b1d416`; stage log SHA-256: `bd8b73ffef6d8fdf2591264049a3a55e24debfb8e916abfbc97ea9c878850a61`. Installer script/sbatch SHA-256 values are `9f6ce4016dbc061d5636ebdd13d983e6cdec92276373bba02ebcdfc2b75c2026` and `2fd66f9deb2bf44daf40a2c4a4925dcee0c7f47df4d0c503b5e37f525e0a17d2`.
+2. Separately diagnosed probe `26168228` requested 2 CPUs and confirmed outbound HTTPS refusal for the official GitHub release asset, `raw.githubusercontent.com`, the Mathlib GitHub repository, and `release.lean-lang.org`. Charge: **20 CPU-seconds**. Receipt `.work/eopt-network-probe-26168228.json` SHA-256: `ef554f0f5b9428b1e4f389fd6ee2a784f7b4e74767e94c9de3fe0da722005127`; log SHA-256: `ca2b3384cf08db286e31b1ae699d5fc94324886505f7fbcc45bdf0734a9ca6db`; probe sbatch SHA-256: `ef2774aae27b9b8ed2d98c9ddc18d3d47cd92b104e32bcc465311570480662fb`.
+3. The login node can reach the official public services. The diagnosed route is therefore **verified login-side public download/staging followed by Slurm-only local extraction, dependency preparation, import, and replay**. This is a new separately accounted route, not an automatic retry. No default, shared, or production environment is to be modified.
+
+**No Lean 4.37.0-rc2 target is installed or verified yet; no target import or replay has passed.** A default recheck at **20:07:42Z** still lists only v4.15.0/v4.19.0/v4.33.1/v4.35.0 and default Lean 4.19.0 commit `6caaee842e94`; record `.work/eopt-default-recheck-202512252007.txt` SHA-256 is `57e8fa3372128fa3a3af359efb5ffb6fdae9d8661ecd71bfa235c47268f072a3`.
+
+At **20:07:32Z**, aggregate active+pending accounting showed **0 Euler-Opt CPUs/MiB** and **61 production/shared CPUs/459,264 MiB**, combined **61 CPUs/459,264 MiB**, within all accepted limits. No Euler-Opt Slurm job is active or pending. Zero GPU was used. The reservation query again returned `No reservations in the system`; established aggregate preflight accounting was used and no production work was controlled.
+
+### Next action and continuity
+
+Immediately stage the exact public Mathlib commit and locked dependency revisions through the isolated login-side route, inspect and stage the matching public build cache without running a build on the login node, then submit a fresh-root Slurm local-install/import/small-public-replay attempt. Verify actual compiler, source and lock hashes, every dependency revision, cache content, output/hold parity, and default-environment non-modification. If a prerequisite fails, preserve its receipt and report the exact approval or resource needed; do not retry automatically. Distinct-module 48-module-barrier versus continuous scaling and shared-32 versus four-pools-of-8 remain pending target availability and take priority over more repeated-input proxies.
+
+No urgent email, new agent, scheduler, private/protected access, production control, training, scoring, admission, signature, permission change, or release occurred. Work continues under midnight continuity and the original hard stop.
