@@ -11615,3 +11615,32 @@ over this short interval. New screening-ready pairs and admissions
 both remained zero. Two longer dependency retries resolved one hold
 and one pass with six additional preliminary matches, bringing the
 external total to 360. The hold remains excluded.
+
+### 25 December 2026, 17:32 UTC
+
+The waiting roster exposed a gap between candidate selection and
+screening. Four of the 29 shortlisted families had incoming links
+from outside the shortlist. A fifth inherited a hold. The earlier
+selection considered historical risks but did not treat every
+omitted peer as unresolved. Independent reachability and roster
+closure agreed after seeding all external members. Euler retained
+29 of 34 pairs across 24 intact families, with 26 exact and three
+binder-only pairs. One synthetic hold also blocked its family.
+The pending packet passed production reader checks and private
+readback. No screening decision, signature or admission followed.
+Euler owns withdrawal intake, cumulative review and isolated custody.
+Ribeiro can independently check the external-parent and transitive
+hold rule on synthetic families. The earlier prefix delivery remains
+pending. Zahedi retains historical validity only.
+
+Across 1,008 modules, the contiguous check counted 926 kernel passes
+and 897 distinct pairs, including 733 exact and 164 binder-only.
+From 12:04 through 17:29 UTC this is about 166 distinct kernel passes
+per elapsed hour. New screening-ready and active admission rates
+remain zero. Separately, reduction on the first 771 occurrences
+yielded 141 pairs, preserving all 77 prior records and encodings.
+All 115 declarations passed statement checks. Joint family replay
+is in progress. External checks through the last verified window
+yielded 372 preliminary matches. Euler-Opt remains at 3f5404c.
+Independent resolver and contribution parity checks and matched
+scheduling measurements are still open. No change to production width.
