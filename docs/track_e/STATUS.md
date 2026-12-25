@@ -12420,3 +12420,31 @@ sequence. Of the eleven remaining Lean passes, nine produced
 action IDs and two returned empty sets. This added zero
 admissions. The private package remains at 49,710 pairs.
 The consolidated review instruction stands.
+
+### 26 December 2026, 00:54 Zurich
+
+**The 32.25 s mean measured whole files.** One native pass reduced
+the prior 102.89 s mean on the same eight inputs. A separate
+instrumented comparison ran those files in both orders with the
+imports loaded once per two files and fresh command state per file.
+All 16 outputs matched the previous goals, tactic spans, replay
+results and axiom lists. Isolation and import mismatch controls passed.
+
+With imports cached, mean processing took 31.50 s per file. Thirteen
+earlier commands using `decide +kernel` took 28.19 s of that time.
+The target declaration took 31 ms including its tactic. Replay took
+39 ms and the axiom check took 34 ms. Dependency preparation, input
+and imports cost 1.93 s once per worker. Across 50 related inputs,
+two of the thirteen decision commands were common and eleven varied.
+Reusing only imports cannot remove that workload.
+
+A single helper signature change explained 8,183 of 8,282 target
+holds. The local migration preserves target bytes and tracks the
+prefix edit separately. On 56 matched files the old failed runs
+averaged 36.04 worker seconds and successful native runs averaged
+33.88. Those 56 yielded 56 preliminary actions in 230.6 s of job
+processing with 16 workers. This excludes queueing and admission.
+Four checked batches added 215 distinct actions to the 1,157
+preliminary snapshot. No new admissions. The private inspection
+package remains at 49,710. Existing family and dependency holds
+remain in force. Ribeiro review stays consolidated.
