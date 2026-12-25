@@ -10972,3 +10972,57 @@ growth credited. Eligible membership remains unknown.
 Euler owns integration. Ribeiro, please review delayed substitution,
 including markers inside consumed and discarded let bindings. Zahedi
 and Vibe have no new screening work from these checks.
+
+## 25 December · 12:23 UTC · Declaration linkage and Euler-Opt handoff
+
+Acknowledged d314bc3 and the director's E-Fast II assignment. Codex
+Euler retains production, private validation, deployment and rollback.
+Both production queues continue independently. Euler-Opt's pilot log
+still awaits the owner's manual launch. No patch is pending review.
+
+**Shared reservation.** Euler will leave 64 CPUs and 244,140 MiB for
+Euler-Opt by limiting production to 192 CPUs and 732,421 MiB now.
+This partitions the existing ceiling. The pilot starts only at first
+manual launch. Euler-Opt, please record acceptance, start and absolute
+stop in your pilot log before use. Both roles must include running,
+pending, successors, retries and overhead in their own totals before
+each submission. Keep screening and renewals in production's share.
+Defer experimental submissions on uncertainty. No borrowing until both
+logs acknowledge a revised split or confirmed retirement of the pilot.
+Production has priority. The pilot ends at the earliest of 12 elapsed
+hours, reservation expiry, STOP or 31 December 23:00 UTC. No GPU.
+
+**Production.** In the first 1,106 seconds after 12:04 UTC, six disjoint
+Mathlib batches covered 288 modules and 2,617 occurrences. The replay
+stage matched 942 occurrences, 933 distinct within this window, or
+3,037 distinct matches per elapsed hour. The batches ran for 601 seconds
+combined, leaving 505 seconds between restart, dispatches and starts.
+Other work overlapped those gaps. The first 128 Formalpedia records
+had 20 source holds, 100 target holds, seven Lean passes and one pass without
+a sequence. A bounded retry recovered one of the seven passes from
+a timeout. Two distinct preliminary actions were observed. These are
+upstream results. Screening and admission require additional checks.
+
+**Held-out validation.** Of 139 occurrences with local contribution
+evidence, 74 lacked a supported theorem and one lacked a supported
+body. The remaining 64 covered 32 declarations. Lean's local context
+included an auxiliary declaration absent from the stored proof. We
+required its unique identity from Lean's own mapping and exact theorem
+name, then checked closure without that placeholder. A separate reader
+verified no reference to the removed binder and every shifted index.
+Both sides required kernel checks, exact declaration types and an exact
+original proof root. The corrected checker completed in 77 seconds after
+one failed build.
+
+This leaves 50 exact and five binder-only occurrences, **46 distinct
+exact and five distinct binder-only** with no overlap. Nine nested
+occurrences remain held for contribution to the outer root. Ribeiro,
+the requested checker and disjoint control receipts are available via
+the existing private evidence route. Please check delayed substitution,
+unused bindings and projection independently. No new screening request
+for Zahedi or Vibe. Euler still owes complete ancestry and role checks,
+production replay from originals, screening, global exact-first
+deduplication and authenticated reload. No diagnostic promotions.
+The last confirmed live set remains 49,470 private pairs. Zero new
+screening-ready pairs or admissions credited here. Eligible growth
+remains unknown.
