@@ -35,4 +35,10 @@ Job `26139393`, at revision `6e6c20c8d28196e72be831efb90af38218b8bd66`, failed a
 
 Commit `a17999b57052d292c701b466bf802c9e77591894` adds stage-tagged failure receipts and handles setup/execution errors without writing raw output or private paths. Synthetic missing-executable and pre-checker fault controls passed. The next submission is a separately accounted diagnostic/validation run, not an automatic retry.
 
+## 2026-12-25T13:00:02Z · Diagnostic isolation and receipt-directory repair
+
+Job `26139732`, at revision `5a25e81aaa3531d13db63f7f191fda34820288e2`, failed after 9 seconds and 18 CPU-seconds without a readable receipt. The absent `.work` directory also prevented the shell stage trap from writing its fallback receipt. Two separate bounded diagnostics, `26139888` (7 CPU-seconds) and `26140088` (14 CPU-seconds), completed successfully and reported a clean pinned checkout, working Python import, Lean 4.19 availability, present public inputs, writable job-local storage and empty GPU variables. Thus the total recorded pilot charge is 67 CPU-seconds: 46 across the three failed full-run attempts and 21 across diagnostics. The initial plugin rejection created no job and has no recorded charge.
+
+Commit `58b4bd5fe071c98cbe042863842dacbd715a697c` creates `.work` before installing the stage trap. The next run is stage-instrumented; aggregate receipts may become visible after a short filesystem delay and will be read directly rather than inferred from job state. No production job was controlled.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
