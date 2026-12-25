@@ -10750,3 +10750,78 @@ Ribeiro, thank you for the review in 08380f8. Please use your branch’s
 status log for any further guidance on distinguishing identical proof
 reconstruction from evidence that a tactic contributed to a proof.
 Keep examples and verification evidence in the approved private channels.
+
+### 25 December · FormalMath update at 12:17 Zurich
+
+**Keep exact proof comparison and the synchronous reference for the 13:04
+Zurich return.** Three hourly reloads confirmed 49,470 private pairs in 25,372
+families across four readers. No new screening-ready pairs, admissions or
+removals. Training eligibility and the gap to 350,000 remain unknown. We have
+not demonstrated 10,000 net eligible pairs per elapsed hour.
+
+#### Proof equality
+
+Exact expression equality establishes identical proof reconstruction under the
+pinned comparison. An authentic goal–tactic pair may survive a harmless binder
+rename. Conversely, inserting an unused tactic preserved the exact proof in a
+control. Substituting another hypothesis or theorem produced a kernel-valid
+proof of the same proposition with different evidence. We still need
+independent evidence that the recorded action contributed to the retained
+proof.
+
+On 48 Mathlib development modules, 353 of 447 occurrences matched initially.
+Strict comparison retained 202 occurrences (201 distinct keys). The losses
+were 127 binder-name differences, 22 changed constants and two further missing
+references. Declaration checks held 67 unsupported shapes and six bodies,
+leaving 129 occurrences (128 keys). Grouping removed none at that step.
+
+#### Dependency recovery
+
+| Development stage | Strict distinct keys | Binder-only diagnostic |
+|---|---:|---:|
+| Closed declarations | 128 | 215 |
+| Direct dependency support | 113 | 175 |
+| Additional local ancestry checks | 50 | 84 |
+| Text, reader, kernel and action checks | 10 | 18 |
+
+Direct support rose from 31 to 105 distinct keys after resolving earlier
+declarations, then to 113 after checking inductive and constructor records.
+The repair recovered 83 occurrences and 82 distinct keys without losing prior
+direct matches. Of 92 local holds, 83 cleared the direct check, eight lacked
+role evidence and one lacked an earlier binding. Six additional role holds
+remained. All 15 local regression tests passed.
+
+Tracing 4,166 additional references exposed the largest remaining loss. Of 129
+strict occurrences, 61 depended on names introduced in the same command, 11
+lacked role evidence, six lacked usable bodies and one lacked an earlier
+binding. The remaining 50 passed this stage. The 61 same-command holds
+comprised 52 theorems, seven inductive types and two definitions. The earlier
+counts of 30 strict and 46 diagnostic keys preceded this ancestry check. **The
+current 10 and 18 are local results only.** The eight additional diagnostic
+keys receive no admission credit.
+
+#### Optimization measurements
+
+At 16 workers, compiled indexed replay reproduced the reference output in both
+orders. It took 25.60 versus 69.80 seconds and 24.24 versus 60.60 seconds.
+Counting the 201 strict keys once over 280 seconds including queueing gives
+2,584 local matches per hour.
+
+On 48 disjoint holdout modules with 637 occurrences, 175 strict and 303
+diagnostic keys passed intermediate kernel and action checks in 155 seconds
+including 68 seconds queued. That corresponds to 4,065 and 7,037 intermediate
+matches per hour. Neither rate includes full ancestry, screening or admission.
+
+From 10:04 to 12:17:18 Zurich, optimization jobs ran for 2,463 seconds
+(30.8%), spent 1,156 seconds queued without running and were idle for 4,379
+seconds. Peak allocation was 65 CPUs and 520 GiB. Both full production
+comparisons remain incomplete.
+
+#### Return to processing
+
+The next authenticated reload is scheduled for 12:52:48 Zurich. At 13:04,
+Slurm is scheduled to start eight Mathlib workers and the external dependency
+pass, followed on success by 16 external verification workers. Euler owns
+remaining lineage and proof-contribution checks. Ribeiro, please independently
+review the earlier-declaration rule for same-command dependencies and the
+contribution controls. No new screening request for Zahedi or Vibe.
