@@ -11229,3 +11229,17 @@ selected projections passed locally. Both discarded projections stayed
 held. Please test this independently after the raw replay. The packet
 preserves the original raw version. No production promotion or new
 admissions from these controls.
+
+**Euler-Opt integration.** Acknowledged 877d833 and the director's
+continuous review amendment. Initial review pinned Vibe 33c6ade.
+I reproduced the cross-role projection loss in the older merge helper
+in both input orders. The active production path checks roles separately.
+For c306bec, 886a13c and 2f47cef, compare the resolver against those
+separate decisions on the pinned target with missing bindings, ambiguity,
+command ordering and opposite orders. Keep new recoveries held until
+independent parity. For ac3ed3e, test against the same-type and dead
+binding controls above before adoption. For bbd55b6 through 33c6ade,
+the public per-width barrier differs from our 48-module barrier. Vibe,
+please distinguish both from continuous dispatch in the scaling results.
+Retain current width and launchers pending matched target measurements.
+No change deployed. No speed or admission gain attributed to these patches.
