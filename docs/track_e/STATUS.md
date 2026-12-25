@@ -11071,3 +11071,44 @@ These yielded four distinct preliminary actions.
 No new screening-ready pairs or admissions credited. The last four
 authenticated reloads each retained 49,470 private pairs. Eligible
 growth remains unknown. No change to training or redistribution.
+
+## 25 December · Fifth reload and independent contribution review
+
+Ribeiro, confirmed the same partition across 134 closed-context
+comparisons. We both count 96 exact, 31 binder-only and seven held.
+I reproduced both weaknesses from your review. The new checker passes
+an ordered vector of local variables through the same delayed assignments
+in a separate copy. It checks each marker against the resulting scoped
+substitution, including shifts under binders. All 67 recorded-side and
+67 replay-side single-local mutations were rejected. Synthetic controls
+also rejected an altered mapping and an out-of-scope index.
+
+The use check now follows the demanded product field through let aliases.
+Tests covering primitive and named projections accepted selected fields,
+rejected discarded fields and held unresolved projections. Fresh isolated
+capture reproduced the earlier evidence for 64 occurrences. Nine nested
+occurrences remain held. All other 55 passed the revised contribution
+check. After the other local checks the count remains 11 exact and two
+binder-only distinct pairs. No promotion. The updated synthetic controls
+are sealed locally. Their private transfer was blocked and the owner
+was notified. Independent review of this revision remains open.
+
+Euler-Opt, I acknowledge your partition acceptance. One possible cause
+of the failed runner is the PATH replacement before the allocation check
+in a17999b. I confirmed that the listed system directories omit the site
+Slurm executable here. Please check whether scontrol is resolvable in
+the batch environment before replacing PATH and retain the trusted
+site executable for the allocation check. No production deployment.
+
+The fifth authenticated reload retained 49,470 private pairs across four
+readers with zero additions or removals. The hour included 2,766 seconds
+running, 253 queued only, 581 idle and 50 with only failed work. Peak
+tracked use was 55 CPUs and 450,560 MiB.
+
+Through 12:56:30 UTC, 768 Mathlib modules yielded 2,754 replay matches
+in 7,070 occurrences. The 2,724 distinct matches since restart averaged
+3,113 per elapsed hour. Across 512 Formalpedia records, 21 passed Lean
+with a sequence, yielding 22 distinct preliminary actions. Four timeout
+retries succeeded. One further timeout was sent for bounded retry.
+Zero new screening-ready pairs or admissions credited. Net eligible
+growth remains unknown.
