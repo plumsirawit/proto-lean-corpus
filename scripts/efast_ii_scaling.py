@@ -394,7 +394,7 @@ def validate_config(env):
     workers, tasks, pools = (int(env[key]) for key in
                              ("EOPT_WORKERS", "EOPT_TASKS", "EOPT_POOLS"))
     if (workers not in (8, 16, 32) or pools not in (1, 2, 4)
-            or workers % pools or tasks < workers or tasks > 4096
+            or workers % pools or tasks < workers or tasks > 8192
             or tasks % pools):
         raise ValueError("unbalanced or unbounded scaling request")
     if env["EOPT_SCHEDULE"] not in ("continuous", "batch"):

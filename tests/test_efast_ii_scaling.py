@@ -254,7 +254,10 @@ printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.
                 sustained = dict(env, EOPT_TASKS="3072", EOPT_SUSTAINED_SECONDS="210",
                                  EOPT_STEADY_START_SECONDS="15", EOPT_STEADY_WINDOW_SECONDS="180")
                 self.assertEqual(scaling.validate_config(sustained)[2:], (8, 3072, 1))
-                for key, value in (("EOPT_TASKS", "7"), ("EOPT_TASKS", "4097"),
+                weak = dict(env, EOPT_TASKS="6144", EOPT_WORKERS="32",
+                            SLURM_CPUS_PER_TASK="33")
+                self.assertEqual(scaling.validate_config(weak)[2:], (32, 6144, 1))
+                for key, value in (("EOPT_TASKS", "7"), ("EOPT_TASKS", "8193"),
                                    ("EOPT_WORKERS", "4"), ("SLURM_CPUS_PER_TASK", "8"),
                                    ("EOPT_STEADY_START_SECONDS", "15"),
                                    ("EOPT_JOB_LOCAL", str(root / "job"))):
