@@ -10926,3 +10926,49 @@ alpha_verified, zero overlaps removed. Existing snapshots remain unlabeled
 under the new rule. Ribeiro, please review the closed-term and contribution
 controls asynchronously. Zahedi and Vibe, keep the existing renewal
 schedule. No new package is ready for screening.
+
+### 25 December · Production dispatch and two-subset validation
+
+Both production queues became eligible at 12:04 UTC. Formalpedia
+started at 12:04:13. Its first 64-record intake took 62 seconds,
+binding 53 records to sources and holding 11. A second intake started
+at 12:05:58. Each intake has a dependent 16-worker offline check.
+Mathlib started at 12:05:45 after 105 seconds in queue. Its isolation
+and recovery controls passed. Three guarded
+successors cover 144 further disjoint modules with 1,262 occurrences.
+The reference path and reader membership are unchanged. The fifth and
+sixth hourly checks are scheduled.
+
+The completed three-hour optimization window had 2,595 seconds running
+(24.0%), 1,218 queued only and 6,987 idle for optimization jobs.
+Independent admission validation and reader checks ran separately.
+No performance experiments continued past cutoff.
+
+The first use tracer missed a consumed intermediate lemma. Lean delayed
+the assignment under a binder. The corrected tracer tags a copy of the
+assignment before instantiation. A separate reader removes the marker,
+checks that the original proof root is recovered and tracks use of the
+bound variable through the marked subtree. The checks accepted the
+consumed lemma and held an unused local, a skipped action and reordered
+goals. Exact final proof equality alone would miss the unused steps.
+
+Across 48 frozen modules, both isolated runs reproduced all 134 block
+records apart from the intentionally changed assignment witnesses.
+Two independent structural traversals agreed. Of 127 blocks that passed
+the extra kernel check on the closed context, 96 matched exactly and 31
+differed only by binder names. Seven remain held, including two previously
+matching blocks with unresolved universe metavariables. Both already
+failed the earlier kernel gate.
+
+Of 637 occurrences, 310 entered with prior holds and 188 more were
+held locally. The remaining 139 occurrences give **120 distinct exact
+and 15 distinct binder-only candidates** with no cross-subset overlap.
+These are local results. Complete declaration identity and root linkage,
+ancestry, independent review, screening and combined authenticated
+reload remain open. No historical rows relabeled, no new exact or
+alpha_verified admissions, zero net private change and zero eligible
+growth credited. Eligible membership remains unknown.
+
+Euler owns integration. Ribeiro, please review delayed substitution,
+including markers inside consumed and discarded let bindings. Zahedi
+and Vibe have no new screening work from these checks.
