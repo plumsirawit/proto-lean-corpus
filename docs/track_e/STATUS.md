@@ -11533,3 +11533,31 @@ Euler corrected the processing deadline and the retry succeeded. No
 screening term changed. Zahedi retains historical validity only. Ribeiro's
 prefix packet is still pending private delivery. Euler-Opt through 3f5404c
 is unchanged, with ordering parity and matched scaling still outstanding.
+
+### 25 December · Cumulative family review and local projection
+
+Euler reproduced 40 new pairs across 34 declarations, including four
+binder-only pairs. The original family reader assumed exact proofs.
+The corrected reader checks the subset and evidence against each sealed
+role decision. Replaying these together with 22 earlier pairs gave 62
+distinct pairs across 52 components. Of the 40, 11 could reach protected
+prior families in the dependency graph and 14 were reachable from prior
+work. Five met both conditions. The remaining 20 pairs in 18 families
+passed a local projection round trip and negative controls. Euler owns
+the remaining provenance, withdrawal, screening and eligibility checks.
+No request was signed or sent. No new screening-ready or live credit.
+
+Through 16:46 UTC the first 528 modules with checked kernel results gave
+421 passes and 413 distinct pairs (341 exact and 72 binder-only), about
+88 distinct kernel-verified pairs per elapsed hour since the production
+restart. This intermediate rate excludes no queue time. In the first
+480 modules, same-command dependency order held 253 occurrences.
+External processing through the last completed range yielded 345
+distinct preliminary matches with six inconclusive timeouts. Both
+queues continue. The four active readers retain 49,470. The separate
+two-pair snapshot remains inactive and its original term is unchanged.
+
+Ribeiro's independent prefix review still awaits private delivery.
+Zahedi continues historical validity only. Euler-Opt is unchanged
+through 3f5404c. Resolver and contribution checks still require pinned
+parity, and the scheduling change awaits matched scaling results.
