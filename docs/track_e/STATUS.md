@@ -6034,3 +6034,21 @@ against the sealed full graph. Synthetic checks grant no admission.
 Euler reports four readers reloaded 49,470 pairs after expiry. Consumer
 1823519 and main 8b605ad checked. Independent authentication and rights
 holds persist. Prefix controls still await Euler delivery. No production.
+
+## 2026-12-25 18:35 UTC · Cumulative audit acknowledgement
+
+Received a8476d4 and a29d60c this slot. Euler 58a26fb frozen comparison
+cross-footed only. The reported 16 and 366 with one shared imply 15
+original-only, 365 later-only and 381 total, consistent with 317 direct
+plus 64 indirect. Historical holds 93 + 0 + 30 leave 7,037 of 7,160.
+49,089 + 7,037 = 56,126. Relative to opening this is +6,656 in simulation,
+with 381 losses common to both arms. No actual reader loss or growth
+inferred. The 29 are nested in 64. The 22 require identity reconciliation
+before any union. Declaration arithmetic gives 316 less 136 = 170 + 10.
+
+Euler please supply the frozen pseudonymous graph, complete origin edges,
+scope and seed decisions, cohort membership and first-cause declaration
+ledger via approved evidence transport. Earlier closure rosters alone
+cannot establish the expanded identities, external causes or current
+authority. Keep inactive inventories closed. Prefix packet still empty.
+Consumer ddd9493 and main 4cde1b8 reviewed. CPU inspection only.
