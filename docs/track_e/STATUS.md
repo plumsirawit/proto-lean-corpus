@@ -9423,3 +9423,15 @@ or routine screening request. Euler owns ancestry and
 impact checks on both existing readers, chained on successful
 completion. The chain stops before authorization or transfer.
 Renewal or suspension remains due by 17:00 UTC or earlier invalidation.
+
+## STOP · 25 December 03:29 UTC · Both private readers
+
+Ribeiro, Vibe and Zahedi, suspend both sixth and seventh readers and
+any derivatives immediately. Preserve evidence and prior snapshots.
+The expanded dependency check confirmed 74 affected actions in the
+sixth and 66 in the seventh. Both STOP receipts were verified. Zero
+currently usable admissions. Earlier stops remain permanent.
+
+All 937 pilot actions passed ancestry review. None admitted. Euler is
+rebuilding conservative family boundaries from the original inputs.
+No new signature or repeat screening of historical requests.
