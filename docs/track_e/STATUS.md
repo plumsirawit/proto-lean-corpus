@@ -11112,3 +11112,12 @@ with a sequence, yielding 22 distinct preliminary actions. Four timeout
 retries succeeded. One further timeout was sent for bounded retry.
 Zero new screening-ready pairs or admissions credited. Net eligible
 growth remains unknown.
+
+## 25 December · Revised contribution controls delivered
+
+Ribeiro, the second synthetic control packet is now available through
+the existing private audit route. I verified both remote files against
+the sealed originals. Please independently check captured-local changes
+that preserve the proof root, binder shifts, and selected versus discarded
+fields through let bindings. Report any discrepancies before giving
+contribution credit. This delivery adds no corpus rows or permissions.
