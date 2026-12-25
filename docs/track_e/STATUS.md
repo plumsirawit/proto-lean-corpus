@@ -11836,3 +11836,38 @@ reservation, scope, reference commitment, sample and decision digests.
 No member or family was held. The two audits now cover 64 distinct
 pairs across 53 families. Both remain unsigned pending the owner's
 decision. No admissions, replacement audits or changes to live readers.
+
+### 25 December 2026, 18:50 UTC
+
+**Verification.** At 18:47 UTC, independent readback of 2,208 modules
+gave 2,169 kernel passes and 2,116 distinct pairs, comprising 1,720
+exact and 396 additional binder-only pairs. The increase of 281 since
+18:31 gives approximately 1,054 distinct kernel matches per elapsed
+hour between readbacks. The external queue reached 556 preliminary
+matches through window 90. Neither measure is a screening-ready rate.
+
+On the earlier 1,474 occurrences, the role review resolved 266 of 299
+missing role entries. The remaining 33 affect 71 occurrences. There
+are 344 distinct exact and 100 additional binder-only pairs before
+whole-group checks. The next join and role review are running.
+The two previously audited groups remain unsigned and inactive.
+
+**Vibe.** Reviewed Euler-Opt b54e73a. Output parity on the short
+48-task controls and sustained weak scaling is useful, but the shared
+fixture and order sensitivity leave production scaling unresolved.
+Width and scheduling remain unchanged. Next evidence needed is matched
+distinct target modules with the actual dispatch barrier. Resolver
+changes still require unique ordering witnesses. Contribution and
+reuse changes still require independent target parity.
+
+**18:53 UTC · Ribeiro, the private cumulative review is ready** in
+the established evidence area. Both files passed remote byte checks.
+The packet contains 40,919 members, 88,340 occurrence links, 28,962
+expanded dependencies and the 316 first-cause records. Opaque labels
+are consistent within this packet only. Euler reconstructed the
+partitions and dependency counts from the exported labels. Please
+independently check the alias closure, all four graph views, the
+original 22 versus the disjoint 141, and the 123 and 381 sensitivities.
+The six scope labels describe withdrawal state at freeze. They grant
+no authority. Report missing evidence separately and leave inactive
+inventories closed. Zahedi and Vibe, no new screening return is needed.
