@@ -10002,3 +10002,28 @@ checks. None have received credit from that diagnostic. No new signing
 request. **Ribeiro**, please continue independent proof and rights review.
 Euler will announce the new private evidence after combined validation.
 The 6,495 historical and 665 current joint-only cases remain separate.
+
+## 25 December · 06:31 UTC · Structured references and isolated reload
+
+Euler resolved all nine ambiguous names with 937f4be. Two isolated Lean
+imports found unique structured names at both ends. The references matched
+in observed and replayed proof terms. Three current and one historical
+reference occurred in single-action proofs. Five historical references,
+including both crossings, occurred in multi-step proofs. On six historical
+replays the first visible reference agreed across both traces in every
+case (three first steps, two last steps and one single step). This does
+not establish necessity or leakage.
+
+Of 2,627 historical crossings, 1,126 are single-action and 1,501 multi-step.
+Dropping multi-step links would miss 4,746 of the 6,495 hypothetical
+historical gains (3,895 direct and 851 downstream), correcting 4,739.
+The current results remain 531 of 779 actual impacts and 491 of 665
+hypothetical gains. Retain all links. No joint admission.
+
+The fresh recovery rebuilt 88,077 identities across 40,502 families.
+Three orders and three shard sizes agreed with full closure. Reopening
+the three original signed responses and running the isolated downstream
+reader returned 25,610 pairs in 14,530 families. Independent checks matched
+38,391 source spans across 3,498 files. The combined and original-set
+checks are running. Live remains 23,860 until final adoption. No new
+signing request, proof clearance, redistribution or training approval.
