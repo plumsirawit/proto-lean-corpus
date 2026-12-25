@@ -715,3 +715,194 @@ Use the actual ABBA order and do not edit the checkout while pinned jobs are act
 | 26160466 | abba-32-batch-a | forward | True | 3072/3072 | 9216 | True | {} | 1856 | COMPLETED | 10527 | 2622846 | ad2481f15675e715b3f93ac460c906e5053c50d4b4fa2cf722ab258639dbe27b |
 | 26160817 | abba-32-batch-b | reverse | True | 3072/3072 | 9216 | True | {} | 2016 | COMPLETED | 9735 | 2622177 | 7fe73662bd58919961f692dcaaced9ce4cb7c2642dd077380b56b4bd0a1022e6 |
 | 26161453 | abba-32-continuous-b | reverse | True | 3072/3072 | 9216 | True | {} | 2591 | COMPLETED | 7689 | 2624127 | 9fa7ce37ba0a7cc359aff3caf379dc6f01974b869de7c3682a60d28ac2d5c1d4 |
+
+## 2026-12-25T18:22:19Z · 48-task controls and sustained weak scaling · public proxies only
+
+**Routine observation.** The separate new-revision calibration, twelve short 48-task controls, and six sustained weak-scaling arms are complete; no Euler-Opt job is intentionally left running. All outputs match and no holds occurred. Weak scaling is below ideal and opposite-order drift is material, so no width or scheduler is promoted. The original stop remains **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier applicable limit.
+
+### Implementation, protocol, and independent controls
+
+Implementation `5a3f02830f12c2d0e9e9c96968f6a8d402adaa8e` is independently selectable from log report `3ea0890586ef7f00fb288f9d938fdbf214233a3f`. It changes only the validated per-arm task ceiling from 4,096 to 8,192 and adds 6,144-task acceptance/8,193-task rejection controls; scheduling, verification, and timing logic are unchanged. Six lightweight controls passed locally with `PYTHONPATH=src python3 -B -m unittest discover -s tests -p test_efast_ii_scaling.py -v`, plus `bash -n scripts/efast_ii_scaling.sbatch` and `git diff --check`; the same six controls passed inside every job.
+
+The separate calibration job `26162986` actually started the new-revision sequence at **2026-12-25T17:29:52+00:00** and passed 64/64 executions, 192 acceptance records, output parity, and no holds. It is not included in either comparison. Every later submission used a fresh active+pending preflight, workers plus one coordinator CPU, 2,048 MiB per CPU, a 45-minute limit, and no overlapping Euler-Opt arm. No automatic retry occurred.
+
+The 48-task arms are **short exploratory startup/straggler controls**, not sustained evidence: they use the legacy 10%-trimmed service interval and zero sustained minimum. Actual order was forward 8C→8B→16C→16B→32C→32B, then reverse 32B→32C→16B→16C→8B→8C. The sustained weak arms use continuous replenishment, one pool, 192 repeated tasks per worker (1,536/3,072/6,144 at 8/16/32), a 210-second minimum, and fixed window `[first_claim+15s,first_claim+195s)`. Actual order was forward 8→16→32 then reverse 32→16→8.
+
+Every arm has exact index coverage, expected per-task acceptance shape, six controls, `output_parity=true`, and no holds. Independent reconstruction matched task summaries, logical queues, child CPU, peak RSS, slot utilization, and every sustained fixed-window count/rate. Across all 19 receipts, every shared index has exactly one `(stdout SHA-256, acceptance count, inductive members, hold, passed)` tuple; the union covers indices 0–6,143 and all 48-task control indices match the corresponding weak/calibration tuples. Timing-dependent logs are not claimed byte-identical.
+
+Matched inputs: fixture `3b7f4d7c4dec5cfed8e0e3d4cfa81205d4b13e85ded9093b54da3d82ad6a2c98`; toolchain `55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea`; Lean `92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023`; elan `e0f4b30b29c565625189744847dfef5f132b6322c5e452dbebfeae780c9749e5`; GNU time `7310b9b4c51a8f4d26c1af0da250f03a49ec8a8141033123e79196ad18f6c81b`; driver `f8b628c16b3377401c713dfd116e58d787ef1d1f27ebd2c22c63d30b34af2b11`; sbatch `5fa637fdfda3a4d4ffb2b2b02e1b62bbe2f34a164187ba6f38b188654ef5c07e`; tests `9b59f9deb69faef00b8eab589a0339b35b5d8c53e9552c7a5d18d1a1e42fb38d`; expected stdout `448578134076325639e5e83f7b0e7783af38104002d2383d10e2d17bfbeebdfc`. The driver/test hashes changed only for the bounded ceiling patch.
+
+All results remain repeated-public-fixture proxies: `unique_input_identities=1`, `distinct_verified_matches=0`, `net_eligible_pairs=0`, `production_rate=null`, and `target_validated=false`. Equivalent-shard source-mix rotation, distinct modules, disjoint holdout, target Lean 4.37.0-rc2/Mathlib, real 48-module dispatch, and net eligible rates remain unresolved. The 3,000 and 10,000 net eligible pairs/hour goals are unmeasured.
+
+### Short 48-task startup/straggler controls — exploratory only
+
+`Full-span proxy/h` is 48 divided by first-claim→last-finish execution time; `Trimmed proxy/h` is the receipt’s legacy 40-task trimmed-interval rate. `T8/Tp` uses execution time within the same schedule and round. These short rates include startup and final stragglers and are not comparable to the sustained 180-second window.
+
+| Order | Arm | Job | Exec s | Full-span proxy/h | Trimmed proxy/h | T8/Tp | Full s | Slurm s | CPU s |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | control48-8-continuous-a | 26163054 | 11.380877 | 15183.364 | 12773.569 | 1.0000 | 33.741101 | 16 | 144 |
+| 2 | control48-8-batch-a | 26163204 | 13.023660 | 13268.159 | 11129.580 | 1.0000 | 37.489517 | 24 | 216 |
+| 3 | control48-16-continuous-a | 26163290 | 11.151475 | 15495.709 | 12982.102 | 1.0206 | 47.611687 | 20 | 340 |
+| 4 | control48-16-batch-a | 26163390 | 12.966385 | 13326.768 | 11483.834 | 1.0044 | 53.425535 | 19 | 323 |
+| 5 | control48-32-continuous-a | 26163530 | 10.015663 | 17252.977 | 14463.809 | 1.1363 | 47.322149 | 16 | 528 |
+| 6 | control48-32-batch-a | 26163660 | 11.389663 | 15171.651 | 12670.344 | 1.1435 | 50.843616 | 19 | 627 |
+| 7 | control48-32-batch-b | 26163763 | 10.654355 | 16218.719 | 13548.027 | 1.1928 | 41.074337 | 18 | 594 |
+| 8 | control48-32-continuous-b | 26163929 | 8.589690 | 20117.141 | 16866.672 | 1.4420 | 38.189132 | 17 | 561 |
+| 9 | control48-16-batch-b | 26164009 | 11.674357 | 14801.672 | 12378.049 | 1.0886 | 34.666106 | 21 | 357 |
+| 10 | control48-16-continuous-b | 26164093 | 11.162126 | 15480.922 | 13085.644 | 1.1096 | 36.823450 | 19 | 323 |
+| 11 | control48-8-batch-b | 26164168 | 12.708387 | 13597.320 | 11416.387 | 1.0000 | 35.299946 | 21 | 189 |
+| 12 | control48-8-continuous-b | 26164234 | 12.385961 | 13951.280 | 11739.926 | 1.0000 | 33.120077 | 19 | 171 |
+
+| Job | Startup s | Post-last drain s | Wall p99 | max | Tasks/slot min | max | Final batch | Arm idle | Batch sizes |
+|---|---|---|---|---|---|---|---|---|---|
+| 26163054 | 0.000488 | 0.001144 | 5.164931 | 5.164931 | 6 | 6 | — | 0.81% | [] |
+| 26163204 | 0.000648 | 0.000977 | 5.432807 | 5.432807 | 6 | 6 | 8.0 | 5.03% | [8,8,8,8,8,8] |
+| 26163290 | 0.000830 | 0.001057 | 7.136514 | 7.136514 | 3 | 3 | — | 1.86% | [] |
+| 26163390 | 0.000974 | 0.001848 | 6.929173 | 6.929173 | 3 | 3 | 16.0 | 16.84% | [16,16,16] |
+| 26163530 | 0.000645 | 0.001720 | 8.414368 | 8.414368 | 1 | 2 | — | 9.50% | [] |
+| 26163660 | 0.000974 | 0.001365 | 9.164395 | 9.164395 | 1 | 2 | 16.0 | 11.19% | [32,16] |
+| 26163763 | 0.000766 | 0.001514 | 8.866881 | 8.866881 | 1 | 2 | 16.0 | 10.02% | [32,16] |
+| 26163929 | 0.000503 | 0.001240 | 7.371963 | 7.371963 | 1 | 2 | — | 8.60% | [] |
+| 26164009 | 0.000854 | 0.001312 | 7.628559 | 7.628559 | 3 | 3 | 16.0 | 2.62% | [16,16,16] |
+| 26164093 | 0.001004 | 0.001325 | 7.085885 | 7.085885 | 3 | 3 | — | 2.20% | [] |
+| 26164168 | 0.000579 | 0.001172 | 5.702865 | 5.702865 | 6 | 6 | 8.0 | 3.82% | [8,8,8,8,8,8] |
+| 26164234 | 0.000747 | 0.000942 | 5.698065 | 5.698065 | 6 | 6 | — | 0.89% | [] |
+
+`Post-last drain` is the driver’s small interval after the final task, not the full final-straggler tail. Task maxima, per-slot counts, final partial batches, and full-span execution expose that tail. At 32 workers the batch arms have sizes 32+16; continuous arms dynamically distribute 48 tasks over 32 slots.
+
+| Workers | Schedule | Execution delta b/a | Full-span rate delta | Trimmed rate delta |
+|---|---|---|---|---|
+| 8 | continuous | 8.83% | -8.11% | -8.09% |
+| 8 | batch | -2.42% | 2.48% | 2.58% |
+| 16 | continuous | 0.10% | -0.10% | 0.80% |
+| 16 | batch | -9.96% | 11.07% | 7.79% |
+| 32 | continuous | -14.24% | 16.60% | 16.61% |
+| 32 | batch | -6.46% | 6.90% | 6.93% |
+
+### Sustained 1×/2×/4× weak scaling
+
+Each worker receives 192 repeated tasks, so ideal weak execution time is constant and ideal proxy `Rp/R8` is `p/8`. `T8/Tp` near 1 and proxy efficiency `(Rp/R8)/(p/8)` near 1 would support ideal weak scaling. Eligible Rp/R8 and eligible efficiency are undefined because distinct verified matches are zero. `Post-window tail` is last finish minus the common-window upper offset; it is distinct from the driver’s small post-last drain interval.
+
+| Order | Arm | Job | Tasks | Exec s | Window completions | Proxy/h | T8/Tp | Proxy Rp/R8 | Proxy efficiency | Post-window tail s | Full s | Slurm s | CPU s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | weak-8-a | 26164331 | 1536 | 247.027401 | 1135 | 22700.000 | 1.0000 | 1.0000 | 1.0000 | 52.027401 | 268.427475 | 281 | 2529 |
+| 2 | weak-16-a | 26164843 | 3072 | 344.720196 | 1612 | 32240.000 | 0.7166 | 1.4203 | 0.7101 | 149.720196 | 364.431301 | 362 | 6154 |
+| 3 | weak-32-a | 26165471 | 6144 | 361.303296 | 3135 | 62700.000 | 0.6837 | 2.7621 | 0.6905 | 166.303296 | 391.155949 | 392 | 12936 |
+| 4 | weak-32-b | 26166096 | 6144 | 420.878851 | 2663 | 53260.000 | 0.5770 | 2.2722 | 0.5680 | 225.878851 | 458.284257 | 454 | 14982 |
+| 5 | weak-16-b | 26166784 | 3072 | 320.662778 | 1783 | 35660.000 | 0.7573 | 1.5213 | 0.7607 | 125.662778 | 335.823417 | 343 | 5831 |
+| 6 | weak-8-b | 26167351 | 1536 | 242.843561 | 1172 | 23440.000 | 1.0000 | 1.0000 | 1.0000 | 47.843562 | 266.021070 | 254 | 2286 |
+
+| Workers | Forward exec s | Reverse exec s | Execution delta b/a | Forward proxy/h | Reverse proxy/h | Rate delta b/a | Mean exec s | Mean proxy/h |
+|---|---|---|---|---|---|---|---|---|
+| 8 | 247.027401 | 242.843561 | -1.69% | 22700.000 | 23440.000 | 3.26% | 244.935481 | 23070.000 |
+| 16 | 344.720196 | 320.662778 | -6.98% | 32240.000 | 35660.000 | 10.61% | 332.691487 | 33950.000 |
+| 32 | 361.303296 | 420.878851 | 16.49% | 62700.000 | 53260.000 | -15.06% | 391.091073 | 57980.000 |
+
+### Sustained task tails, queues, and slot utilization
+
+| Job | Wall med | p95 | p99 | max | CPU med | p95 | max | Queue mean | max | Wait med | max | Arm busy | Arm idle | Peak MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26164331 | 1.242040 | 1.466980 | 1.637840 | 5.721783 | 0.87 | 1.07 | 1.85 | 786.201 | 1536 | 127.404656 | 245.944537 | 0.9977 | 0.23% | 904.539 |
+| 26164843 | 1.833562 | 1.980830 | 2.065776 | 2.480587 | 1.13 | 1.18 | 1.27 | 1529.563 | 3072 | 171.152212 | 343.300608 | 0.9971 | 0.29% | 897.836 |
+| 26165471 | 1.910150 | 2.026207 | 2.099361 | 8.404745 | 0.90 | 0.95 | 2.69 | 3101.656 | 6144 | 182.157837 | 359.909402 | 0.9979 | 0.21% | 887.629 |
+| 26166096 | 2.211406 | 2.367344 | 2.540595 | 8.825203 | 0.93 | 0.98 | 2.54 | 3114.535 | 6144 | 213.679018 | 418.865874 | 0.9980 | 0.20% | 892.711 |
+| 26166784 | 1.668312 | 1.822636 | 1.939160 | 6.796399 | 0.93 | 1.01 | 1.98 | 1542.769 | 3072 | 160.142457 | 319.439184 | 0.9970 | 0.30% | 901.801 |
+| 26167351 | 1.231414 | 1.374608 | 1.488603 | 6.533103 | 0.81 | 0.90 | 1.70 | 773.031 | 1536 | 121.358290 | 241.709642 | 0.9985 | 0.15% | 898.555 |
+
+### Stage costs and full accounting
+
+| Job | Arm | Submission→allocation s | Wrapper | Setup | Startup | Execution | Drain | Reconcile | Full receipt s | Slurm elapsed s | Child CPU s | Coordinator CPU s | Slurm CPU s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26162986 | weak-calibration-8 | 15 | 0.719329 | 0.526917 | 0.001033 | 15.723943 | 0.001017 | 0.001414 | 31.973658 | 22 | 69.49 | 0.32 | 198 |
+| 26163054 | control48-8-continuous-a | 21 | 0.896770 | 0.460680 | 0.000488 | 11.380877 | 0.001144 | 0.001137 | 33.741101 | 16 | 43.56 | 0.24 | 144 |
+| 26163204 | control48-8-batch-a | 23 | 0.968449 | 0.495017 | 0.000648 | 13.023660 | 0.000977 | 0.000761 | 37.489517 | 24 | 47.03 | 0.25 | 216 |
+| 26163290 | control48-16-continuous-a | 35 | 0.889435 | 0.567778 | 0.000830 | 11.151475 | 0.001057 | 0.001108 | 47.611687 | 20 | 71.04 | 0.28 | 340 |
+| 26163390 | control48-16-batch-a | 39 | 0.872315 | 0.583159 | 0.000974 | 12.966385 | 0.001848 | 0.000851 | 53.425535 | 19 | 66.84 | 0.36 | 323 |
+| 26163530 | control48-32-continuous-a | 36 | 0.835965 | 0.466839 | 0.000645 | 10.015663 | 0.001720 | 0.001312 | 47.322149 | 16 | 102.27 | 0.26 | 528 |
+| 26163660 | control48-32-batch-a | 38 | 0.867887 | 0.582512 | 0.000974 | 11.389663 | 0.001365 | 0.001209 | 50.843616 | 19 | 110.74 | 0.28 | 627 |
+| 26163763 | control48-32-batch-b | 29 | 0.909934 | 0.506511 | 0.000766 | 10.654355 | 0.001514 | 0.001252 | 41.074337 | 18 | 108.06 | 0.24 | 594 |
+| 26163929 | control48-32-continuous-b | 28 | 1.158247 | 0.438550 | 0.000503 | 8.589690 | 0.001240 | 0.000897 | 38.189132 | 17 | 74.33 | 0.19 | 561 |
+| 26164009 | control48-16-batch-b | 22 | 0.469913 | 0.518399 | 0.000854 | 11.674357 | 0.001312 | 0.001268 | 34.666106 | 21 | 68.22 | 0.26 | 357 |
+| 26164093 | control48-16-continuous-b | 24 | 1.094082 | 0.563731 | 0.001004 | 11.162126 | 0.001325 | 0.001178 | 36.823450 | 19 | 74.56 | 0.30 | 323 |
+| 26164168 | control48-8-batch-b | 21 | 1.078035 | 0.510438 | 0.000579 | 12.708387 | 0.001172 | 0.001330 | 35.299946 | 21 | 44.25 | 0.26 | 189 |
+| 26164234 | control48-8-continuous-b | 20 | 0.255572 | 0.475777 | 0.000747 | 12.385961 | 0.000942 | 0.001073 | 33.120077 | 19 | 45.40 | 0.24 | 171 |
+| 26164331 | weak-8-a | 20 | 0.907001 | 0.470821 | 0.003476 | 247.027401 | 0.001033 | 0.017740 | 268.427475 | 281 | 1372.44 | 5.82 | 2529 |
+| 26164843 | weak-16-a | 18 | 1.345264 | 0.296661 | 0.008726 | 344.720196 | 0.001318 | 0.059130 | 364.431301 | 362 | 3418.33 | 12.13 | 6154 |
+| 26165471 | weak-32-a | 28 | 1.277864 | 0.490769 | 0.010486 | 361.303296 | 0.001664 | 0.071864 | 391.155949 | 392 | 5553.21 | 24.32 | 12936 |
+| 26166096 | weak-32-b | 36 | 1.015201 | 0.278408 | 0.015758 | 420.878851 | 0.001490 | 0.094542 | 458.284257 | 454 | 5724.15 | 25.62 | 14982 |
+| 26166784 | weak-16-b | 14 | 0.569349 | 0.528981 | 0.006331 | 320.662778 | 0.001584 | 0.054389 | 335.823417 | 343 | 2884.97 | 12.63 | 5831 |
+| 26167351 | weak-8-b | 22 | 0.679224 | 0.475761 | 0.003035 | 242.843561 | 0.000816 | 0.018669 | 266.021070 | 254 | 1254.84 | 5.26 | 2286 |
+
+The calibration adds **198**, the 12 short controls add **4373**, and the six sustained weak arms add **44718 Slurm batch CPU-seconds**: **49289 new**, bringing the recorded pilot total from 142,843 to **192132**. `sacct -X CPUTimeRaw` is used directly, without another allocation-width multiplication or separate `extern` addition. Local controls and model cost are unmetered.
+
+### Fresh partition preflight
+
+| Arm | Observed UTC | Production CPU | Production MiB | E-Opt CPU | E-Opt MiB | Combined CPU | Combined MiB | Reservation |
+|---|---|---|---|---|---|---|---|---|
+| weak-calibration-8 | 2026-12-25T17:29:52.079617+00:00 | 45 | 352768 | 9 | 18432 | 54 | 371200 | No reservations in the system |
+| control48-8-continuous-a | 2026-12-25T17:30:31.190513+00:00 | 69 | 543232 | 9 | 18432 | 78 | 561664 | No reservations in the system |
+| control48-8-batch-a | 2026-12-25T17:31:22.857383+00:00 | 62 | 492032 | 9 | 18432 | 71 | 510464 | No reservations in the system |
+| control48-16-continuous-a | 2026-12-25T17:32:13.474686+00:00 | 59 | 461312 | 17 | 34816 | 76 | 496128 | No reservations in the system |
+| control48-16-batch-a | 2026-12-25T17:33:13.685479+00:00 | 64 | 508416 | 17 | 34816 | 81 | 543232 | No reservations in the system |
+| control48-32-continuous-a | 2026-12-25T17:34:23.390966+00:00 | 74 | 584192 | 33 | 67584 | 107 | 651776 | No reservations in the system |
+| control48-32-batch-a | 2026-12-25T17:35:25.050144+00:00 | 54 | 426496 | 33 | 67584 | 87 | 494080 | No reservations in the system |
+| control48-32-batch-b | 2026-12-25T17:36:47.995710+00:00 | 46 | 354816 | 33 | 67584 | 79 | 422400 | No reservations in the system |
+| control48-32-continuous-b | 2026-12-25T17:37:44.251131+00:00 | 36 | 279040 | 33 | 67584 | 69 | 346624 | No reservations in the system |
+| control48-16-batch-b | 2026-12-25T17:38:41.071603+00:00 | 36 | 279040 | 17 | 34816 | 53 | 313856 | No reservations in the system |
+| control48-16-continuous-b | 2026-12-25T17:39:28.492400+00:00 | 22 | 164352 | 17 | 34816 | 39 | 199168 | No reservations in the system |
+| control48-8-batch-b | 2026-12-25T17:40:17.669008+00:00 | 5 | 25088 | 9 | 18432 | 14 | 43520 | No reservations in the system |
+| control48-8-continuous-b | 2026-12-25T17:41:04.659752+00:00 | 14 | 98816 | 9 | 18432 | 23 | 117248 | No reservations in the system |
+| weak-8-a | 2026-12-25T17:41:54.781624+00:00 | 42 | 322048 | 9 | 18432 | 51 | 340480 | No reservations in the system |
+| weak-16-a | 2026-12-25T17:47:10.073581+00:00 | 47 | 379392 | 17 | 34816 | 64 | 414208 | No reservations in the system |
+| weak-32-a | 2026-12-25T17:53:52.387310+00:00 | 56 | 426496 | 33 | 67584 | 89 | 494080 | No reservations in the system |
+| weak-32-b | 2026-12-25T18:01:12.888401+00:00 | 18 | 123392 | 33 | 67584 | 51 | 190976 | No reservations in the system |
+| weak-16-b | 2026-12-25T18:09:47.007891+00:00 | 59 | 459264 | 17 | 34816 | 76 | 494080 | No reservations in the system |
+| weak-8-b | 2026-12-25T18:15:53.163479+00:00 | 65 | 508416 | 9 | 18432 | 74 | 526848 | No reservations in the system |
+
+Every request stayed within Euler-Opt 64 CPUs/244,140 MiB, production 192 CPUs/732,421 MiB, and combined 256 CPUs/1,048,576 MiB. Zero GPU and no borrowing were used. Only aggregate counts are published.
+
+### Decision, limitations, reproduction, and rollback
+
+- The 48-task controls expose startup, tail, slot-count, and partial-batch behavior but are too short for sustained or production conclusions. Their opposite-order variation is reported above and is not hidden by the trimmed rate.
+- Sustained weak proxy Rp/R8 at 16/32 workers is **1.4203/2.7621 forward** and **1.5213/2.2722 reverse**, below the ideal 2/4. The 32-worker reverse rate changes by **-15.06%** and execution by **16.49%**. Under the director’s rule, this unexplained drift disqualifies automatic configuration promotion. Placement, contention, cache, I/O, and memory bandwidth remain uncontrolled or unmeasured.
+- The equal-resource 32-worker one-shared-pool versus four-pools-of-8 sustained comparison remains the next authorized diagnostic. No production width, launcher, verifier, or scheduling change is recommended from these proxies. Codex Euler retains target validation, real 48-module dispatch parity, disjoint holdout, integration, admission, deployment, and rollback.
+
+Reproduce at clean revision `5a3f02830f12c2d0e9e9c96968f6a8d402adaa8e` after fresh partition accounting. For weak arms:
+
+```bash
+EOPT_ROOT=<dedicated-public-clone> \
+EOPT_REVISION=5a3f02830f12c2d0e9e9c96968f6a8d402adaa8e \
+EOPT_WORKERS=<8-or-16-or-32> EOPT_SCHEDULE=continuous \
+EOPT_TASKS=<1536-or-3072-or-6144> EOPT_POOLS=1 \
+EOPT_ARM=<weak-arm> EOPT_ROUND=<forward-or-reverse> \
+EOPT_SUSTAINED_SECONDS=210 EOPT_STEADY_START_SECONDS=15 EOPT_STEADY_WINDOW_SECONDS=180 \
+EOPT_SUBMITTED_UTC=$(date -u +%s) \
+sbatch --export=ALL --cpus-per-task=<workers+1> --job-name=eopt-scaling-weak-<label> \
+  <dedicated-public-clone>/scripts/efast_ii_scaling.sbatch
+```
+
+For 48-task controls, use `EOPT_TASKS=48`, the listed schedule/round, and `EOPT_SUSTAINED_SECONDS=0 EOPT_STEADY_START_SECONDS=0 EOPT_STEADY_WINDOW_SECONDS=0`; preserve the mirrored order and label results exploratory. Do not edit the checkout while pinned jobs are active. **Rollback:** no production change was made. On an integration branch, revert only `5a3f02830f12c2d0e9e9c96968f6a8d402adaa8e` to restore the 4,096-task ceiling and prior controls, then rerun all scaling and dependent controls. Keep this log separate and do not rewrite pushed receipts or frozen holdouts.
+
+### Receipt appendix
+
+| Job | Arm | Round | OK | Passed | Acceptance | Parity | Holds | Window/trim count | State | CPU s | Receipt bytes | Receipt SHA-256 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26162986 | weak-calibration-8 | forward | True | 64/64 | 192 | True | {} | 52 | COMPLETED | 198 | 58216 | 85dba195df3f4b0d500fc662f5583fb7e573d3bf12f93d74b161a422efedc2f6 |
+| 26163054 | control48-8-continuous-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 144 | 44622 | e7539d086866ee90b61eb5c593b44eecd44b9b6149b4cea5d5b370bdda2261dc |
+| 26163204 | control48-8-batch-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 216 | 44483 | fdfc1dc474778ab818d35e0132be12e22094fa563f8e7732afa544b2a4087616 |
+| 26163290 | control48-16-continuous-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 340 | 44608 | 5fb2135d7c18e374b64924620dbb9185a527c479dc08b41c220eb456bb5994c4 |
+| 26163390 | control48-16-batch-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 323 | 44527 | 2e2e2990020a9b6fc6c8fa502bb60e827db2d9e61ad31e3b8b28553ebba1e341 |
+| 26163530 | control48-32-continuous-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 528 | 44662 | bf6eb0df6a8645ac838d311efbef65d34b7a882d23da35fa6b2c46fdcff12037 |
+| 26163660 | control48-32-batch-a | forward | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 627 | 44519 | 97e9a768e72fd55173d0e98d62e2ed35cfee31be5966cd300d9b9d11b774e3bb |
+| 26163763 | control48-32-batch-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 594 | 44511 | 9356abb7b4e2cc2707f5ec0efd900b1d26f6e6380332701777f5bc7139f701ca |
+| 26163929 | control48-32-continuous-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 561 | 44619 | 89f610b89378f370ec7401d289b5b24f389c4554a76e215d3ea842ccbce389db |
+| 26164009 | control48-16-batch-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 357 | 44519 | 1da003991f31577c37b55799e45cab24ccc8e83b6c64da95c834b73740855d88 |
+| 26164093 | control48-16-continuous-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 323 | 44616 | 30d0e5ea1e501464cd8321f5dd91f26bfa228259dad2bf0b13216d5910853af3 |
+| 26164168 | control48-8-batch-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 189 | 44517 | 32f09156a67752895be36ab024ce49466fd08f58dd721b158e951ba9742f45bc |
+| 26164234 | control48-8-continuous-b | reverse | True | 48/48 | 144 | True | {} | 40 | COMPLETED | 171 | 44620 | 32cbadb95fab32e142e2905b1e82be186884b20f94f5f0015fad2d20d81a5f2a |
+| 26164331 | weak-8-a | forward | True | 1536/1536 | 4608 | True | {} | 1135 | COMPLETED | 2529 | 1312012 | e9a280b1057fce318964a038e835a14c8846fa7e924eab9d1ae65b72348a39d1 |
+| 26164843 | weak-16-a | forward | True | 3072/3072 | 9216 | True | {} | 1612 | COMPLETED | 6154 | 2624663 | 51dd5dfbae563ab93186c1699a4aebbe5f7976dec03d284f2312bea7860c672a |
+| 26165471 | weak-32-a | forward | True | 6144/6144 | 18432 | True | {} | 3135 | COMPLETED | 12936 | 5250725 | 9c98552f346594d308ca10f71c3ee9a61312fae6a204f2faa4e8868a40ce16f5 |
+| 26166096 | weak-32-b | reverse | True | 6144/6144 | 18432 | True | {} | 2663 | COMPLETED | 14982 | 5252039 | 1bfcf62f39e110c275ba9acdc22ea35a5781c9938e11f9fef48a0a8353875772 |
+| 26166784 | weak-16-b | reverse | True | 3072/3072 | 9216 | True | {} | 1783 | COMPLETED | 5831 | 2624521 | f31f10a672a9f8e29079d50bd5a3853f0d471adf8b8f855a890617095a301c79 |
+| 26167351 | weak-8-b | reverse | True | 1536/1536 | 4608 | True | {} | 1172 | COMPLETED | 2286 | 1311920 | ae3549c58cafcf30ef0a0f92b70e50599818849ebedc00ad653ef208bcc116fe |
