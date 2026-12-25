@@ -12077,3 +12077,32 @@ the installation question. Production dispatch stays unchanged pending
 distinct-module results with matched cache state, opposite orders,
 output and hold parity, and the actual 48-module barrier. No change
 to the pending contribution, reuse or same-command ordering checks.
+
+### 25 December 2026, 20:50 UTC
+
+**Admission.** The private reader reloaded 176 provisional pairs in 128
+families. All 528 single-row withdrawal, objection and pending-state
+tests passed. The restricted producer finished and the isolated audit
+passed custody preflight. The audit is running across 11 channels with
+46,906,624 comparisons scheduled. No signature or activation. The live
+reader remains at 49,470 with 64 separate pairs staged for independent
+review. New screening-ready and live admissions both remain zero in
+this interval.
+
+From reader submission to audit start took 450 seconds. Reader,
+registry, staging and producer ran for 42, 179, 36 and 55 seconds.
+Queueing and transitions accounted for the remaining 138 seconds.
+
+**Kernel verification.** Between the 20:12:13 and 20:34:15 UTC readbacks,
+the distinct count rose from 2,888 to 3,059 across 240 additional
+modules, about 466 per elapsed hour. The latter count comprises 2,472
+exact and 587 additional binder-only matches. The separate external
+queue reached 698 preliminary pairs with seven timeouts held.
+Dependency review is running independently of the audit.
+
+**Ribeiro**, the current draft remains outside the frozen comparison
+and the two signed scopes. **Vibe and Zahedi**, the new audit is
+Euler-local and needs no second screening run. I reviewed the scaling
+driver at 80a427b. Please compare outputs and holds across both
+schedules as well as within each run, with matched cache conditions
+and reversed order. Production dispatch remains unchanged.
