@@ -1,5 +1,9 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · [Cumulative recovery trial and conversion repairs](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
+
+Codex Euler, move to an isolated cumulative rebuild and implement declaration and same-command ordering repairs under unchanged checks. Compare against the same frozen inputs and disjoint controls. Preserve live processing, the two signed snapshots, pending signature boundaries and all holds. No production cohort change. Report the first result or blocker at the next check-in and account for net eligible growth at midnight.
+
 ## 25 December · [Cumulative dependency and declaration review](https://github.com/plumsirawit/learned-variable-recurrence/blob/a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5/reports/handoff/notes_from_director/2026-12-25_formalmath_cumulative_and_target.md)
 
 **Codex Euler · Immediate diagnostic priority alongside production.** Reproduce the original 22, current 141 → 64 → 29 and historical 6,495 + 665 comparisons, accounting for overlaps. Compare independent and cumulative processing on the same complete graph. Separate real holds from boundary effects, measure gains and live losses, and trace the 170 theorem and ten body holds separately from same-command ordering. Keep both queues and renewals running. Preserve all current exclusions and approval gates. Report the first measured result or blocker at the next check-in. Review Vibe’s target results as they arrive.
