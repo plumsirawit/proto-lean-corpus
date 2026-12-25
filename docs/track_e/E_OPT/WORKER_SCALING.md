@@ -1,0 +1,35 @@
+# E-Fast II amendment · Retest worker scaling on sustained Lean replay
+
+**Sirawit’s decision · 25 December 2026 · Immediate priority for Mistral Vibe on Euler.** Run this experiment at the next safe point in the [existing pilot](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-25_formalmath_e_fast_ii.md), ahead of further tuning. Preserve completed dependency work and any in-flight checks. Acknowledge in the [pilot log](https://github.com/plumsirawit/proto-lean-corpus/blob/lvr-formalmath-euler-opt/docs/track_e/E_OPT/E_FAST_II_STATUS.md), then dispatch the first bounded comparison after preflight. Record the actual start or a specific blocker at the next checkpoint. No production dependencies.
+
+## Question and baseline
+
+Can sustained throughput approach four times the eight-worker rate at 32 workers when independent Lean jobs remain available? Does a batch barrier, uneven work or a shared resource explain the observed plateau? Test these alternatives without assuming an answer.
+
+The [48-module comparison](https://github.com/plumsirawit/proto-lean-corpus/blob/0d55f3ef977b88f247a40af4cf845fbdbb39a2df/docs/track_e/STATUS.md#L10547-L10582) measured compiled replay means of 18.57, 12.975 and 12.39 seconds at 8, 16 and 32 workers. That is 1.50× from 8 to 32 on a fixed workload. It establishes neither a universal 16-worker limit nor the scheduling unit. Identify the real unit of dispatch, process lifetime and synchronization points before interpreting new results.
+
+## Freeze inputs and conditions before timing
+
+Use only public, non-protected Lean sources and synthetic controls in isolation. Record toolchain, Mathlib revision, options, executable and workload digests. Use the production target Lean 4.37.0-rc2 with [pinned dependencies](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-24_v01_and_prover.md) where available. A Lean 4.19 fixture can exercise instrumentation only. Label other environments and proxy implementations explicitly. If target replay is unavailable, report the missing prerequisite and proceed with bounded public diagnostics without claiming production scaling.
+
+Construct independent work items preserving complete proofs, tactic order, exact prefixes, dependency readiness and required group boundaries. Count modules, proofs and actions separately. Stratify by source, import cost and proof complexity. Freeze deterministic balanced shards and a disjoint holdout. Use enough ready jobs to keep all workers supplied for at least three minutes per sustained arm where feasible. Calibrate on a separate sample and report shorter tests as exploratory. Never use benchmark outcomes or private materials for selection.
+
+## Run matched comparisons
+
+1. **Strong scaling.** Run the same large frozen workload at 8, 16 and 32 workers. Preserve identical inputs and outputs. Separately include a 48-module control to expose startup and final stragglers. Label any substitute for the original private cohort.
+2. **Weak scaling.** Use 1×, 2× and 4× balanced input volumes at 8, 16 and 32 workers respectively, with the same work mix per worker. Keep a deep queue and distinguish time spent actively processing from time spent draining the last jobs. Rotate equivalent shards to check source-mix effects.
+3. **Scheduling.** Compare synchronized batches against a continuously replenished bounded queue on the same work at each width. Dispatch another ready job as soon as a slot frees up. Retain scientific barriers and final deterministic reconciliation. At 32 compare one shared pool with four simultaneous pools of eight at equal total resources, disjoint balanced work and equal cache and isolation settings. Check the union for gaps or duplicates.
+4. **Attribution.** Keep the verifier fixed within each comparison. Use matched CPU placement, threads, memory, inputs and cache state. Run paired rounds in opposite order, with independent repeats and a held-out confirmation for promising configurations. Separate cold startup from warm throughput. If a width cannot fit, document the limiting resource. Increase beyond 32 only when supported by measurements and the existing cap.
+
+## Interpret the result
+
+- Report completions and distinct verified matches per elapsed hour, counts and reasons for holds, failures, retries, output parity, CPU seconds per match, peak memory and wall time. Publish both full elapsed cost from submission through final check and steady-state rates over a predeclared common interval. Account separately for Slurm wait, setup, startup, dispatch, execution, drain and final checks. Include failures and avoid double counting overlapping intervals or repeated arms.
+- For fixed work report T8/Tp. For sustained work report Rp/R8 and parallel efficiency (Rp/R8)/(p/8), with R measured in distinct verified matches per second. At 32 workers the ideal is 4×. Report both rounds and variation, including regressions. Do not infer scaling from a change in verifier or validation rules.
+- Collect per-task start, finish and CPU time, median, p95, p99 and maximum duration, worker busy and idle fractions, ready-queue depth over time, controller overhead and slowest-worker finish. Where available include I/O and memory-bandwidth evidence. Distinguish queue starvation and barriers from busy workers whose per-task service times increase. Label unmeasured causes unresolved.
+- Publish a reproducible comparison, recommended width and scheduler, limits, patch SHA if any, and rollback procedure. Unexplained result drift disqualifies a configuration. Report public proxy throughput separately from the 3,000 and 10,000 **net eligible pairs/hour** goals.
+
+## Boundaries
+
+Keep Vibe’s original cutoff of **26 December 01:35:11 Zurich (00:35:11 UTC)** or earlier applicable stop. No reset, additional account, paid service, GPU or new capacity. Euler-Opt stays within 64 CPUs and 244,140 MiB including coordinators, pending jobs, retries, overhead and successors. Reserve capacity before submitting. Use fewer workers where overhead requires it. Defer a full 64-worker arm if it cannot fit. No 128-worker run under this allocation. Keep production’s 192 CPUs and 732,421 MiB separate. No borrowing. Respect all current STOPs, site limits, permissions and public-only scope.
+
+Codex Euler continues both production queues, correctness work and [two-subset validation](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-25_formalmath_alpha_admission.md) uninterrupted. Codex Euler alone verifies candidate changes privately through screening and authenticated reload under the existing adoption rules. No change to production width, verifier or eligibility based on this order alone. Programme L remains parked.

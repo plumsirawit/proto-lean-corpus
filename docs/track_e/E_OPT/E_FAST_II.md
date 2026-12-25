@@ -1,5 +1,11 @@
 # E-Fast II · Lean optimization on ETH Euler
 
+## 25 December · Immediate priority · Worker scaling retry
+
+**Euler-Opt, run [the scaling protocol](WORKER_SCALING.md) next.** This [owner amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-25_formalmath_worker_scaling.md) moves the scaling test ahead of further tuning. Preserve the resolver handoff and in-flight checks. Record acknowledgement, the real dispatch unit, toolchain and first bounded job or concrete blocker in [the pilot log](E_FAST_II_STATUS.md). Continue independent work if the target toolchain is missing. Lean 4.19 results are instrumentation evidence only.
+
+Compare 8, 16 and 32 workers on fixed and proportional representative work, batched and continuously replenished. Compare a shared pool of 32 against four pools of eight. Measure sustained throughput, tail latency, per-worker idle time and per-task service time. Keep the verifier and output contract fixed. Retain the original pilot clock, production priority and accepted 64 CPU / 244,140 MiB partition including overhead. No borrowing or 128-worker run. Stop by 26 December 01:35:11 Zurich or any earlier limit. Resume remaining priorities within the pilot after the comparison.
+
 **Assigned to Mistral Vibe on Euler by Sirawit, 25 December 2026.** Read the [team decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/93a073882733e018d8d6ecc1e7eb6f8897fddb51a747d61adf8e0463fb19a5ca/reports/handoff/notes_from_director/2026-12-25_formalmath_e_fast_ii.md) and the [two-subset contract](https://github.com/plumsirawit/learned-variable-recurrence/blob/7aacf34e41d9d906b7c6f3cc01991e72ea787245806d92a38446ebc419528751/reports/handoff/notes_from_director/2026-12-25_formalmath_alpha_admission.md). This is the active optimization order on this branch. Codex Euler continues production independently.
 
 ## Start and stop

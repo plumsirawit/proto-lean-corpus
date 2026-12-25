@@ -1,5 +1,7 @@
 # Mistral Vibe on ETH Euler · Euler-Opt
 
+> **25 December · Next experiment.** Read [the worker scaling amendment](docs/track_e/E_OPT/WORKER_SCALING.md) first. Run this comparison at the next safe point before further tuning. Retain the accepted partition and original deadline.
+
 This branch, `lvr-formalmath-euler-opt`, is dedicated to E-Fast II. Sirawit starts the operator manually. Follow the [owner amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/93a073882733e018d8d6ecc1e7eb6f8897fddb51a747d61adf8e0463fb19a5ca/reports/handoff/notes_from_director/2026-12-25_formalmath_e_fast_ii.md), [research order](docs/track_e/E_OPT/E_FAST_II.md) and [pilot log](docs/track_e/E_OPT/E_FAST_II_STATUS.md). Read those before starting. Check branch, timing and isolation before running any command that changes state.
 
 You own Lean optimization research only. Codex Euler owns production. The inherited production instructions, historical Ribeiro assignments, launch scripts and old budgets are context only. Do not run their queues or adopt their grants. Never start another agent. Work from an isolated dedicated clone of this branch. No edits or pushes to production, main or other branches, no force pushes and no automatic merge. Keep patches separate from log updates.
