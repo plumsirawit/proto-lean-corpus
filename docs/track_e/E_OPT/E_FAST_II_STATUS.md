@@ -530,3 +530,188 @@ The two candidate control jobs and four new benchmark jobs add **168 Slurm batch
 **Rollback:** on an integration branch containing current HEAD, revert only `e552cce3317f48469a47a9dbdd14a2c89f802cc5` to restore the temporary baseline content, then rerun all runner/development/V1/V2/benchmark controls. If integrating the original candidate instead, revert `85926cedc93dd50e78bf762b65c5d5d04ef6f0e3`. Keep temporary baseline commit `8d42a00760503a45591f3e50eda1a31e3b243d0d` and all log updates separate. No production change was made; withhold the candidate pending independent checks.
 
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
+
+## 2026-12-25T17:28:30Z · Sustained continuous-versus-batch ABBA · public proxy only
+
+**Routine observation.** All 12 bounded ABBA arms are complete; no Euler-Opt job is intentionally left running. Continuous replenishment had lower execution time and higher fixed-window proxy throughput than synchronized batching in every matched pair, but opposite-order drift and uncontrolled placement prevent automatic promotion. This is repeated-public-fixture evidence only, not net eligible production throughput. The absolute stop remains **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier applicable limit.
+
+### Protocol, controls, and independent reconstruction
+
+**Director-order acknowledgement.** The active worker-scaling amendment is the public note pinned at `190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d` (local public copy `.work/director-2026-12-25-worker-scaling.md`, SHA-256 `afd13f757fd7ed231af7c38c33b6305a9f394af58245e4c263bb252f54e7110f`). The bounded ABBA sequence actually began with job `26152715` at **2026-12-25T15:50:17Z**; this report records that start and its result. The continuous-integration amendment public copy has SHA-256 `9fff66e1642d94ad8be308bf749248621c276d36c5be7be16931ce5a71f3a1c0`, and the midnight-continuity copy has SHA-256 `b6a6b8e95c037341832289503d98944af2a0152c9424b1afdd499def6bfc8ae7`. Their original pilot clock, public-only scope, partition, and hard stop are unchanged.
+
+All arms ran at clean revision `3f5404c08b4a71e1b7fe2de486b729347e5bd9bd` with 3,072 repeated executions of the same public Lean 4.19 fixture, one shared pool, a 210-second minimum execution span, and the fixed completion window `[first_claim+15s, first_claim+195s)`. Actual order at each width was **continuous→batch→batch→continuous (ABBA)**: 8 then 16 then 32 workers. Every submission used a fresh active+pending partition preflight, workers plus one coordinator CPU, 2,048 MiB per CPU, and a 45-minute limit; arms did not overlap.
+
+Every arm passed 3,072/3,072 executions and 9,216 acceptance records with six unit controls, exact index coverage, `output_parity=true`, no holds, `execution_seconds>=210`, `sustained_requirement_met=true`, and a complete common window. Independent reconstruction matched every fixed-window count/rate, task wall/CPU summary, logical queue summary, child CPU sum, peak RSS, and arm-wide slot-busy fraction. At every index 0–3,071, the tuple `(stdout SHA-256, acceptance count, inductive members, hold, passed)` is identical across all 12 arms: **3,072/3,072 semantic tuples match**. This is not a claim that timing-dependent logs are byte-identical.
+
+Matched input SHA-256 values: fixture `3b7f4d7c4dec5cfed8e0e3d4cfa81205d4b13e85ded9093b54da3d82ad6a2c98`; toolchain `55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea`; Lean executable `92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023`; elan launcher `e0f4b30b29c565625189744847dfef5f132b6322c5e452dbebfeae780c9749e5`; GNU time `7310b9b4c51a8f4d26c1af0da250f03a49ec8a8141033123e79196ad18f6c81b`; driver `c998b2b0181831ec6f6e547710238c9d76381426b279ec23d26c8da0a444b950`; sbatch `5fa637fdfda3a4d4ffb2b2b02e1b62bbe2f34a164187ba6f38b188654ef5c07e`; tests `d7c4ad57ca37d2531cf633fc5fd2cc8af2fadbc49e3b052b6e598d9d4619afaf`; expected stdout `448578134076325639e5e83f7b0e7783af38104002d2383d10e2d17bfbeebdfc`. The driver and sbatch hashes are unchanged from the sustained-driver implementation at `17b7b7016eb2a360e0478dc65bc7c1f045ee383a`; the newer pinned revision contains the separately reported contribution candidate.
+
+All results remain proxies: `unique_input_identities=1`, `distinct_verified_matches=0`, `net_eligible_pairs=0`, `production_rate=null`, and `target_validated=false`. They do not measure distinct eligible pairs or satisfy the distinct-module, disjoint-holdout, target-toolchain, real-dispatch, admission, or authenticated-reload requirements. The 3,000 and 10,000 net eligible pairs/hour goals remain unmeasured.
+
+### Actual ABBA sequence and fixed-window results
+
+`Full` is submission timestamp through final receipt. Slurm elapsed has different boundaries and excludes pre-start queueing. `Arm busy` is independently reconstructed from merged task intervals over `(pool,slot)`; it is distinct from the driver’s persistent-worker-lifetime metric, which includes batch barriers as worker lifetime.
+
+| Workers | Order | Arm | Job | Schedule | Round | Exec s | Full s | Slurm elapsed s | Window completions | Proxy/h | Arm busy | Slurm CPU s | Peak MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 1 | abba-8-continuous-a | 26152715 | continuous | forward | 506.267402 | 518.674745 | 522 | 1087 | 21740.000 | 0.9982 | 4698 | 905.207 |
+| 8 | 2 | abba-8-batch-a | 26153309 | batch | forward | 685.462731 | 701.612466 | 703 | 800 | 16000.000 | 0.9174 | 6327 | 900.035 |
+| 8 | 3 | abba-8-batch-b | 26154233 | batch | reverse | 725.657192 | 751.304016 | 742 | 754 | 15080.000 | 0.8887 | 6678 | 904.539 |
+| 8 | 4 | abba-8-continuous-b | 26155981 | continuous | reverse | 581.198603 | 594.744712 | 600 | 947 | 18940.000 | 0.9983 | 5400 | 902.438 |
+| 16 | 1 | abba-16-continuous-a | 26157067 | continuous | forward | 294.985523 | 320.664968 | 315 | 1886 | 37720.000 | 0.9966 | 5355 | 898.176 |
+| 16 | 2 | abba-16-batch-a | 26157969 | batch | forward | 413.812204 | 432.775837 | 432 | 1360 | 27200.000 | 0.9137 | 7344 | 900.781 |
+| 16 | 3 | abba-16-batch-b | 26158733 | batch | reverse | 415.259605 | 440.869685 | 457 | 1328 | 26560.000 | 0.8985 | 7769 | 898.336 |
+| 16 | 4 | abba-16-continuous-b | 26159625 | continuous | reverse | 297.907373 | 318.905777 | 316 | 1878 | 37560.000 | 0.9973 | 5372 | 902.699 |
+| 32 | 1 | abba-32-continuous-a | 26160053 | continuous | forward | 246.288744 | 268.096649 | 267 | 2327 | 46540.000 | 0.9954 | 8811 | 890.738 |
+| 32 | 2 | abba-32-batch-a | 26160466 | batch | forward | 301.065497 | 321.180997 | 319 | 1856 | 37120.000 | 0.9049 | 10527 | 900.359 |
+| 32 | 3 | abba-32-batch-b | 26160817 | batch | reverse | 275.764671 | 332.797239 | 295 | 2016 | 40320.000 | 0.9160 | 9735 | 912.352 |
+| 32 | 4 | abba-32-continuous-b | 26161453 | continuous | reverse | 215.005587 | 234.909301 | 233 | 2591 | 51820.000 | 0.9955 | 7689 | 900.305 |
+
+### Matched-pair and ABBA-mean contrasts
+
+Execution speedup is `batch execution / continuous execution`; execution reduction is `1−continuous/batch`. Rate ratio is `continuous proxy rate / batch proxy rate`. ABBA-mean rows use the means of the two arms for each schedule, not the mean of pair ratios. Positive results are descriptive only; two pairs do not establish statistical significance or production causality.
+
+| Workers | Contrast | Continuous exec s | Batch exec s | Exec speedup | Exec reduction | Continuous proxy/h | Batch proxy/h | Rate ratio | Rate uplift | Continuous busy | Batch busy |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | forward C→B | 506.267402 | 685.462731 | 1.3540 | 26.14% | 21740.000 | 16000.000 | 1.3587 | 35.87% | 0.9982 | 0.9174 |
+| 8 | reverse B→C | 581.198603 | 725.657192 | 1.2486 | 19.91% | 18940.000 | 15080.000 | 1.2560 | 25.60% | 0.9983 | 0.8887 |
+| 8 | ABBA arm means | 543.733003 | 705.559961 | 1.2976 | 22.94% | 20340.000 | 15540.000 | 1.3089 | 30.89% | 0.9982 | 0.9030 |
+| 16 | forward C→B | 294.985523 | 413.812204 | 1.4028 | 28.72% | 37720.000 | 27200.000 | 1.3868 | 38.68% | 0.9966 | 0.9137 |
+| 16 | reverse B→C | 297.907373 | 415.259605 | 1.3939 | 28.26% | 37560.000 | 26560.000 | 1.4142 | 41.42% | 0.9973 | 0.8985 |
+| 16 | ABBA arm means | 296.446448 | 414.535904 | 1.3984 | 28.49% | 37640.000 | 26880.000 | 1.4003 | 40.03% | 0.9970 | 0.9061 |
+| 32 | forward C→B | 246.288744 | 301.065497 | 1.2224 | 18.19% | 46540.000 | 37120.000 | 1.2538 | 25.38% | 0.9954 | 0.9049 |
+| 32 | reverse B→C | 215.005587 | 275.764671 | 1.2826 | 22.03% | 51820.000 | 40320.000 | 1.2852 | 28.52% | 0.9955 | 0.9160 |
+| 32 | ABBA arm means | 230.647165 | 288.415084 | 1.2505 | 20.03% | 49180.000 | 38720.000 | 1.2701 | 27.01% | 0.9955 | 0.9105 |
+
+### Opposite-order variation
+
+| Workers | Schedule | a exec s | b exec s | Execution delta b/a | a proxy/h | b proxy/h | Rate delta b/a |
+|---|---|---|---|---|---|---|---|
+| 8 | continuous | 506.267402 | 581.198603 | 14.80% | 21740.000 | 18940.000 | -12.88% |
+| 8 | batch | 685.462731 | 725.657192 | 5.86% | 16000.000 | 15080.000 | -5.75% |
+| 16 | continuous | 294.985523 | 297.907373 | 0.99% | 37720.000 | 37560.000 | -0.42% |
+| 16 | batch | 413.812204 | 415.259605 | 0.35% | 27200.000 | 26560.000 | -2.35% |
+| 32 | continuous | 246.288744 | 215.005587 | -12.70% | 46540.000 | 51820.000 | 11.35% |
+| 32 | batch | 301.065497 | 275.764671 | -8.40% | 37120.000 | 40320.000 | 8.62% |
+
+### Task tails and logical queueing
+
+Continuous arms enqueue all 3,072 logical tasks at arm start; batch arms enqueue one worker-sized batch at a time. Therefore logical queue length and wait are scheduling diagnostics, not directly comparable production queue measurements. Percentiles use the driver’s nearest-rank definition and were independently recomputed.
+
+| Job | Wall med | p95 | p99 | max | CPU med | p95 | p99 | max | Queue mean | max | Wait med | p95 | max |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26152715 | 1.293174 | 1.461938 | 1.563483 | 6.619091 | 0.84 | 0.92 | 0.98 | 1.67 | 1558.228 | 3072 | 256.903824 | 480.673115 | 505.165688 |
+| 26153309 | 1.627856 | 1.786092 | 1.896385 | 5.405540 | 1.15 | 1.25 | 1.29 | 1.76 | 0.111 | 8 | 0.022471 | 0.061219 | 0.117436 |
+| 26154233 | 1.654323 | 1.935351 | 2.048794 | 2.339955 | 1.10 | 1.22 | 1.27 | 1.33 | 0.102 | 8 | 0.021714 | 0.062867 | 0.103000 |
+| 26155981 | 1.510140 | 1.634488 | 1.709060 | 1.963365 | 1.09 | 1.20 | 1.26 | 1.37 | 1534.123 | 3072 | 290.852183 | 551.472112 | 579.889515 |
+| 26157067 | 1.534876 | 1.707846 | 1.800420 | 2.560002 | 0.96 | 1.06 | 1.11 | 1.28 | 1533.336 | 3072 | 146.642977 | 277.890196 | 293.751553 |
+| 26157969 | 1.926308 | 2.106853 | 2.262891 | 7.253623 | 1.05 | 1.13 | 1.17 | 2.14 | 0.358 | 16 | 0.047421 | 0.095479 | 0.196019 |
+| 26158733 | 1.924588 | 2.130283 | 2.348020 | 2.990299 | 1.08 | 1.24 | 1.33 | 1.40 | 0.339 | 16 | 0.044554 | 0.092626 | 0.209495 |
+| 26159625 | 1.545439 | 1.712743 | 1.794110 | 6.847148 | 0.87 | 0.95 | 0.97 | 1.88 | 1569.888 | 3072 | 154.155454 | 282.447963 | 296.786591 |
+| 26160053 | 2.483297 | 3.009377 | 9.052004 | 9.570146 | 1.04 | 1.19 | 2.66 | 2.82 | 1557.995 | 3072 | 122.936168 | 233.448248 | 244.681864 |
+| 26160466 | 2.779440 | 2.967870 | 8.537149 | 8.756581 | 1.23 | 1.28 | 2.58 | 2.70 | 1.124 | 32 | 0.095330 | 0.256053 | 0.309556 |
+| 26160817 | 2.526565 | 2.893640 | 8.325431 | 8.552092 | 1.20 | 1.27 | 2.38 | 2.57 | 1.118 | 32 | 0.088279 | 0.227986 | 0.275366 |
+| 26161453 | 2.324109 | 2.486918 | 2.867203 | 3.294355 | 1.16 | 1.22 | 1.24 | 1.31 | 1525.653 | 3072 | 106.522328 | 203.218104 | 213.109924 |
+
+### Arm-wide idle and batch barriers
+
+`Within-batch idle` sums, over each synchronized batch, `workers×batch span−sum(task claim→finish intervals)`; it includes barrier/tail idle within the batch. `Between/edge idle` is the remainder of arm-wide idle, including inter-batch gaps and arm edges. For continuous arms, within-batch idle is zero by definition and all idle is between/edge. These are synthetic slot-accounting diagnostics, not a direct measure of production worker process lifetime.
+
+| Job | Schedule | Slots | Busy min | mean | max | Arm idle | Within-batch idle | Between/edge idle | Batches | Batch min | mean | max |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26152715 | continuous | 8 | 0.9975 | 0.9982 | 0.9995 | 0.18% | 0.00% | 0.18% | 0 | — | — | — |
+| 26153309 | batch | 8 | 0.9133 | 0.9174 | 0.9227 | 8.26% | 8.21% | 0.05% | 384 | 8.0 | 8.0 | 8.0 |
+| 26154233 | batch | 8 | 0.8774 | 0.8887 | 0.8984 | 11.13% | 11.08% | 0.05% | 384 | 8.0 | 8.0 | 8.0 |
+| 26155981 | continuous | 8 | 0.9974 | 0.9983 | 0.9996 | 0.17% | 0.00% | 0.17% | 0 | — | — | — |
+| 26157067 | continuous | 16 | 0.9953 | 0.9966 | 0.9993 | 0.34% | 0.00% | 0.34% | 0 | — | — | — |
+| 26157969 | batch | 16 | 0.9077 | 0.9137 | 0.9192 | 8.63% | 8.58% | 0.05% | 192 | 16.0 | 16.0 | 16.0 |
+| 26158733 | batch | 16 | 0.8924 | 0.8985 | 0.9057 | 10.15% | 10.10% | 0.05% | 192 | 16.0 | 16.0 | 16.0 |
+| 26159625 | continuous | 16 | 0.9955 | 0.9973 | 0.9995 | 0.27% | 0.00% | 0.27% | 0 | — | — | — |
+| 26160053 | continuous | 32 | 0.9923 | 0.9954 | 0.9989 | 0.46% | 0.00% | 0.46% | 0 | — | — | — |
+| 26160466 | batch | 32 | 0.8836 | 0.9049 | 0.9157 | 9.51% | 9.45% | 0.05% | 96 | 32.0 | 32.0 | 32.0 |
+| 26160817 | batch | 32 | 0.8970 | 0.9160 | 0.9275 | 8.40% | 8.35% | 0.05% | 96 | 32.0 | 32.0 | 32.0 |
+| 26161453 | continuous | 32 | 0.9901 | 0.9955 | 0.9993 | 0.45% | 0.00% | 0.45% | 0 | — | — | — |
+
+### Stage costs and full accounting
+
+| Job | Submission→allocation s | Wrapper | Setup | Startup | Execution | Drain | Reconcile | Full receipt s | Slurm elapsed s | Child CPU s | Coordinator CPU s | Slurm CPU s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26152715 | 11 | 0.765426 | 0.595258 | 0.006376 | 506.267402 | 0.001312 | 0.038964 | 518.674745 | 522 | 2609.67 | 10.88 | 4698 |
+| 26153309 | 14 | 1.581026 | 0.514056 | 0.002797 | 685.462731 | 0.000844 | 0.051006 | 701.612466 | 703 | 3513.70 | 11.50 | 6327 |
+| 26154233 | 25 | 0.319715 | 0.268575 | 0.003182 | 725.657192 | 0.001254 | 0.054073 | 751.304016 | 742 | 3402.08 | 12.61 | 6678 |
+| 26155981 | 12 | 1.168839 | 0.311184 | 0.008572 | 581.198603 | 0.001070 | 0.056440 | 594.744712 | 600 | 3346.76 | 11.93 | 5400 |
+| 26157067 | 24 | 1.300701 | 0.331206 | 0.008551 | 294.985523 | 0.001123 | 0.037857 | 320.664968 | 315 | 2956.87 | 10.89 | 5355 |
+| 26157969 | 18 | 0.346184 | 0.563488 | 0.002730 | 413.812204 | 0.001390 | 0.049836 | 432.775837 | 432 | 3260.29 | 10.86 | 7344 |
+| 26158733 | 23 | 2.300406 | 0.251349 | 0.002487 | 415.259605 | 0.001118 | 0.054709 | 440.869685 | 457 | 3351.77 | 10.60 | 7769 |
+| 26159625 | 19 | 1.449110 | 0.499884 | 0.006380 | 297.907373 | 0.000956 | 0.042066 | 318.905777 | 316 | 2692.41 | 11.72 | 5372 |
+| 26160053 | 20 | 1.193934 | 0.556832 | 0.008858 | 246.288744 | 0.001724 | 0.046551 | 268.096649 | 267 | 3271.89 | 14.47 | 8811 |
+| 26160466 | 18 | 1.467624 | 0.577481 | 0.003185 | 301.065497 | 0.001686 | 0.065516 | 321.180997 | 319 | 3831.94 | 11.99 | 10527 |
+| 26160817 | 55 | 1.412114 | 0.554353 | 0.003212 | 275.764671 | 0.001300 | 0.061583 | 332.797239 | 295 | 3753.48 | 11.26 | 9735 |
+| 26161453 | 19 | 0.534537 | 0.300035 | 0.008901 | 215.005587 | 0.001619 | 0.058617 | 234.909301 | 233 | 3528.24 | 12.91 | 7689 |
+
+The 12 new arms add **85705 Slurm batch CPU-seconds**. Together with the previously recorded 57,138, the pilot total is **142843 Slurm batch CPU-seconds**. `sacct -X CPUTimeRaw` is already aggregate batch CPU time: it is not multiplied by allocation width and `extern` is not added separately. Child and coordinator CPU are separate diagnostics. Local controls and model cost remain unmetered. No automatic retry or production job control occurred.
+
+### Fresh partition preflight
+
+| Arm | Observed UTC | Production CPU | Production MiB | E-Opt CPU | E-Opt MiB | Combined CPU | Combined MiB | Reservation |
+|---|---|---|---|---|---|---|---|---|
+| abba-8-continuous-a | 2026-12-25T15:50:16.012226+00:00 | 7 | 41472 | 9 | 18432 | 16 | 59904 | No reservations in the system |
+| abba-8-batch-a | 2026-12-25T15:59:35.421078+00:00 | 86 | 688640 | 9 | 18432 | 95 | 707072 | No reservations in the system |
+| abba-8-batch-b | 2026-12-25T16:11:49.019810+00:00 | 7 | 41472 | 9 | 18432 | 16 | 59904 | No reservations in the system |
+| abba-8-continuous-b | 2026-12-25T16:24:44.269673+00:00 | 80 | 625152 | 9 | 18432 | 89 | 643584 | No reservations in the system |
+| abba-16-continuous-a | 2026-12-25T16:35:14.958921+00:00 | 9 | 49664 | 17 | 34816 | 26 | 84480 | No reservations in the system |
+| abba-16-batch-a | 2026-12-25T16:41:08.674044+00:00 | 9 | 49664 | 17 | 34816 | 26 | 84480 | No reservations in the system |
+| abba-16-batch-b | 2026-12-25T16:48:51.392528+00:00 | 34 | 254464 | 17 | 34816 | 51 | 289280 | No reservations in the system |
+| abba-16-continuous-b | 2026-12-25T16:57:05.906133+00:00 | 7 | 41472 | 17 | 34816 | 24 | 76288 | No reservations in the system |
+| abba-32-continuous-a | 2026-12-25T17:02:48.677739+00:00 | 47 | 363008 | 33 | 67584 | 80 | 430592 | No reservations in the system |
+| abba-32-batch-a | 2026-12-25T17:07:56.494135+00:00 | 65 | 516608 | 33 | 67584 | 98 | 584192 | No reservations in the system |
+| abba-32-batch-b | 2026-12-25T17:13:55.170122+00:00 | 68 | 535040 | 33 | 67584 | 101 | 602624 | No reservations in the system |
+| abba-32-continuous-b | 2026-12-25T17:20:06.897002+00:00 | 39 | 303616 | 33 | 67584 | 72 | 371200 | No reservations in the system |
+
+Every request stayed within Euler-Opt 64 CPUs/244,140 MiB, production 192 CPUs/732,421 MiB, and combined 256 CPUs/1,048,576 MiB. Zero GPU and no borrowing were used. Only aggregate counts are published; production job details remain outside Git.
+
+### Related contribution differential and target blocker
+
+The separately pinned contribution-classification reuse candidate remains at report `3f5404c08b4a71e1b7fe2de486b729347e5bd9bd`. Additional differential verification loaded the baseline module from Git object `85aa084` and compared it with the candidate: **44 identical test identities passed under both versions**, with no failures, errors, or skips. Shared test-ID SHA-256 is `098824333b89be7bd00ff485b2844532fda113ab3c7698d0b18751952f3b8a2d`; analysis `.work/eopt-differential-analysis.json` SHA-256 is `130c5d00582053333247edfd339b72e9ad74c851ae25915a525c338a2ed605f3`.
+
+**Codex Euler review received; candidate withheld.** At the 2026-12-25T17:26:40Z safe-point fetch, production branch `origin/lvr-formalmath-euler` had advanced through `47ed2d7bef15e870a24939df7e0ea1210a2b63b9`. Its public report `2fef847d08479f137124cbc03ee6b0c9100a2ade` says Codex tested classification reuse on two disjoint production batches in opposite orders: both implementations agreed on every decision, hold, and attachment, but baseline comparison-stage totals were 14.786 and 4.151 seconds versus 15.740 and 3.921 seconds with reuse, **3.8% slower across both batches**. Codex directed keeping the current production path. The synthetic speedup is therefore not confirmed in production; no further candidate tuning or adoption is claimed, and production was not changed.
+
+A fresh target recheck at **2026-12-25T17:25:31Z** found only Lean `v4.15.0`, `v4.19.0`, `v4.33.1`, and `v4.35.0`; default Lean remains 4.19.0 commit `6caaee842e94`, and no `lakefile.*` or `lake-manifest.json` was found at max depth 2. Required Lean **4.37.0-rc2** and Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc` remain unavailable. Nothing was installed; compiled/indexed target replay remains blocked. Recheck record `.work/eopt-target-recheck-abba.txt` SHA-256 is `ecefeb05e2331f10820e43f72993b1773c8b0b10010994cdddd8d02eddcca014`. Codex separately carries resolver ordering/role parity on the pinned target as outstanding; the public 35 order holds are correctness fixtures, not speed evidence, and later public reports describe 131 same-command ancestry-ordering occurrences still held. No private material was accessed for this report.
+
+### Decision, limitations, reproduction, and rollback
+
+- All six matched pairs favor continuous replenishment on both descriptive metrics: **True**. ABBA-mean proxy-rate ratios at 8/16/32 workers are 1.3089/1.4003/1.2701; corresponding execution speedups are 1.2976/1.3984/1.2505. Batch barriers coincide with lower arm-wide task-slot busy fractions, but placement, contention, cache, and I/O effects are not independently controlled.
+- Opposite-order variation is material, including the 8-worker continuous pair and both 32-worker schedules. The final 32-worker continuous arm met the 210-second minimum at 215.005587 seconds, but with limited margin. These results support only a bounded continuous-replenishment candidate for further public confirmation; they do not justify a production width, deployment, or adoption decision.
+- **The production barrier is different.** Codex Euler’s public coordination reports eight production workers, one isolated process per module with queries grouped together, and a barrier after 48 modules. The public batch arms instead synchronize every 8, 16, or 32 repeated fixture tasks; continuous arms have no batch barrier. Neither arm reproduces the production 48-module boundary, real dispatch lifetime, or target environment. Current production width and launchers remain unchanged pending matched target evidence and production parity.
+- The director order’s separate 48-module startup/straggler control, sustained 1×/2×/4× weak scaling, and shared-32-versus-four-pools-of-8 comparison remain incomplete; earlier versions were short exploratory proxies. Distinct-source, cold/warm-cache, disjoint-holdout, target Lean/Mathlib, kernel replay, rights/F2/screening, authenticated reload, and net distinct eligible-pair validation also remain open. These are the next authorized public diagnostics; Codex Euler retains production, integration, admission, deployment, and rollback.
+
+Reproduce any row at a clean checkout of `3f5404c08b4a71e1b7fe2de486b729347e5bd9bd` after fresh active+pending partition accounting:
+
+```bash
+EOPT_ROOT=<dedicated-public-clone> \
+EOPT_REVISION=3f5404c08b4a71e1b7fe2de486b729347e5bd9bd \
+EOPT_WORKERS=<8-or-16-or-32> EOPT_SCHEDULE=<continuous-or-batch> EOPT_TASKS=3072 EOPT_POOLS=1 \
+EOPT_ARM=<arm-from-table> EOPT_ROUND=<forward-or-reverse> \
+EOPT_SUSTAINED_SECONDS=210 EOPT_STEADY_START_SECONDS=15 EOPT_STEADY_WINDOW_SECONDS=180 \
+EOPT_SUBMITTED_UTC=$(date -u +%s) \
+sbatch --export=ALL --cpus-per-task=<workers+1> --job-name=eopt-scaling-abba-<label> \
+  <dedicated-public-clone>/scripts/efast_ii_scaling.sbatch
+```
+
+Use the actual ABBA order and do not edit the checkout while pinned jobs are active. This is a log-only report and changes no executable patch. **Rollback:** no production change was made. On an integration branch, revert only the sustained-driver implementation `17b7b7016eb2a360e0478dc65bc7c1f045ee383a` to restore the preceding driver, or the applicable contribution commit `e552cce3317f48469a47a9dbdd14a2c89f802cc5` / `85926cedc93dd50e78bf762b65c5d5d04ef6f0e3` to restore its baseline; rerun all relevant controls independently. Do not revert frozen holdouts or rewrite pushed evidence.
+
+### Receipt appendix
+
+| Job | Arm | Round | OK | Passed | Acceptance | Parity | Holds | Window count | State | CPU s | Receipt bytes | Receipt SHA-256 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26152715 | abba-8-continuous-a | forward | True | 3072/3072 | 9216 | True | {} | 1087 | COMPLETED | 4698 | 2623784 | 24a8e2fd7b5f97e11366d7ef177f162bd3e7a3bbfec5daf29e254176fcb0db9f |
+| 26153309 | abba-8-batch-a | forward | True | 3072/3072 | 9216 | True | {} | 800 | COMPLETED | 6327 | 2626077 | 937234195303d40ccb12bd652e4a587154cf65154bfb09997a95b5c56ab0019f |
+| 26154233 | abba-8-batch-b | reverse | True | 3072/3072 | 9216 | True | {} | 754 | COMPLETED | 6678 | 2626274 | 46536f8e53b45aed572f3a80cee5e0acc9371ff7ff3e323075b6db76d10509ef |
+| 26155981 | abba-8-continuous-b | reverse | True | 3072/3072 | 9216 | True | {} | 947 | COMPLETED | 5400 | 2623746 | 0c3d5a86e1c9c3f11d3c683a9d7506172942408ee364a5c8064b7c36d8dfd5a9 |
+| 26157067 | abba-16-continuous-a | forward | True | 3072/3072 | 9216 | True | {} | 1886 | COMPLETED | 5355 | 2623814 | 7ecf7e8c28c0b39acbcb07323edd08336689e1b97eb465216b81a9cf43781f49 |
+| 26157969 | abba-16-batch-a | forward | True | 3072/3072 | 9216 | True | {} | 1360 | COMPLETED | 7344 | 2625654 | bc0b53d0cd13f83d73d037dba87f30681ea79c5fe6ab4ea00600297bc6b1a289 |
+| 26158733 | abba-16-batch-b | reverse | True | 3072/3072 | 9216 | True | {} | 1328 | COMPLETED | 7769 | 2625205 | b20bf32873df1ee941b7c085c722e4c5903240f8d22d99f4db835bf8689e7d99 |
+| 26159625 | abba-16-continuous-b | reverse | True | 3072/3072 | 9216 | True | {} | 1878 | COMPLETED | 5372 | 2624452 | fd78f19b2d17185e382445f67694fcd9d5839736d560053433e8376270d29a9e |
+| 26160053 | abba-32-continuous-a | forward | True | 3072/3072 | 9216 | True | {} | 2327 | COMPLETED | 8811 | 2625191 | 68e4802e0cd3def252d399ebeb1fb94b3f624708121249284e8fe711028599ed |
+| 26160466 | abba-32-batch-a | forward | True | 3072/3072 | 9216 | True | {} | 1856 | COMPLETED | 10527 | 2622846 | ad2481f15675e715b3f93ac460c906e5053c50d4b4fa2cf722ab258639dbe27b |
+| 26160817 | abba-32-batch-b | reverse | True | 3072/3072 | 9216 | True | {} | 2016 | COMPLETED | 9735 | 2622177 | 7fe73662bd58919961f692dcaaced9ce4cb7c2642dd077380b56b4bd0a1022e6 |
+| 26161453 | abba-32-continuous-b | reverse | True | 3072/3072 | 9216 | True | {} | 2591 | COMPLETED | 7689 | 2624127 | 9fa7ce37ba0a7cc359aff3caf379dc6f01974b869de7c3682a60d28ac2d5c1d4 |
