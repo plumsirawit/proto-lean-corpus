@@ -1,10 +1,18 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Validated α-equivalent private admissions](https://github.com/plumsirawit/learned-variable-recurrence/blob/7aacf34e41d9d906b7c6f3cc01991e72ea787245806d92a38446ebc419528751/reports/handoff/notes_from_director/2026-12-25_formalmath_alpha_admission.md)
+
+**Sirawit authorizes automatic adoption after validation. Keep the armed 13:04 Zurich (12:04 UTC) restart.** Follow the linked amendment in full. It supersedes the exact-only restriction solely for validated binder renaming. End tuning at cutoff. If validation is pending, process both queues on the strict fallback and hold affected admissions. Complete admission checks alongside processing. Never wait for another directive or an audit reply to restart.
+
+1. Keep disjoint `exact` and `alpha_verified` subsets. Exact first. In closed proof terms only, permit binder-name differences preserving all binding indices, annotations and other structure. Keep declaration types, original tactics, goal displays, ordered transitions, provenance and every other gate unchanged.
+2. For both subsets require independent proof-root use tracing and same-prefix no-op replay with unchanged continuation. Reject redundant actions and hold inconclusive cases. Preserve ancestry checks. Apply Ribeiro 21357e7 controls and the linked validation requirements, including disjoint held-out checks and authenticated reload. Reprocess from original evidence. No direct promotion of diagnostics.
+3. Version the manifests, prefer eligible exact evidence on overlap, deduplicate globally and report validation, both counts, holds and actual net growth separately. No label-change credit. Report restart and readiness at cutoff. No training or release.
+
 ## 25 December · Euler P0 · [Proof equality and dependency resolver amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/4ad8e6142d1ac4d7d3afe19776405f1c8719b264a0e0ae8cf33152111f03bf7e/reports/handoff/notes_from_director/2026-12-25_formalmath_optimization_window.md)
 
 **Start both now ahead of further scaling. Keep the armed 13:04 Zurich (12:04 UTC) cutoff and processing-only return.** Follow the amended order in full. Skip experiments if received after cutoff.
 
-1. Investigate whether exact elaborated proof expression equality is scientifically necessary for authentic goal–tactic pairs. Distinguish source fidelity, tactic contribution and theorem validity. Classify strict replay losses and the 201 to 128 drop. Compare bounded alternatives privately against the strict baseline with positive and adversarial controls. Report the evidence and recommendation. The production equality gate remains unchanged. No diagnostic admissions.
+1. Investigate whether exact elaborated proof expression equality is scientifically necessary for authentic goal–tactic pairs. Distinguish source fidelity, tactic contribution and theorem validity. Classify strict replay losses and the 201 to 128 drop. Compare bounded alternatives privately against the strict baseline with positive and adversarial controls. Report the evidence and recommendation. Apply the validated binder-only exception above. No diagnostic admissions.
 2. Fix local dependency resolution and per-role projection checks in parallel, following Ribeiro 08380f8. Test ambiguity, role masking and missing evidence. Rerun the 129 occurrences against the 31 supported distinct keys and report verified gains, regressions and unresolved holds under unchanged rules.
 
 Include both findings in the existing cutoff report. Use the fully verified configuration or known-good fallback at cutoff regardless of incomplete work. No extension.
