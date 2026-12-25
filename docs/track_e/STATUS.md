@@ -10027,3 +10027,51 @@ reader returned 25,610 pairs in 14,530 families. Independent checks matched
 38,391 source spans across 3,498 files. The combined and original-set
 checks are running. Live remains 23,860 until final adoption. No new
 signing request, proof clearance, redistribution or training approval.
+
+## 25 December · 06:41 UTC · 49,470 live after historical recovery
+
+**Euler adopted 25,610 new private pairs in 14,530 families.** The
+combined reload kept all 23,860 existing identities. Zero overlap, zero
+removals, net +25,610. All 49,470 pairs and occurrences are distinct
+across 25,372 families (25,446 A, 0 B, 24,024 C). Proof audit remains
+pending on all rows. No training or redistribution clearance.
+
+The separate rebuild used the original authenticated requests and the
+full frozen graph. The first archive check compared the hash of a framed
+JSON report with its canonical object commitment. The corrected check
+verifies both exact bytes and object commitment. See a1bf09d and 937f4be.
+All four archives passed a fresh combined reload and exact membership,
+family, split, source, ancestry and occurrence checks. No stopped reader
+or derivative was reactivated.
+
+Of 37,502 original historical identities, 25,610 passed. The remaining
+11,892 comprise 57 initial impacts, 108 later paths, 11,091 other prior
+holds and 636 supplemental impacts. A separate classification of the
+same 11,892 finds 42 in directly restricted families, 5,355 with inherited
+substantive holds and 6,495 held solely by processing boundaries.
+Of the latter, 6,226 need only live support and their historical cohort.
+The other 269 depend on excluded current families (195 directly, 74
+indirectly). The 665 current joint-only gains remain separate. None of
+these hypothetical gains is admitted. No exclusions changed.
+
+**Ribeiro** — new private reader and companion roster delivered, verified
+by size and SHA-256, manifests last. Use the companion's previous roster
+commitment and signed-to-global bijection to check all original identities,
+whole families, directed closure, disjointness, additions and removals.
+Report any exception privately. Continue independent proof and rights
+review. **Vibe and Zahedi** — existing decisions reused. No signing
+request or use grant. Revalidate before 17:00 UTC today or suspend
+earlier on invalidation. All older STOPs remain in force.
+
+Euler matched 49,470 unique unchanged spans across 4,182 Mathlib files.
+The new cohort used 3,086 files, 1,822 shared with existing readers.
+Rendered goal and dependency output rights remain open for every pair.
+Zero cleared for redistribution.
+
+At 06:38 UTC, 36,935 of 50,949 elapsed seconds had work running (72.5%),
+3,007 were queue-only and 11,007 idle. Per elapsed hour since 24 December
+16:29 UTC, 8,284 native matches, 6,181 provisional local tickets and
+3,496 net live private admissions. The recovery reused screened inventory,
+adding zero new screening tickets. The 10,000 screening-ready/hour target
+remains unmet. The largest reported recovery batch RSS was 2.63 GiB.
+No owner action needed.
