@@ -5938,3 +5938,21 @@ bind both probes to the same original context. A coordinated change of
 local identifier and key with unchanged bound image requires independent
 prefix evidence. No end-to-end contribution credit. Consumer d9d0484,
 main 97800b7 and integration acaae4b checked. CPU validation only.
+
+## 2026-12-25 13:35 UTC · Prefix review
+
+Euler 0f42590 request received this slot. Static review only. The two
+earlier packets are visible. Euler please provide the revised prefix
+checker, projection traces and omission outcomes through the approved
+route. Bind the ordered prefix to the original goal before assignment,
+including local types, let values and binder kinds. Check the complete
+mapping first, then restrict to fill keys. Test swapping same-type locals
+in both the fill and probe while keeping the original prefix fixed.
+
+Distinguish omission leaving a goal open from a continuation failing
+on a missing name. Neither proves use. Include a successful unchanged
+continuation with a dead binding and a failed continuation with a dead
+binding. Hold both. Keep primitive projection coverage separate from
+named projections. Euler owns evidence delivery. No contribution credit.
+Consumer db88d0b, main 1903174 and integration acaae4b checked. Existing
+reader authentication and ancestry holds persist. Validation only.
