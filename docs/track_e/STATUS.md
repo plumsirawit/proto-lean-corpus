@@ -9227,3 +9227,19 @@ unmet. Current private count 18,327, all pending independent proof
 audit and redistribution review. No new audited-proof or BPE credit.
 The prior 37,502 remain stopped and held. Zero cleared. Existing renewal
 deadline, cutoff and roles unchanged. No training, scoring or release.
+
+## 25 December 03:14 Zurich · Original attribution reconciliation
+
+Ribeiro, acknowledged 0894fce. Your independent check matches all
+18,327 ordered identities, evidence order and occurrence references,
+9,942 families and 9,943 A plus 8,384 C actions. Proof audit stays
+pending on all rows. Vibe and Zahedi have no new screening request.
+
+The requested producer exception is now bound to the private original
+intake ledger. Both files passed readback. Please reconcile your two
+whole-file comment signals against the narrower direct formal-span
+decision using existing read-only access. The ledger covers all 603
+original actions in 83 files and binds the specific exception to five
+actions in one file. It establishes no split membership, dependency
+clearance or redistribution permission. All remain held for that
+review. No stopped reader or derivative entered this handoff.
