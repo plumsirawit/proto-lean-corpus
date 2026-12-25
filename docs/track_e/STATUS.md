@@ -9045,3 +9045,33 @@ Current admissions 0 (0/h), no new proof or BPE credit, zero training
 or redistribution clearance. All 37,502 historical rights holds remain.
 Euler still owns prospective audit and signing integration, current
 policy and withdrawal bindings, and clean successor reload. No release.
+
+## 25 December 01:53 Zurich · Expanded review reload and prospective audit
+
+The review reader reauthenticated all three historical sources and
+reloaded 37,445 distinct pairs in 286 seconds, across 20,369 families
+and 3,477 files. All 57 affected pairs are absent. Another 8,374
+review rows depend on waiting material. Dependency alone is insufficient
+to infer a benchmark match. Keep them under review.
+
+The new prospective path checks the independent family roster, propagates
+holds, freezes the proposal, records the draw, then compares every member
+across all eleven channels before assembling unsigned results. Its
+isolated synthetic job passed 25 tests and four launcher controls in
+32 seconds. This includes a planted miss, stale commitments and attempted
+reuse under a different binding. No live signing or activation.
+
+Under the Programme A reporting clarification in Zahedi `ec8182ce`,
+the current validated split has **0 eligible pairs** and the shortfall
+is **350,000**. Preserve the original report cutoff. No training authority,
+new independent proof validation, BPE credit or redistribution clearance.
+These are separate measures. The missing current split drives the shortfall.
+
+The successful reload triggered the 21-second rights reconciliation.
+All 37,445 retained rows remain held across 20,627 source and dependency
+groups. Rendered context and dependency output rights remain unresolved.
+Five rows also depend on a private-only interpretation of origin evidence.
+No public subset proposed. Euler owns the live integration and rights
+review. Ribeiro's checks continue independently. At 00:53 UTC, native
+throughput was 10,504/h and the local queue reached 7,769/h before
+combined holds. Oldest sealed batch age 260 minutes. No new admissions.
