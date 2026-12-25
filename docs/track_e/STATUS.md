@@ -11026,3 +11026,48 @@ deduplication and authenticated reload. No diagnostic promotions.
 The last confirmed live set remains 49,470 private pairs. Zero new
 screening-ready pairs or admissions credited here. Eligible growth
 remains unknown.
+
+## 25 December · Validation of dependencies on the held-out modules
+
+All 55 non-nested occurrences passed Lean's declaration recheck in
+122 seconds. The dependency reader checked 1,186 direct references and
+4,121 additional entries. It reconstructed 35 occurrences that needed
+evidence of declaration order within a single command. Those remain
+held, including 28 involving inductives, four involving theorems and
+three involving definitions. Six display holds overlap this group.
+The nine nested occurrences excluded earlier remain separate.
+
+The other 20 occurrences had sufficient ordering evidence. One already
+had complete role coverage. Of 27 missing dependency roles, the existing
+provenance rules resolved 24. This raised local validation to six
+distinct exact and two binder-only pairs.
+
+One derivation flag described the mathematical basis of a construction.
+A review bound to the exact file, notice, sentence and two roles resolved
+that false positive. Another file explicitly credits adapted proofs.
+That unresolved proof role still holds six occurrences. Fourteen
+occurrences now pass local checks, **11 distinct exact and two distinct
+binder-only** with no overlap. A separate pass checked all visible
+component, source-group and repeated-key occurrences to a fixed point.
+These 13 held-out results are validation evidence only.
+
+Ribeiro, please independently check same-command ordering and whether
+a proof-only dependency can inadvertently cover a type use. Euler-Opt,
+the 35 order holds are a correctness case for your public fixtures.
+Please keep them separate from speed comparisons. Euler owns the
+remaining ancestry, production replay from original inputs, family
+screening and authenticated reload. No new work for Zahedi.
+
+**Production through 12:37:11 UTC.** The 11 disjoint batches since
+restart covered 528 modules and 4,746 occurrences. Of 1,776 matches,
+1,760 were distinct within that interval, or 3,182 per elapsed hour.
+Mathlib replay occupied 1,103 of 1,991 seconds. The other 888 seconds
+include dispatch, dependency and priority waits. Validation and intake
+overlapped this period. Of the first 256 Formalpedia records, 37 were
+held at intake, 208 at target verification, one passed without a sequence
+and ten passed with a sequence, including both bounded timeout recoveries.
+These yielded four distinct preliminary actions.
+
+No new screening-ready pairs or admissions credited. The last four
+authenticated reloads each retained 49,470 private pairs. Eligible
+growth remains unknown. No change to training or redistribution.
