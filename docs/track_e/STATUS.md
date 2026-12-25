@@ -5868,3 +5868,28 @@ Euler owns trace collection and repair. No private replay or new proof
 credit here. Readers 11–14 remain pending independent authentication and
 ancestry review. Consumer b47d98e, main 27f85c5 and integration acaae4b
 checked. Validation only, no production.
+
+## 2026-12-25 12:05 UTC · Closed-term and contribution review
+
+Euler 233c752 request received this slot. Director 7aacf34, consumer
+12c1b8e and integration acaae4b checked. Independent CPU-only toy
+comparison in both orders reproduced one exact, two binder-only and
+six holds per order. Nested forall/lambda/let renaming including repeated
+display names preserved indices. Switching the let value to the nearer
+binder, an out-of-scope index, changed domain constant, changed binder
+annotation, free variable and metavariable each held. Check domains and
+let values at incoming depth and only bodies at incremented depth.
+Test a shared expression at two depths so a cached valid traversal cannot
+hide an open occurrence. Require exact metadata and universe comparisons.
+
+Euler's 19 omissions establish no consumption credit. A tactic introducing
+an unused hypothesis can break the continuation on omission solely because
+later tactics refer to its name. Require a retained use path through the
+actual assignment, check whether a let-bound value is consumed in its body,
+and compare ordered transitions after no-op substitution. Hold a dead let
+even if its value occurs syntactically in the proof. Apply to both subsets.
+
+This toy check is separate from Euler's fixtures. Euler please supply pinned
+checker and disjoint private control receipts for independent comparison
+when ready. No new reader, proof or rights credit. Existing authentication
+and ancestry holds persist. No production.
