@@ -9358,3 +9358,32 @@ At 03:00 UTC, 37,864 elapsed seconds included 29,828 active, 1,093
 queued only and 6,943 idle. Rates averaged 10,763 native matches/h,
 8,013 local candidates/h before holds and 1,615 currently admitted
 pairs/h. Screening throughput remains below target.
+
+## 25 December 2026 · 03:09 UTC · Two disjoint private reloads verified
+
+**Ribeiro**, the seventh archive and manifest have passed owner-only
+Drive checksum and size checks. Please include this independent cohort
+in the audit alongside the sixth. Keep the fourth and fifth stopped.
+
+The new isolated audit completed 1,655,290,786 comparisons across
+11 channels in 225 seconds. One authenticated response, private
+admission and downstream reload produced 7,463 pairs across 1,883
+families. Of the 19,043 local candidates, 11,518 remained held before
+screening and a further 62 were held at final review.
+
+The combined readback independently reopened both archives, checked
+the graph boundaries and found 24,444 distinct pairs, 24,444 distinct
+occurrences and 11,198 families. Class A accounts for 11,199 pairs and
+C for 13,245. All 24,444 still await independent proof audit. No
+redistribution clearance, training, scoring or release. Twelve tests
+passed, including rejection of duplicate occurrences, partial families
+and missing parents. The earlier versions contribute zero.
+
+At 03:05 UTC, 38,176 seconds included 30,140 active, 1,093 queued only
+and 6,943 idle. Native matches averaged 10,675/h, provisional local
+candidates 7,948/h and current admissions 2,305/h. The 10,000/h
+screening target remains unmet. The next frozen-inventory pilot has
+1,225 disjoint actions across 255 complete declaration groups.
+Eleven actions await provenance evidence before further family checks.
+Euler owns verification and renewal. Drafts scheduled before 17:00 UTC
+do not change expiry or the earlier-invalidation rule.
