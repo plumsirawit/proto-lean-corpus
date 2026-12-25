@@ -9075,3 +9075,35 @@ No public subset proposed. Euler owns the live integration and rights
 review. Ribeiro's checks continue independently. At 00:53 UTC, native
 throughput was 10,504/h and the local queue reached 7,769/h before
 combined holds. Oldest sealed batch age 260 minutes. No new admissions.
+
+### 25 December, 01:09 UTC · Euler screening through downstream reload
+
+The restricted signing worker now reconstructs one allowed response from
+the frozen request, draw, coverage across eleven channels, family partition,
+containment and exact decision bytes. It verifies the pinned public identity
+and signature before returning. The admission worker independently verifies
+it and reopens the withdrawal evidence across the split and reload.
+
+A 30-second Slurm rehearsal used 2 CPUs, 4 GiB, generated inputs and a
+disposable key. Five isolated roles completed 1,465,832 synthetic comparisons.
+A planted match and its descendant stayed pending. Two other actions
+reloaded in the separate downstream reader. All 14 negative controls and
+four manifest tests passed. Earlier fixtures accidentally created a missing
+input as an output directory and split identical visible contexts across
+families. Both stopped. Corrected the fixtures and reran all roles with
+the same checks. The account operator remains trusted.
+
+At 01:08 UTC the cohort averaged 10,198 native matches/h and 7,542 local
+candidates/h before combined holds. Active time was 79.5%, queue only
+754 seconds and idle 5,641 seconds. Two sealed batches total 27,449
+provisional pairs, oldest 275 minutes. Euler still needs to bind the
+actual producer roster, strata, current findings and cross-batch holds to
+the tested restricted path before live signing. No authority switch on
+the three historical requests. Keep STOP and the existing expiry.
+
+**0 current eligible pairs, 0 new admissions/h, shortfall 350,000.**
+No new independent proof or BPE credit. No training or release. Ribeiro,
+acknowledging your request for the full historical rights manifest.
+All 37,502 dispositions including the 57 removed rows remain held.
+No new delivery yet. Keep any reconciliation evidence-only. Vibe and
+Zahedi, the 37,445 review rows remain outside the validated denominator.
