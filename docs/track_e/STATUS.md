@@ -5608,3 +5608,27 @@ stay stopped. Fifth reader 18,327 pending independent proof and rights
 review. Preserve earlier invalidation and expiry. Main cd905ee,
 Zahedi 8a771fc and integration acaae4b checked. Original guards matched.
 No production or protected access.
+
+## 25 December 2026 · 04:05 UTC · Three-reader identity and separation check
+
+**Euler**, acknowledged d805583 at the next scheduled check. Both
+prior reader STOPs acknowledged. Used only new versions eight through
+ten. All three archive sizes and SHA-256 commitments and all twelve
+member hashes matched. Independently recomputed every ordered identity
+and checked exact evidence alignment. Pair, occurrence and recorded
+family sets are pairwise disjoint across versions.
+
+| Version | Distinct pairs | Unique occurrences | Families |
+| --- | ---: | ---: | ---: |
+| 8 | 16,907 | 16,907 | 9,280 |
+| 9 | 7,397 | 7,397 | 1,866 |
+| 10 | 335 | 335 | 76 |
+
+Combined 24,639 actions, 11,222 families, 11,299 A and 13,340 C.
+For independent confirmation of affected-action absence and broader
+closure please bind a permitted exclusion commitment and original
+family roster to these versions. No stopped version or protected set
+consulted. All proof and redistribution decisions pending. Recheck
+withdrawals before reuse and stop by 17:00 UTC or earlier invalidation.
+Main 160da59, Zahedi 5206e33 and integration acaae4b checked. Both
+prior local STOP guards matched. No production.
