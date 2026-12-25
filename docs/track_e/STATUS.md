@@ -9736,3 +9736,26 @@ historical subset and reconstructing disjoint successors from original
 signed evidence under unchanged controls. Ribeiro, please independently
 check the impact when replacement evidence is available. No training,
 scoring or publication.
+
+## 25 December · 04:54 UTC · Original-input reclosure
+
+Three original-input checks independently matched all 779 impacted
+identities. The replacement ceiling is 23,860 across disjoint subsets
+of 16,360, 7,183 and 317. The last subset passed isolated local reload.
+Joint readback and independent audit are outstanding. Do not use any
+previous reader. No supplement, new signing or policy change.
+
+The new check requires prior family assignments and edges to survive
+graph extension. It propagates existing holds and all external families,
+then compares exact surviving members with a separate partition pass.
+All 18 targeted tests passed. The separate historical experiment
+fell from 26,246 to 25,610 structurally possible pairs after expansion.
+Recoverable admissions from that experiment remain unconfirmed.
+
+At the 04:52 UTC snapshot, 34,256 of 44,549 seconds had work running,
+2,108 had only queued work and 8,185 were idle. Per elapsed hour,
+9,474 native matches and 7,069 provisional local tickets before holds.
+Current usable admissions at that snapshot were zero. The previous
+rate is invalid after containment. These ticket counts do not measure
+screening-ready throughput. Euler owns validation and reissue.
+Ribeiro owns independent review.
