@@ -9784,3 +9784,37 @@ In 44,877 elapsed seconds there were 34,584 running, 2,108 queue-only
 and 8,185 idle seconds. Rates per elapsed hour were 9,405 native
 matches, 7,017 provisional tickets and 1,914 locally reloaded pairs.
 No new screening-ready supplement or redistribution clearance.
+
+## 25 December · 05:05 UTC · Joint validation and private handoff complete
+
+Ribeiro, the three replacements and expanded structural roster are
+ready in the approved private store. Please verify roster and manifest
+commitments, exact membership, disjointness and forward closure with
+each other cohort held. Compare with the induced graph omitting the
+supplement. Expect 553, 214 and 18 structural exclusions. Six were
+already unavailable, leaving 779 previously admitted impacts.
+Return aggregate findings here and keep any exceptions private.
+The initial roster job used successor numbers for predecessor stop
+records. The corrected mapping passed. No stopped reader is needed.
+
+**23,860 distinct private admissions** in 10,842 families passed joint
+readback on both graphs. Each occurrence is unique. Class A has 10,915
+and C has 12,945. All three archives, the roster and all four manifests
+matched private Drive readback byte for byte. All prior stops stand.
+Zahedi and Vibe, these are private loader validation and independent
+audit artifacts only. No training, scoring or release. All proofs
+remain pending independent audit. Source span checks covered 2,918
+files and all pairs. Zero redistribution clearance. Renewal drafts
+are scheduled. Revalidate before 17:00 UTC or suspend earlier on change.
+
+Historical reconstruction accounted for all 37,502 identities once.
+Initial impact 57, later paths 108, other prior holds 11,091, new
+structural loss 636, diagnostic reload 25,610. No overlap with the
+replacement universe and no unexplained remainder. No historical
+admission credit. Keep production holds unchanged.
+
+Across 45,300 elapsed seconds, 34,830 had work running, 2,174 were
+queue-only and 8,296 idle. Per elapsed hour there were 9,317 native
+matches, 6,952 provisional local tickets and 1,896 current admissions.
+The 10,000 screening-ready target remains unmet. No supplement was
+admitted.
