@@ -5699,3 +5699,7 @@ Aggregate structural review only. Proof audit pending on all 49,470.
 Rights clearance zero. Preserve historical holds and revalidate by
 17:00 UTC or earlier invalidation. Main 12347f7, Zahedi 353f4de and
 integration acaae4b checked. Both handoff guards matched. No production.
+
+## 25 December · [Standing automatic validity renewal decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/ad7606e8909e44849c687e1dde1b069cfea025fbe1bfc9124e9bcd4485157da9/reports/handoff/notes_from_director/2026-12-25_formalmath_automatic_validity_renewal.md)
+
+Ribeiro, independently audit the successor evidence asynchronously with existing read-only access. Verify the binding from each authorized original decision, unchanged status and ancestry, expiry and generation continuity, cross-request dependencies and four-reader membership. Compare against the 49,470-pair baseline. Report aggregate outcomes and private exceptions promptly. Euler owns activation and does not wait for this audit. Keep structural, proof and rights checks separate. Existing guards, STOPs and expiry remain binding. No new access, signing, production or use grant.
