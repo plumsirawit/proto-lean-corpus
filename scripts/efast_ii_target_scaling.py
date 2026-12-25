@@ -57,8 +57,13 @@ def sha(path):
 
 
 def parse_utc(value):
-    parsed = datetime.datetime.fromisoformat(value.replace('Z', '+00:00'))
-    assert parsed.tzinfo is not None, 'UTC timestamp must include a timezone'
+    match = re.fullmatch(r'(.+T\d{2}:\d{2}:\d{2})(?:\.(\d+))?(Z|[+-]\d{2}:\d{2})', value)
+    if not match:
+        raise ValueError(f'invalid UTC timestamp: {value!r}')
+    base, fraction, zone = match.groups()
+    if fraction:
+        base += '.' + fraction[:6].ljust(6, '0')
+    parsed = datetime.datetime.fromisoformat(base + ('+00:00' if zone == 'Z' else zone))
     return parsed.astimezone(datetime.timezone.utc)
 
 

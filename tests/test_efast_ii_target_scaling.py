@@ -57,6 +57,16 @@ class TargetScalingControls(unittest.TestCase):
         with self.assertRaises(AssertionError):
             driver.build_items(modules, 2, 'sideways')
 
+    def test_utc_nanoseconds_and_malformed_rejection(self):
+        parsed = driver.parse_utc('2026-12-25T20:49:12.599173850+00:00')
+        self.assertEqual(parsed.isoformat(), '2026-12-25T20:49:12.599173+00:00')
+        self.assertEqual(driver.parse_utc('2026-12-25T20:49:12Z').isoformat(),
+                         '2026-12-25T20:49:12+00:00')
+        for malformed in ('2026-12-25 20:49:12', '2026-12-25T20:49:12',
+                          'not-a-timestamp'):
+            with self.assertRaises(ValueError):
+                driver.parse_utc(malformed)
+
     def test_gnu_time_parsing_and_malformed_rejection(self):
         self.assertEqual(driver.parse_timing('prefix\nEOPT_TIME 1.25 0.50 0.25 2048\n'),
                          (1.25, 0.75, 2.0))
