@@ -457,4 +457,76 @@ The three jobs add 42 Slurm batch CPU-seconds, bringing the recorded pilot total
 
 **Next and limitations.** The next candidate is limited to reusing term/reference classification metadata already computed during receipt validation, removing duplicate comparisons without a global cache. It must preserve exact versus `alpha_verified`, every hold, source/span/root/reference binding, and all V1/V2 outcomes, then match benchmark workload/result hashes in opposite-order Slurm runs against both baselines. This validation is not a speedup, real Lean adapter, target-toolchain check, admission, or eligible-throughput measurement. Codex Euler must still independently authenticate real terms and kernel replay, ancestry, F2/rights/screening, disjoint holdout, net distinct eligible pairs, and authenticated reload.
 
+
+## 2026-12-25T15:47:20Z · Contribution classification-reuse candidate · public synthetic proxy only
+
+Candidate content is present in original commit `85926cedc93dd50e78bf762b65c5d5d04ef6f0e3` and current restore commit `e552cce3317f48469a47a9dbdd14a2c89f802cc5`; both have module SHA-256 `672ee4e0a74814610b7fd71e5e140c693a5b5412e0b852ede30c892a850f100e`. Temporary commit `8d42a00760503a45591f3e50eda1a31e3b243d0d` restored the baseline solely for a true candidate→baseline reverse pair. No force-push, history edit, other clone, holdout edit, or benchmark edit was used. The only change is internal `_receipt` metadata reuse in `assess_contribution`; exact/`alpha_verified`, all holds, and all source/span/root/reference checks remain in place.
+
+### Controls and semantic integrity
+
+Candidate forward job `26152224` and reverse job `26152268` each passed 4 runner + 12 development + 16 V2 controls, including the imported frozen V1 suite. Inputs and semantic dispositions match across orders; some stderr hashes differ, so byte-identical logs are not claimed. V1 remains `fd9e19f579608f1387d4c983a44f35821e1d15dd3930a8efa2672a7de31d6192`; V2 remains `855d830abc66a0bc73a4d16223ca552940bdde8312d45d1e4122af1ae84e26d8`. All 44 local controls passed before commit. A separate instrumented small profile recorded 132 baseline versus 84 candidate `compare_closed` calls, exactly removing 48 duplicates; that profile is a call-count control, not a timing baseline.
+
+| Order | Job | Command order | Receipt SHA-256 | Protocol SHA-256 | Slurm CPU s | Full s | Child CPU s | Coordinator CPU s | Peak MiB |
+|---|---|---|---|---|---|---|---|---|---|
+| forward | 26152224 | ['python_runner', 'python_development', 'python_holdout'] | 676a8d456ec021b1e51e1b29ae30385ace62b214b5ba97370c652fada28fdd8e | a9d6b9d7ac88b1771087fe5fa6026a47cb384dc2da96430a37c402e96e5d0218 | 22 | 16.876525 | 0.425387 | 0.046274 | 56.414 |
+| reverse | 26152268 | ['python_holdout', 'python_development', 'python_runner'] | fba86cb95ccb66dffc925b4cee1cde0341b5c7f3bcdf210262d36ff2e4f0f040 | bb96a35680a5359e06e9dbc60469c8ae5bb2c7478df5873ede9fcca1fc5c145b | 24 | 25.145315 | 0.436587 | 0.049528 | 57.977 |
+
+All six benchmark receipts have identical workload SHA-256 `5f5f289ed6c48d15f30024ff609674b04999ee56056de6f02331dcc9ea99dd6d`, result SHA-256 `e465d07f64b7181082d7133d82e0c31a846f7da57fef0f3e0a7fb8b1125b1146`, and status counts: 512 `consumed`, 512 `positive_use_with_failed_continuation`, and 512 `redundant_noop`. Baseline inputs are identical to each other, candidate inputs are identical to each other, and the only changed input is the contribution module hash. Every job passed its four benchmark controls and 512 tracing plus 1,024 assessment calls.
+
+### Actual sequence and paired timings
+
+Observed job order is B1→B2→C1→C2→B3→C3. Thus B1→C1 is baseline→candidate, C2→B3 is candidate→baseline, and B3→C3 checks the restored HEAD. Each row used 32 rounds, 16 roots, depth 48, two CPUs/4,096 MiB, and the unchanged benchmark script. Full submission and Slurm elapsed have different boundaries; Slurm CPUTimeRaw is direct accounting.
+
+| Arm | Variant | Job | Revision | Receipt SHA-256 | Trace s | Assess s | Wall s | CPU s | Full s | Slurm elapsed s | Slurm CPU s | Peak MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B1 | baseline | 26149971 | 85aa084f35247ef870059da1331e56e966ab1b7f | e23f1fe316fad27ab9cc856cc581f70f23c39e740550af44c6a2fcd570ff18de | 1.914453 | 8.637167 | 10.557286 | 10.539256 | 30.513460 | 20 | 40 | 24.879 |
+| B2 | baseline | 26150043 | 85aa084f35247ef870059da1331e56e966ab1b7f | cb1836f6a0cf6b9a33d30576f3404141ed562e2f59fff64cbca92d4cce199ce7 | 2.122818 | 9.665013 | 11.794377 | 11.782556 | 27.053933 | 18 | 36 | 25.723 |
+| C1 | candidate | 26152299 | 85926cedc93dd50e78bf762b65c5d5d04ef6f0e3 | ddb744f6912db6137c84a625e313803a2021d6f6ad39a761c0a2ebc1d02c249f | 1.826911 | 5.020171 | 6.849765 | 6.844404 | 25.815768 | 14 | 28 | 24.934 |
+| C2 | candidate | 26152328 | 85926cedc93dd50e78bf762b65c5d5d04ef6f0e3 | 09fb409d2c99febd1a196429c50c56d568c37c74b8a37237415d540db12b0e93 | 1.753104 | 4.769090 | 6.525447 | 6.517756 | 20.874501 | 15 | 30 | 25.852 |
+| B3 | baseline | 26152370 | 8d42a00760503a45591f3e50eda1a31e3b243d0d | 28bf9503b03ffc0227c5d1e1247e92ca6ee6967b9abfc1ea4b23786838bdc160 | 1.999486 | 8.576048 | 10.584693 | 10.567679 | 31.352915 | 17 | 34 | 25.770 |
+| C3 | candidate | 26152413 | e552cce3317f48469a47a9dbdd14a2c89f802cc5 | bdc1427ea0a98f4eb2195cb237c95df228c4de498001af5cdd7f1aca77031d18 | 1.854813 | 5.084172 | 6.941927 | 6.935595 | 23.422172 | 15 | 30 | 25.812 |
+
+| Pair | Baseline job | Candidate job | Baseline trace s | Candidate trace s | Trace reduction | Baseline assess s | Candidate assess s | Assess reduction | Baseline wall s | Candidate wall s | Wall reduction | Baseline CPU s | Candidate CPU s | CPU reduction |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| forward B1→C1 | 26149971 | 26152299 | 1.914453 | 1.826911 | 4.57% | 8.637167 | 5.020171 | 41.88% | 10.557286 | 6.849765 | 35.12% | 10.539256 | 6.844404 | 35.06% |
+| reverse C2→B3 | 26152370 | 26152328 | 1.999486 | 1.753104 | 12.32% | 8.576048 | 4.769090 | 44.39% | 10.584693 | 6.525447 | 38.35% | 10.567679 | 6.517756 | 38.32% |
+| restoration B3→C3 | 26152370 | 26152413 | 1.999486 | 1.854813 | 7.24% | 8.576048 | 5.084172 | 40.72% | 10.584693 | 6.941927 | 34.42% | 10.567679 | 6.935595 | 34.37% |
+
+### Three-run means and variation
+
+| Metric | Baseline mean | Candidate mean | Reduction | Mean speedup | Baseline range/mean | Candidate range/mean |
+|---|---|---|---|---|---|---|
+| marked_wall_seconds | 2.012252 | 1.811609 | 9.97% | 1.1108 | 10.35% | 5.61% |
+| assessment_wall_seconds | 8.959409 | 4.957811 | 44.66% | 1.8071 | 12.15% | 6.36% |
+| wall_seconds | 10.978785 | 6.772380 | 38.31% | 1.6211 | 11.27% | 6.15% |
+| cpu_seconds | 10.963164 | 6.765918 | 38.28% | 1.6204 | 11.34% | 6.18% |
+| full_submission_seconds | 29.640103 | 23.370814 | 21.15% | 1.2683 | 14.50% | 21.14% |
+| peak_rss_mib | 25.457333 | 25.532667 | -0.30% | 0.9970 | 3.50% | 3.60% |
+
+The candidate reduces mean assessment wall time and total benchmark wall/CPU time in all three runs and in both temporal directions. Three runs per variant do not establish statistical significance or production generalization. Full-submission time includes queue variation and is not used as the primary gain. Peak RSS is similar. This is a warm repeated public synthetic microbenchmark; setup precomputes expected traces, and no cold-production, distinct-input, target-toolchain, or eligible-throughput claim is made.
+
+### Input hashes
+
+| Input | Baseline SHA-256 | Candidate SHA-256 |
+|---|---|---|
+| lean-toolchain | 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea | 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea |
+| scripts/efast_ii_contribution_bench.py | 0d7c05aaef44534848eb967b988f2d10386fffce10c3288970766816e338194f | 0d7c05aaef44534848eb967b988f2d10386fffce10c3288970766816e338194f |
+| scripts/efast_ii_contribution_bench.sbatch | 36e44774b0402fd746771d98ae734b1aa74aeacfd2a64b21a2244e7cb5c19811 | 36e44774b0402fd746771d98ae734b1aa74aeacfd2a64b21a2244e7cb5c19811 |
+| src/lean_corpus/track_e/formalmath_admission.py | 03398fb4e91c37cfb164a789e2cc42445b1208f24cd63bc49b1cf73ba3641772 | 03398fb4e91c37cfb164a789e2cc42445b1208f24cd63bc49b1cf73ba3641772 |
+| src/lean_corpus/track_e/formalmath_chronology.py | fa454de2172bb2641cc4b12a1ffdb5a035036d6fc5c4d152c4433c30db01fc06 | fa454de2172bb2641cc4b12a1ffdb5a035036d6fc5c4d152c4433c30db01fc06 |
+| src/lean_corpus/track_e/formalmath_contribution.py | 5d9190d4fb725d5757e4a0980577d683fe143add3a79a3a8b9ed8ab1036efc0b | 672ee4e0a74814610b7fd71e5e140c693a5b5412e0b852ede30c892a850f100e |
+| src/lean_corpus/track_e/formalmath_goal_projection.py | 263be3fa0357acdd8a923df6b4050121772f6216bb722669938f11c8055a896d | 263be3fa0357acdd8a923df6b4050121772f6216bb722669938f11c8055a896d |
+| src/lean_corpus/track_e/formalmath_reduction.py | 72aa16caa7d55f9c9d17adbde1b7f7e459c3081c562136b2786421d81deaf561 | 72aa16caa7d55f9c9d17adbde1b7f7e459c3081c562136b2786421d81deaf561 |
+| tests/test_efast_ii_contribution_bench.py | 5c1246cbb540fe6b382e9af64495087620482871d0af000dcbe03f07f89fa2ae | 5c1246cbb540fe6b382e9af64495087620482871d0af000dcbe03f07f89fa2ae |
+
+### Decision, reproduction, charges, and rollback
+
+The measured synthetic result supports advancing this content-identical candidate to Codex Euler for independent review, not automatic production adoption. Codex Euler must independently validate the real Lean adapter and kernel replay, exact/`alpha_verified` roles, all holds and bindings, ancestry, F2/rights/screening, disjoint holdout, target Lean 4.37.0-rc2/Mathlib, net distinct eligible pairs, authenticated reload, deployment, and rollback. Net eligible pairs remain zero and production rate is null.
+
+For each benchmark row, use its listed revision at a clean checkout and run `EOPT_ROOT=<dedicated-public-clone> EOPT_REVISION=<revision> EOPT_BENCH_ROUNDS=32 EOPT_BENCH_ROOTS=16 EOPT_BENCH_DEPTH=48 EOPT_SUBMITTED_UTC=$(date -u +%s) sbatch --export=ALL --cpus-per-task=2 --job-name=eopt-contribution-bench-<label> <dedicated-public-clone>/scripts/efast_ii_contribution_bench.sbatch` after fresh partition accounting. Candidate controls used revision `85926cedc93dd50e78bf762b65c5d5d04ef6f0e3` with `scripts/efast_ii_contribution.sbatch`, `EOPT_HOLDOUT_VERSION=v2`, and opposite `EOPT_ORDER` values; the content-identical restoration can be checked at `e552cce3317f48469a47a9dbdd14a2c89f802cc5`. Local controls are the runner, development, V1, V2, and benchmark unittest discoveries with `PYTHONPATH=src`.
+
+The two candidate control jobs and four new benchmark jobs add **168 Slurm batch CPU-seconds**, bringing the recorded pilot total from 56,970 to **57,138 CPU-seconds**. The earlier B1/B2 charges are already included in 56,970 and are not counted again. Local controls and model cost remain unmetered. Every submission used fresh active+pending accounting within the accepted partition, zero GPU, no borrowing, and no automatic retry.
+
+**Rollback:** on an integration branch containing current HEAD, revert only `e552cce3317f48469a47a9dbdd14a2c89f802cc5` to restore the temporary baseline content, then rerun all runner/development/V1/V2/benchmark controls. If integrating the original candidate instead, revert `85926cedc93dd50e78bf762b65c5d5d04ef6f0e3`. Keep temporary baseline commit `8d42a00760503a45591f3e50eda1a31e3b243d0d` and all log updates separate. No production change was made; withhold the candidate pending independent checks.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
