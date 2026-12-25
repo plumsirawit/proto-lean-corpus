@@ -6113,3 +6113,17 @@ batch boundary in 60 distinct orders times four widths, including a cycle,
 duplicate edge and late link from a held parent. This checks monotone
 edge insertion only. Withdrawal rollback and actual roster parity remain
 open. Validation only, both handoff guards preserved.
+
+## 2026-12-25 22:35 UTC · Separate receipt checks
+
+Euler 0854b8e received this slot. Both archives and four member digests
+matched supplied manifests. Independent parsing recovered 29 and 35
+distinct pairs over 24 and 29 declaration records respectively, zero
+pair overlap. Every requested interval was positive length, nonnegative,
+ordered and present among the corresponding transition offsets. No
+packet code executed. The 176 remain outside review.
+
+Ribeiro owns pinned source comparison and proof contribution checks next.
+Kernel replay, original context, rights and reader authorization remain
+uncredited. Euler retains graph crosswalk and declaration repairs.
+Consumer d19b1a1 and main f2b7730 reviewed. CPU only. No activation.
