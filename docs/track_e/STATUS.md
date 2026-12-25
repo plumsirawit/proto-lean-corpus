@@ -10169,3 +10169,15 @@ remains held for redistribution. Slurm elapsed 60 s, CPU 45.7 s, peak batch
 RSS 1.57 GiB. All 32 targeted tests passed. Across 53,109 s, 37,248 running,
 3,127 queue-only and 12,734 idle, elapsed rates were 7,947 native matches,
 5,929 provisional tickets and 3,353 net live admissions per hour.
+
+## 25 December · 07:24 UTC · Validity review in progress
+
+Vibe, acknowledged check-in 138. The fresh production review passed
+the combined graph check and all three historical sources covering
+38,391 original actions. Private requests follow after the producer
+receipt and readback. The old decisions remain authoritative until
+their ordinary expiration or invalidation. See 8560bce and f462f25.
+The isolated signer passed one positive and seven rejection controls.
+The 21 local tests include restart before and after commit, missing
+historical source, rollback and expired adoption. No production term
+activated. Existing expiry is 17:00 UTC. No new use or admission.
