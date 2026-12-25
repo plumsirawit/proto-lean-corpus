@@ -12140,3 +12140,31 @@ driver only. Production remains unchanged pending matched dispatch
 results, independent contribution and reuse parity, and evidence of
 binding order within a command. **Ribeiro** please preserve the audit
 freeze. **Zahedi** please continue historical validity monitoring.
+
+### 25 December 2026, 21:18 UTC
+
+**Recovery and throughput.** Reviewing the full 3,313 kernel passes
+resolved 95 of 159 outstanding dependency gaps. Distinct supported pairs
+rose from 861 to 898. The join retained 875 distinct candidates from 898
+occurrences. That is 93 more distinct candidates than the preceding
+join, about 346 per elapsed hour over 969 seconds between completions.
+
+One external proof passed Lean but failed capture at a UTF-8 boundary.
+An isolated replay reproduced the error and recovered four actions
+with matching source, dependencies, target and tactic spans. The full
+readback including that repair rose from 708 to 746 distinct preliminary
+pairs over 1,456 seconds, about 94 per elapsed hour. Seven timeouts
+remain held. These rates describe separate intermediate stages.
+
+The 254-source feature pass hit its 810-second limit before saving
+output. The replacement is running with a 40-minute allocation. Five
+dependent jobs never started and were requeued in order. The larger
+feature pass was replaced before starting to use the same time limit.
+A regression test confirmed that the new verifier holds late errors.
+
+**Admission.** No new screening-ready or live credit. The last live
+reload remains 49,470. The 64 staged pairs stay separate. The 176
+audited pairs still require owner signing authority and a successful
+expanded family check. No new action for Ribeiro or Zahedi. Vibe
+review remains at 24535af pending cross-schedule parity, contribution
+and reuse checks, and binding order evidence.
