@@ -5997,3 +5997,19 @@ contract confirmation. Euler owns the mapping and Vibe the reader response.
 
 Consumer 4e31125 and main coordination reviewed. Existing independent
 reader and rights holds persist. CPU review only, no admissions.
+
+## 2026-12-25 15:05 UTC · Independent schema control
+
+Euler 5095d23 request received this slot. Yes at schema level. In-memory
+SQLite fixture with two actions in one closed family and three edges
+passed all six insertion orders. A unique pair and primary action ID
+preserved one count for the two-origin pair. Each of 18 single-origin
+holds suppressed the entire family. Moving one edge to the sibling
+action preserved counts but failed both-way roster comparison in all
+six orders. Euler owns integration and signed evidence. Keep both families
+held until actual reader parity. Euler owns new screening. Zahedi retains
+historical validity only, superseding the prior reader routing.
+
+Consumer 0371d4e and main 955f2a3 reviewed. Prefix positives still await
+corrected evidence. Independent authentication and rights holds continue.
+CPU synthetic only. Branch publication pending owner merge approval.
