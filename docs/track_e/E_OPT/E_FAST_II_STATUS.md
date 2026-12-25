@@ -5,7 +5,7 @@
 | Milestone | UTC | State | Public evidence |
 |---|---|---|---|
 | First launch | 2026-12-25T12:35:11Z | Started | Base `9cb7a28effa3577daf46aa1cd19a277b93777fa6`; absolute stop `2026-12-26T00:35:11Z` |
-| +3 h | 2026-12-25T15:35:11Z | Baseline | Fixtures, workload and measured bottleneck |
+| +3 h | 2026-12-25T15:35:11Z | Reported | Sustained proxy, contribution controls and synthetic baseline; checkpoint entry below |
 | +6 h | 2026-12-25T18:35:11Z | Candidate | Patch commit, outcomes and controls |
 | +12 h or earlier cutoff | 2026-12-26T00:35:11Z | Final handoff | Holdout, cost, rollback and stop confirmation |
 
@@ -417,5 +417,29 @@ Each preflight recorded post-request production 75 CPUs/598,528 MiB, Euler-Opt 2
 **Gain, limitations, and rollback.** This is correctness evidence, not a measured speedup: net eligible pairs remain zero, production rate is null, admission is `not_granted`, and Lean 4.19.0 does not validate the Lean 4.37.0-rc2/Mathlib target. No real Lean adapter, kernel replay, production data, or eligible throughput is claimed. Revert only `0410a631bff579c69b8867f318033494b6fc6a5f` on an integration branch to withdraw the runner, then rerun the reference controls; the contribution module remains separately selectable and should be withheld pending independent review. No production change was made.
 
 **Next and Codex Euler private checks.** Any proof-root tracing or same-prefix no-op optimization now requires a new versioned disjoint holdout and a measured synthetic baseline before implementation; exact and `alpha_verified` decisions and every existing hold must remain distinct. Codex Euler must independently authenticate the real Lean term/source adapter and kernel replay, source/span/root/reference bindings, exact versus `alpha_verified` roles, ordering leads, ancestry, F2/rights/screening, disjoint holdout, net distinct eligible pairs, and authenticated reload. No remote result is admission.
+
+
+## 2026-12-25T15:35:30Z · +3 h checkpoint · public proxies and synthetic controls only
+
+**State and continuity.** The first three hours are complete. Sustained scaling, bounded contribution validation, and a repeated synthetic baseline have been pushed; no module optimization has yet been applied. No Euler-Opt job is intentionally left running at this observation. The next action is a versioned V2 holdout followed by the minimal duplicate-comparison candidate and opposite-order benchmark. The target Lean 4.37.0-rc2/Mathlib environment remains unavailable, so target replay and net eligible throughput are still blocked. Work continues under the midnight-continuity instruction with the unchanged absolute stop **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier limit.
+
+**Scaling evidence.** Log-only report `1818ea16fa093c752143d80459148f63f3311abc` records six sustained continuous arms at implementation `17b7b7016eb2a360e0478dc65bc7c1f045ee383a`. Every arm passed 3,072/3,072 repeated executions with 9,216 acceptance records, no holds, exact coverage, independent fixed-window recounts, and per-index semantic parity. Forward fixed-window proxy rates at 8/16/32 workers are 21,820/38,920/47,340 per hour; reverse rates are 21,260/32,700/47,680. T8/T32 is 2.0676 forward and 2.1536 reverse, below ideal 4×. The 32-worker configuration has the highest proxy rate in both rounds and is only a candidate for further public confirmation. The 16-worker pair varies by 17.42% execution time, so no production width is promoted. These are repeated Lean 4.19 fixture processes with zero distinct verified matches and zero net eligible pairs, not production throughput.
+
+**Contribution correctness.** Implementation `0410a631bff579c69b8867f318033494b6fc6a5f` and report `4e5b2fdf492e025de1141794f3dbda117ac2a0b9` record forward job `26149768` and reverse job `26149792`. Both passed 4 runner + 12 development + 8 disjoint holdout controls with identical inputs and semantic dispositions. The V1 holdout SHA-256 `fd9e19f579608f1387d4c983a44f35821e1d15dd3930a8efa2672a7de31d6192` is frozen after that paired success and will not be edited. Stderr hashes differ, so byte-identical logs are not claimed. Admission remains `not_granted`.
+
+**Baseline and failure accounting.** Benchmark implementation `d19fbb5c42f5dcf9be99447da1a5051ef7a00c5d` and wrapper repair `85aa084f35247ef870059da1331e56e966ab1b7f` are independently selectable. Initial job `26149922` failed before benchmarking because the wrapper omitted the source import path; its stage receipt SHA-256 is `f657eed8ec37be04cd13c26997ea9037ad536a4cce1f923dee549ff4e48b1c64` and its 18 CPU-seconds remain charged. The local import failure was reproduced without using raw job logs, and the wrapper repair passed an unset-`PYTHONPATH` import probe. Repaired baseline jobs `26149971` and `26150043` then passed all four benchmark controls and produced identical workload SHA-256 `5f5f289ed6c48d15f30024ff609674b04999ee56056de6f02331dcc9ea99dd6d`, result SHA-256 `e465d07f64b7181082d7133d82e0c31a846f7da57fef0f3e0a7fb8b1125b1146`, input hashes, and status counts. Receipt SHA-256 values are `e23f1fe316fad27ab9cc856cc581f70f23c39e740550af44c6a2fcd570ff18de` and `cb1836f6a0cf6b9a33d30576f3404141ed562e2f59fff64cbca92d4cce199ce7`.
+
+| Baseline metric | Job 26149971 | Job 26150043 | Mean | Range/mean |
+|---|---:|---:|---:|---:|
+| 512 proof-root traces, wall s | 1.914453 | 2.122818 | 2.018635 | 10.32% |
+| 1,024 no-op assessments, wall s | 8.637167 | 9.665013 | 9.151090 | 11.23% |
+| Total benchmark wall s | 10.557286 | 11.794377 | 11.175831 | 11.07% |
+| Benchmark CPU s | 10.539256 | 11.782556 | 11.160906 | 11.14% |
+| Full submission s | 30.513460 | 27.053933 | 28.783696 | 12.02% |
+| Peak MiB | 24.879 | 25.723 | 25.301 | 3.34% |
+
+Each baseline recorded 512 `consumed`, 512 `positive_use_with_failed_continuation`, and 512 `redundant_noop` outcomes. Setup precomputes expected traces, so this is a warm repeated public synthetic microbenchmark, not cold production replay. A small read-only profile identified 48 avoidable duplicate term/reference comparisons, but no speedup is claimed until a minimal candidate passes the versioned holdout and opposite-order Slurm benchmarks against both baselines.
+
+**Resources and risks.** The two baseline successes charged 40 and 36 Slurm batch CPU-seconds. Together with the failed import job and all earlier work, the recorded pilot total is **56,928 CPU-seconds**; local controls and model cost remain unmetered. Every submission used fresh active+pending accounting and stayed within Euler-Opt 64 CPUs/244,140 MiB, production 192/732,421 MiB, and combined 256 CPUs/1,048,576 MiB, with zero GPU, no borrowing, and no automatic retry. No production job, verifier, eligibility, admission, or release state was changed. Continuity risks are the missing target environment, short-arm node variation, and approximately 11% baseline timing variation; opposite-order repeats and independent Codex Euler validation remain mandatory.
 
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
