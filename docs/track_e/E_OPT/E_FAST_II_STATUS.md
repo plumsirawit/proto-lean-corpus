@@ -29,4 +29,10 @@ The resolver candidate is `c306becdc9c110af54ddcb223e69bc2b985a55ed`. The first 
 
 The wrapper now compares normalized MiB and the corrected runner is `6953f3f0c473f5b5dde1683fd40f1d2df214af69`. The failed 18 CPU-seconds remain in the pilot accounting. Any further submission is a separately reviewed, bounded request with the same 2-CPU/4,096-MiB/10-minute ceiling and a fresh partition check.
 
+## 2026-12-25T12:55:33Z · Second failed attempt and failure instrumentation
+
+Job `26139393`, at revision `6e6c20c8d28196e72be831efb90af38218b8bd66`, failed after 5 seconds and 10 CPU-seconds (peak 1,180 KiB) without an aggregate receipt. The old runner did not expose the failing stage, so no Python or Lean outcome is claimed. Lightweight local preflight checks passed; no automatic retry was made. The two failed jobs therefore contribute 28 CPU-seconds to the pilot accounting.
+
+Commit `a17999b57052d292c701b466bf802c9e77591894` adds stage-tagged failure receipts and handles setup/execution errors without writing raw output or private paths. Synthetic missing-executable and pre-checker fault controls passed. The next submission is a separately accounted diagnostic/validation run, not an automatic retry.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
