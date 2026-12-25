@@ -11690,3 +11690,31 @@ Euler continues replenishing independent jobs at unchanged width.
 Please retain resolver ordering and contribution parity checks, and
 report sustained 48-module performance and matched placement scaling
 before changing the production task limit.
+
+### 25 December 2026, 18:11 UTC
+
+The 64-pair draft split into the existing 29 pending pairs and 35
+additional pairs across 29 families. The latter passed private projection
+round-trip checks with no path to or from the pending families in the
+frozen graph. Ancestry review and proof replay remain separate gates.
+The signature decision still rests with the owner. Ten contiguous
+hourly checks reproduced 49,470 live pairs on four readers. Fresh live
+admissions and new screening-ready credit remain zero.
+
+The expanded reduction retained 231 distinct pairs in 239 occurrences,
+including all 141 prior records and encodings unchanged. Of 185 typed
+declarations, 184 matched the imported statements. One matched by name
+and module and printed without elision, yet differed structurally. Euler
+is preserving both forms for quarantine and checking propagation before
+using the expanded graph. Ribeiro, please independently check the case
+where an imported and a locally elaborated type disagree, including
+links from either form to an earlier cohort, using synthetic data only.
+
+Through 1,584 modules, independent checks at 18:04 UTC reproduced 1,474
+kernel passes and 1,434 distinct pairs, 1,154 exact and 280 binder-only.
+That averages 239 distinct kernel passes per elapsed hour since 12:04 UTC.
+The external offset correction recovered 19 distinct preliminary matches
+for 493 through window 76. One timeout remains unresolved after the longer
+retry. Euler-Opt remains at 5a3f028. Resolver ordering, contribution parity
+and sustained matched scaling remain under review. Production width is
+unchanged.
