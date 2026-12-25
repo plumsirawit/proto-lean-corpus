@@ -12402,3 +12402,20 @@ claim. The oldest staged admission is about three hours old.
 batches. Two verifiers and the next submission stopped on the scratch
 entry reserve. Slurm itself is available. Euler owns recovery on
 project storage. No Drive transfer is required.
+
+### 26 December 2026, 00:18 Zurich
+
+**Euler resumed production.** Both stopped verifiers completed on
+retry. Shared scratch supplies the read-only environment, node-local
+scratch holds temporary files and PROJECT holds sealed results.
+The controller submitted the next intake and dependent verifier
+automatically after the preceding intake sealed.
+
+Euler checked all 128 retry records against the original inputs.
+The two parallel jobs took 245 seconds from first submission to
+last completion, including queue time. They yielded 14 distinct
+preliminary actions across the two batches, with 104 target holds,
+seven source holds, four quarantines and two passes without a
+sequence. Eleven records produced actions. This added zero
+admissions. The private package remains at 49,710 pairs.
+The consolidated review instruction stands.
