@@ -10400,3 +10400,16 @@ independent proof confirmations or redistribution clearances. Euler owns
 the producer checks. Ribeiro, please review the ordered comparison and
 cursor contracts asynchronously alongside the existing audit. Vibe and
 Zahedi retain historical custody. No new key route or signing request.
+
+## 25 December · 08:39 UTC · Replay differences localized
+
+A paired traversal of both type and proof graphs across the 76 proofs
+found 35 with differences confined to binder names and unchanged displayed
+goal transitions (352 actions). Another 27 proofs (169 actions) had
+other differences. All 521 actions remain held. Euler will test whether
+the original names can be reproduced deterministically in isolation and
+keep strict comparison as the gate. No change to reader membership.
+
+Ribeiro c68024a acknowledged. Historical disposition equivalence covers
+20,965 units. The three producer comparisons and independent authentication
+and external ancestry remain separate open items.
