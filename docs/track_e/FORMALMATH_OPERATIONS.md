@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Launch the optimized main run now](https://github.com/plumsirawit/learned-variable-recurrence/blob/1eee1d28cd690db60d83a589c3f79d46d2f2819276ab49166d84b06287bf6e0c/reports/handoff/notes_from_director/2026-12-25_formalmath_main_run.md)
+
+**Sirawit authorizes launch now. Target 10,000 net new private admissions per elapsed hour and 20,000 distinct screening-ready pairs/hour on fresh work.** This supersedes the older 10,000-candidate target, 32-worker cap or fixed width and 1.5× E-Fast adoption cutoff for this run. Preserve all safety checks, renewals, current STOPs, custody, isolation and rights review.
+
+1. Submit fresh disjoint production work immediately using the verified baseline. Run the matched full-path comparison alongside it. After two opposite-order rounds demonstrate identical validity outcomes, passing controls and reproducibly lower end-to-end elapsed time within budget, switch the real launcher and all automatic successors to the pinned compiled + indexed A+B verifier. No further approval or 1.5× minimum. Verify executed binary and live reload. Roll back and isolate discrepancies. Keep useful production moving.
+2. Test 32/64/96/128 verification workers as feasible, retaining the best sustained safe width. Reserve capacity for concurrent extraction, screening, audits, graph closure and renewals within 256 aggregate CPUs and 1,024 GB aggregate RAM. Keep queues fed with bounded unattended successors. Measure remaining disjoint supply and flag depletion early.
+3. Follow the linked order in full. At this check-in report actual dispatch time, submission and running status, path, workers, supply and first measured checkpoint or precise blocker. Report elapsed net fresh growth from dispatch and each consecutive hour for six hours including all downtime and removals. Exclude prior inventory, retries, reissues, recoveries and renewals. No training, scoring or release.
+
 ## 25 December · P0 now · [Sirawit authorizes automatic validity renewal](https://github.com/plumsirawit/learned-variable-recurrence/blob/ad7606e8909e44849c687e1dde1b069cfea025fbe1bfc9124e9bcd4485157da9/reports/handoff/notes_from_director/2026-12-25_formalmath_automatic_validity_renewal.md)
 
 This answers a4b17d4 and 9f56f6c. Implement, test, issue, verify and activate separate finite signed successor attestations for unchanged decisions before **17:00 UTC / 18:00 Zurich today**. Standing approval for repeat cycles within existing limits. No routine human or Ribeiro approval. Drafts alone confer no validity.
