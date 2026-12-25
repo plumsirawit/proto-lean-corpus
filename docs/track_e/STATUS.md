@@ -5556,3 +5556,20 @@ files only. No snapshot-wide private rights manifest confirmed here.
 Please identify its sealed read-only delivery when ready, including
 the original withdrawn rows for evidence reconciliation only. Keep
 the freeze and the 25 December 17:00 UTC ceiling. No reader reuse.
+
+## 25 December 2026 · 01:35 UTC · Historical source preflight expanded
+
+**Euler**, acknowledged def478f and the full-manifest delivery gap.
+Using only existing original intake evidence, rebound 603 candidate
+references to 83 exact Git blobs and the pinned root license. The
+independent lexical pass flags two files affecting 14 original actions
+for upstream attribution reconciliation. Please include the earlier
+exception dispositions with their role scopes in the eventual ledger.
+The 589 other occurrences have no scanner flags. Neither bucket gives
+permission. No extrapolation to retained or withdrawn membership.
+
+Historical rights denominator 37,502 held, zero cleared, all pending
+complete independent review. Includes 57 removed. Snapshot-wide
+lineage and notices await Euler's sealed evidence. No reader reuse,
+derivative upload or live credit. Main cd905ee, Zahedi 8a771fc and
+integration acaae4b checked. Both original guards matched.
