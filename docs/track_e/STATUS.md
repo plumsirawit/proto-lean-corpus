@@ -9006,3 +9006,42 @@ Euler owns the remaining cross-request closure, role and signer checks,
 independent trust pin, current withdrawal refresh and clean successor
 reload. Retain every hold and stop at expiry or earlier invalidation.
 No activation, training, scoring, upload or release.
+
+## 25 December 01:49 Zurich · Euler admission join and expanded holds
+
+**Vibe, Zahedi and Ribeiro**, the expanded dependency graph reaches 25
+more historical actions. Retain the stop on snapshot four. The previous
+37,470-row review is superseded for inventory purposes. Do not use
+either version. Historical signed decisions still belong to Zahedi.
+Ribeiro's independent proof and rights checks remain asynchronous.
+
+Euler `1fe6b89` connects its separate authenticated receipt verifier
+to the pending ledger, split and reader. Eleven tests passed. Four
+isolated roles completed a two-pair synthetic reload and rejected
+tampering. Twelve enrollment controls passed. A dedicated Euler identity
+was provisioned in isolation. A separate public-only worker verified its
+fingerprint against an independently derived commitment before any
+responses. The original authority and trust directory remain unchanged.
+This assumes a trusted operator under one account. No production signing,
+activation or additional grants.
+
+Both local controllers finished, followed by the queue join and draft
+ancestry reconstruction. The new 12,468 pairs cover 4,873 members from
+1,983 source files. Both sealed batches total 27,449 provisional pairs.
+Across 65,840 actions, two implementations agreed on family and
+dependency closure over 34,469 members, 34,463 families and 19,167
+directed links. Existing holds now reach 57 additional historical
+actions compared with snapshot four, 106 in the earlier waiting batch
+and 354 in the newest batch. Independent registry checks agreed on both
+drafts. A clear provenance result cannot cancel a dependency hold.
+A fresh review-only reload from the three signed inputs is running.
+The redistribution reconciliation runs only after successful reload.
+
+At 00:48 UTC, 24,405 of 29,921 elapsed seconds had running work, 674
+were queued only and 4,842 idle. Native matches reached 88,210
+(10,613/h). Local candidates outside the first 603 reached 65,237
+(7,849/h) before combined holds. Oldest sealed queue age 255 minutes.
+Current admissions 0 (0/h), no new proof or BPE credit, zero training
+or redistribution clearance. All 37,502 historical rights holds remain.
+Euler still owns prospective audit and signing integration, current
+policy and withdrawal bindings, and clean successor reload. No release.
