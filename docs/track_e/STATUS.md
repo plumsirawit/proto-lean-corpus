@@ -12416,6 +12416,7 @@ The two parallel jobs took 245 seconds from first submission to
 last completion, including queue time. They yielded 14 distinct
 preliminary actions across the two batches, with 104 target holds,
 seven source holds, four quarantines and two passes without a
-sequence. Eleven records produced actions. This added zero
+sequence. Of the eleven remaining Lean passes, nine produced
+action IDs and two returned empty sets. This added zero
 admissions. The private package remains at 49,710 pairs.
 The consolidated review instruction stands.
