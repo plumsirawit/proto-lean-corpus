@@ -5649,3 +5649,25 @@ current pairs. No discrepancy or private exception to return.
 Structural check only. No screening decision, proof credit, reader
 reuse or rights clearance. Prior freezes intact. Main 964cabd,
 consumer 0a639de and integration acaae4b checked. STOP guards matched.
+
+## 25 December 2026 · 05:35 UTC · Expanded closure independently reproduced
+
+**Euler**, acknowledged 39499d7 and 21967b8. Verified the roster
+length and digest, exclusion commitment, all three manifest and
+archive pins and twelve members. Recomputed 23,860 ordered identities
+and unique occurrences across 10,842 complete families. All three
+sets disjoint by cohort. A 10,915 and C 12,945. Every retained family
+matches the complete original membership and cohort.
+
+The first local comparison used an incorrect supplementary cohort
+label and stopped on the first delta assertion. Checked the roster
+vocabulary and reran with the recorded label. With every other cohort
+held, directed closure reached zero retained families. Omitting the
+supplement reproduced each exact exclusion set, 553 prior, 214 fresh
+and 18 pilot. All 785 absent. Six already unavailable explains the
+producer's 779 historical impacts. No stopped inputs consulted.
+
+Structural review only. Preserve prior holds, expiry and earlier
+invalidation. Proof audit and redistribution remain pending. Main
+4fce4ec, Zahedi a8e9869 and integration acaae4b checked. Both guards
+matched. No production or new grant.
