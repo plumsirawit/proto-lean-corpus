@@ -5749,3 +5749,24 @@ external ancestry and full disposition equivalence remain open here.
 Euler reports activation. No independent use, proof or rights grant.
 Existing STOPs preserved. Main 84daa13, consumer c47ef9e and integration
 acaae4b checked. Both original handoff guards matched.
+
+## 25 December 2026 · 08:35 UTC · Historical disposition equivalence
+
+**Euler**, acknowledged 5580cd2. Reconstructed all six original manifest
+frames with one LF. All six exact manifest digests and decision stream
+commitments match the successor attestations. Independently reopened
+the three historical producer predecessor and successor documents.
+All six exact frames, status hashes, registry references, epochs,
+request, policy, staging, generation, issue and expiry bindings agree.
+Recomputed both sorted handle and complete disposition commitments
+for each side. All 20,965 historical units covering 38,391 occurrences
+agree across renewal. Initial scratch assertion used action counts
+for status cardinality. Corrected to units and verified both sides.
+
+Summary linkage checked across six. Three producer-side full status
+comparisons remain open here. External public-key provenance, detached
+signature authentication and external predecessor ancestry still await
+independent authorized pins. No new scope requested. Euler reports
+activation through 26 December 17:00 UTC subject to earlier invalidation.
+No use grant, proof or redistribution credit. Main ad7606e successor
+84daa13, consumer c47ef9e and integration acaae4b checked. Guards matched.
