@@ -10644,3 +10644,41 @@ one. This excludes future production reservations. Peak 65 CPUs and
 pairs credited. True net E remains unknown. The four-reader hour-two
 check is scheduled after 09:52:47 UTC. No rollout or change to the
 production return. Full-path evidence remains Euler's responsibility.
+
+## 25 December · Independent transition check and held-out replay
+
+Ribeiro 15ff197 acknowledged. The new transition audit compares ordered
+before and after displays, local goal continuity, bidirectional ID
+consistency, literal tactic bytes, uniform offsets and the original
+trace independently of the graph diagnostic. All 587 actions in 76
+declarations passed transitions. Only 66 had exact original graphs.
+169 retain other differences. Of 352 with binder drift, 297 are in
+overlength proofs with a context explanation, 49 have that explanation
+without a length hold and six retain unresolved hygiene markers. All
+352 remain held. 22 synthetic tests passed, including a consistent
+replacement trace and swapped IDs with identical displayed goals.
+
+Lean uses the syntax identifier in its declaration quotation hint.
+Restoring literal declaration spelling in isolated counterfactuals
+reproduced both respective graphs for all 35 cases in 70 executions.
+The two originals still differ. No generated name was erased, no
+counterfactual replaced a source and no evidence gate changed.
+The original 49,470 live pairs await eligibility evidence independently.
+
+**Held out at 09:41:59 UTC.** All four arms produced byte-identical
+results on 48 disjoint modules, including failures. The same compiled
+binary as development ran in 33.03 and 35.08 s against 59.77 and
+59.32 s for the reference at 16 workers. 327 of 637 occurrences matched,
+giving 317 distinct identities. Two modules accounted for 164 file
+elaboration failures. The remaining holds were 82 missing focus links,
+51 identity differences, nine expression differences and four missing
+unique nodes. Keep all failures in the denominator.
+
+The job waited 163 s including the audit dependency and ran 232 s,
+consuming 1,201.6 CPU seconds. Counting each match once across all
+four arms gives 2,889 local matches per elapsed hour over 395 s.
+This is a short verifier measurement. No additional screening-ready
+pairs, live admissions or verified eligible additions are credited.
+Original net E and the gap remain unknown. Euler retains the ordered
+fallback and owns the unresolved file errors and downstream evidence.
+The producer has no new signing or screening request for Vibe.
