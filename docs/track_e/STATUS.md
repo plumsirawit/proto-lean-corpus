@@ -11407,3 +11407,12 @@ production scheduling pending matched target evidence. The synthetic
 contribution runner and benchmark stay separate pending real proof
 attachment and disjoint controls. No experimental deployment. Ribeiro's
 independent prefix and multiple-origin checks remain open.
+
+### 25 December · Private screening response verified
+
+The owner authorized one response to the existing two-action request.
+The isolated signer completed once in 44 seconds. Independent verification
+confirmed the signature, original audit binding, current withdrawal status
+and one unheld family covering both actions. The signing block is resolved.
+Euler retains the existing receipt for cumulative impact, split and
+admission checks. No new admission, activation or use.
