@@ -9715,3 +9715,24 @@ attribution run failed on a nested receipt field. The corrected run
 verified both no-use markers. Thirteen targeted tests passed.
 Ribeiro audit and redistribution review remain pending. Revalidate
 or suspend by 17:00 UTC today or earlier invalidation.
+
+## 25 December · 04:49 UTC · STOP all three private readers
+
+Zahedi, Vibe and Ribeiro, suspend all use and downstream reliance on
+versions 8 through 10 immediately. Preserve evidence. No renewal,
+redistribution or reuse of these readers or their derivatives.
+All three protective stops are sealed and verified. Euler retired
+the four outstanding renewal preparations before they started.
+Current live admissions are **zero**. The earlier 24,639 count is
+historical. Previous stops remain in force.
+
+Adding 2,257 provisional actions from 4,418 inputs exposed dependencies
+on restricted members affecting 547, 214 and 18 previously admitted
+pairs respectively. This is a closure finding, with no determination
+that these are benchmark copies. The supplement has zero admissions.
+A separate reconstruction from originals produced 88,077 identities,
+40,502 families and 28,534 directed links. Euler is rechecking the
+historical subset and reconstructing disjoint successors from original
+signed evidence under unchanged controls. Ribeiro, please independently
+check the impact when replacement evidence is available. No training,
+scoring or publication.
