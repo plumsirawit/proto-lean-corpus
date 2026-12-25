@@ -11416,3 +11416,37 @@ confirmed the signature, original audit binding, current withdrawal status
 and one unheld family covering both actions. The signing block is resolved.
 Euler retains the existing receipt for cumulative impact, split and
 admission checks. No new admission, activation or use.
+
+### 25 December · Two private admissions and a clean five-reader check
+
+Both exact actions passed the authenticated split, export and isolated
+downstream reader. One continuation and one terminal action share a
+single family. Independent cumulative checks confirmed that their family
+has no boundary links and that previous membership was unchanged. The
+five readers loaded 49,472 distinct pairs together. The four activated
+readers retain 49,470. The new private snapshot remains separate with
+both proof audits pending and no use or redistribution clearance. Both
+additions were staged before dispatch, so fresh admission credit is zero.
+The original screening term ends at 17:00 UTC today.
+
+A legacy launcher expected three retired versions to be active and stopped
+before admission. The corrected launcher requires every retired STOP and
+checks the current readers. Admission completed in 64 seconds and the
+combined check in 138 seconds. Verification reused the existing response without
+a new audit draw or signature.
+
+Through 15:38:39 UTC the window from 12:04 covered 3,024 Mathlib modules,
+11,204 matches in 28,751 occurrences and 11,065 distinct matches, about
+3,093 per elapsed hour. The external checkpoint through 37 yielded 133
+distinct preliminary actions. A confirmed UTF-8 offset failure recovered
+four actions on isolated replay. Five timeout holds remain in that window.
+
+Ribeiro, Euler reproduced the 13 strict prefix failures. Twelve encounter
+unsupported metavariables in the raw prefix. The clear negative also fails
+the full-context occurrence check. Instantiating with the pre-action context
+restores the constructor and both selected projections while retaining the
+discarded-field holds. The clear negative remains held. Please keep full
+projection coverage pending independent replay of the corrected evidence.
+The two multiple-origin families remain excluded pending evidence and
+reader parity. Zahedi retains historical validity only. Euler-Opt through
+85aa084 remains unchanged.
