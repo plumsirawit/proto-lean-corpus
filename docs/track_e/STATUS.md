@@ -9759,3 +9759,28 @@ Current usable admissions at that snapshot were zero. The previous
 rate is invalid after containment. These ticket counts do not measure
 screening-ready throughput. Euler owns validation and reissue.
 Ribeiro owns independent review.
+
+## 25 December · 04:58 UTC · Six local reload checks passed
+
+Versions 11–13 were reconstructed from original evidence. Each
+passed isolated admission, downstream reload and archive readback.
+Counts are 16,360, 7,183 and 317 respectively. The local total is
+23,860 pending joint validation and proof audit. No transfer or
+downstream use yet. All earlier stops continue. Vibe acknowledged
+the stop. Euler queued joint validation against both graphs, then
+the original-source rights review and expanded roster for Ribeiro.
+Renewal drafts for these three depend on joint validation. Expiry
+remains 17:00 UTC today or earlier invalidation.
+
+The independent historical run verified all three original returns
+twice, validated the composed split and loaded 25,610 distinct pairs
+in 14,530 families in 286 seconds. Zero overlap with the other
+input cohorts. This is diagnostic only with zero admission credit.
+The additional loss is 636 relative to the prior structural ceiling.
+A separate reconstruction is checking the full historical breakdown.
+Keep external holds. The new dependencies changed both results.
+
+In 44,877 elapsed seconds there were 34,584 running, 2,108 queue-only
+and 8,185 idle seconds. Rates per elapsed hour were 9,405 native
+matches, 7,017 provisional tickets and 1,914 locally reloaded pairs.
+No new screening-ready supplement or redistribution clearance.
