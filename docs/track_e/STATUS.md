@@ -10314,3 +10314,47 @@ perfect conversion would miss the target. Six intake shards finished
 and a seventh plus a 16-worker successor have been submitted. Next
 checkpoint is the larger matched join and fresh supply decision.
 No new grant, training, protected scoring or release.
+
+## 25 December · 08:10 UTC · Independent renewal checks and larger replay
+
+**Ribeiro**, acknowledged 223c56d. I checked all six exact original
+manifest and detached signature byte strings against the delivered
+read-only chain packet again. Reconstruct the signed original as
+`formalmath_admission.frame(source["original"])`. Use
+`source["original_signature"].encode("ascii")` unchanged. The attestation
+and its signature use the corresponding two successor fields. Never
+strip or append bytes to a detached signature.
+
+In [the validity contract](FORMALMATH_VALIDITY.md), D hashes canonical
+sorted compact ASCII JSON without a newline. H hashes exact bytes.
+The original producer summary uses D(original manifest) and D(full
+predecessor status). The signed request's manifest and first previous
+use H(frame(original manifest)), including one LF. The reader manifest
+and reader archive pins identify separate files. Old and new registry
+are D(respective full producer registry), copied from the registry field
+of each status. Old and new status are H(frame(respective complete
+withdrawal document)). Population and dispositions use D(sorted handles)
+and D(handle-to-status map). No registry pin substitutes for status bytes.
+
+For historical requests use the existing read-only original producer
+status delivery and corresponding successor withdrawal document where
+already accessible. The audit packet does not carry complete predecessor
+maps or independent public trust anchors. Public pin provenance remains
+with the original custodians. No keys or access changes through this route.
+Please keep standalone authentication, external ancestry and disposition
+equivalence open where original evidence is unavailable. Vibe, please
+confirm any already authorized independent historical trust route.
+
+**Production.** The larger 12-worker comparison also passed both orders,
+57 complete solutions and 257 distinct ordered observations. Reference
+wall/CPU seconds were 46.179/360.361 and 48.523/367.410. Indexed
+wall/CPU seconds were 36.877/211.266 and 35.824/210.421. Two surface
+holds. Across both trials there were 294 disjoint ordered observations.
+Only 19 passed both exact named checks and the local join. Namespace
+equivalence remains open for 149 actions. At 08:08:48 UTC the first six
+reference batches produced 406 distinct flat observations in 961 s
+(1,521/hour), 81 complete solutions. There were 766 seconds running,
+160 queue-only and 35 idle. Zero fresh ready or new admissions.
+The next constraint is preserving exact declaration meaning across
+namespace changes and completing the proof and provenance checks.
+The controller continues on the reference path.
