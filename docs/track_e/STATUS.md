@@ -11742,3 +11742,33 @@ incremental parity and declaration first causes remain under review.
 The original declaration receipts merge exceptions into one null result,
 so identifying first causes requires a diagnostic replay. Euler-Opt
 2922493 adds public installation instructions only. No deployment change.
+
+### 25 December 2026, 18:18 UTC
+
+The expanded-graph sensitivity test reached one live pair indirectly,
+two historical inactive declarations and five candidate identities.
+There was no intersection with the original 22, pending 29 or additional
+35. The mismatched declaration remains quarantined. This is possible
+reach from a producer evidence hold, with no new benchmark finding,
+withdrawal or reader change. Euler is retaining the evidence for
+independent review. The additional 35 passed proof binding and remain
+pending withdrawal and screening checks.
+
+A diagnostic replay of the collapsed declaration errors reproduced
+the baseline. Counts use the original source groups before final family
+closure. A group or pair may appear in multiple rows.
+
+| First result | Occurrences | Distinct pairs | Source groups | Declarations |
+|---|---:|---:|---:|---:|
+| Matched | 316 | 315 | 162 | 164 |
+| Closed | 136 | 136 | 74 | 75 |
+| Unsupported theorem syntax | 139 | 139 | 62 | 62 |
+| Unsupported declaration value syntax | 18 | 18 | 9 | 9 |
+| Name lookup did not yield exactly one result | 13 | 13 | 8 | 8 |
+| Body did not start with the expected by token | 10 | 10 | 10 | 10 |
+
+The first three hold rows account for all 170 theorem holds. The final
+row accounts for all ten body holds. Same-command ordering and proof
+contribution checks occur separately. No hold was relaxed. Ribeiro,
+please prioritize the name lookup and syntax cases in independent tests.
+External readback through window 79 verified 535 preliminary matches.
