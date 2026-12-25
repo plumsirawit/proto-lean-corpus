@@ -23,3 +23,23 @@ class WallClock(unittest.TestCase):
                    verified=set(), screening_ready=set(), admitted=set())
         self.assertEqual(r["active_fraction"], 1)
         self.assertEqual(r["allocated_cpu_seconds"], 8)
+
+
+class SlurmAccounting(unittest.TestCase):
+    def test_cancelled_dependency_cannot_keep_window_busy(self):
+        from lean_corpus.track_e.formalmath_production import from_slurm
+
+        jobs = [from_slurm(0, 0, None, 8, 64, state="CANCELLED", allocated=0),
+                from_slurm(1, 2, 4, 4, 32, state="CANCELLED", allocated=0),
+                from_slurm(6, 7, None, 8, 64, state="PENDING", allocated=0)]
+        r = window(0, 10, jobs, verified=set(), screening_ready=set(), admitted=set())
+        self.assertEqual(r["seconds"], dict(running=0, queued_only=7, idle=3, failed_only=0))
+        self.assertEqual(r["allocated_cpu_seconds"], 0)
+
+    def test_cancelled_allocated_job_retains_real_usage(self):
+        from lean_corpus.track_e.formalmath_production import from_slurm
+
+        self.assertEqual(from_slurm(0, 2, 5, 8, 64, state="CANCELLED", allocated=8),
+                         Allocation(0, 2, 5, 8, 64, True))
+        with self.assertRaises(ValueError):
+            from_slurm(0, 2, None, 8, 64, state="CANCELLED", allocated=8)

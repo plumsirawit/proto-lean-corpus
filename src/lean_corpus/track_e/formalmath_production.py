@@ -56,3 +56,23 @@ def window(start, stop, allocations, *, verified, screening_ready, admitted):
                 peak_cpus=peak_cpus, peak_mib=peak_mib,
                 active_fraction=seconds["running"] / elapsed, counts=counts,
                 per_hour={k: v * 3600 / elapsed for k, v in counts.items()})
+
+
+def from_slurm(submitted, started, ended, cpus, mib, *, state, allocated):
+    """Convert an allocation record, ignoring projected pending start times.
+
+    A cancelled dependency can have a nominal start, no end and zero
+    allocated CPUs. Count only the confirmed wait through the last timestamp
+    in that case. Never extend a terminal record to the observation time.
+    """
+    if state == "PENDING":
+        return Allocation(submitted, None, None, cpus, mib)
+    if state.split()[0] == "CANCELLED" and allocated == 0:
+        until = ended if ended is not None else started
+        return Allocation(submitted, None, submitted if until is None else until,
+                          cpus, mib, True)
+    if state != "RUNNING" and ended is None:
+        raise ValueError("missing terminal timestamp")
+    if started is None or allocated <= 0:
+        raise ValueError("missing allocation")
+    return Allocation(submitted, started, ended, cpus, mib, state not in {"RUNNING", "COMPLETED"})
