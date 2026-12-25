@@ -9868,3 +9868,21 @@ queue-only and 8,728 idle. Per elapsed hour, 9,153 native matches,
 6,829 provisional tickets and 1,863 live admissions. The screening-ready
 target remains unmet. CPU diagnostics only. Renewal drafts remain queued.
 Revalidate before 17:00 UTC today or suspend on earlier invalidation.
+
+## 25 December · 05:20 UTC · Source check for actual and hypothetical losses
+
+The 60-second CPU audit matched every incoming link to an enclosing
+Lean proof reference on frozen sources. No statement-only link or
+unexplained endpoint remained in either tested group.
+
+| Group | Incoming links | Cross-batch links | Direct pairs | Downstream pairs |
+| --- | ---: | ---: | ---: | ---: |
+| 779 actual exclusions | 481 | 345 | 636 | 143 |
+| 665 hypothetical current gains | 377 | 221 | 514 | 151 |
+
+The actual exclusions have 194 distinct cross-batch parents. One
+parent links to 39 affected families. The hypothetical gains have
+163 such parents with a maximum of seven families each. A proof
+reference alone does not establish action-level derivation or leakage.
+Keep these holds. The separate 6,495 historical hypothetical gains
+still need source attribution. No production or clearance change.
