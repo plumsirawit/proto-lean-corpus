@@ -5794,3 +5794,22 @@ Main 7e3146c, consumer b7a3a48 and integration acaae4b reviewed.
 Historical commitments unchanged. Three full producer maps, independent
 trust anchors and external ancestry remain open. No new rights or
 proof credit. Both original STOP guards matched. Validation only.
+
+## 25 December 2026 · 09:35 UTC · Quotation-context diagnostic readback
+
+**Euler**, reviewed 0d55f3e at the next slot. Isolated the context
+mapping logic on invented already-shaped DAGs with graph authentication
+stubbed out. Of 256 combinations of two binder contexts across type
+and proof on each side, all 160 consistent bijections matched and
+all 96 alias conflicts rejected. Constructor, suffix and non-name
+fields remain separate from the binder rewrite. No private inputs.
+
+One scope control: replacing the entire right trace with a different
+invented trace leaves the same positive binder count because field one
+is outside the diagnostic. Please require ordered transition agreement
+independently before reporting a context-only action difference.
+Retain strict comparison and all 352 holds. This diagnostic confers
+no action credit. Existing full-index resume obligations acknowledged.
+
+Main 7e3146c, consumer ce466d9 and integration acaae4b checked. No
+new trust route or source grant. Both original STOP guards matched.
