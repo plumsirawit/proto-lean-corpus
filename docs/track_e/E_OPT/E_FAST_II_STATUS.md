@@ -998,3 +998,50 @@ Reproduce only in a new dedicated public clone and fresh target root. Verify the
 **Rollback:** no default or production change needs rollback. Preserve receipts, then remove only a dedicated failed target root after review; never alter the default elan root or production caches. The quarantined root must not be reused. Codex Euler should independently validate the target and any subsequent scaling candidate before integration.
 
 Next priority is distinct public modules with the real one-process-per-module dispatch and 48-module barrier versus continuous replenishment at 8/16/32 workers, followed by sustained fixed/proportional loads and shared-32 versus four-pools-of-8 as time allows. Output/hold parity, matched cache/placement, opposite orders, full wall/CPU costs, and clean source states remain mandatory. No additional repeated-input proxy run takes priority over this target work.
+
+## 2026-12-25T23:08:07Z · Midnight continuity and tracked distinct-module ABBA handoff · public proxy only
+
+**Midnight continuity was observed at 2026-12-25T23:00:08Z** with the last bounded arm healthy and no production job controlled. The original absolute stop remains **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier limit. Owner relays `838036484a31f53894d5fc47b70a036ddac8e20e` and `d0a4efb7cf4c3fb513503763a125606908b931df` were fetched and reviewed at the safe point after all pinned jobs finished. They direct preservation of this scaling evidence, output/hold parity reporting, asynchronous handoff without blocking production, and remaining-time work on a reproducible public same-command ordering witness with negative controls. No extension, production access, or resource change is inferred.
+
+### Tracked driver, calibration, and protocol
+
+Implementation commit `80a427bfd43b7d75279f77b7a3e693026dfb0cf0` adds the path-parameterized tracked driver, sbatch, frozen public module manifest, and lightweight controls. Commit `24535af24bc121ddc94ce4be5a3aa5f9dd5739e1` repairs Python 3.10 parsing of nanosecond UTC timestamps after diagnostic job `26183643` failed before replay with 63 CPU-s; that failed job was not automatically retried. Nine local tests pass, and every successful job ran 21 additional in-job controls covering exact ordering, bounded continuous queue, maximum active workers, 48-module barriers and partial batches, GNU time parsing, output drift, fixed windows, queue/slot accounting, manifest rejection, and worker-failure propagation without deadlock.
+
+Repaired calibration job `26183790` at formal HEAD `24535af24bc121ddc94ce4be5a3aa5f9dd5739e1` passed 24/24 replays over 12 calibration modules with exact two-cycle coverage, output parity, clean sources, and 243 CPU-s charge; receipt SHA-256 is `9602e011bbeeb46073817ffad54db7642e53dd292d7e8586ea237c32b6f73e16`. Separate development pre-warm job `26183929` passed 48/48 distinct modules with parity and clean sources, charged 825 CPU-s; receipt SHA-256 is `a0e26e723a063e577f628d6f10f26cf0a22f5f21fa9bd03cd88bd63f1eac4531`. Neither is counted as a formal arm.
+
+The first 32-cycle design diagnostic `26184064` completed all 1,536/1,536 replays with parity and no holds but failed the sustained criterion because execution was only **184.862437 s**: the original 210 s minimum and complete 180 s window were not met. Its 6,864 CPU-s charge remains in the ledger and its receipt SHA-256 is `1288d8512a744330b85254f2ce9ab4f8860dcc40e9b18cc0c592d75ed5537f86`. Rather than weaken the timing threshold to fit the observed speed, the full comparison restarted at the same HEAD with **48 cycles × 48 development modules = 2,304 replays per arm**, preserving the **210 s minimum**, **15 s start**, and **180 s fixed completion window**. No formal arm used the gitignored prototype.
+
+### Formal arms and independent parity checks
+
+Every formal arm below used the same HEAD, manifest SHA-256 `0d2dad66f8158e8baa2d82c1b4e08307048502b9f1f7dad236bbb3602b501e11`, one pool, workers+1 coordinator CPU, 2,048 MiB/CPU, zero GPU, and a fresh active+pending preflight. Width order was 32→16→8; within each width the order was continuous-a/forward → batch48-a/forward → batch48-b/reverse → continuous-b/reverse. Every arm passed **2,304/2,304**, covered exactly 48 modules × 48 cycles, had a complete fixed window, empty holds, within-arm output parity, and clean source repositories before and after. `Full s` is submission through final receipt; `Exec s` is first claim through last finish. Rates are public module-replay proxies, **not net eligible pairs/hour**.
+
+| Arm | Job | Exec s | Full s | Window completions | Proxy/h | Peak MiB | Slurm CPU-s | Receipt SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| formal48-32-continuous-a | 26184403 | 358.684192 | 397.890729 | 1169 | 23380 | 659.613281 | 12408 | `b57af1e5a8d4cd417816ed800303773a0a537247a7e4d4b6f2be7f99d07f8d38` |
+| formal48-32-batch48-a | 26185195 | 459.472930 | 501.173564 | 912 | 18240 | 660.816406 | 15609 | `12c425cee8da56ea09c57d23dab2d7140372f289c12f558502a9dbd1757a8d98` |
+| formal48-32-batch48-b | 26186777 | 503.560669 | 539.136635 | 829 | 16580 | 664.578125 | 17160 | `54db32a1ccdb044f6e24c39b09ab0cf257cb9b73da7686c429ec87faa6ae823a` |
+| formal48-32-continuous-b | 26188218 | 412.838755 | 456.416482 | 1024 | 20480 | 658.492188 | 14223 | `333182d092713749e2ebcf2635f9f463fd6c3b0cc9a6f58d7a8c5810a0af18a7` |
+| formal48-16-continuous-a | 26189156 | 448.991475 | 474.564865 | 1085 | 21700 | 658.917969 | 7922 | `fa760905ee50640d44aa558460b12c8a1c16fa7c0777f303f69d080d49e67f10` |
+| formal48-16-batch48-a | 26190192 | 678.483313 | 706.324236 | 617 | 12340 | 660.343750 | 11832 | `e3b1cc87dcecc88137b3361508f5adabf12b91527a37d7bacd01e3eaaed3a013` |
+| formal48-16-batch48-b | 26191363 | 525.900221 | 553.814069 | 805 | 16100 | 665.570312 | 9231 | `bd371b9081a3dc6aa460b9753ac6bffcd4496aeb8cb779f62c957c92aabd6870` |
+| formal48-16-continuous-b | 26192833 | 424.359268 | 450.320399 | 987 | 19740 | 659.226562 | 7497 | `8b57377bb238e52c7d3ca5a58200fc7e7af4f909eca1e6e85a920267abbdd53d` |
+| formal48-8-continuous-a | 26194398 | 616.997222 | 646.151867 | 665 | 13300 | 664.832031 | 5697 | `5faba4702ec70acbe3876a31220efcd1b4a8d0ca9d13e2102399b327835b28aa` |
+| formal48-8-batch48-a | 26196426 | 804.122458 | 830.570309 | 514 | 10280 | 661.210938 | 7380 | `43b834bc992c89223fd80fc59a7286aa0a2f0575ab6fde2f3aa4b69f9d3b1c0a` |
+| formal48-8-batch48-b | 26198882 | 685.451651 | 722.676618 | 589 | 11780 | 664.992188 | 6318 | `92c027ffbec7b8bc68599ea31888e002e9425736eb55ee25f6e68692e37c4264` |
+| formal48-8-continuous-b | 26200904 | 619.420238 | 656.464817 | 675 | 13500 | 660.742188 | 5823 | `b85f17232f719b00c0c57911d45b1933c69f2d967fb7a19ad1a0e8ce91ce8559` |
+
+Post-hoc analyzer commit `b8ba417474f0f4cc84273d7a84a610acb24b5782` independently checked exact index and cycle/module coverage, per-module `(olean, ilean, stdout, stderr, returncode, passed)` tuples within every arm and across all 12 arms, fixed-window arithmetic, clean status, and the impossibility of converting these proxies to eligible throughput. All checks passed; **cross-arm output and hold parity is exact**, with zero holds in every arm. Analyzer SHA-256 is `483d49d3ea8f75e927b4599587afaaee065f8e3be499f15ac0a83d0abf0a66f6`; aggregate analysis SHA-256 is `1fafa6455991e981185008651ce6fd47e413f3df03c927aa9fd2c2eac0dd11fb`.
+
+### ABBA result, drift, accounting, and limitations
+
+| Workers | Continuous ABBA mean proxy/h | Batch48 ABBA mean proxy/h | Continuous/batch | Continuous reverse drift | Batch reverse drift |
+|---:|---:|---:|---:|---:|---:|
+| 32 | 21930 | 17410 | 1.2596× | −12.4038% | −9.1009% |
+| 16 | 20720 | 14220 | 1.4571× | −9.0323% | +30.4700% |
+| 8 | 13400 | 11030 | 1.2149× | +1.5038% | +14.5914% |
+
+Continuous dispatch won each ABBA-mean comparison, but opposite-order variation is large and changes direction across widths. Continuous ABBA-mean Rp/R8 is **1.5463 at 16** and **1.6366 at 32**, far below ideal 2 and 4. These results therefore **withhold automatic promotion** and do not establish a production speedup. They are sustained distinct-public-module replay evidence only: `distinct_verified_matches=0`, `net_eligible_pairs=0`, and `production_rate=null` throughout. The 3,000 and 10,000 **net eligible** pairs/hour objectives remain unmeasured.
+
+The 12 formal arms charged **121,100 Slurm batch CPU-s**. Including the earlier reconciled 210,013 CPU-s, timestamp diagnostic 63, calibration 243, pre-warm 825, and 32-cycle design diagnostic 6,864, the current total is **339,108 Slurm batch CPU-s**. `sacct -X CPUTimeRaw` is aggregate batch CPU time and was not multiplied by allocation width; `extern` was not added. Local controls, public downloads, and model cost are unmetered. Every submission stayed within the accepted Euler-Opt 64-CPU/244,140-MiB, production 192-CPU/732,421-MiB, and combined 256-CPU/1,048,576-MiB partitions; no reservation was present.
+
+The disjoint 18-module holdout and six reserve modules remain unreplayed and unchanged. Shared-32 versus four-pools-of-8 and further proportional/weak scaling remain unimplemented/unrun. Codex Euler retains production adoption, resolver ordering/role parity, exact versus `alpha_verified`, rights/F2/screening, admission, authenticated reload, deployment, rollback, and net-eligible validation. Next remaining-time action is the owner-requested public same-command ordering witness and negative controls on the installed target, followed by final handoff and stop; neither operator waits for the other.
