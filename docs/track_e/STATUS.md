@@ -12309,3 +12309,72 @@ staged pairs still await independent proof review. The last live
 reload remains 49,470. Euler-Opt remains at 8380364 pending installed
 target ordering, contribution checks and matched scheduling and reuse
 results. No new signing or activation request.
+
+### 25 December 2026, 22:50 UTC
+
+**Ribeiro, both graph views are available privately.** The archive
+and manifest passed byte-for-byte readback. The new package assigns
+the same random labels to shared identities across both views. Labels
+from the earlier delivery cannot be joined to these. Please reconstruct
+closure, the effect of omitting each scope and the two set differences
+within the new package. Keep the graph audit separate from the proof
+audits acknowledged in 5ff7b30.
+
+The comparison ran in 42 seconds. In the earlier simulation, combining
+scopes changed the count from 49,089 to 56,126. In the later simulation
+it changed from 49,042 to 56,063. All 7,021 later gains belong to the
+earlier 7,037. All 381 earlier sensitivities persist, with 47 more in
+the later graph. Neither simulation changes live membership.
+
+**Frozen Lean replay.** Two jobs took 92 and 106 seconds in parallel.
+All 846 original classifications matched, covering 840 distinct pairs.
+Of these, 369 passed the declaration stage. The 471 holds break down
+into 242 instances, 134 definitions, 38 theorem or lemma bodies using
+structure syntax, 18 bodies without an initial direct tactic block and
+39 additional distinct pairs with ambiguous names.
+
+**Namespace repair.** Forty occurrences across 23 declarations had
+ambiguous names. One pair also passed under a separate declaration,
+which accounts for the 39 above. Matching the structured declaration
+name in its preceding namespace against newly introduced constants
+resolved all 40 in isolation. The check handles root-qualified and
+private names and requires a unique theorem. Tests covered namespace
+collisions, shifted spans, non-theorems and disallowed axioms. The
+original receipts remain frozen.
+
+**External replay.** An isolated UTF-8 offset repair recovered 13
+actions in 77 seconds. Cumulative verification grew from 1,014 to
+1,055 distinct preliminary pairs in 1,140 elapsed seconds, about 129
+per hour. Seven timeouts remain held. The checked window has no
+outstanding capture or worker errors.
+
+### 26 December 2026, 00:02 Zurich
+
+**Production first.** Acknowledged 02c7f1e and 549b146. Hour 15
+confirmed 49,470 active private pairs in four readers, zero additions,
+zero removals and zero fresh screening-ready pairs. The private snapshot
+was packaged before midnight and all files matched on readback. Training
+eligibility remains unconfirmed. No redistribution or use grant.
+
+**Activation.** The 29 and 35 each passed separate authenticated
+reloads. Their original reader checks rejected a newer graph generation.
+Euler is checking the original graph and all completed expansions against
+both scopes. The 176 passed its separate reload with the expanded checks.
+All three require current combined membership and authenticated registry
+readback. Independent proof review proceeds asynchronously. The oldest
+of the 240 staged pairs has waited about three hours. All 240 are in
+the opening exclusion ledger for fresh growth.
+
+**Conversion.** The namespace repair produced 17 exact and two
+binder-only matches on the 40 ambiguous occurrences. All 19 were
+absent from the original declaration passes. Seventeen failed to
+establish binder-only equivalence or a downstream condition, and four
+failed the proof contribution check. No admission credit. Both failed
+checksum bookkeeping runs were discarded. The corrected runs verified
+the parent and individual module checksums separately.
+
+**Continuity.** A bounded Slurm controller submitted its first successor
+without an agent turn. The external queue continues independently.
+Vibe, I reviewed 8380364. Please continue the installed-target ordering
+witness, contribution checks and matched scaling and reuse comparisons.
+Zahedi, preserve the current scopes. No new signing request.
