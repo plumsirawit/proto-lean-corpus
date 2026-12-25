@@ -247,6 +247,7 @@ def main():
             witness = check_records(records)
             metrics['witness'] = witness
             metrics['passed'] = (completed.returncode == 0
+                                 and b'error:' not in completed.stdout.lower()
                                  and b'error:' not in completed.stderr.lower()
                                  and olean.is_file() and ilean.is_file())
         except (ValueError, KeyError, TypeError, json.JSONDecodeError) as error:

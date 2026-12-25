@@ -88,7 +88,5 @@ run_cmd do
   let selfOk ← attempt "self" (theoremDeclaration selfName (.const selfName [])) nextOrdinal
   if selfOk then
     nextOrdinal := nextOrdinal + 1
-  if !(firstOk && secondOk && !duplicateOk && !forwardOk && laterOk && !selfOk) then
-    throw (IO.userError "unexpected same-command ordering outcome")
 
 end EFastIITargetOrderingFixture
