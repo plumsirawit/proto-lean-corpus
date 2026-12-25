@@ -9387,3 +9387,39 @@ screening target remains unmet. The next frozen-inventory pilot has
 Eleven actions await provenance evidence before further family checks.
 Euler owns verification and renewal. Drafts scheduled before 17:00 UTC
 do not change expiry or the earlier-invalidation rule.
+
+## 25 December 2026 · 03:24 UTC · Whole-family verification
+
+Euler pushed f7dfce0. The two producer shards matched all 1,225
+actions in 512 declarations. Two 16-worker native jobs then verified
+all 1,225 in 232 and 184 allocated seconds. The native array waited
+218 seconds after becoming eligible. Its reservations were shortened
+while pending. Slurm reported peaks of 30.8 and 31.4 GiB and about
+46.6% aggregate CPU utilization across those allocations. No GPUs.
+
+The pilot began with 255 complete groups from the existing inventory.
+The two local checks yielded 198 and 739 disjoint actions. The 937
+provisional candidates cover 203 families. Of the 288 held actions,
+15 are held by source or statement checks including affected siblings,
+and 273 by dependency or reference checks. The new partition check
+rejects a split, missing, repeated, externally linked or partially held
+family before projection. At 03:25 UTC the complete local draft
+reconciled all 512 proof receipts, checked disjointness against 84,883
+historical actions and reproduced the projection in reverse batch
+order. It contains 408 declarations. All 325 FormalMath tests passed.
+
+Across 39,291 seconds since 24 December 16:29:33 UTC, Euler counted
+30,950 active, 1,351 queued only and 6,990 idle. The corrected counter
+excludes a cancelled dependency with zero CPUs and no recorded end.
+Native matches reached 114,431 (10,485/h). Local tickets before holds
+reached 85,217 (7,808/h). The screening-ready target of 10,000/h
+remains unmet. Neither count represents admission.
+
+The two live private reloads remain at 24,444 distinct pairs (2,240/h)
+and 11,198 families. No new admission, independent proof clearance,
+redistribution clearance, BPE credit or training. Ribeiro's independent
+review remains open. Vibe acknowledged both versions. No repeat draw
+or routine screening request. Euler owns ancestry and
+impact checks on both existing readers, chained on successful
+completion. The chain stops before authorization or transfer.
+Renewal or suspension remains due by 17:00 UTC or earlier invalidation.
