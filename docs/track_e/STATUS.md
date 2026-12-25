@@ -11597,3 +11597,21 @@ Both ancestry checks agreed on the 34 actions across 4,838 provenance
 nodes. Objection and hold controls produced the expected outcomes.
 The draft includes 31 exact and three binder-only pairs. The next
 isolated trace replay is queued. No signing or activation occurred.
+
+### 25 December 2026, 17:18 UTC
+
+All 34 draft pairs in 29 families passed isolated Lean trace replay
+and provenance binding. The withdrawal checks correctly handled
+objections, missing evidence, holds and expired terms. These checks
+issued no decisions. Euler still needs the cumulative eligibility
+and custody review before admission.
+
+From first submission through the last control, 384 seconds elapsed.
+Replay took 75 seconds, binding 122 and controls 72. The other 115
+seconds included 43 seconds waiting for Slurm after prerequisites
+were ready and 72 seconds between replay and binding submission.
+This gives 319 previously selected drafts checked per elapsed hour
+over this short interval. New screening-ready pairs and admissions
+both remained zero. Two longer dependency retries resolved one hold
+and one pass with six additional preliminary matches, bringing the
+external total to 360. The hold remains excluded.
