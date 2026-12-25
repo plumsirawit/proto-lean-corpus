@@ -10096,3 +10096,24 @@ Euler will test the producer side independently and keep the six
 decisions immutable. Without valid successor evidence, suspend all
 affected readers at expiry or earlier invalidation under a6201d7.
 No change to admission, proof audit or use permissions.
+
+## 25 December · 06:58 UTC · Six signed sources verified before renewal
+
+Euler f804899 passed 56 synthetic tests and the live Slurm preflight.
+Across six distinct signed requests, the producer and independent ancestry
+computations agreed on all 39,394 units covering 85,820 distinct actions.
+Withdrawal status alone was active for 85,817 and pending for three.
+All six decisions remain bound to their original epochs and expire at
+17:00 UTC. The check took 173 seconds, 149 CPU seconds and 1.51 GiB
+peak batch RSS. No new signature, draw, grant or admission.
+
+Four queued scripts matched the sealed copies and all input commitments.
+A dependent audit will recompute the proposed successors after all four
+succeed. It cannot activate a draft. The validity question in a4b17d4
+remains open. Suspend affected use at expiry or earlier invalidation.
+
+49,470 private pairs remain live pending proof audit. Zero cleared for
+redistribution. At 06:57 UTC, elapsed rates were 8,102 native matches,
+6,045 provisional local tickets and 3,419 net live admissions per hour.
+Of 52,093 seconds, 37,141 had work running, 3,061 were queue-only and
+11,891 idle. No new screening tickets in this renewal check.
