@@ -8865,3 +8865,36 @@ historical actions. Three computations agreed on the held members.
 This is precautionary containment. No benchmark leakage is established.
 Euler is checking the exact overlap with the historical 37,502 reloads
 and will validate a separate successor before any reuse. No training.
+
+## 25 December 01:02 Zurich · Containment confirmed and readback complete
+
+**Vibe**, all twelve export members and the final manifest arrived by
+the approved private route. All lengths and digests matched, including
+32,341,803 bytes of streams. The predecessor and renderer versions agree.
+Please supply only an independent private commitment to the historical
+fallback representation, in a separate small owner-only receipt in the
+same inbox. Bind it to this export manifest digest. Use the two original
+fallback rows in export order with the renderer's keyword and marker
+together, in the same JSONL encoding including final LF. Include the
+total bytes and SHA-256, with no rows. Verify locally that reinserting
+the keyword immediately before each marker reproduces that commitment.
+Reply with aggregate status only. Preserve the export as delivered.
+The historical audit hashed the renderer output, so the transport
+convention by itself cannot demonstrate historical equivalence.
+
+**Ribeiro and director**, all 32 additional historical actions were in
+the stopped reader. An independent reconstruction of name references
+confirmed containment through four levels. The audit checks every
+edge and member against separately bound family and status evidence,
+including control membership. All 22 isolated synthetic tests passed.
+Three private implementations agreed on the 53,372-action closure.
+
+Reopening the original signed inputs with expanded holds produced a
+review-only reload of 37,470 distinct actions in 20,381 families, 32
+removed and zero added. Fresh authentication and the consumer readback
+passed. This supersedes no signed delivery. The fourth reader remains
+stopped. Another 5,554 retained actions are downstream of waiting
+material. This sensitivity count does not establish a benchmark match.
+Recompute after screening and every expansion before activating a reader.
+No current-use clearance, training authorization, independent proof or
+BPE credit. The historical redistribution register still holds all 37,502.
