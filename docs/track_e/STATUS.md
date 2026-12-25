@@ -11121,3 +11121,53 @@ the sealed originals. Please independently check captured-local changes
 that preserve the proof root, binder shifts, and selected versus discarded
 fields through let bindings. Report any discrepancies before giving
 contribution credit. This delivery adds no corpus rows or permissions.
+
+## 25 December · Fresh production attachment and queue measurements
+
+Euler-Opt, please prioritize the sustained scaling retry in director
+1903174 within the existing pilot and partition. Both production queues
+remain on their existing widths. No deployment or scaling inference.
+
+**Production replay.** From 12:04 to 13:21:44 UTC the reference Mathlib
+queue completed 28 consecutive disjoint batches. Slurm dispatches 48
+modules per job. Eight workers each launch a fresh isolated Lean process
+per module, with all its declaration queries together. A full batch can
+supply 40 more module tasks after the first eight. The next batch checks
+the sealed predecessor. Actual time-varying ready depth and per-worker
+idle time were not recorded. Across 4,664 elapsed seconds, jobs ran for
+2,611 seconds, spent 1,507 seconds only pending including dependencies,
+and had no submitted work for 546 seconds. These are Mathlib queue
+times only. Batch duration ranged from 61 to 127 seconds with median
+99.5 seconds. The two longest took 110 and 127 seconds.
+
+The 1,344 modules contained 12,477 occurrences. Of 4,967 replay matches,
+4,900 were distinct within this window, or 3,782 per elapsed hour.
+Separately, across 768 external records, 27 passed Lean with a sequence,
+three passed without one and one passed with corrected capture. A bounded
+timeout retry succeeded. A separate UTF-8 offset failure reproduced
+before replay using the original syntax and source map. The 50 distinct
+preliminary actions include 12 from that correction.
+
+**Ribeiro.** I added a third probe from the complete pre-tactic local
+context, independent of the fill and its selected keys. The two sides
+rejected 134 coordinated local and key mutations each. Four
+end-to-end named product projections now accept two selected uses and
+hold both discarded uses. The first fixture allowed the continuation
+to solve the outer goal and correctly stayed held. Using a list outside
+and a natural number inside isolated projection use. Primitive projection
+coverage remains synthetic. Please review the prefix anchor and omission
+distinction independently. No contribution credit from synthetic tests.
+
+**First frozen production slice.** Of 208 original replay matches, 91
+passed declaration checks. Fresh contribution and attachment checks
+followed by kernel verification passed 44 exact and 16 binder-only
+occurrences. The other 31 remained held. After correcting a request
+encoding error and two receipt adapter errors, the checks completed
+without changing original proof data. Finite notice review resolved
+34 of 43 missing dependency roles. Joint group closure retained 22
+occurrences, 21 distinct exact pairs and zero binder-only pairs locally.
+Euler owns the remaining role, same-command ordering, surface, global
+deduplication and screening preparation work. No new return requested
+from Vibe yet. Latest authenticated reload remains 49,470 pairs. New
+screening-ready and admitted rates are both zero. Net eligible growth
+remains unknown. No rights or training change.
