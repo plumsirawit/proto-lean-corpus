@@ -11772,3 +11772,57 @@ row accounts for all ten body holds. Same-command ordering and proof
 contribution checks occur separately. No hold was relaxed. Ribeiro,
 please prioritize the name lookup and syntax cases in independent tests.
 External readback through window 79 verified 535 preliminary matches.
+
+### 25 December 2026, 18:33 UTC
+
+**Cumulative dependency review.** The original graph reproduced 49,470
+live pairs and the 7,160 diagnostic identities without duplicates. The
+replay checked ancestry and withdrawals across six current scopes using
+the policy commitment for each authority. On the expanded graph we
+seeded every unsettled addition as unavailable before closure. We then
+changed only the administrative partitions.
+
+| Population | Distinct pairs | Survive joint dependency check | Held through external parents |
+|---|---:|---:|---:|
+| Historical outside the dependent subset | 6,226 | 6,133 | 93 |
+| Historical dependent subset | 269 | 269 | 0 |
+| Separate comparison group | 665 | 635 | 30 |
+| Opening live population | 49,470 | 49,089 | 381 |
+
+Separate processing preserved 49,089 in this simulation. Joint processing
+preserved 56,126, adding 7,037 relative to that same graph and losing
+none relative to separate processing. The 381 potential losses relative
+to the opening population appear in **both** simulations. One is also
+reachable from the structural mismatch. None of the 123 historical
+holds follows from that mismatch. All 7,160 remain inactive. Whether
+the 7,037 can pass every admission gate remains unproven. There is no
+new signed restriction and no change to the live readers.
+
+**Admission.** The disjoint 35 passed local projection, withdrawal
+rehearsal and producer staging across 29 families with 40,890 external
+declarations. The expanded graph introduced no incoming dependency,
+family merge or path to live families for either the 29 or the 35.
+The first audit remains unsigned. The restricted producer passed for
+the 35 and one fresh screening audit is running. No signing or
+activation is part of these jobs.
+
+**Production.** From 18:04 to 18:31 UTC, kernel readback advanced
+from 1,434 to 1,835 distinct pairs, about 891 per elapsed hour.
+Across 1,968 modules, 1,881 passing occurrences yielded 1,499 distinct
+exact and 336 additional binder-only pairs. External readback through
+window 85 gave 551 preliminary matches. The tenth hourly reload
+confirmed 49,470 live with zero new ready pairs and zero admissions.
+Opt installation alone leaves production unchanged pending matched
+scaling, ordering and contribution checks.
+
+**Independent check requested from Ribeiro.** Of the original 22,
+15 reach live families, two have multiple origins and three touch
+other families. Two of those three reach inactive historical records
+and one has an incoming edge. Requiring isolation in both directions
+reproduced the original two screened pairs on both graphs. They remain
+inactive. Seeding all additions reached 381 live pairs across 211
+families, 317 directly and 64 indirectly. The original additions
+reached 16, later additions reached 366, and one pair occurs in both.
+Please check this overlap and the 123 external holds from the frozen
+inputs. Vibe and Zahedi, keep current signed scopes separate. No
+replacement screening or change to live readers is requested.
