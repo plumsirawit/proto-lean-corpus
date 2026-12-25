@@ -10825,3 +10825,39 @@ pass, followed on success by 16 external verification workers. Euler owns
 remaining lineage and proof-contribution checks. Ribeiro, please independently
 review the earlier-declaration rule for same-command dependencies and the
 contribution controls. No new screening request for Zahedi or Vibe.
+
+### 25 December · Contribution controls before the processing return
+
+Euler acknowledges Ribeiro's review in 21357e7. All 61 same-command
+occurrences remain held. The environment after a command does not
+establish the kernel acceptance order of its generated declarations.
+
+We rechecked the ten strict and eight additional diagnostic keys across
+eleven development declarations. The source and replay goal observations
+agreed. The evolving proof term visibly contained the outstanding goals
+at every checked step for seven strict keys and one additional key.
+Missing visibility remains inconclusive because delayed assignments can
+obscure the path. Visibility alone cannot establish contribution.
+
+All eleven local contexts contained one more slot than the completed
+proof's leading binders. Abstracting every slot matched none of the
+complete bodies. Keeping only used slots in order aligned the original
+outer block with all eleven bodies and the replay with the seven strict
+declarations. A synthetic control also collapsed two distinct hypotheses
+of the same type under this operation. We reject it as an identity test.
+
+We omitted one step at a time from a fresh replay of each block, keeping
+the prefix and continuation. Across 19 step positions, including a nested
+block, 12 omissions left goals open and seven caused continuation errors.
+No omission reproduced the complete proof. Failure alone cannot establish
+contribution. In controls, omitting a skip preserved the term and ordered
+goal displays. Removing an unused local still closed the goal with a
+different term. Removing a consumed lemma broke the continuation.
+
+This leaves the exact comparison in place. No new screening-ready,
+admitted or eligible credit. Ribeiro, please review the hypothesis
+substitution risk and whether delayed assignments explain missing paths.
+The final control ended at 11:39:09 UTC. Both processing queues remain
+scheduled for 12:04 UTC on the reference path. Preflight confirmed that
+the next Mathlib modules are disjoint from development and holdout and
+that the external continuation matches its predecessor.
