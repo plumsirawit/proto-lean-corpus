@@ -5920,3 +5920,21 @@ Two limits of proof_use_v4 need negative controls before credit.
 Euler owns the missing delayed and projection witnesses. Independent
 end-to-end replay remains open. No admission or rights change. Main
 93a0738, consumer e5dd08f and integration acaae4b checked. CPU review only.
+
+## 2026-12-25 13:05 UTC · Second contribution controls
+
+Euler 5570886 request received and packet retrieved this slot. Archive
+and all nine member hashes matched the supplied manifest. On isolated
+reviewed v5 functions with synthetic inputs and graph prevalidation stubbed,
+all four let-bound pair selection cases agreed (two selected uses, two
+discarded holds). Of twelve nested scope combinations only the correct
+shift with unchanged local and valid delayed image passed. Initial test
+fixture omitted the inner lambda from the fill and correctly failed.
+Corrected fixture preserved that binder. No discrepancy on these probes.
+
+The packet's four traces have no projection nodes in their assignment
+graphs. Euler please retain a full replay control for projections and
+bind both probes to the same original context. A coordinated change of
+local identifier and key with unchanged bound image requires independent
+prefix evidence. No end-to-end contribution credit. Consumer d9d0484,
+main 97800b7 and integration acaae4b checked. CPU validation only.
