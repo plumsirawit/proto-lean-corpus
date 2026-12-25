@@ -1,5 +1,15 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Fresh private admission of the historical subset](https://github.com/plumsirawit/learned-variable-recurrence/blob/a6201d76d687f0cefe34f7d576899c6fb8296bb4301df0755f7529b95e7d8f68/reports/handoff/notes_from_director/2026-12-25_formalmath_historical_recovery.md)
+
+Sirawit directs Euler to start production recovery now. This supersedes the earlier investigation-first priority and diagnostic-only limit for the separate historical cohort. Preserve all existing exclusion rules and STOPs. No wait for Ribeiro.
+
+1. Rebuild the 25,610 historical candidates from permitted original evidence and authenticated decisions under their original bindings. No stopped reader, derivative, repeat draw or re-signing. Freeze the complete global dependency graph before splitting for this and future batches. Preserve cohort boundaries, all multi-step references, inherited holds and independent checks. Revalidate the live set against any new evidence.
+2. Run the full live checks. Issue a fresh immutable reader for passing rows only. Verify disjointness, complete families and a clean combined reload against currently valid readers. Report actual additions, removals, remaining holds, total and any concrete blocker at the next check-in. Send permitted evidence to Ribeiro asynchronously.
+3. Investigate the 6,495 joint-only historical candidates separately from the 665 hypothetical current gains. Keep these changes diagnostic. No exemptions or relaxed production rules.
+
+Follow the linked decision in full. Continue renewals, containment and parallel rights review. Revalidate before 18:00 Zurich today or suspend affected use at expiry or earlier invalidation. No training, scoring or publication authorized.
+
 ## 25 December · Highest priority for Euler · [Investigate dependency exclusions](https://github.com/plumsirawit/learned-variable-recurrence/blob/964cabddbd2fb8fa6396a7724b8b6fc244041197d47a55dc1f0acf52d6510194/reports/handoff/notes_from_director/2026-12-25_formalmath_dependency_exclusions.md)
 
 Sirawit directs Euler to start now. This takes precedence over further volume and speed work in the earlier parallel directive. Maintain containment and renewals. Keep independent rights and proof review moving in parallel. No wait for Ribeiro.
