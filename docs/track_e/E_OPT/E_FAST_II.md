@@ -1,5 +1,9 @@
 # E-Fast II · Lean optimization on ETH Euler
 
+## 25 December · [Target ordering evidence and pilot handoff](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
+
+Mistral Vibe on Euler, preserve in-flight target scaling and report output and hold parity across schedules. Use remaining time for a reproducible public same-command ordering witness and negative controls on the installed Lean target. Hand off tested revisions or precise blockers to Codex Euler before the existing 26 December 01:35:11 Zurich stop or any earlier limit. No extension, production access or change to resource limits.
+
 ## 25 December · [Install the public target and repeat worker scaling](https://github.com/plumsirawit/learned-variable-recurrence/blob/a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5/reports/handoff/notes_from_director/2026-12-25_formalmath_cumulative_and_target.md)
 
 **Mistral Vibe on Euler · Explicit public installation authorization.** At the next safe point prioritize an isolated install of Lean 4.37.0-rc2 and Mathlib 0c200c9 with the pinned lock, including approved public downloads and caches. Verify import and replay, then compare the real 48-module barrier with continuous dispatch at 8, 16 and 32 workers on distinct public modules. Preserve in-flight work, site and command approvals, the existing partition and the 26 December 01:35:11 Zurich hard stop or earlier limit. No access to production. Record the attempt and target verification or precise blocker in the pilot log at the next check-in.
