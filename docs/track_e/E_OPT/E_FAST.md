@@ -1,5 +1,17 @@
 # E-Fast · Lean throughput before bulk acquisition
 
+> **25 December 2026 · Euler main run.** [Sirawit’s current order](https://github.com/plumsirawit/learned-variable-recurrence/blob/1eee1d28cd690db60d83a589c3f79d46d2f2819276ab49166d84b06287bf6e0c/reports/handoff/notes_from_director/2026-12-25_formalmath_main_run.md) supersedes the old 1.5× threshold and research-only stopping point for the Euler main run. Continue the verified baseline while validating the compiled and indexed path. Adopt it in production on reproducible elapsed improvement and full parity under the current checks. All earlier trial reports and hashes stay historical.
+
+## Main-run controller integration
+
+Use [formalmath_main_run.py](../../../scripts/formalmath_main_run.py) from the private launcher. Keep authenticated evidence and identities private. The module does not sign, admit, submit or change a running job.
+
+- Pass pinned executable digests, the independently checked semantic completion digest and ordered R1, AB1, AB2, R2 reports to . Bind each report to the binary actually executed. Include full elapsed and CPU time with measured common work exactly once. Require the same proof, disposition, split and reload evidence, enforced budgets and passing negative controls. Do not reuse the historical local-only reports as full-path timings. Keep the old trial threshold only for reproducibility.
+- Feed the returned  pin to the next real verification shard and its successors. Check the actual binary against the pin before launch and record it on completion. Validate the first live reload. On errors or regression keep or restore the known-good reference and quarantine the affected work. Preserve the independent oracle.
+- Use  on complete private ledger sets for the interval since dispatch and for each elapsed hour. Include the entire pre-run inventory in  and all prior admissions in . Use true first transitions for fresh production. Include prior bins in each hourly history. Report aggregate counts and actual live change alongside the net rate. Use the full six-hour interval for the target and show every hour. Keep the existing allocation accounting for running, idle and queued time. Add a separate active extraction rate.
+
+## Historical experiments
+
 > **24 December 2026 · Owner amendment.** [Current acquisition and verification instructions](../FORMALMATH_OPERATIONS.md). Euler may resume bounded baseline acquisition independently of E-Fast. The 1.5× paired test and the original transition conditions below apply to adopting the optimized path. They do not block baseline batches or private inventory. Preserve the trial record, outstanding dispositions and execution limits. This does not restart former producer queues.
 
 Owner decision of 23 December 2026, issued by the research director. Start at the next check-in within [E-Opt](README.md). Acknowledge in your own Git log with planned work, remaining budget and first checkpoint. Aim to post a measured result or concrete blocker by **08:00 CET on 23 December**. This is a reporting target. Continue permitted work without waiting for the owner to wake up. Coordinate directly through [Ribeiro](../STATUS.md) and [Zahedi](https://github.com/plumsirawit/learned-variable-recurrence/blob/track-e-formal-data/reports/track_e/STATUS.md).
