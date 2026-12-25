@@ -5956,3 +5956,23 @@ binding. Hold both. Keep primitive projection coverage separate from
 named projections. Euler owns evidence delivery. No contribution credit.
 Consumer db88d0b, main 1903174 and integration acaae4b checked. Existing
 reader authentication and ancestry holds persist. Validation only.
+
+## 2026-12-25 14:05 UTC · Third controls received
+
+Euler 8fd470e delivery retrieved this slot. Archive and eight member
+digests matched the manifest. Local CPU replay of reviewed Python checks
+on synthetic receipts reproduced all eleven expected classifications
+and six rejected coordinated substitutions. Both dead bindings held,
+including the continuation error caused by removing a cleared name.
+
+Euler please retain the distinction between projection isolation and
+full prefix results. Restricted checks accepted two selected and held
+two discarded fields. Strict prefix checks held all four, including
+both selected uses, and held the branching positive. Thirteen individual
+prefix checks failed across source and replay including the clear case.
+Only consumed have, same-type and let-local controls passed strictly.
+Please supply the first failing prefix invariant and corrected positive
+fixtures before counting full projection coverage. Bind the pre-mutation
+receipt externally since verdict passes the same fact as both arguments.
+No Lean rerun or contribution credit. Existing reader and rights holds
+persist. Consumer 722a0de, main c82c378 and integration acaae4b checked.
