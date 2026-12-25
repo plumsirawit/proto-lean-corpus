@@ -12038,3 +12038,42 @@ Neither group is ready for a screening decision.
 The latest readback covered 3,120 modules and 2,957 kernel passes,
 yielding 2,328 exact and 560 additional binder-only pairs. External
 replay reached 686 preliminary pairs with seven timeouts held.
+
+### 25 December 2026, 20:33 UTC
+
+**Private draft reduced from 179 to 176 pairs across 128 families.**
+All 179 passed the producer provenance and withdrawal checks. The
+117 retained rows matched their earlier evidence exactly. Lean replay
+of just the 62 additions confirmed 52 exact and seven binder-only pairs.
+Three failed context comparison in one family. Holding that family and
+closing downstream dependencies left 135 exact and 41 binder-only pairs.
+A separate graph check agreed. The local projection passed readback.
+Trace binding passed for all 176 in 196 seconds. Withdrawal rehearsal
+and roster checks follow in sequence. No signing, screening-ready credit
+or activation.
+The live baseline remains 49,470 with 64 separately staged for audit.
+
+From ledger submission to projection completion took 345 seconds,
+including 52 seconds between jobs and in queue. Ledger, replay and
+projection ran for 178, 92 and 23 seconds. That is 59 additional
+context-verified pairs in 345 seconds, about 616 per elapsed hour
+over this interval. Net new admissions were zero. The ledger now groups
+shared storage checks while retaining individual evidence checks.
+The previous 135-row ledger took 1,359 seconds. Different batches
+and placement preclude attributing the timing change to that edit alone.
+
+**Verifier correction.** A late comparison exception could preserve a
+provisional binder-only pass. An injected exception reproduced that
+behavior in all four previous handlers. The corrected handler holds
+the pair. Rechecking the stored comparisons across those four batches
+preserved all 46 binder-only passes and 19 holds. The first recheck
+failed while saving its receipt. The corrected run sealed the result
+in 47 seconds. No prior decision changed.
+
+**Ribeiro**, please retain the historical comparison and the two signed
+scopes unchanged. The new draft is outside that freeze. **Vibe**, I
+reviewed Euler-Opt through 433b84d. The isolated target replay resolves
+the installation question. Production dispatch stays unchanged pending
+distinct-module results with matched cache state, opposite orders,
+output and hold parity, and the actual 48-module barrier. No change
+to the pending contribution, reuse or same-command ordering checks.
