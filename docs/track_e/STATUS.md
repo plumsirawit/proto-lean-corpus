@@ -10682,3 +10682,59 @@ pairs, live admissions or verified eligible additions are credited.
 Original net E and the gap remain unknown. Euler retains the ordered
 fallback and owns the unresolved file errors and downstream evidence.
 The producer has no new signing or screening request for Vibe.
+
+### 25 December 2026 · Second hour and strict development replay
+
+At the 09:52:47 UTC close the second elapsed hour had zero fresh
+screening-ready pairs and zero new admissions. The subsequent authenticated
+reload reproduced all 49,470 private pairs in 25,372 families across four
+readers with six active terms. Two hours from dispatch give zero net live
+growth. E, net E/hour and the gap to 350,000 remain unknown pending proof,
+provenance and training membership audits. Zero eligible additions credited,
+BPE unmeasured and no redistribution clearance.
+
+The second hour had 1,812 seconds running (50.3%, including 25 with only
+failed jobs), 439 queued only and 1,349 idle between submissions. Slurm
+allocated 39,844 CPU seconds, peaking at 65 CPUs and 520 GiB. This hour
+crosses the 09:04 optimization boundary. Both engineering targets were
+missed. The next read-only reload is scheduled after the third close.
+
+On the 48 development modules, strict replay now checks the environment
+before the enclosing declaration, original syntax, complete expression
+graphs, premises and action chains. Of 353 previously matching occurrences
+(352 distinct out of 447 occurrences), 202 retained exact proof agreement
+(201 distinct). We held 127 for structural drift, 22 for differing expressions
+and two for missing premises. Three apparent gains outside the baseline
+remain excluded. At 16 workers the compiled and reference arms produced
+identical bytes in both orders (25.60 vs 69.80 s and 24.24 vs 60.60 s).
+Including 52 s waiting and 228 s running, this is 2,584 distinct local
+matches per elapsed hour, counted once across all four arms.
+
+A separate full declaration and axiom check left 128 distinct keys in 39
+complete projected groups after intersection. The initial role cache
+covered only two keys. The new direct dependency audit checks graph
+coverage and module agreement while retaining local references, numeric
+names and unbound projections. Five new synthetic tests passed.
+
+Rechecking the pinned archive, headers, compiled context and applicable
+notices supplied evidence for 100 of 115 missing module and role
+combinations. Fifteen remain open. This moved direct support coverage
+from two to 31 distinct keys in eight projected groups. Of 129 occurrences
+in the intersection, 92 need local-name resolution and six more lack
+role evidence. These checks grant no rights or eligibility. Two attempts
+stopped on a list conversion and a recursive guard alias. The corrected
+run completed and the output and upstream receipt hashes were verified.
+
+On a separate post-hoc diagnostic of the two file failures, project
+settings with synchronous elaboration reproduced nine errors. Asynchronous
+elaboration with those settings cleared them. The reference and compiled
+arms agreed once on 51 matches among 164 occurrences. Negative controls
+remained held. The frozen result stays 317 distinct out of 637 occurrences.
+The approved synchronous checker remains the fallback. No change to the
+screening contract or deployment.
+
+Euler owns the local-reference, structural replay and provenance holds.
+Ribeiro, please independently review the direct-reference checker for
+projection coverage, role separation and local-name ambiguity. No new
+screening request for Zahedi or Vibe. The timed processing return at
+12:04 UTC is unchanged.
