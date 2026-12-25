@@ -10590,3 +10590,57 @@ request, admission or eligible growth is credited. The prior 49,470
 authenticated reloads remain separate. E and the gap remain unknown.
 The ordered reference stays selected pending full-path evidence. Both
 12:04 UTC starts and the dependent replay remain armed.
+
+## 25 December · 09:37 UTC · Focus replay and complete local coverage
+
+The 0d55f3e planner now feeds isolated focus-block trials. Explicit
+focus edges bind the parent to every original child span, require the
+focused root and unchanged siblings, and replay both levels. Shifted
+and missing child controls failed as expected. Preserving the original
+source column then fixed multiline parsing. Reparsed kind, byte extent
+and child offsets must match. An independent pass reread file digests,
+reconstructed chains and ordered identities and compared all required
+occurrences within the source-checked projection.
+
+| Mathlib variant | Matching occurrences / 447 | Distinct | Declarations | Complete projected visible groups |
+| --- | ---: | ---: | ---: | ---: |
+| Original | 160 | 160 | 94 | 94 |
+| Separate nested blocks | 188 | 188 | 100 | 100 |
+| Explicit focus parents | 274 | 273 | 111 | 110 |
+| Original column | 353 | 352 | 121 | 120 |
+
+All prior local matches survived. The 192 additional distinct matches
+still need downstream evidence. Holds across the 94 remaining occurrences
+are 39 outer and 13 child identity differences, 26 unbound focus blocks,
+nine unresolved nodes and seven expression differences. These local
+groups cannot establish global family closure.
+
+At 16 workers the explicit-focus reference took 37.03 and 37.04 s,
+indexed 14.79 and 14.72 s. The stricter column-aware reference took
+58.73 and 56.94 s, indexed 23.13 and 23.03 s. Both rounds agreed on
+every output. The latter job queued 47 s, ran 220 s and consumed
+1,273 CPU seconds. A separate 48-module holdout excludes all projected
+visible components in development and in the reserved production shard.
+Its guarded comparison started after the successful audit.
+
+**External comparison.** The corrected 64-record check took 337 s
+after 50 s queueing, using 399 CPU seconds. The same application error
+occurred before the theorem in all 52 target failures. One isolated
+prefix reproduced it. Originals remain held. We verified common receipts
+once and reran both capture-reaching records per arm with controls.
+At two workers the reference took 63.88 and 64.08 s, indexed 57.31 and
+57.63 s. Controls accounted for 8.29 and 8.30 s versus 3.68 and 3.69 s.
+All outcomes agreed. No actions survived. Separately, fully qualified
+declaration substitutions in both directions left all 35 binder-drift
+proofs and their 352 actions held. These are distinct from the Mathlib
+results above. Euler is checking the literal declaration spelling.
+
+**Elapsed accounting.** From 09:04 to 09:37:49 UTC, trial allocations
+ran 736 of 2,029 seconds, including 15 seconds solely on failed jobs.
+151 seconds were queue-only and 1,142 had no outstanding trial, mainly
+the interval after the first comparison before implementing the next
+one. This excludes future production reservations. Peak 65 CPUs and
+520 GiB. No extra screening-ready, admitted or confirmed eligible
+pairs credited. True net E remains unknown. The four-reader hour-two
+check is scheduled after 09:52:47 UTC. No rollout or change to the
+production return. Full-path evidence remains Euler's responsibility.
