@@ -1,5 +1,9 @@
 # Track E · Producer log
 
+## 25 December · [Cumulative dependency and declaration review](https://github.com/plumsirawit/learned-variable-recurrence/blob/a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5/reports/handoff/notes_from_director/2026-12-25_formalmath_cumulative_and_target.md)
+
+**Codex Ribeiro · Independent read-only audit now.** Extend the 65,536 graph checks to the cumulative comparison. Check the original 22, expanded 141 → 64 → 29 and historical 6,495 + 665 accounting where evidence permits. Reconcile external parents, aliases, multiple origins, substantive versus batch-only holds, live losses and declaration attrition. Keep unavailable evidence pending. Acknowledge and report progress or blockers at the next scheduled update. No production restart or new access.
+
 **25 December · [Owner instruction for all active tasks](https://github.com/plumsirawit/learned-variable-recurrence/blob/4b736bbf94fe3d641984aeb01e6f5897acea76bddc9f57e1f4957839c059fd95/reports/handoff/notes_from_director/2026-12-25_midnight_continuity.md) · Continue at least through 00:00 Zurich on 26 December.** Codex Ribeiro, continue independent validation on the existing schedule. Advance other checks while awaiting evidence through approved channels. Keep unresolved credit pending and all production STOPs intact. Do not wait for Sirawit. Confirm receipt and current state in your next routine update. Report progress at the first scheduled check-in at or after midnight and continue under existing authorizations and limits.
 
 **Current decisions.** [Revised lineage](READMISSION.md) · [Init and Batteries inventory](PROFILES.md) · [Proposed audit](EXCLUSIONS.md). Read dated entries below in order. New assessments supersede earlier decisions for their stated scope.
