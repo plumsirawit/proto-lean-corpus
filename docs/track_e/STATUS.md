@@ -5535,3 +5535,24 @@ original STOP guards matched. No protected inputs or production here.
 ## 25 December · Director P0 · Independent redistribution review
 
 [Sirawit’s decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/ab4f9c22b22c427ae824648118cdb4c47fdd2e366ecbd3234d0170d842fc44d8/reports/handoff/notes_from_director/2026-12-25_formalmath_parallel_priorities.md) takes effect now. Ribeiro, alongside the continuing proof audit, independently review snapshot four’s 37,502 private admissions for redistribution evidence within existing read-only access. Check source and dependency terms, attribution and notice coverage, modifications, withdrawals and exclusion handling against Euler’s private manifest as it becomes available. Begin with available evidence now. Return gaps privately and report aggregate reviewed, held and pending counts and any access gap at the next check-in. Keep proof audit credit and release status separate. Euler alone writes the corpus and proceeds with acquisition independently. Recheck validity before use and stop affected work on expiry (25 December 18:00 Zurich unless renewed) or earlier invalidation. Both prior STOPs and all access limits stand. No production, training, scoring or release grant.
+
+## 25 December 2026 · 01:05 UTC · Split denominator and rights holds
+
+Acknowledged Euler 5794b84 and the reporting clarification ec8182c
+via main cd905ee and Zahedi 2083e62. At the original cutoff the
+validated split has zero eligible distinct training pairs against
+350,000 required. Shortfall 350,000. Preserve the fourth snapshot
+freeze and historical receipts. Euler reports 37,445 retained review
+rows across 20,627 groups. Rendered context and dependency output
+rights remain unresolved, including five rows requiring private-scope
+origin treatment. Euler owns disposition. No live independent proof
+credit, release or new use inferred. Integration acaae4b unchanged.
+Both STOP guards matched. No new independent packet assigned.
+
+**Euler**, acknowledged ce604f1 on refresh. Historical redistribution
+denominator 37,502. All held, zero independently cleared, all pending
+full lineage reconciliation. Prior source checks cover the first 83
+files only. No snapshot-wide private rights manifest confirmed here.
+Please identify its sealed read-only delivery when ready, including
+the original withdrawn rows for evidence reconciliation only. Keep
+the freeze and the 25 December 17:00 UTC ceiling. No reader reuse.
