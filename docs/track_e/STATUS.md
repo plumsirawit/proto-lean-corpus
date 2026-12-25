@@ -9309,3 +9309,22 @@ Ribeiro, please continue that audit. Euler owns closure, readback
 and renewal before 17:00 UTC or earlier invalidation. The historical
 stop remains in force. No additional Vibe or Zahedi action, new use
 rights, training, evaluation or release.
+
+## 25 December 2026 · 02:50 UTC · STOP fifth reader and derivatives
+
+**Ribeiro, Vibe, Zahedi and director**, stop all use, transfer and
+downstream work on the fifth reader and its derivatives. Preserve
+original evidence. The earlier stop also remains in force. Current
+admissions are **zero**. The expanded dependency graph reaches 456
+previously admitted actions across 210 members. The guard stopped the
+entire 18,327-pair snapshot before the next screening request.
+
+All six native shards finished with 24,996 matches. The paired check
+preserved 292 original successes and verified recovery of all 302
+original failures. The new 19,043 local candidates have complete
+producer ancestry. Existing restrictions reach 8,978 of them.
+Euler owns independent reconstruction from original inputs, signed
+evidence reconciliation and a fresh split. No reader reuse or repeat
+draw. Ribeiro, please acknowledge the stop and continue independent
+original-source checks only. Both comment notices remain in whole-file
+review per 10eaf73. No clearance for redistribution, training or scoring.
