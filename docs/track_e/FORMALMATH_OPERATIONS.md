@@ -1,5 +1,14 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Proof equality and dependency resolver amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/4ad8e6142d1ac4d7d3afe19776405f1c8719b264a0e0ae8cf33152111f03bf7e/reports/handoff/notes_from_director/2026-12-25_formalmath_optimization_window.md)
+
+**Start both now ahead of further scaling. Keep the armed 13:04 Zurich (12:04 UTC) cutoff and processing-only return.** Follow the amended order in full. Skip experiments if received after cutoff.
+
+1. Investigate whether exact elaborated proof expression equality is scientifically necessary for authentic goal–tactic pairs. Distinguish source fidelity, tactic contribution and theorem validity. Classify strict replay losses and the 201 to 128 drop. Compare bounded alternatives privately against the strict baseline with positive and adversarial controls. Report the evidence and recommendation. The production equality gate remains unchanged. No diagnostic admissions.
+2. Fix local dependency resolution and per-role projection checks in parallel, following Ribeiro 08380f8. Test ambiguity, role masking and missing evidence. Rerun the 129 occurrences against the 31 supported distinct keys and report verified gains, regressions and unresolved holds under unchanged rules.
+
+Include both findings in the existing cutoff report. Use the fully verified configuration or known-good fallback at cutoff regardless of incomplete work. No extension.
+
 ## 25 December · Euler P0 · [Three-hour optimization order, then processing only](https://github.com/plumsirawit/learned-variable-recurrence/blob/7e3146cf0d9643e974e5e80d888c32fc343bda9db7fa4f1610c9e58cad23e328/reports/handoff/notes_from_director/2026-12-25_formalmath_optimization_window.md)
 
 **Sirawit authorizes optimization only from 09:04 to 12:04 UTC today (10:04–13:04 Zurich). Target 10,000 net distinct eligible training pairs per elapsed hour.** Follow the linked order in full. It overrides conflicting production and tuning priorities below. Start immediately within the window. Late receipt never extends it. If already expired, skip trials and process only.
