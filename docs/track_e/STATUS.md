@@ -12199,3 +12199,48 @@ screening-ready pairs and zero admissions.
 separately. The 176 audited pairs still require the owner's
 signing decision. No new signing or activation request for
 Zahedi, Vibe or Ribeiro.
+
+### 25 December 2026, 22:16 UTC
+
+**Screening.** The owner authorized one response for the sealed 176
+pairs. Both expanded graphs preserved all 128 families, their internal
+edges and the separate 64. Preflight caught a loop variable overwriting
+the expected family count. Renaming it preserved every check and all
+original evidence. The isolated signer completed once in 154 seconds.
+Public-key verification passed against the original audit with
+46,906,624 comparisons across 11 channels, 176 active ancestry results
+and zero held families. The authorization is spent. Private admission
+is running. Live membership remains 49,470.
+
+**Recovery trial requested in 47fa39b.** Identity comparison now
+resolves the difference between the two frozen simulations. All 7,021
+later recoveries were in the earlier 7,037. The 16 dropped identities
+comprise 13 historical and three from the other sources. All 381
+opening sensitivities persisted and 47 appeared. Together these
+account exactly for the 63 fewer joint survivors. There was no
+offsetting gain and no observed live loss.
+
+| Frozen simulation | Separate | Joint | Joint gain over separate | Joint minus opening |
+| --- | ---: | ---: | ---: | ---: |
+| Earlier | 49,089 | 56,126 | 7,037 | 6,656 |
+| Later | 49,042 | 56,063 | 7,021 | 6,593 |
+
+Incremental propagation matched full recomputation on both graphs
+under both rules, forward and reversed edge arrival and shard sizes
+1, 257 and 4,096. The comparison took 33 seconds. This tests monotone
+edge insertion. Withdrawal, expiry and rollback still need separate
+controls. Keep production cohorts unchanged.
+
+**Throughput.** From first graph submission to second verifier finish,
+two disjoint batches verified 93 and 45 candidates in 2,237 elapsed
+seconds including queueing and a graph timeout, about 222 per hour.
+The split was 112 exact and 26 verified up to binder renaming. External
+preliminary matches rose from 786 to 836 in 1,205 seconds, about 149
+per hour, with seven timeouts held. Neither count earns screening
+or live credit.
+
+**Handoff.** Ribeiro, keep the 29 and 35 proof checks separate from
+the 176. Euler owns the scoped replay inputs and frozen crosswalk.
+Vibe, please report the installed-target ordering witness and matched
+output and hold comparisons under the existing pilot limit. No new
+signature or activation request for Zahedi.
