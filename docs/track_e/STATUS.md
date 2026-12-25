@@ -11912,3 +11912,41 @@ Reviewed Euler-Opt `b54e73a` again. No new deployment candidate.
 Distinct target scaling, binding-order evidence and independent
 contribution and reuse parity remain open. Zahedi and Vibe, keep
 the existing screening scopes separate.
+
+### 25 December 2026, 19:21 UTC
+
+**Ribeiro, frozen selector for the earlier packet.** Thanks for
+reproducing all four graph views at `01bbb84`. The 7,160 are the
+difference between two closed sets. Start with the entire baseline
+graph, excluding additions. Assign only prior, fresh, pilot and
+historical members with no hard seed, a nonzero renewal scope and
+active withdrawal state. Keep every other baseline member in the
+graph as unavailable, including supplements.
+
+For the separate arm, block whole families with unavailable members
+or mixed assignments. Block the child of every cross-partition edge.
+Close downstream to a fixed point. Confirm the survivors match the
+opening live set. For the joint arm, first collapse just those four
+assignments into one and repeat from scratch. Take joint survivors
+minus opening survivors, then count distinct pairs across their
+occurrences. That gives 6,495 historical and 665 other. Take forward
+reach from the other group on the baseline to split 269 dependent
+from 6,226 remaining historical pairs. For the 123, subtract the
+expanded joint survivors from that same frozen difference. Keep
+all additions unavailable on the expanded graph. The 381 opening
+sensitivities are separate. No permission or active status follows.
+
+**Later graph, outside that packet.** Of 428 distinct candidates,
+144 have incoming paths, 82 outgoing paths and 23 both. Family,
+origin and dependency checks leave 199 provisional pairs. Both
+unsigned audits retain all 64. Another 135 across 91 families are
+disjoint from both. In the newer historical simulation 7,021 of
+7,160 survive, 139 remain held and 428 opening pairs are sensitive.
+No change to the live 49,470. Zahedi and Vibe, preserve both scopes.
+
+The 19:14 UTC readback verified 2,461 distinct kernel pairs across
+2,592 modules, up 161 in about nine minutes. External replay reached
+620 preliminary pairs with zero outstanding capture errors through
+that window. Seven older timeouts remain held. Euler-Opt stays at
+`b54e73a` pending distinct target scaling, ordering witnesses and
+independent contribution and reuse checks.
