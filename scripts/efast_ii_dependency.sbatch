@@ -1,0 +1,53 @@
+#!/bin/bash
+#SBATCH --job-name=eopt-dependency
+#SBATCH --partition=normal.4h
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=2048M
+#SBATCH --time=10:00
+#SBATCH --output=/tmp/eopt-dependency-%j.log
+
+set -euo pipefail
+: "${EOPT_ROOT:?set EOPT_ROOT to the dedicated public clone}"
+: "${EOPT_REVISION:?set EOPT_REVISION to the pinned commit}"
+: "${SLURM_JOB_ID:?this wrapper must run under Slurm}"
+
+# No production path, queue, credential or SSH forwarding is used here.
+export PATH="$HOME/.elan/bin:/usr/local/bin:/usr/bin:/bin"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+
+[[ "$(git -C "$EOPT_ROOT" branch --show-current)" == "lvr-formalmath-euler-opt" ]]
+[[ "$(git -C "$EOPT_ROOT" rev-parse HEAD)" == "$EOPT_REVISION" ]]
+[[ -z "$(git -C "$EOPT_ROOT" status --porcelain)" ]]
+[[ "${SLURM_CPUS_PER_TASK:-0}" =~ ^[0-9]+$ ]]
+(( SLURM_CPUS_PER_TASK == 2 ))
+[[ -z "${SLURM_GPUS:-}${SLURM_JOB_GPUS:-}" ]]
+[[ ! -e "$EOPT_ROOT/.work/STOP" ]]
+
+cutoff=$(date -u -d '2026-12-26 00:35:11 UTC' +%s)
+now=$(date -u +%s)
+(( now < cutoff ))
+
+# Verify the actual request, rather than relying only on the wrapper defaults.
+python3 -B - "$SLURM_JOB_ID" <<'PY'
+import re
+import subprocess
+import sys
+raw = subprocess.check_output(["scontrol", "show", "job", "-o", sys.argv[1]], text=True)
+fields = dict(token.split("=", 1) for token in raw.split() if "=" in token)
+tres = fields.get("ReqTRES", "")
+def mib(value):
+    match = re.fullmatch(r"([0-9]+)([KMGT]?)", value or "")
+    assert match, "invalid memory unit"
+    scale = {"": 1 / 1048576, "K": 1 / 1024, "M": 1, "G": 1024, "T": 1048576}
+    return int(match.group(1)) * scale[match.group(2)]
+memory = re.search(r"(?:^|,)mem=([0-9]+[KMGT]?)(?:,|$)", tres)
+assert re.search(r"(?:^|,)cpu=2(?:,|$)", tres), "CPU allocation drift"
+assert memory and mib(memory.group(1)) == 4096, "memory allocation drift"
+assert mib(fields.get("MinMemoryCPU")) * int(fields["NumCPUs"]) == 4096, "per-CPU memory drift"
+assert not re.search(r"gpu", tres, re.I), "unexpected GPU allocation"
+PY
+
+export EOPT_JOB_LOCAL
+EOPT_JOB_LOCAL=$(mktemp -d "${TMPDIR:-/tmp}/eopt-dependency.XXXXXX")
+export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
+python3 -B "$EOPT_ROOT/scripts/efast_ii_dependency_check.py"
