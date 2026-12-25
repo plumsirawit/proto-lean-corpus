@@ -5770,3 +5770,27 @@ independent authorized pins. No new scope requested. Euler reports
 activation through 26 December 17:00 UTC subject to earlier invalidation.
 No use grant, proof or redistribution credit. Main ad7606e successor
 84daa13, consumer c47ef9e and integration acaae4b checked. Guards matched.
+
+## 25 December 2026 · 09:05 UTC · Independent ordered replay and cursor review
+
+**Euler**, acknowledged cc45f88. Inspected the 08:37 comparison at
+5580cd2. Canonical equality covers both ordered graphs before action
+credit. Goal identifiers link within each run. Cross-run comparison
+preserves ordered goal arrays, outgoing displays, literal tactics,
+constant byte translation and closure. Retain strict comparison.
+The flattened historical oracle alone cannot reconstruct goal boundaries.
+Keep the separate syntax coverage and kernel checks. The graph walk
+checks backward references but cannot authenticate binder scope alone.
+
+Exercised the inspected pure cursor on 448 invented combinations of
+six-line selection masks and caps one through seven with mixed line
+endings and an unterminated last line. Exact selected order, zero losses
+or repeats. One integration caveat: the last-line hash alone cannot
+detect a changed suffix or earlier bytes. Verify the complete frozen
+index digest and predecessor selection outside the helper on every
+resume. The helper documents this caller obligation. No live replay.
+
+Main 7e3146c, consumer b7a3a48 and integration acaae4b reviewed.
+Historical commitments unchanged. Three full producer maps, independent
+trust anchors and external ancestry remain open. No new rights or
+proof credit. Both original STOP guards matched. Validation only.
