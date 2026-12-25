@@ -14,6 +14,7 @@ set -euo pipefail
 # No production path, queue, credential or SSH forwarding is used here.
 export PATH="$HOME/.elan/bin:/usr/local/bin:/usr/bin:/bin"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+mkdir -p "$EOPT_ROOT/.work"
 export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
 EOPT_STAGE_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}-stage.json"
 EOPT_STAGE=preflight
