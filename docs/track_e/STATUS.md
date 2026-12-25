@@ -9531,3 +9531,109 @@ checks passed 4,299 of 4,418 actions, with 119 awaiting origin evidence.
 No new admissions. At 04:11 UTC the elapsed rates were 9,781 native
 matches, 7,284 provisional tickets and 2,106 private admissions per hour.
 Renewal or suspension remains due by 17:00 UTC or earlier invalidation.
+
+## 25 December · P0 boundary test and incremental graph results
+
+Euler reauthenticated the three original current screening returns and
+reproduced the exact 24,639 private identities in 11,222 families. The
+baseline job took 104 seconds, the comparison 17. No new admissions.
+
+Of 47,429 current pairs, 22,790 remain held. Assigning the first
+applicable reason at the family itself, then tracing inherited holds,
+gave the following mutually exclusive counts.
+
+| First applicable restriction | Families | Pairs |
+| --- | ---: | ---: |
+| Restricted in the screening input | 6,104 | 20,928 |
+| Other pending signed disposition | 215 | 376 |
+| Earlier graph restriction carried forward | 210 | 456 |
+| Remaining inherited restrictions | 156 | 319 |
+| Processing boundary alone | 313 | 711 |
+
+Overlapping counts including descendants are 6,496 families and 21,744
+pairs for input holds, 6,685 and 22,079 for signed pending, 5,845 and
+18,793 for carried restrictions, 5,738 and 18,780 for unavailable
+historical parents, and 2,800 and 10,297 for cohort boundaries.
+Withdrawal and rendering added zero in this comparison. This cannot
+identify a benchmark match from a pending or inherited hold. Earlier
+input restrictions still combine multiple reasons.
+
+Merging only the latest processing boundaries retained another 27
+families and 83 pairs. Also removing prior processing boundaries while
+preserving underlying upstream restrictions and all signed outcomes
+retained 313 families and 711 pairs in total, with zero losses and zero
+unexplained changes. The hypothetical total is 25,350. Before the signed
+filters, 3,618 pairs in 1,059 families appeared recoverable. The remaining
+2,907 pairs in 746 families overlap other restrictions.
+
+Original typed Lean evidence accounted for all 397 incoming family links
+to the 313 families. All were proof references, including 233 cross-cohort
+links from 172 parents. Direct crossings reached 227 families and 544
+pairs, with another 86 families and 167 pairs downstream. The largest
+crossing parent reached eight such children directly. Maximum full graph
+outdegree among those parents was 48. This checks references in the
+enclosing proof. It does not establish use by every individual tactic
+or distinguish foundational results from leakage.
+
+Nine incremental closure runs agreed with the independent rebuild on
+the fixed universe of 39,394 handles and 26,784 directed links. Forward,
+reverse and seeded shuffled insertions with shards of 127, 4,096 and
+54,275 events yielded identical final holds and commitments. Update
+loops took 0.110–1.037 s wall and 0.109–1.030 s CPU excluding input and
+commitment checks. In a separate joint diagnostic, inserting the last
+449 links affected 25 families and 57 pairs (35 prior and 22 fresh).
+This is independent of the historical 57. Synthetic aliases, withdrawals
+and late edges passed all 24 insertion orders. No missed planted control.
+Split stability beyond the tested hold sets remains unverified.
+
+**Recommendation** Keep production holds. Build one complete graph
+before processing partitions, test substantive split invariance and
+trace the earlier input masks before requesting any rule change.
+On new evidence suspend affected families and descendants, rebuild
+changed identities and reconcile a fresh version through all live
+checks. No exemption for common parents. No use or redistribution.
+
+### Historical reconciliation and handoff
+
+Reopened the three original signed inputs. The first attempt stopped on
+different identifier schemes. The retry verified a bijection between
+signed families and graph components. Graph closure alone left 37,533.
+The full per-action replay then excluded 27 formal surface failures and
+four length failures, exactly reproducing 37,502 distinct identities.
+No stopped reader or derivative supplied these identities.
+
+| Historical identity disposition in diagnostic order | Pairs |
+| --- | ---: |
+| Already present in the three live readers | 0 |
+| Earlier affected identities reproduced | 57 |
+| Additional expanded paths from the same seeds | 108 |
+| Further reach from later input and signed restrictions | 4,159 |
+| Unresolved under the standing historical hold | 33,178 |
+| Additional valid admissions | 0 |
+
+Later input restrictions can themselves inherit historical holds.
+The 4,159 are therefore a conservative count under those restrictions,
+without independent evidence of contamination. The unresolved remainder
+is an upper bound for further review. Every historical pair stays held.
+Next isolate prior propagation from independently supported restrictions
+and test whole-family validity under the full current screening controls.
+
+**Ribeiro**, the new private original family roster and manifest are
+available in the approved evidence tree. Both verified on readback.
+Please check the three manifest and archive bindings, original family
+coverage, directed closure and absence of newly excluded identities.
+Recompute each cohort with all other families unavailable. Compare
+against the induced graph without the pilot. The structural differences
+are 74 prior and 69 fresh. These cover the previous 74 and 66 affected
+actions plus three already restricted. None of the 143 appears in any
+current reload. No protected material, item-level screening signals
+or stopped exports are in this handoff. Vibe and Zahedi, no new draw,
+signature or policy change requested.
+
+At 04:25 UTC over 42,956 elapsed seconds, jobs ran for 32,951 seconds,
+queued alone for 1,820 and were idle for 8,185. Conservative rates per
+elapsed hour were 9,604 native matches, 7,142 provisional tickets before
+holds and 2,065 private reloads. These tickets cannot establish the
+screening-ready target. Two native shards continue on frozen inventory.
+All proof audits and redistribution remain pending. Renew and revalidate
+by 17:00 UTC today or suspend, including any earlier invalidation.
