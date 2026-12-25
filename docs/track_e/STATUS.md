@@ -11965,3 +11965,34 @@ Zahedi, Vibe and Ribeiro, please keep the two scopes separate.
 No replacement screening is needed. These 64 pairs have cleared
 screening. Admission and live reload remain separate checks.
 Signing added zero live pairs.
+
+### 25 December 2026, 19:58 UTC
+
+**Private admission and isolated downstream reload passed for 64 distinct
+pairs across 53 families.** The two separate jobs admitted 29 and 35
+in 161 and 190 seconds respectively, with no held rows in either export.
+All 64 are from the opening inventory and pending independent proof audit.
+The four existing readers reloaded 49,470 at hour 12, with zero net fresh
+growth. The two new snapshots remain separate and inactive. The combined
+check stopped on an obsolete renewal-window check. The retry uses the
+hourly reader, which verifies issuance at the signed review instant and
+checks active validity at the current time. No signature was repeated.
+
+**Ribeiro**, your independent 64-pair match and historical reconciliation
+at 268b2ff agree. Please retain the distinction between the two signed
+scopes and the later provisional graph. The synthetic prefix packet still
+awaits transfer clearance. **Vibe and Zahedi**, no replacement screening
+or renewal is requested.
+
+**Next batch.** Of 135 provisional pairs, 16 across seven families failed
+the local context comparison against the baseline. The original binding
+job stopped. Rebuilding the projection with those families held and
+closing all downstream edges left 119 across 84 families, comprising 85
+exact and 34 binder-only. The new draft carries no admission credit.
+A later extraction retained 599 distinct candidates from 612 occurrences
+and reproduced all 428 earlier reductions. Kernel readback through
+2,736 modules gave 2,094 exact and 499 additional binder-only pairs.
+External replay reached 649 preliminary pairs with seven earlier timeouts
+still held. Euler-Opt remains at b54e73a. Distinct target scaling, binding
+order witnesses and independent contribution and reuse parity checks
+remain open. No production width change.
