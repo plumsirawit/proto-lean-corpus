@@ -284,4 +284,116 @@ Additional diagnostics without aggregate scaling receipts:
 | 26143359 | COMPLETED | 0:0 | 22 | eopt-scaling-diagnostic-26143359.json: 0d4cff81fca688523ea5a1b798a591cadb9a00e94e1f2d651ba098da7b784ca8 |
 
 The failed absolute-input calibrations and diagnostics remain in accounting. The exact public synthetic error was `input file <PUBLIC_CLONE>/tests/fixtures/formalmath_dependency.lean must be contained in root directory <CWD>`; relative pinned fixture/toolchain copies inside each task root are the working fix. GNU time nonzero-status notices are parsed with `re.search`, and original process holds are preserved rather than overwritten by timing records.
+
+## 2026-12-25T15:02:55Z · Sustained worker-scaling proxy · public proxy only
+
+**Routine observation.** The separately versioned sustained public-proxy sequence is complete at this update; no Euler-Opt job is intentionally left running. The next action is independent report verification and GitHub handoff, then bounded synthetic contribution validation if time and resource headroom remain. The target Lean 4.37.0-rc2/Mathlib environment is still unavailable, so target replay and net eligible throughput remain blockers. Work continues under the midnight-continuity instruction with the unchanged absolute stop **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier limit.
+
+### Patch, protocol, and independent controls
+
+Implementation commit `17b7b7016eb2a360e0478dc65bc7c1f045ee383a` is independently selectable from the preceding log-only report `c10fe754dc4444a724dd749d1d9ef172ef4f5703`. It raises the bounded execution ceiling from 512 to 4,096, uses a 45-minute Slurm limit, and adds opt-in sustained timing fields with receipt schema v2. Defaults preserve the earlier trimmed-interval behavior. The six lightweight controls pass locally and inside every job, including exact legacy-rate, fixed-window, incomplete-window, output-drift, worker-exception, partial-batch, proxy-count, and configuration negative controls. Command: `python3 -B -m unittest discover -s tests -p test_efast_ii_scaling.py -v`; `bash -n scripts/efast_ii_scaling.sbatch` and `git diff --check` also passed before commit.
+
+Every sustained arm uses the same revision, 3,072 repeated executions, continuous replenishment, one shared pool, a 210-second minimum execution span, and a fixed completion window `[first_claim+15s, first_claim+195s)`. The rate is completions inside that common 180-second window divided by 180 seconds, not the earlier trimmed service interval. The receipt fails closed if the span or window is incomplete. All six arms passed 3,072/3,072 executions with 9,216 acceptance records, no holds, six controls, exact index coverage, and `sustained_requirement_met=true`.
+
+Independent reconciliation recomputed each window from per-task offsets and matched every completion count and rate. It also compared `(stdout SHA-256, acceptance count, inductive members, hold, passed)` at every index 0–3,071 across all six arms: all 3,072 tuples are identical. Arm-wide slot busy was independently recomputed from merged `(pool,slot)` intervals and matches `allocated_busy_fraction` within 1e-6. These are semantic output checks, not byte-identical unittest logs; elapsed-time text can change stderr hashes.
+
+Matched input SHA-256 values are: fixture `3b7f4d7c4dec5cfed8e0e3d4cfa81205d4b13e85ded9093b54da3d82ad6a2c98`; toolchain `55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea`; Lean executable `92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023`; elan launcher `e0f4b30b29c565625189744847dfef5f132b6322c5e452dbebfeae780c9749e5`; GNU time `7310b9b4c51a8f4d26c1af0da250f03a49ec8a8141033123e79196ad18f6c81b`; driver `c998b2b0181831ec6f6e547710238c9d76381426b279ec23d26c8da0a444b950`; sbatch `5fa637fdfda3a4d4ffb2b2b02e1b62bbe2f34a164187ba6f38b188654ef5c07e`; tests `d7c4ad57ca37d2531cf633fc5fd2cc8af2fadbc49e3b052b6e598d9d4619afaf`; expected stdout `448578134076325639e5e83f7b0e7783af38104002d2383d10e2d17bfbeebdfc`. Toolchain remains Lean 4.19.0 commit `6caaee842e94`; `target_validated=false`.
+
+All results remain repeated-public-fixture proxies: `unique_input_identities=1`, `distinct_verified_matches=0`, `net_eligible_pairs=0`, and `production_rate=null`. They satisfy the duration/window instrumentation control but do not satisfy distinct-module, disjoint-holdout, target-toolchain, or net-eligible-throughput requirements. The 3,000 and 10,000 net eligible pairs/hour goals are unmeasured.
+
+### Sustained fixed-work comparison
+
+Actual order was forward 8→16→32 and reverse 32→16→8. `Full` is the submission timestamp through final receipt. Slurm elapsed has different boundaries (job start through end), excluding pre-start queueing but including shell work before the allocation timestamp and cleanup after receipt; the two durations are not expected to be identical. `T8/Tp` uses execution seconds. `Rp/R8` and efficiency use the independently verified fixed-window proxy completion rate; eligible Rp/R8 is undefined because distinct verified matches are zero by design.
+
+| Round | Workers | Job | Exec s | Full s | Slurm elapsed s | Window completions | Proxy/h | T8/Tp | proxy Rp/R8 | Efficiency | Child CPU s | Slurm CPU s | Peak MiB | Arm busy |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| forward | 8 | 26146270 | 500.163425 | 518.064651 | 519 | 1091 | 21820.000 | 1.0000 | 1.0000 | 1.0000 | 2741.53 | 4671 | 898.984 | 0.9984 |
+| forward | 16 | 26146864 | 287.254956 | 303.098530 | 307 | 1946 | 38920.000 | 1.7412 | 1.7837 | 0.8918 | 2699.53 | 5219 | 897.578 | 0.9981 |
+| forward | 32 | 26147308 | 241.900353 | 259.134492 | 261 | 2367 | 47340.000 | 2.0676 | 2.1696 | 0.5424 | 3014.75 | 8613 | 883.613 | 0.9952 |
+| reverse | 8 | 26148702 | 508.843363 | 531.538381 | 529 | 1063 | 21260.000 | 1.0000 | 1.0000 | 1.0000 | 2636.25 | 4761 | 906.801 | 0.9983 |
+| reverse | 16 | 26148182 | 337.296624 | 357.750324 | 357 | 1635 | 32700.000 | 1.5086 | 1.5381 | 0.7690 | 3023.18 | 6069 | 898.785 | 0.9972 |
+| reverse | 32 | 26147695 | 236.275621 | 252.359601 | 257 | 2384 | 47680.000 | 2.1536 | 2.2427 | 0.5607 | 2963.33 | 8481 | 893.461 | 0.9953 |
+
+### Opposite-order variation
+
+| Workers | Forward exec s | Reverse exec s | Execution delta | Forward proxy/h | Reverse proxy/h | Rate delta |
+|---|---|---|---|---|---|---|
+| 8 | 500.163425 | 508.843363 | 1.74% | 21820.000 | 21260.000 | -2.57% |
+| 16 | 287.254956 | 337.296624 | 17.42% | 38920.000 | 32700.000 | -15.98% |
+| 32 | 241.900353 | 236.275621 | -2.33% | 47340.000 | 47680.000 | 0.72% |
+
+### Task tails, queueing, and slot utilization
+
+| Job | Wall med | p95 | p99 | max | CPU med | p95 | p99 | max | Queue mean | max | Wait med | p95 | max | Busy min | mean | max | Idle mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26146270 | 1.279253 | 1.468537 | 1.847543 | 5.180673 | 0.88 | 1.02 | 1.45 | 1.97 | 1557.093 | 3072 | 254.805825 | 475.141859 | 499.035146 | 0.9973 | 0.9984 | 0.9995 | 0.0016 |
+| 26146864 | 1.483786 | 1.676981 | 1.809223 | 6.075683 | 0.87 | 0.98 | 1.03 | 1.69 | 1562.732 | 3072 | 147.347448 | 272.238835 | 286.138315 | 0.9975 | 0.9981 | 0.9995 | 0.0019 |
+| 26147308 | 2.488359 | 2.710623 | 9.905657 | 10.341903 | 0.96 | 1.04 | 3.03 | 3.21 | 1576.491 | 3072 | 123.998059 | 228.682469 | 240.356096 | 0.9923 | 0.9952 | 0.9990 | 0.0048 |
+| 26147695 | 2.508407 | 2.698357 | 3.701870 | 4.278594 | 0.96 | 1.05 | 1.14 | 1.25 | 1533.263 | 3072 | 117.658054 | 223.264113 | 234.485684 | 0.9906 | 0.9953 | 0.9992 | 0.0047 |
+| 26148182 | 1.782076 | 1.944457 | 2.402541 | 2.757229 | 0.99 | 1.06 | 1.10 | 1.22 | 1546.046 | 3072 | 170.379555 | 319.149716 | 335.953704 | 0.9955 | 0.9972 | 0.9994 | 0.0028 |
+| 26148702 | 1.299378 | 1.495616 | 1.601228 | 6.205120 | 0.85 | 1.00 | 1.08 | 1.43 | 1564.923 | 3072 | 259.499822 | 483.155718 | 507.761659 | 0.9974 | 0.9983 | 0.9995 | 0.0017 |
+
+### Stage costs and full accounting
+
+`Submission→allocation` is the receipt's `slurm_queue_seconds`: submission to `EOPT_ALLOCATION_START_UTC`, including scheduler wait and shell initialization before that timestamp. Wrapper, setup, startup, execution, drain, and reconciliation then decompose the driver path. Full-receipt and Slurm-elapsed boundaries differ as described above; Slurm CPUTimeRaw is independent accounting, not a sum of these wall intervals.
+
+| Job | Submission→allocation s | Wrapper | Setup | Startup | Execution | Drain | Reconcile | Full receipt s | Slurm elapsed s | Slurm CPU s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 26146245 | 18 | 1.189711 | 0.460018 | 0.000620 | 5.196402 | 0.000661 | 0.000185 | 24.847600 | 12 | 108 |
+| 26146270 | 17 | 0.379436 | 0.473315 | 0.007264 | 500.163425 | 0.001062 | 0.040143 | 518.064651 | 519 | 4671 |
+| 26146864 | 14 | 1.244418 | 0.551223 | 0.008629 | 287.254956 | 0.001017 | 0.038282 | 303.098530 | 307 | 5219 |
+| 26147308 | 16 | 0.569322 | 0.612339 | 0.006721 | 241.900353 | 0.001568 | 0.044185 | 259.134492 | 261 | 8613 |
+| 26147695 | 15 | 0.711367 | 0.318386 | 0.008682 | 236.275621 | 0.001634 | 0.043907 | 252.359601 | 257 | 8481 |
+| 26148182 | 19 | 1.063494 | 0.304206 | 0.008694 | 337.296624 | 0.001928 | 0.075370 | 357.750324 | 357 | 6069 |
+| 26148702 | 21 | 1.169857 | 0.477979 | 0.006706 | 508.843363 | 0.001050 | 0.039422 | 531.538381 | 529 | 4761 |
+
+The new calibration and six sustained arms add **37922 Slurm batch CPU-seconds**. Together with the previously reported 18,888, the recorded pilot total is **56810 Slurm batch CPU-seconds**. `CPUTimeRaw` is reported directly and is not multiplied by allocation width again; child CPU and coordinator CPU are reported separately. Local controls and model cost remain unmetered. No automatic retry or production job control occurred.
+
+### Fresh partition preflight
+
+| Arm | Observed UTC | Production CPU | Production MiB | E-Opt CPU | E-Opt MiB | Combined CPU | Combined MiB | Reservation |
+|---|---|---|---|---|---|---|---|---|
+| sustained-calibration-8 | 2026-12-25T14:14:34.998359+00:00 | 77 | 606720 | 9 | 18432 | 86 | 625152 | No reservations in the system |
+| sustained-forward-3072-8-continuous | 2026-12-25T14:15:17.705354+00:00 | 77 | 606720 | 9 | 18432 | 86 | 625152 | No reservations in the system |
+| sustained-forward-3072-16-continuous | 2026-12-25T14:26:52.386005+00:00 | 71 | 557568 | 17 | 34816 | 88 | 592384 | No reservations in the system |
+| sustained-forward-3072-32-continuous | 2026-12-25T14:34:04.293246+00:00 | 77 | 606720 | 33 | 67584 | 110 | 674304 | No reservations in the system |
+| sustained-reverse-3072-32-continuous | 2026-12-25T14:39:46.063299+00:00 | 64 | 500224 | 33 | 67584 | 97 | 567808 | No reservations in the system |
+| sustained-reverse-3072-16-continuous | 2026-12-25T14:45:31.948718+00:00 | 64 | 494080 | 17 | 34816 | 81 | 528896 | No reservations in the system |
+| sustained-reverse-3072-8-continuous | 2026-12-25T14:52:15.311955+00:00 | 62 | 477696 | 9 | 18432 | 71 | 496128 | No reservations in the system |
+
+Every request includes its coordinator and stays within Euler-Opt 64 CPUs/244,140 MiB, production 192/732,421 MiB, and combined 256 CPUs/1,048,576 MiB. Zero GPU and no borrowing were used. Aggregate counts only are published; production job details remain outside Git.
+
+### Decision, limitations, reproduction, and rollback
+
+- Fixed-window proxy rates are forward 21820 / 38920 / 47340 and reverse 21260 / 32700 / 47680 per hour at 8 / 16 / 32 workers. The 32-worker configuration has the highest proxy rate in both rounds, but parallel efficiency is below ideal and the 16-worker pair varies. This supports only a bounded 32-worker candidate for further public confirmation, not production adoption.
+- The earlier short-arm scheduling result remains separate: continuous replenishment beat batching at every width in both short rounds. These sustained arms test continuous strong scaling only; they do not re-run sustained batch, weak scaling, four-pool, distinct-source, cold/warm cache, or disjoint-holdout comparisons. Compute placement and I/O/memory bandwidth remain uncontrolled or unmeasured.
+- No net eligible pair, production rate, admission, or target-toolchain claim follows. Unexplained variation disqualifies automatic promotion. Codex Euler must independently confirm any promising width on frozen distinct development and disjoint holdout workloads with matched placement/cache state, the real dispatch unit, target Lean/Mathlib, authenticated reload, rights/F2/screening, and net distinct eligible pairs.
+
+Reproduce each row at a clean checkout of `17b7b7016eb2a360e0478dc65bc7c1f045ee383a` after fresh active+pending partition accounting:
+
+```bash
+EOPT_ROOT=<dedicated-public-clone> \
+EOPT_REVISION=17b7b7016eb2a360e0478dc65bc7c1f045ee383a \
+EOPT_WORKERS=<8-or-16-or-32> EOPT_SCHEDULE=continuous EOPT_TASKS=3072 EOPT_POOLS=1 \
+EOPT_ARM=<arm-from-table> EOPT_ROUND=<forward-or-reverse> \
+EOPT_SUSTAINED_SECONDS=210 EOPT_STEADY_START_SECONDS=15 EOPT_STEADY_WINDOW_SECONDS=180 \
+EOPT_SUBMITTED_UTC=$(date -u +%s) \
+sbatch --export=ALL --cpus-per-task=<workers+1> --job-name=eopt-scaling-<label> \
+  <dedicated-public-clone>/scripts/efast_ii_scaling.sbatch
+```
+
+Memory is 2,048 MiB per CPU including the coordinator. Do not edit the checkout while pinned jobs are active. **Rollback:** revert only `17b7b7016eb2a360e0478dc65bc7c1f045ee383a` on an integration branch to restore the preceding matched driver, then rerun the six scaling controls and the dependency, holdout, and contribution controls. Keep this log update separate. No production change was made; withhold the candidate pending Codex Euler’s independent checks.
+
+### Receipt appendix
+
+| Job | Arm | Round | OK | Passed | Acceptance | Parity | Holds | Window count | State | CPU s | Receipt bytes | Receipt SHA-256 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26146245 | sustained-calibration-8 | forward | True | 8/8 | 24 | True | {} | — | COMPLETED | 108 | 10808 | eee0d5e816f2df075a075635cc0d284c9a127eb8ce74a967e27088b44ac8ee90 |
+| 26146270 | sustained-forward-3072-8-continuous | forward | True | 3072/3072 | 9216 | True | {} | 1091 | COMPLETED | 4671 | 2623743 | 7a8e68dadaf5c0c600bb8d252b4523bfc517ec32eba916993052ea5e7195a5a3 |
+| 26146864 | sustained-forward-3072-16-continuous | forward | True | 3072/3072 | 9216 | True | {} | 1946 | COMPLETED | 5219 | 2624075 | 2b4db450c82b53afb53a842926d073e4978bf5b47729320e42fef454f23baccf |
+| 26147308 | sustained-forward-3072-32-continuous | forward | True | 3072/3072 | 9216 | True | {} | 2367 | COMPLETED | 8613 | 2625551 | 28ee314e219fdf45f8469c04631f146027aabd9ebf409ddee7148e8fe5d6af28 |
+| 26147695 | sustained-reverse-3072-32-continuous | reverse | True | 3072/3072 | 9216 | True | {} | 2384 | COMPLETED | 8481 | 2624758 | a32ad949d83ff678fffc4089bac95904e657037fd9d1b1a63fcdce0f0fe60530 |
+| 26148182 | sustained-reverse-3072-16-continuous | reverse | True | 3072/3072 | 9216 | True | {} | 1635 | COMPLETED | 6069 | 2624549 | 3120cbe800fa403ad49ee80b0291f443b978cfb66e7ab92e4789e1dd77fdbeee |
+| 26148702 | sustained-reverse-3072-8-continuous | reverse | True | 3072/3072 | 9216 | True | {} | 1063 | COMPLETED | 4761 | 2623788 | a8a50094c005e41e3fe45c56c3b031d679298fb70fb6b908d482c3a27d2b11a2 |
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
