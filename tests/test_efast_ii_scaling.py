@@ -196,8 +196,35 @@ printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.
         self.assertEqual(result["net_eligible_pairs"], 0)
         self.assertIsNone(result["production_rate"])
         self.assertTrue(result["output_parity"])
-        self.assertGreater(result["steady_state"]["proxy_process_completions_per_hour"], 0)
+        self.assertEqual(result["steady_state"]["proxy_process_completions_per_hour"], 3840.0)
+        self.assertEqual(result["steady_state"]["rate_basis"], "trimmed_service_interval")
+        self.assertEqual(result["steady_state"]["trim_fraction_each_end"], 0.1)
+        self.assertTrue(result["steady_state"]["common_window_complete"])
+        self.assertTrue(result["sustained_requirement_met"])
         self.assertEqual(result["steady_state"]["distinct_verified_matches_per_hour"], 0)
+
+        window_rows = []
+        for index in range(8):
+            start = 1.0 + index * 30.0
+            window_rows.append(fake_record(index, submitted=0.0, start=start,
+                                           finish=start + 1.0, wall_seconds=1.0,
+                                           service_wall_seconds=1.0))
+        window_config = {"workers": 8, "steady_trim": 0.1, "sustained_seconds": 210,
+                         "steady_start_seconds": 15, "steady_window_seconds": 180}
+        windowed = scaling.summarize(window_rows, window_config, 0.0, 0.0, 213.0)
+        self.assertEqual(windowed["execution_seconds"], 211.0)
+        self.assertTrue(windowed["sustained_requirement_met"])
+        self.assertEqual(windowed["steady_state"]["rate_basis"], "fixed_completion_window")
+        self.assertIsNone(windowed["steady_state"]["trim_fraction_each_end"])
+        self.assertEqual(windowed["steady_state"]["window_start_offset_seconds"], 15)
+        self.assertEqual(windowed["steady_state"]["window_seconds"], 180.0)
+        self.assertEqual(windowed["steady_state"]["completion_count"], 6)
+        self.assertEqual(windowed["steady_state"]["proxy_process_completions_per_hour"], 120.0)
+        self.assertTrue(windowed["steady_state"]["common_window_complete"])
+        incomplete = scaling.summarize(window_rows[:2], window_config, 0.0, 0.0, 33.0)
+        self.assertFalse(incomplete["sustained_requirement_met"])
+        self.assertFalse(incomplete["steady_state"]["common_window_complete"])
+        self.assertIsNone(incomplete["steady_state"]["proxy_process_completions_per_hour"])
 
     def test_06_config_rejects_imbalance_and_accounting_drift(self):
         revision = "a" * 40
@@ -224,11 +251,24 @@ printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.
 
             with patch.object(scaling.subprocess, "check_output", side_effect=output):
                 self.assertEqual(scaling.validate_config(env)[2:], (8, 16, 1))
-                for key, value in (("EOPT_TASKS", "7"), ("EOPT_WORKERS", "4"),
-                                   ("SLURM_CPUS_PER_TASK", "8"),
+                sustained = dict(env, EOPT_TASKS="3072", EOPT_SUSTAINED_SECONDS="210",
+                                 EOPT_STEADY_START_SECONDS="15", EOPT_STEADY_WINDOW_SECONDS="180")
+                self.assertEqual(scaling.validate_config(sustained)[2:], (8, 3072, 1))
+                for key, value in (("EOPT_TASKS", "7"), ("EOPT_TASKS", "4097"),
+                                   ("EOPT_WORKERS", "4"), ("SLURM_CPUS_PER_TASK", "8"),
+                                   ("EOPT_STEADY_START_SECONDS", "15"),
                                    ("EOPT_JOB_LOCAL", str(root / "job"))):
                     with self.subTest(key=key):
                         changed = dict(env, **{key: value})
+                        with self.assertRaises(ValueError):
+                            scaling.validate_config(changed)
+                for key, value in (("EOPT_SUSTAINED_SECONDS", "194"),
+                                   ("EOPT_SUSTAINED_SECONDS", "-1"),
+                                   ("EOPT_SUSTAINED_SECONDS", "1801"),
+                                   ("EOPT_STEADY_START_SECONDS", "31"),
+                                   ("EOPT_STEADY_WINDOW_SECONDS", "0")):
+                    with self.subTest(sustained_key=key, value=value):
+                        changed = dict(sustained, **{key: value})
                         with self.assertRaises(ValueError):
                             scaling.validate_config(changed)
 

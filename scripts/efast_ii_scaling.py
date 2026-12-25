@@ -306,12 +306,22 @@ def summarize(records, config, setup_started, scheduler_started, finished):
     process_walls = [row["wall_seconds"] for row in ordered]
     first, last = min(starts), max(finishes)
     execution = max(0.0, last - first)
-    trim = int(len(ordered) * config["steady_trim"])
     temporal = sorted(ordered, key=lambda row: (row["start"], row["index"]))
-    steady = temporal[trim:len(temporal) - trim] if trim else temporal
-    steady_start = min(row["start"] for row in steady)
-    steady_finish = max(row["finish"] for row in steady)
-    steady_seconds = max(0.0, steady_finish - steady_start)
+    steady_window = config.get("steady_window_seconds", 0)
+    steady_start_offset = config.get("steady_start_seconds", 0)
+    if steady_window:
+        window_start = first + steady_start_offset
+        window_finish = window_start + steady_window
+        steady = [row for row in temporal if window_start <= row["finish"] < window_finish]
+        steady_seconds = float(steady_window)
+        common_window_complete = last >= window_finish
+    else:
+        trim = int(len(ordered) * config["steady_trim"])
+        steady = temporal[trim:len(temporal) - trim] if trim else temporal
+        steady_start = min(row["start"] for row in steady)
+        steady_finish = max(row["finish"] for row in steady)
+        steady_seconds = max(0.0, steady_finish - steady_start)
+        common_window_complete = True
     by_worker = {}
     for row in ordered:
         by_worker.setdefault(row["worker_instance"], []).append(row)
@@ -350,13 +360,21 @@ def summarize(records, config, setup_started, scheduler_started, finished):
         "allocated_busy_fraction": sum(walls) / (config["workers"] * execution)
                                    if execution else None,
         "execution_seconds": execution,
+        "sustained_requirement_met": (execution >= config.get("sustained_seconds", 0)
+                                      and common_window_complete),
         "setup_seconds": scheduler_started - setup_started,
         "startup_dispatch_seconds": first - scheduler_started,
         "drain_seconds": finished - last,
-        "steady_state": {"trim_fraction_each_end": config["steady_trim"],
+        "steady_state": {"trim_fraction_each_end": None if steady_window else config["steady_trim"],
+                         "rate_basis": "fixed_completion_window" if steady_window else "trimmed_service_interval",
                          "seconds": steady_seconds,
+                         "window_start_offset_seconds": steady_start_offset if steady_window else None,
+                         "window_seconds": steady_seconds if steady_window else None,
+                         "common_window_complete": common_window_complete,
+                         "completion_count": len(steady),
                          "proxy_process_completions_per_hour":
-                             len(steady) / steady_seconds * 3600 if steady_seconds else None,
+                             len(steady) / steady_seconds * 3600
+                             if steady_seconds and common_window_complete else None,
                          "distinct_verified_matches_per_hour": 0},
         "peak_rss_mib": max(rss_values) if rss_values else None,
         "child_cpu_seconds": sum(cpu_values),
@@ -376,7 +394,7 @@ def validate_config(env):
     workers, tasks, pools = (int(env[key]) for key in
                              ("EOPT_WORKERS", "EOPT_TASKS", "EOPT_POOLS"))
     if (workers not in (8, 16, 32) or pools not in (1, 2, 4)
-            or workers % pools or tasks < workers or tasks > 512
+            or workers % pools or tasks < workers or tasks > 4096
             or tasks % pools):
         raise ValueError("unbalanced or unbounded scaling request")
     if env["EOPT_SCHEDULE"] not in ("continuous", "batch"):
@@ -385,6 +403,17 @@ def validate_config(env):
         raise ValueError("batch pool shape")
     if env["EOPT_ROUND"] not in ("forward", "reverse"):
         raise ValueError("round")
+    sustained_seconds = int(env.get("EOPT_SUSTAINED_SECONDS", "0"))
+    steady_start_seconds = int(env.get("EOPT_STEADY_START_SECONDS", "0"))
+    steady_window_seconds = int(env.get("EOPT_STEADY_WINDOW_SECONDS", "0"))
+    if (min(sustained_seconds, steady_start_seconds, steady_window_seconds) < 0
+            or max(sustained_seconds, steady_start_seconds, steady_window_seconds) > 1800):
+        raise ValueError("sustained timing bound")
+    if steady_window_seconds:
+        if sustained_seconds < steady_start_seconds + steady_window_seconds:
+            raise ValueError("common window exceeds sustained span")
+    elif steady_start_seconds:
+        raise ValueError("steady start without a common window")
     if not re.fullmatch(r"[a-z0-9-]+", env["EOPT_ARM"]):
         raise ValueError("arm")
     if not re.fullmatch(r"[0-9a-f]{40}", env["EOPT_REVISION"]):
@@ -436,6 +465,9 @@ def main():
     root, receipt, workers, tasks, pools = validate_config(env)
     config = {"workers": workers, "pools": pools, "tasks": tasks,
               "schedule": env["EOPT_SCHEDULE"], "steady_trim": 0.1,
+              "sustained_seconds": int(env.get("EOPT_SUSTAINED_SECONDS", "0")),
+              "steady_start_seconds": int(env.get("EOPT_STEADY_START_SECONDS", "0")),
+              "steady_window_seconds": int(env.get("EOPT_STEADY_WINDOW_SECONDS", "0")),
               "cutoff": CUTOFF.timestamp(), "stop_path": str(root / ".work" / "STOP"),
               "job_local": Path(env["EOPT_JOB_LOCAL"]).resolve()}
     config["job_local"].mkdir(parents=True, exist_ok=True)
@@ -474,8 +506,11 @@ def main():
     protocol = {"arm": env["EOPT_ARM"], "round": env["EOPT_ROUND"],
                 "workers": workers, "pools": pools, "tasks": tasks,
                 "schedule": env["EOPT_SCHEDULE"], "steady_trim": 0.1,
+                "sustained_seconds": config["sustained_seconds"],
+                "steady_start_seconds": config["steady_start_seconds"],
+                "steady_window_seconds": config["steady_window_seconds"],
                 "inputs": inputs, "expected_stdout_sha256": EXPECTED_STDOUT_SHA256}
-    report = {"schema": "efast-ii-scaling-receipt/v1", "revision": env["EOPT_REVISION"],
+    report = {"schema": "efast-ii-scaling-receipt/v2", "revision": env["EOPT_REVISION"],
               "partition_commit": PARTITION_COMMIT, "proxy_only": True,
               "instrumentation_only": True, "target_validated": False,
               "target_toolchain": TARGET_TOOLCHAIN,
@@ -485,6 +520,9 @@ def main():
               "job_local_same_device_as_root": True,
               "round": env["EOPT_ROUND"], "workers": workers, "pools": pools,
               "schedule": env["EOPT_SCHEDULE"], "coordinator_cpus": 1,
+              "sustained_minimum_seconds": config["sustained_seconds"],
+              "steady_start_seconds": config["steady_start_seconds"],
+              "steady_window_seconds": config["steady_window_seconds"],
               "allocated_cpus": workers + 1, "memory_mib_per_cpu": 2048,
               "allocated_memory_mib": (workers + 1) * 2048,
               "dispatch_unit": "one fresh Lean process group per isolated relative fixture copy",
@@ -533,7 +571,7 @@ def main():
                             finish_offset=round(row["finish"] - monotonic_started, 6))
                        for row in records]
     report["ok"] = (report["passed_executions"] == tasks and report["output_parity"]
-                    and not report["holds"])
+                    and not report["holds"] and report["sustained_requirement_met"])
     report["stage"] = "complete" if report["ok"] else "failed"
     reconciled = time.monotonic()
     report["reconciliation_seconds"] = round(reconciled - finished, 6)
@@ -553,7 +591,7 @@ def entrypoint():
         root = Path(os.environ.get("EOPT_ROOT", ".")).resolve()
         receipt = Path(os.environ.get("EOPT_RECEIPT",
                                       str(root / ".work" / "eopt-scaling-unhandled.json")))
-        report = {"schema": "efast-ii-scaling-receipt/v1",
+        report = {"schema": "efast-ii-scaling-receipt/v2",
                   "revision": os.environ.get("EOPT_REVISION"),
                   "partition_commit": PARTITION_COMMIT, "proxy_only": True,
                   "instrumentation_only": True, "target_validated": False,

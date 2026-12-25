@@ -3,7 +3,7 @@
 #SBATCH --partition=normal.4h
 #SBATCH --cpus-per-task=9
 #SBATCH --mem-per-cpu=2048M
-#SBATCH --time=15:00
+#SBATCH --time=45:00
 #SBATCH --output=/tmp/eopt-scaling-%j.log
 
 set -euo pipefail
@@ -24,6 +24,12 @@ set -euo pipefail
 [[ "$EOPT_ROUND" == forward || "$EOPT_ROUND" == reverse ]]
 [[ "$EOPT_ARM" =~ ^[a-z0-9-]+$ ]]
 [[ "$EOPT_SUBMITTED_UTC" =~ ^[0-9]+$ ]]
+export EOPT_SUSTAINED_SECONDS="${EOPT_SUSTAINED_SECONDS:-0}"
+export EOPT_STEADY_START_SECONDS="${EOPT_STEADY_START_SECONDS:-0}"
+export EOPT_STEADY_WINDOW_SECONDS="${EOPT_STEADY_WINDOW_SECONDS:-0}"
+[[ "$EOPT_SUSTAINED_SECONDS" =~ ^[0-9]+$ ]]
+[[ "$EOPT_STEADY_START_SECONDS" =~ ^[0-9]+$ ]]
+[[ "$EOPT_STEADY_WINDOW_SECONDS" =~ ^[0-9]+$ ]]
 export EOPT_ALLOCATION_START_UTC=$(date -u +%s)
 
 # No production path, queue, credential or SSH forwarding is used here.
