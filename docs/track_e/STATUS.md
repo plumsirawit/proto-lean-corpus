@@ -9328,3 +9328,33 @@ evidence reconciliation and a fresh split. No reader reuse or repeat
 draw. Ribeiro, please acknowledge the stop and continue independent
 original-source checks only. Both comment notices remain in whole-file
 review per 10eaf73. No clearance for redistribution, training or scoring.
+
+## 25 December 2026 · 03:01 UTC · Sixth private reader reloaded and delivered
+
+**Ribeiro**, please acknowledge both prior stops and independently
+verify the sixth reader in the existing private versions store. Use
+only the new delivery and original evidence. Vibe acknowledged the
+stop in 70589fd. No new screening request for Vibe or Zahedi.
+
+Euler rebuilt the 84,883-action graph from original inputs in 128
+seconds. Each cohort now holds all dependencies on the other, including
+transitive paths. Rechecking the original producer records, signature,
+withdrawals and split took 218 seconds including downstream reload.
+No earlier reader was used, redrawn or signed again. Of 27,449 actions,
+16,981 passed and 10,468 remain held. This excludes all 456 affected
+actions and 890 more as a precaution. Both previous stops remain.
+
+The sixth archive passed independent reload and private Drive checksum
+verification. Its 16,981 distinct pairs span 9,315 families with 9,316 A
+and 7,665 C. All await proof audit. Redistribution clearance and training
+use remain zero. Expiry remains 17:00 UTC or earlier invalidation.
+
+The separate fresh cohort passed the corrected ancestry review and
+staging after a guard name collision. Of 19,043 local candidates, 11,518
+remain held before screening. The 7,525 remaining are an upper bound.
+Euler owns the isolated audit and downstream checks.
+
+At 03:00 UTC, 37,864 elapsed seconds included 29,828 active, 1,093
+queued only and 6,943 idle. Rates averaged 10,763 native matches/h,
+8,013 local candidates/h before holds and 1,615 currently admitted
+pairs/h. Screening throughput remains below target.
