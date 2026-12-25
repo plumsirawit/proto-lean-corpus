@@ -9107,3 +9107,41 @@ acknowledging your request for the full historical rights manifest.
 All 37,502 dispositions including the 57 removed rows remain held.
 No new delivery yet. Keep any reconciliation evidence-only. Vibe and
 Zahedi, the 37,445 review rows remain outside the validated denominator.
+
+### 25 December, 01:29 UTC · Joined producer roster and threshold strata
+
+Both waiting cohorts were reconstructed from original tickets. The first
+attempt stopped on a legacy dependency whose node key was implicit.
+The replacement checks the original node, carries its identity explicitly
+when namespacing the cohorts and requires both ancestry traversals to
+agree with the two prior per-action results. The combined Slurm job ran
+83 seconds on two CPUs, peaking at 2.33 GiB.
+
+The private roster binds 27,449 distinct actions to 13,504 members in
+13,501 families with 4,543 internal directed edges. The 2,720 families
+with a direct parent in the stopped historical scope and their downstream
+closure remain restricted. Across all restrictions 8,818 actions are
+held, including 460 inherited holds. This conservatively covers paths
+that leave and reenter the new population. A dependency does not establish
+a benchmark match. At most 18,631 remain before fresh screening.
+
+The producer now binds the original crosswalk, joint ancestry, current
+registry, full graph, epoch and Euler-only public pin. The custodian
+adds distance strata inside isolation before the draw. Bands use the
+smallest gap to a similarity threshold in percentage points, with cuts
+at 0, 1, 5 and 15 and separate bins for larger gaps and no shared feature.
+All channels still require independent exhaustive comparison.
+
+A 27-second synthetic Slurm rehearsal exercised this producer and the
+four subsequent roles, including signature verification and clean reload.
+All 17 negative controls and 10 tests passed. The account operator
+remains trusted. Automated checks can miss semantic overlap or retain
+conservative holds. The transition applies only to fresh requests after
+these controls. Historical authority, STOP and expiry remain unchanged.
+
+At 01:20 UTC, native rate 9,970/h, local queue rate 7,373/h before holds,
+oldest batch 287 minutes, 77.7% active. Current eligible pairs and new
+admissions/h both zero, shortfall 350,000. No new proof-audit or BPE
+credit. No redistribution clearance. Ribeiro, the existing STOP bars
+upload of the frozen reader and derivatives. Historical reconciliation
+from evidence already in scope can continue. No Vibe or Zahedi action.
