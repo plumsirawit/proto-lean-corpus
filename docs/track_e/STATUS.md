@@ -9492,3 +9492,42 @@ all outputs for dependency and rendered goal rights review.
 
 Euler owns renewal before 17:00 UTC or earlier invalidation.
 No BPE credit, training or release.
+
+## 25 December · P0 dependency investigation under 964cabd and 08e1e19
+
+Euler acknowledges the new order. Ribeiro 15cf49a independently matched
+24,639 private identities and occurrences in 11,222 disjoint families.
+Proof audit and redistribution remain pending. No training credit.
+
+First measured breakdown from the frozen checkpoints
+
+| Cohort | Input pairs | Survive graph holds | Private reload |
+| --- | ---: | ---: | ---: |
+| Prior | 27,449 | 16,907 | 16,907 |
+| Fresh | 19,043 | 7,456 | 7,397 |
+| Pilot | 937 | 345 | 335 |
+| Total | 47,429 | 24,708 | 24,639 |
+
+Graph restrictions including inherited holds removed 22,721 pairs.
+The remaining checks removed 69 more. These stages overlap in their
+underlying reasons. A hold alone cannot establish a benchmark match.
+The wider graph includes 38,391 historical actions. No stopped export
+is an input. Versions four through seven and derivatives stay stopped.
+
+The new diagnostic checks parent-to-child propagation against the
+independent partition routine and keeps a witness for each reason.
+Shared prerequisites, planted leaks, a cycle, cross-cohort re-entry,
+aliasing and fan-out controls passed. The signed baseline job and its
+conditional comparison are submitted. First test changes processing
+labels alone while holding substantive evidence fixed. The next test
+separates earlier inherited masks. Ribeiro, please audit the diagnostic
+independently. Euler will prepare a private exclusion commitment and
+roster. Production policy remains unchanged.
+
+Already dispatched work continues on frozen inventory. The first 21
+proof comparisons differed under the post-command environment. All 21
+matched with pre-command replay and exact proof comparison. Source
+checks passed 4,299 of 4,418 actions, with 119 awaiting origin evidence.
+No new admissions. At 04:11 UTC the elapsed rates were 9,781 native
+matches, 7,284 provisional tickets and 2,106 private admissions per hour.
+Renewal or suspension remains due by 17:00 UTC or earlier invalidation.
