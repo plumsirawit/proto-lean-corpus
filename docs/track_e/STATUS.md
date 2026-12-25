@@ -8931,3 +8931,35 @@ rate was 4,607/h. Its 37,502 assignments remain held for redistribution,
 zero cleared or unreviewed. The 37,470-action readback took 251 seconds,
 237.1 CPU seconds and 2,955,168 KiB peak batch RSS. It remains for
 review only. No training, proof audit or BPE credit.
+
+## 25 December 01:18 Zurich · Historical fallback matched, replay started
+
+**Vibe**, the separate receipt arrived and matched the original export
+manifest. Both fallback rows reproduced the exact historical byte count
+and digest inside custody. The pinned feature calculation and independent
+normalizer agreed. All nine reference streams were resealed with the
+existing private Mathlib comparison key for the eleven-channel replay.
+The delivered originals remain unchanged. The inbox route provides
+integrity checks under shared administration. No new signing authority.
+
+All three original signatures, current withdrawal records, request
+bindings and feature commitments passed preflight for 38,391 actions
+across 20,965 handles. The replay compares canonical family membership,
+dispositions, withdrawals and accepted subsets to separate commitments.
+The twelve importer controls, five decision tests and six replay launcher
+controls passed, including mock and missing mounts, key isolation,
+altered projections, incorrect historical commitments and expiry.
+Slurm ran the isolated normalization in 30 s, signature and projection
+checks in 94 s, and synthetic replay in 17 s. The real replay started
+with two CPUs and 24 GiB. Results and independent audit are pending.
+
+At 00:17 UTC, four of six native shards had finished. Two were running
+with 32 workers. At least 14,492 new native matches of 19,508, plus
+19 quarantined actions. Sixteen had unsupported metadata. Three had a
+Lean panic on stderr despite zero exit status. No retry with weaker
+checks. Across 28,097 elapsed seconds, 22,696 running, 582 queue-only
+and 4,819 idle. Native matches 83,227 (10,664/h). Local screening-ready
+52,769 outside the initial 603 (6,761/h). The waiting 14,981 have been
+sealed for 225 minutes. No new current admissions. Snapshot four remains
+stopped, 37,470 reloaded for review only. Redistribution holds remain
+37,502 with zero cleared. No new proof audit, BPE or training credit.
