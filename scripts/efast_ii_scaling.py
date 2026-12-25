@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Bounded public Lean-process scaling instrumentation; never production evidence.
 
-One work item is one isolated invocation of the public dependency fixture. The
-same input is deliberately repeated for calibration, so receipts count process
+One work item is one isolated invocation of a verified relative copy of the
+public dependency fixture and its toolchain file. The same input is deliberately
+repeated for calibration, so receipts count process
 completions but always report zero distinct verified matches and zero eligible
 pairs. Worker slots are persistent asyncio coroutines for continuous arms and
 batch-scoped for batch arms; every Lean invocation is a fresh process group.
@@ -28,6 +29,7 @@ TARGET_TOOLCHAIN = "leanprover/lean4:v4.37.0-rc2"
 PARTITION_COMMIT = "359e4e67dc8a463ac0fadf028a36e049d11bb739"
 FIXTURE = "tests/fixtures/formalmath_dependency.lean"
 FIXTURE_SHA256 = "3b7f4d7c4dec5cfed8e0e3d4cfa81205d4b13e85ded9093b54da3d82ad6a2c98"
+TOOLCHAIN_SHA256 = "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
 EXPECTED_STDOUT_SHA256 = "448578134076325639e5e83f7b0e7783af38104002d2383d10e2d17bfbeebdfc"
 NAMES = [
     "EFastIIDependencyFixture.first",
@@ -100,31 +102,43 @@ def parse_timing(text):
 
 
 async def run_task(config, item):
+    claimed_wall = time.time()
+    claimed = time.monotonic()
     index = item["index"]
     task_dir = config["job_local"] / f"task-{index:04d}"
-    task_dir.mkdir(parents=True, exist_ok=False)
+    task_source = task_dir / FIXTURE
+    task_source.parent.mkdir(parents=True, exist_ok=False)
+    shutil.copyfile(config["fixture"], task_source)
+    if file_sha(task_source) != FIXTURE_SHA256:
+        raise ValueError("task fixture copy drift")
+    shutil.copyfile(config["toolchain"], task_dir / "lean-toolchain")
+    if file_sha(task_dir / "lean-toolchain") != TOOLCHAIN_SHA256:
+        raise ValueError("task toolchain copy drift")
     timing_path = task_dir / "time.txt"
     output_path = task_dir / "fixture.olean"
     command = [str(config["time_executable"]), "-f", "EOPT_TIME %U %S %M",
                "-o", str(timing_path), str(config["lean_executable"]),
-               "-o", str(output_path), str(config["fixture"])]
+               "-o", str(output_path), FIXTURE]
     record = {"index": index, "id": item["id"], "pool": item["pool"],
               "slot": item["slot"], "worker_instance": item["worker_instance"],
               "batch": item["batch"], "submitted": item["submitted"]}
     process = None
     started = time.monotonic()
-    record["started_utc"] = utc()
+    record["claimed_utc"] = utc(claimed_wall)
+    record["process_started_utc"] = utc()
+    record["setup_wall_seconds"] = round(started - claimed, 6)
+    record["queue_wait_seconds"] = round(max(0.0, claimed - item["submitted"]), 6)
     timeout = False
     try:
         if Path(config["stop_path"]).exists() or time.time() >= config["cutoff"]:
             finished = time.monotonic()
             record.update(passed=False, hold="stop_or_cutoff", returncode=None,
                           stdout_sha256=sha(b""), stderr_sha256=sha(b""),
-                          acceptance_records=0, start=started, finish=finished,
+                          acceptance_records=0, start=claimed, finish=finished,
                           finished_utc=utc(), cpu_seconds=None, peak_rss_mib=None,
                           timing_record_passed=False,
                           wall_seconds=round(finished - started, 6),
-                          queue_wait_seconds=round(max(0.0, started - item["submitted"]), 6))
+                          service_wall_seconds=round(finished - claimed, 6))
             return record
         remaining = max(0.001, min(30.0, config["cutoff"] - time.time()))
         process = await asyncio.create_subprocess_exec(
@@ -162,11 +176,12 @@ async def run_task(config, item):
             except (OSError, ProcessLookupError):
                 pass
     finished = time.monotonic()
-    record["start"] = started
+    record["start"] = claimed
+    record["process_start"] = started
     record["finish"] = finished
     record["finished_utc"] = utc()
     record["wall_seconds"] = round(finished - started, 6)
-    record["queue_wait_seconds"] = round(max(0.0, started - item["submitted"]), 6)
+    record["service_wall_seconds"] = round(finished - claimed, 6)
     try:
         record["cpu_seconds"], record["peak_rss_mib"] = parse_timing(timing_path.read_text())
         record["timing_record_passed"] = True
@@ -190,6 +205,24 @@ async def worker(config, queue, records, pool, slot, instance, batch, runner):
                 return
             item = dict(item, pool=pool, slot=slot, worker_instance=instance, batch=batch)
             records.append(await runner(config, item))
+        except Exception as error:
+            finished = time.monotonic()
+            submitted = item.get("submitted", finished) if isinstance(item, dict) else finished
+            records.append({
+                "index": item.get("index", -1) if isinstance(item, dict) else -1,
+                "id": item.get("id", "unknown") if isinstance(item, dict) else "unknown",
+                "pool": pool, "slot": slot, "worker_instance": instance,
+                "batch": batch, "submitted": submitted, "start": finished,
+                "process_start": finished, "finish": finished,
+                "claimed_utc": utc(), "process_started_utc": utc(), "finished_utc": utc(),
+                "setup_wall_seconds": 0.0, "wall_seconds": 0.0,
+                "service_wall_seconds": 0.0,
+                "queue_wait_seconds": round(max(0.0, finished - submitted), 6),
+                "passed": False, "hold": "worker_exception",
+                "error_type": type(error).__name__, "returncode": None, "timeout": False,
+                "stdout_sha256": sha(b""), "stderr_sha256": sha(b""),
+                "stdout_lines": 0, "stderr_lines": 0, "acceptance_records": 0,
+                "cpu_seconds": None, "peak_rss_mib": None, "timing_record_passed": False})
         finally:
             queue.task_done()
 
@@ -265,7 +298,8 @@ def summarize(records, config, setup_started, scheduler_started, finished):
     ordered = sorted(records, key=lambda row: row["index"])
     starts = [row["start"] for row in ordered]
     finishes = [row["finish"] for row in ordered]
-    walls = [row["wall_seconds"] for row in ordered]
+    walls = [row.get("service_wall_seconds", row["wall_seconds"]) for row in ordered]
+    process_walls = [row["wall_seconds"] for row in ordered]
     first, last = min(starts), max(finishes)
     execution = max(0.0, last - first)
     trim = int(len(ordered) * config["steady_trim"])
@@ -281,7 +315,8 @@ def summarize(records, config, setup_started, scheduler_started, finished):
     for rows in by_worker.values():
         interval = max(row["finish"] for row in rows) - min(row["start"] for row in rows)
         if interval > 0:
-            busy.append(sum(row["wall_seconds"] for row in rows) / interval)
+            busy.append(sum(row.get("service_wall_seconds", row["wall_seconds"])
+                            for row in rows) / interval)
     passed = [row for row in ordered if row.get("passed")]
     holds = {}
     for row in ordered:
@@ -299,6 +334,9 @@ def summarize(records, config, setup_started, scheduler_started, finished):
         "output_parity": bool(passed) and len(passed) == len(ordered)
                          and len({row["stdout_sha256"] for row in passed}) == 1,
         "holds": holds, "task_wall_seconds": duration_summary(walls),
+        "task_process_wall_seconds": duration_summary(process_walls),
+        "task_setup_wall_seconds": duration_summary(
+            [row.get("setup_wall_seconds", 0.0) for row in ordered]),
         "task_cpu_seconds": duration_summary(cpu_values),
         "queue": queue_summary(ordered),
         "worker_busy_fraction": {"mean": sum(busy) / len(busy) if busy else None,
@@ -400,15 +438,17 @@ def main():
     if os.stat(config["job_local"]).st_dev != os.stat(root).st_dev:
         raise ValueError("job-local filesystem")
     fixture = root / FIXTURE
-    if file_sha(fixture) != FIXTURE_SHA256:
-        raise ValueError("fixture drift")
+    toolchain = root / "lean-toolchain"
+    if file_sha(fixture) != FIXTURE_SHA256 or file_sha(toolchain) != TOOLCHAIN_SHA256:
+        raise ValueError("fixture or toolchain drift")
     launcher = Path(shutil.which("lean") or "").resolve()
     lean = Path(subprocess.check_output(["elan", "which", "lean"], cwd=root, env=env,
                                         text=True, timeout=30).strip()).resolve()
     gnu_time = Path("/usr/bin/time").resolve()
     if not launcher.is_file() or not lean.is_file() or not gnu_time.is_file():
         raise ValueError("missing executable")
-    config.update(fixture=fixture, lean_executable=lean, time_executable=gnu_time)
+    config.update(fixture=fixture, toolchain=toolchain,
+                  lean_executable=lean, time_executable=gnu_time)
     config["env"] = dict(env, LEAN_NUM_THREADS="1", OMP_NUM_THREADS="1",
                          OPENBLAS_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
     STAGE = "toolchain"
@@ -443,7 +483,7 @@ def main():
               "schedule": env["EOPT_SCHEDULE"], "coordinator_cpus": 1,
               "allocated_cpus": workers + 1, "memory_mib_per_cpu": 2048,
               "allocated_memory_mib": (workers + 1) * 2048,
-              "dispatch_unit": "one fresh Lean process group per fixture execution",
+              "dispatch_unit": "one fresh Lean process group per isolated relative fixture copy",
               "worker_unit": "persistent asyncio slot per arm" if env["EOPT_SCHEDULE"] == "continuous"
                              else "asyncio slot per batch",
               "submitted_utc": utc(int(env["EOPT_SUBMITTED_UTC"])),
@@ -481,9 +521,11 @@ def main():
     report.update(scheduler)
     report.update(summarize(records, config, monotonic_started, scheduler_started, finished))
     report["tasks"] = [dict({key: value for key, value in row.items()
-                             if key not in ("submitted", "start", "finish")},
+                             if key not in ("submitted", "start", "process_start", "finish")},
                             submitted_offset=round(row["submitted"] - monotonic_started, 6),
                             start_offset=round(row["start"] - monotonic_started, 6),
+                            process_start_offset=round(row.get("process_start", row["start"])
+                                                       - monotonic_started, 6),
                             finish_offset=round(row["finish"] - monotonic_started, 6))
                        for row in records]
     report["ok"] = (report["passed_executions"] == tasks and report["output_parity"]

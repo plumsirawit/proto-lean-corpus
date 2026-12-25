@@ -43,6 +43,39 @@ class ScalingControls(unittest.TestCase):
         self.assertFalse(scaling.acceptance("\n".join(lines), "error", 0, False)["passed"])
         self.assertFalse(scaling.acceptance("\n".join(lines), "", 1, False)["passed"])
         self.assertFalse(scaling.acceptance(lines[0], "", 0, False)["passed"])
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            fake = root / "fake-lean"
+            fake.write_text("""#!/bin/sh
+for last; do :; done
+[ "$last" = "tests/fixtures/formalmath_dependency.lean" ] || exit 7
+[ -f tests/fixtures/formalmath_dependency.lean ] || exit 8
+[ -f lean-toolchain ] || exit 9
+printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":0,"names":["EFastIIDependencyFixture.first"]}'
+printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":1,"names":["EFastIIDependencyFixture.second"]}'
+printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.Box","EFastIIDependencyFixture.Box.rec","EFastIIDependencyFixture.Box.mk"]}'
+""")
+            fake.chmod(0o755)
+            project = Path(__file__).parents[1]
+            config = {"job_local": root / "job", "fixture": project / scaling.FIXTURE,
+                      "toolchain": project / "lean-toolchain",
+                      "time_executable": Path("/usr/bin/time"), "lean_executable": fake,
+                      "env": dict(os.environ), "stop_path": str(root / "STOP"),
+                      "cutoff": time.time() + 60}
+            (root / "job").mkdir()
+            item = {"index": 0, "id": "fake", "pool": 0, "slot": 0,
+                    "worker_instance": "0:0", "batch": None,
+                    "submitted": time.monotonic()}
+            record = asyncio.run(scaling.run_task(config, item))
+            self.assertEqual(record["returncode"], 0)
+            self.assertEqual(record["acceptance_records"], 3)
+            self.assertEqual(record["hold"], "output_drift")
+            self.assertTrue(record["timing_record_passed"])
+            self.assertLessEqual(record["start"], record["process_start"])
+            self.assertLessEqual(record["process_start"], record["finish"])
+            self.assertGreaterEqual(record["service_wall_seconds"], record["wall_seconds"])
+            self.assertEqual(scaling.file_sha(root / "job" / "task-0000" / scaling.FIXTURE),
+                             scaling.FIXTURE_SHA256)
 
     def test_02_duration_and_logical_queue_summaries(self):
         self.assertEqual(scaling.percentile([4, 1, 3, 2], 0.95), 4)
@@ -89,6 +122,25 @@ class ScalingControls(unittest.TestCase):
                          [8, 8, 8, 8])
         self.assertLessEqual(maximum, 8)
         self.assertEqual(metadata["worker_lifetime"], "arm")
+
+        async def failing_runner(config, item):
+            if item["index"] == 0:
+                raise ValueError("synthetic worker failure")
+            now = time.monotonic()
+            return fake_record(item["index"], submitted=item["submitted"],
+                               start=now - 0.001, finish=now)
+
+        async def fail_one():
+            return await scaling.continuous({"workers": 8, "pools": 1},
+                                            [{"index": i, "id": str(i)} for i in range(8)],
+                                            runner=failing_runner)
+
+        held, _ = asyncio.run(fail_one())
+        self.assertEqual(len(held), 8)
+        self.assertEqual(sum(row["hold"] == "worker_exception" for row in held), 1)
+        summary = scaling.summarize(held, {"workers": 8, "steady_trim": 0.1},
+                                    0.0, 0.0, max(row["finish"] for row in held) + 1)
+        self.assertEqual(summary["holds"], {"worker_exception": 1})
 
     def test_04_batch_waits_at_each_barrier(self):
         active = 0
