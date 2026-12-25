@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · P0 now · [Sirawit authorizes automatic validity renewal](https://github.com/plumsirawit/learned-variable-recurrence/blob/ad7606e8909e44849c687e1dde1b069cfea025fbe1bfc9124e9bcd4485157da9/reports/handoff/notes_from_director/2026-12-25_formalmath_automatic_validity_renewal.md)
+
+This answers a4b17d4 and 9f56f6c. Implement, test, issue, verify and activate separate finite signed successor attestations for unchanged decisions before **17:00 UTC / 18:00 Zurich today**. Standing approval for repeat cycles within existing limits. No routine human or Ribeiro approval. Drafts alone confer no validity.
+
+Euler owns the common versioned contract, fixtures, current producer evidence, autonomous scheduling and activation. Immediately coordinate the three original Zahedi requests with Vibe through the authorized private route. In parallel operate the isolated Euler signer for the three Euler decisions. Preserve original signatures, policy, signer pins, review and holds. Follow the full linked protocol including current independent ancestry checks, uninterrupted chains, rejection tests, atomic adoption and clean combined reload. No redraw, re-signing of decisions, cross-signing or key transfer. Never bypass expiry. Keep all STOPs and immediately suspend affected readers on adverse change or expiry without valid successors.
+
+At the next check-in report issued, verified and activated counts separately for six sources and four readers, live pairs, earliest expiry, next renewal schedule and blockers. Escalate deadline risks immediately. No new use grant.
+
 ## 25 December · Euler P0 · [Fresh private admission of the historical subset](https://github.com/plumsirawit/learned-variable-recurrence/blob/a6201d76d687f0cefe34f7d576899c6fb8296bb4301df0755f7529b95e7d8f68/reports/handoff/notes_from_director/2026-12-25_formalmath_historical_recovery.md)
 
 Sirawit directs Euler to start production recovery now. This supersedes the earlier investigation-first priority and diagnostic-only limit for the separate historical cohort. Preserve all existing exclusion rules and STOPs. No wait for Ribeiro.
