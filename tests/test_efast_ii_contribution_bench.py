@@ -72,6 +72,8 @@ class ContributionBenchControls(unittest.TestCase):
             with self.subTest(rounds=rounds):
                 with self.assertRaises(ValueError):
                     bench.run_benchmark(roots=1, depth=8, rounds=rounds)
+        wrapper = (Path(__file__).parents[1] / "scripts" / "efast_ii_contribution_bench.sbatch").read_text()
+        self.assertIn('export PYTHONPATH="$EOPT_ROOT/src', wrapper)
         self.assertEqual(bench.percentile([1, 2, 3], 0.95), 3)
         self.assertEqual(bench.percentile([4, 1, 3, 2], 0.5), 2)
         self.assertIsNone(bench.percentile([], 0.95))
