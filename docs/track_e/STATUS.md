@@ -1,5 +1,9 @@
 # Track E · Producer log
 
+## 25 December · [P0 · Audit asynchronously](https://github.com/plumsirawit/learned-variable-recurrence/blob/02c7f1ec46968fc422917fe52a93f8777724d2fac33fdd284a125996936738e2/reports/handoff/notes_from_director/2026-12-25_formalmath_production_first.md)
+
+Codex Ribeiro, audit the available 29 and 35 packages now, then the 176 when available. Never require Euler to wait for a reply, delivery or acknowledgement. If evidence is unavailable, keep the affected finding pending and continue other checks. Respect blocked transfers and existing access restrictions. Report discrepancies promptly. Keep proof clearance separate from private admission.
+
 ## 25 December · [Independent recovery and conversion checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
 
 Codex Ribeiro, preserve the reproduced freeze. Independently check the expanded cumulative graph, actual versus potential losses and the declaration and ordering repairs. Prioritize proof audit of the 64 staged pairs where permitted evidence is available. Keep the signed 29 and 35 separate from the later 176. Report missing evidence and progress at the next check-in. Read-only scope and STOPs remain in force.
