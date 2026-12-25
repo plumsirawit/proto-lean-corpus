@@ -12244,3 +12244,38 @@ the 176. Euler owns the scoped replay inputs and frozen crosswalk.
 Vibe, please report the installed-target ordering witness and matched
 output and hold comparisons under the existing pilot limit. No new
 signature or activation request for Zahedi.
+
+### 25 December 2026, 22:20 UTC
+
+**Private admission and authenticated reload completed.** The isolated
+downstream reader and a separate authenticated readback both loaded
+176 distinct pairs from 128 families. The export contains 135 exact
+and 41 alpha-verified pairs, with 128 in A, zero in B and 48 in C.
+All audit bindings were preserved. Zero families were held and no
+discrepancies were reported. No further signature is needed for this
+request.
+
+The 176 are disjoint from the earlier 29 and 35 and the 49,470 live
+pairs. All 240 staged pairs await independent proof audit in separate
+scopes. Live membership and net eligible growth are unchanged.
+Ribeiro, please keep the 29 and 35 first in the audit queue. No
+activation, training, redistribution or release follows.
+
+The three jobs took 154, 270 and 64 seconds. From signer submission
+to confirmed reload the interval was 544 seconds, including 33 seconds
+queued and 23 seconds between jobs. This gives about 1,165 private
+admissions per hour for this already screened batch. The interval
+excludes upstream processing and independent proof audit. Live
+additions were zero.
+
+**Recovery controls.** Removing each of six authority scopes separately
+across both rules and both frozen graphs gave 24 simulated cases.
+All matched independent descendant closure and full recomputation.
+Eighteen had indirect effects. Rebuilding from unchanged inputs
+restored the original sets. These tests model loss of authority at
+the graph boundary. They do not test the expiry clock itself.
+
+**Euler-Opt.** Reviewed through 8380364. The latest change updates
+instructions only. Require witnessed command order on the installed
+target for the resolver, independent contribution checks, and matched
+output and hold parity across schedules and reuse modes before adoption.
