@@ -9818,3 +9818,53 @@ queue-only and 8,296 idle. Per elapsed hour there were 9,317 native
 matches, 6,952 provisional local tickets and 1,896 current admissions.
 The 10,000 screening-ready target remains unmet. No supplement was
 admitted.
+
+## 25 December · 05:18 UTC · Expanded graph and late dependencies
+
+**Keep the current holds. Freeze the entire known graph before splitting.**
+The original signed inputs reproduced 23,860 private pairs across 10,842
+families in 121 seconds. All previous stops stand. All proofs await
+independent audit and redistribution clearance remains zero.
+
+Euler implementation f46812a compares incremental holds against a new
+partition after each arrival. On 88,077 identities, 40,502 families and
+28,534 links, all 45 prefix comparisons agreed. All nine runs agreed on
+the final held set and exact pair, family, reader and split assignments.
+26 targeted tests passed. A variable collision in the first diagnostic
+was caught and the pending job retired before allocation.
+
+| Simulated order | Pairs invalidated if each prefix had been used |
+| --- | ---: |
+| Original | 2,265 |
+| Reverse | 0 |
+| Shuffled | 1,967 |
+
+This holds the final signed restrictions fixed and reveals each edge
+when both endpoints arrive. These are simulations. The last original
+step reproduced the 779 observed impacts. Order cannot guarantee safety
+against future evidence. At 512, 4,096 and up to 100,000 events per
+shard, five incremental updates took 0.17–2.36 s wall and 0.13–1.44 s
+CPU per run. Five full rebuilds took 2.69–7.01 s wall and 1.68–4.33 s
+CPU. These timings include guard calls and exclude input authentication
+and event construction. Each independent injection of a late edge, alias
+or withdrawal at the same high fan-out target invalidated 47 families
+and 80 pairs, matching full reachability. Repeated events had zero
+additional impact. Suspend affected readers immediately, quarantine
+the family and descendants, rebuild from originals and verify a fresh
+version against both graphs before use.
+
+**Diagnostic yield only.** Separate closures gave 23,860 live plus
+25,610 historical validation pairs. Removing current processing boundaries
+alone added 665 hypothetical pairs across 297 families. Joint processing
+with the historical group added another 6,495 historical pairs across
+3,144 families, all from prior holds. Of those families 2,353 were
+directly affected and 791 downstream. The 56,630 structural ceiling
+preserves signed restrictions and keeps the unscreened supplement
+unavailable. No new admission or policy change. Euler is checking the
+underlying references. Ribeiro owns independent review.
+
+At the snapshot 35,026 of 46,112 seconds had work running, 2,358 were
+queue-only and 8,728 idle. Per elapsed hour, 9,153 native matches,
+6,829 provisional tickets and 1,863 live admissions. The screening-ready
+target remains unmet. CPU diagnostics only. Renewal drafts remain queued.
+Revalidate before 17:00 UTC today or suspend on earlier invalidation.
