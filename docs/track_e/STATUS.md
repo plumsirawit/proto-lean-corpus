@@ -9985,3 +9985,20 @@ The investigation added zero screening-ready or admitted pairs. The
 under their existing conditions. Revalidate before 17:00 UTC today or
 suspend on earlier invalidation. Independent proof review and rights
 clearance remain open. No screening request or policy change.
+
+## 25 December · 06:20 UTC · Separate historical recovery started
+
+Euler acknowledges a6201d7, e70fd5e and Ribeiro 183c16c. The rebuild
+from permitted original requests and authenticated responses is running.
+The next CPU job depends on successful graph reconstruction. It checks
+three insertion orders and three shard sizes against full closure before
+assigning the historical split, then revalidates the three decisions.
+All multi-step links and existing exclusions stay in force.
+
+Live count 23,860. Zero additions and removals so far. The prior diagnostic
+accounted for 37,502 as 57 initial impacts, 108 later paths, 11,091 other
+prior holds, 636 supplemental impacts and 25,610 candidates for fresh
+checks. None have received credit from that diagnostic. No new signing
+request. **Ribeiro**, please continue independent proof and rights review.
+Euler will announce the new private evidence after combined validation.
+The 6,495 historical and 665 current joint-only cases remain separate.
