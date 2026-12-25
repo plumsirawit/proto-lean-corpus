@@ -91,6 +91,14 @@ def acceptance(stdout, stderr, returncode, timeout):
         return result
 
 
+def parse_timing(text):
+    match = re.search(r"EOPT_TIME ([0-9.]+) ([0-9.]+) ([0-9]+)", text)
+    if not match:
+        raise ValueError("missing GNU time metric")
+    return (round(float(match.group(1)) + float(match.group(2)), 6),
+            round(int(match.group(3)) / 1024, 3))
+
+
 async def run_task(config, item):
     index = item["index"]
     task_dir = config["job_local"] / f"task-{index:04d}"
@@ -114,6 +122,7 @@ async def run_task(config, item):
                           stdout_sha256=sha(b""), stderr_sha256=sha(b""),
                           acceptance_records=0, start=started, finish=finished,
                           finished_utc=utc(), cpu_seconds=None, peak_rss_mib=None,
+                          timing_record_passed=False,
                           wall_seconds=round(finished - started, 6),
                           queue_wait_seconds=round(max(0.0, started - item["submitted"]), 6))
             return record
@@ -159,18 +168,16 @@ async def run_task(config, item):
     record["wall_seconds"] = round(finished - started, 6)
     record["queue_wait_seconds"] = round(max(0.0, started - item["submitted"]), 6)
     try:
-        match = re.fullmatch(r"EOPT_TIME ([0-9.]+) ([0-9.]+) ([0-9]+)\n?",
-                             timing_path.read_text())
-        if not match:
-            raise ValueError("missing GNU time record")
-        record["cpu_seconds"] = round(float(match.group(1)) + float(match.group(2)), 6)
-        record["peak_rss_mib"] = round(int(match.group(3)) / 1024, 3)
+        record["cpu_seconds"], record["peak_rss_mib"] = parse_timing(timing_path.read_text())
+        record["timing_record_passed"] = True
     except (OSError, ValueError) as error:
         record["cpu_seconds"] = None
         record["peak_rss_mib"] = None
-        record["passed"] = False
-        record["hold"] = "timing_record"
-        record["error_type"] = type(error).__name__
+        record["timing_record_passed"] = False
+        record["timing_error_type"] = type(error).__name__
+        if record.get("passed"):
+            record["passed"] = False
+            record["hold"] = "timing_record"
     record.setdefault("hold", None)
     return record
 
@@ -344,6 +351,8 @@ def validate_config(env):
     receipt = Path(env["EOPT_RECEIPT"]).resolve()
     if receipt.parent != (root / ".work").resolve():
         raise ValueError("receipt location")
+    if not Path(env["EOPT_JOB_LOCAL"]).resolve().is_relative_to((root / ".work").resolve()):
+        raise ValueError("job-local location")
     if subprocess.check_output(["git", "-C", str(root), "branch", "--show-current"],
                                text=True).strip() != "lvr-formalmath-euler-opt":
         raise ValueError("branch")
@@ -388,12 +397,16 @@ def main():
               "cutoff": CUTOFF.timestamp(), "stop_path": str(root / ".work" / "STOP"),
               "job_local": Path(env["EOPT_JOB_LOCAL"]).resolve()}
     config["job_local"].mkdir(parents=True, exist_ok=True)
+    if os.stat(config["job_local"]).st_dev != os.stat(root).st_dev:
+        raise ValueError("job-local filesystem")
     fixture = root / FIXTURE
     if file_sha(fixture) != FIXTURE_SHA256:
         raise ValueError("fixture drift")
-    lean = Path(shutil.which("lean") or "").resolve()
+    launcher = Path(shutil.which("lean") or "").resolve()
+    lean = Path(subprocess.check_output(["elan", "which", "lean"], cwd=root, env=env,
+                                        text=True, timeout=30).strip()).resolve()
     gnu_time = Path("/usr/bin/time").resolve()
-    if not lean.is_file() or not gnu_time.is_file():
+    if not launcher.is_file() or not lean.is_file() or not gnu_time.is_file():
         raise ValueError("missing executable")
     config.update(fixture=fixture, lean_executable=lean, time_executable=gnu_time)
     config["env"] = dict(env, LEAN_NUM_THREADS="1", OMP_NUM_THREADS="1",
@@ -412,6 +425,7 @@ def main():
         FIXTURE, "scripts/efast_ii_scaling.py", "scripts/efast_ii_scaling.sbatch",
         "tests/test_efast_ii_scaling.py", "lean-toolchain")}
     inputs["lean_executable"] = file_sha(lean)
+    inputs["lean_launcher"] = file_sha(launcher)
     inputs["gnu_time_executable"] = file_sha(gnu_time)
     protocol = {"arm": env["EOPT_ARM"], "round": env["EOPT_ROUND"],
                 "workers": workers, "pools": pools, "tasks": tasks,
@@ -423,6 +437,8 @@ def main():
               "target_toolchain": TARGET_TOOLCHAIN,
               "toolchain_matches_target": "4.37.0-rc2" in version.stdout,
               "toolchain": version.stdout.strip(), "arm": env["EOPT_ARM"],
+              "lean_launcher_equals_executable": launcher == lean,
+              "job_local_same_device_as_root": True,
               "round": env["EOPT_ROUND"], "workers": workers, "pools": pools,
               "schedule": env["EOPT_SCHEDULE"], "coordinator_cpus": 1,
               "allocated_cpus": workers + 1, "memory_mib_per_cpu": 2048,

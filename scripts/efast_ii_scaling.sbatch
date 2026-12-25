@@ -3,7 +3,6 @@
 #SBATCH --partition=normal.4h
 #SBATCH --cpus-per-task=9
 #SBATCH --mem-per-cpu=2048M
-#SBATCH --tmp=4G
 #SBATCH --time=15:00
 #SBATCH --output=/tmp/eopt-scaling-%j.log
 
@@ -34,7 +33,7 @@ mkdir -p "$EOPT_ROOT/.work"
 export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-scaling-${SLURM_JOB_ID}.json"
 EOPT_STAGE_RECEIPT="$EOPT_ROOT/.work/eopt-scaling-${SLURM_JOB_ID}-stage.json"
 EOPT_STAGE=preflight
-trap 'status=$?; trap - EXIT; if [[ ! -f "$EOPT_RECEIPT" ]]; then printf "{\"schema\":\"efast-ii-scaling-stage/v1\",\"ok\":false,\"stage\":\"%s\",\"exit_code\":%d,\"arm\":\"%s\",\"round\":\"%s\",\"proxy_only\":true}\n" "$EOPT_STAGE" "$status" "$EOPT_ARM" "$EOPT_ROUND" > "$EOPT_STAGE_RECEIPT"; fi; exit "$status"' EXIT
+trap 'status=$?; trap - EXIT; if [[ ! -f "$EOPT_RECEIPT" ]]; then printf "{\"schema\":\"efast-ii-scaling-stage/v1\",\"ok\":false,\"stage\":\"%s\",\"exit_code\":%d,\"arm\":\"%s\",\"round\":\"%s\",\"proxy_only\":true}\n" "$EOPT_STAGE" "$status" "$EOPT_ARM" "$EOPT_ROUND" > "$EOPT_STAGE_RECEIPT"; fi; if (( status == 0 )) && [[ "${EOPT_JOB_LOCAL:-}" == "$EOPT_ROOT/.work/eopt-scaling-${SLURM_JOB_ID}."* ]]; then rm -rf -- "$EOPT_JOB_LOCAL"; fi; exit "$status"' EXIT
 
 [[ "$(git -C "$EOPT_ROOT" branch --show-current)" == "lvr-formalmath-euler-opt" ]]
 [[ "$(git -C "$EOPT_ROOT" rev-parse HEAD)" == "$EOPT_REVISION" ]]
@@ -73,6 +72,6 @@ assert not re.search(r"gpu", tres, re.I), "unexpected GPU allocation"
 PY
 
 export EOPT_JOB_LOCAL
-EOPT_JOB_LOCAL=$(mktemp -d "${TMPDIR:-/tmp}/eopt-scaling.XXXXXX")
+EOPT_JOB_LOCAL=$(mktemp -d "$EOPT_ROOT/.work/eopt-scaling-${SLURM_JOB_ID}.XXXXXX")
 EOPT_STAGE=driver
 python3 -B "$EOPT_ROOT/scripts/efast_ii_scaling.py"

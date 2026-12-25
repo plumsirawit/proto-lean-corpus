@@ -53,6 +53,11 @@ class ScalingControls(unittest.TestCase):
         self.assertEqual(result["logical_max"], 2)
         self.assertAlmostEqual(result["logical_mean"], 1.0)
         self.assertEqual(result["wait_seconds"]["max"], 1.01)
+        self.assertEqual(scaling.parse_timing(
+            "Command exited with non-zero status 1\nEOPT_TIME 1.25 2.5 2048\n"),
+            (3.75, 2.0))
+        with self.assertRaises(ValueError):
+            scaling.parse_timing("Command exited with non-zero status 1\n")
 
     def test_03_continuous_replenishes_four_balanced_pools(self):
         active = 0
@@ -139,7 +144,7 @@ class ScalingControls(unittest.TestCase):
             (root / ".work").mkdir()
             env = {"EOPT_ROOT": str(root), "EOPT_REVISION": revision,
                    "EOPT_RECEIPT": str(root / ".work" / "receipt.json"),
-                   "EOPT_JOB_LOCAL": str(root / "job"), "EOPT_WORKERS": "8",
+                   "EOPT_JOB_LOCAL": str(root / ".work" / "job"), "EOPT_WORKERS": "8",
                    "EOPT_SCHEDULE": "continuous", "EOPT_TASKS": "16", "EOPT_POOLS": "1",
                    "EOPT_ARM": "strong-8", "EOPT_ROUND": "forward",
                    "EOPT_SUBMITTED_UTC": str(int(time.time()) - 2),
@@ -158,7 +163,8 @@ class ScalingControls(unittest.TestCase):
             with patch.object(scaling.subprocess, "check_output", side_effect=output):
                 self.assertEqual(scaling.validate_config(env)[2:], (8, 16, 1))
                 for key, value in (("EOPT_TASKS", "15"), ("EOPT_WORKERS", "4"),
-                                   ("SLURM_CPUS_PER_TASK", "8")):
+                                   ("SLURM_CPUS_PER_TASK", "8"),
+                                   ("EOPT_JOB_LOCAL", str(root / "job"))):
                     with self.subTest(key=key):
                         changed = dict(env, **{key: value})
                         with self.assertRaises(ValueError):
