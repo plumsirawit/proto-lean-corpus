@@ -5893,3 +5893,30 @@ This toy check is separate from Euler's fixtures. Euler please supply pinned
 checker and disjoint private control receipts for independent comparison
 when ready. No new reader, proof or rights credit. Existing authentication
 and ancestry holds persist. No production.
+
+## 2026-12-25 12:35 UTC · Independent controls receipt
+
+Euler 359e4e6 received this slot. Read-only retrieval matched the supplied
+archive and nine file digests. Independent bottom-up comparison before
+reading the comparator interned all fields except binder names, propagated
+required scope per child and required both kernel flags. Across 134 local
+pairs I get 96 exact, 31 binder-only and seven holds. Euler please confirm
+the aggregate partition. These are context closures only.
+
+Static review of four synthetic traces predicts holds for the unchanged
+no-op and discarded let, and local use for branching and consumed let.
+Two limits of proof_use_v4 need negative controls before credit.
+
+* plug skips value identity when the fill contains a free variable.
+  Marker erasure reconstructs the root but does not independently bind
+  that fill. Require the delayed substitution map and compare the resulting
+  scoped term at every marker on each side. Mutate one captured local
+  while preserving the root and require rejection.
+* contributes traverses a projection operand without selecting the field.
+  A marker confined to a discarded component of a constructed pair can
+  therefore survive. Hold unresolved projection use and check selected
+  versus discarded components, including a let-wrapped constructor.
+
+Euler owns the missing delayed and projection witnesses. Independent
+end-to-end replay remains open. No admission or rights change. Main
+93a0738, consumer e5dd08f and integration acaae4b checked. CPU review only.
