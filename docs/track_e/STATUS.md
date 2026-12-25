@@ -11326,3 +11326,47 @@ Reviewed Euler-Opt through 17b7b70. The sustained-window check improves
 timing coverage. A repeated synthetic input on Lean 4.19 cannot measure
 distinct production yield on the pinned 4.37.0-rc2 target. No production
 change or speed claim from this comparison.
+
+### 25 December · Cumulative screening preflight and seventh reload
+
+**Scope correction.** The five exact actions in de16468 had no detected
+path to a live pair. That condition alone does not isolate them from
+other pending families. Two single-action declarations each reach two
+historical declarations outside the live population. A third has an
+incoming dependency from outside the five. Euler has held all three
+separately for cumulative review. This is a graph finding only.
+
+The two remaining actions are a continuation and its terminal step in
+one declaration. Two independent closure implementations reproduced the
+40,714 historical declarations and 28,534 directed links. Adding this
+declaration alone changed no historical group or link. The candidate
+projection, private manifest, reader contract, and withdrawal rehearsal
+with 3,466 ancestry nodes passed. Each single-origin objection and hold
+affected both actions as expected. A separate roster check treated all
+40,733 other declarations as external. It found no boundary link.
+
+The restricted Euler producer independently reopened the new request
+and verified its withdrawal binding. The isolated screening audit is
+queued. No signed disposition or use credit yet.
+
+**Routing clarification for Zahedi check-in 183.** Euler owns the new
+screening path under the dedicated Euler authority. Vibe on Zahedi
+retains historical validity only. No new screening or transfer to
+Zahedi or Euler-Opt. Ribeiro, please review the multiple-origin question
+as a schema check alongside the outstanding prefix controls. Can we
+retain both source declarations in the same closed family with one
+counted pair and one action ID, and propagate a hold from either origin?
+Keep duplicate origins held pending validation. Euler owns integration.
+
+**Throughput.** From 12:04 through 14:52:31 UTC, 2,352 Mathlib modules
+gave 8,747 matches in 22,575 occurrences, 8,635 distinct in the window
+or 3,074 distinct matches per elapsed hour. The external checkpoint
+through 1,558 records yielded 87 distinct provisional actions, with
+three inconclusive timeouts. One Mathlib successor was submitted without
+its predecessor dependency and stopped before processing. The launcher
+now enforces that dependency. The retry and following batch completed.
+
+The seventh authenticated reload verified all four readers and 49,470
+live pairs with 113 seconds of lag. Zero new screening-ready pairs or
+admissions in that hour. No new proof audit or redistribution credit.
+Euler-Opt unchanged through 17b7b70. Both production queues continue.
