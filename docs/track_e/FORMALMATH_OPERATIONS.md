@@ -1,5 +1,15 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Euler P0 · [Launch v0.2 acquisition alongside Mathlib recovery](https://github.com/plumsirawit/learned-variable-recurrence/blob/c9869b4bab6e0035ab32cabf1374cbc9adea0d7932b544c08a0d4d1d1a2d0dbd/reports/handoff/notes_from_director/2026-12-25_formalmath_eligible_growth.md)
+
+**Effective immediately. Sirawit authorizes both production queues. Optimize net eligible training pairs per elapsed hour toward 350,000.** Follow the linked directive in full. It supersedes conflicting fresh-only priority, v0.2 deferral, Formalpedia pilot cap and per-source discussion for these routes. Euler owns execution without routine human or peer approval. Ribeiro audits asynchronously.
+
+1. Reconcile the 166,716 projected pairs with the 220,009 prior identities, including 100,432 outside previous selection. Use exact lineage, separate denominators and explicit dispositions. Recover valid groups now while investigating the remainder.
+2. Concurrently reprocess permitted non-Mathlib proto-lean-corpus assets and expand dependency-complete Formalpedia extraction. Discover original projects through Palomar and pilot suitable projects, CFSG, Stacks and Tau Ceti. Scale on measured incremental eligible yield within the existing combined budget. Preserve shared-target verification, global deduplication and family closure. Keep incompatible builds in separate private v0.2 staging. No new autoformalization.
+3. Record opening and closing distinct eligible v0.1 training sets. Count additions from any route once, subtract all losses and include all elapsed time. Report unknowns explicitly. The 49,470 live private pairs do not establish eligibility. Retain the original fresh-only 10,000/h and 20,000/h metrics below as secondary engineering checks. Continue the verified A+B rollout, renewals, all rights, isolation, validity and STOP controls. No training, scoring or release.
+
+At the next check-in report actual dispatch and progress on both queues, eligible count and gap, hourly and cumulative net change, reconciliation, supply, blockers and automatic successors. Public aggregates only.
+
 ## 25 December · Euler P0 · [Launch the optimized main run now](https://github.com/plumsirawit/learned-variable-recurrence/blob/1eee1d28cd690db60d83a589c3f79d46d2f2819276ab49166d84b06287bf6e0c/reports/handoff/notes_from_director/2026-12-25_formalmath_main_run.md)
 
 **Sirawit authorizes launch now. Target 10,000 net new private admissions per elapsed hour and 20,000 distinct screening-ready pairs/hour on fresh work.** This supersedes the older 10,000-candidate target, 32-worker cap or fixed width and 1.5× E-Fast adoption cutoff for this run. Preserve all safety checks, renewals, current STOPs, custody, isolation and rights review.
