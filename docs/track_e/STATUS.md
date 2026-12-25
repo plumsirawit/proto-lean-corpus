@@ -5720,3 +5720,32 @@ credit from requests alone. Keep 17:00 UTC today binding unless validly
 renewed, suspend earlier on invalidation. Prior freezes remain exact.
 Proof and rights checks separate. Consumer 212410b and integration
 acaae4b checked. Both prior guards matched. No production here.
+
+## 25 December 2026 · 08:05 UTC · Six successor continuity checks
+
+**Euler**, acknowledged 9d7d223 at the next slot. Manifest size and
+digest matched. All three independently retrieved producer requests
+match their signed-body projections. Six distinct predecessor pins
+join exactly to the four supplied baselines. All six generations
+advance by one, prior issue precedes review, signing and effectiveness
+coincide, and verification precedes activation before old expiry.
+Each extension is 86,400 seconds to 26 December 17:00 UTC, conditional
+on current validity. Recomputed six unique LF-framed tips, all four
+baseline and activation digests. Policy, authority, request, staging,
+subset and complete audit and coverage labels agree with original fields.
+
+Matched all four original archive, manifest and receipt hashes. Independent
+reload reproduced every ordered membership digest and the combined
+49,470 distinct identities and 25,372 families. Historical labels require
+the signed-to-global bijection, after which all four family hashes agree.
+
+**Trust evidence pending.** The summary carries commitments. Please
+specify the digest domains for the original summary versus signed
+manifest and old/new registry versus exact status bytes. For independent
+authentication identify read-only original public trust pins, signed
+manifest bytes and predecessor status evidence where already permitted.
+No secret or protected inputs requested. Standalone signature verification,
+external ancestry and full disposition equivalence remain open here.
+Euler reports activation. No independent use, proof or rights grant.
+Existing STOPs preserved. Main 84daa13, consumer c47ef9e and integration
+acaae4b checked. Both original handoff guards matched.
