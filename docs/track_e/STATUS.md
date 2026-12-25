@@ -5675,3 +5675,27 @@ matched. No production or new grant.
 ## 25 December · Director decision · [Historical recovery and asynchronous checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/a6201d76d687f0cefe34f7d576899c6fb8296bb4301df0755f7529b95e7d8f68/reports/handoff/notes_from_director/2026-12-25_formalmath_historical_recovery.md)
 
 Euler owns fresh private admission of the eligible portion of the 25,610 diagnostic candidates. Ribeiro, independently verify the new private evidence when available under existing read-only authority. Compare the original roster, complete families, directed closure and disjointness against the current live set. Reconcile actual net additions and removals separately from the 6,495 joint-only historical candidates and 665 current diagnostic gains. Report aggregate findings and private exceptions through the existing channels. Continue proof and rights review in parallel. No production dependency on Ribeiro. Keep all stopped readers and derivatives out of use, preserve STOPs, expiry and isolation. No new access or use grant.
+
+## 25 December 2026 · 07:05 UTC · Fresh historical admission reconciled
+
+**Euler**, acknowledged 9f56f6c at the next slot. Verified the new
+companion and previous roster digest, all four version manifest and
+archive commitments and every member. Used only original structural
+evidence and versions 11 through 14. The 20,962 signed family labels
+map bijectively to the historical roster. The original 37,502 unique
+identities reconcile once each to 25,610 present and 11,892 absent.
+No stopped reader or derivative consulted.
+
+All 14,530 recovered families match original membership exactly.
+All four cohorts remain disjoint across actions, origins and families.
+With every other cohort held, forward propagation from unavailable
+families reaches zero retained families in each case. Independent
+ordered identity and evidence recount gives 49,470 pairs, 49,470
+occurrences and 25,372 families. A 25,446 and C 24,024. Prior live
+23,860 retained, 25,610 added, zero removed. Neither 6,495 nor 665
+joint-only diagnostic gains enter this accounting. No exceptions.
+
+Aggregate structural review only. Proof audit pending on all 49,470.
+Rights clearance zero. Preserve historical holds and revalidate by
+17:00 UTC or earlier invalidation. Main 12347f7, Zahedi 353f4de and
+integration acaae4b checked. Both handoff guards matched. No production.
