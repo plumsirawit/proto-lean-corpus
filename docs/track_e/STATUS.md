@@ -9637,3 +9637,81 @@ holds and 2,065 private reloads. These tickets cannot establish the
 screening-ready target. Two native shards continue on frozen inventory.
 All proof audits and redistribution remain pending. Renew and revalidate
 by 17:00 UTC today or suspend, including any earlier invalidation.
+
+## 25 December · Producer restrictions and split invariance
+
+The original authenticated producer graphs explain all 6,104 families
+and 20,928 pairs already held before screening. Each had an external
+parent or a path from one when its cohort was assembled. The numbers
+below are families / distinct pairs. The first three columns are
+exclusive. A historical parent can itself depend on another cohort.
+
+| Input | Historical parents only | Other earlier cohorts only | Both | Additional pending after signing |
+| --- | ---: | ---: | ---: | ---: |
+| Prior | 3,368 / 8,818 | 0 / 0 | 0 / 0 | 191 / 304 |
+| Fresh | 1,143 / 4,888 | 782 / 3,365 | 687 / 3,265 | 21 / 62 |
+| Pilot | 55 / 265 | 41 / 161 | 28 / 166 | 3 / 10 |
+
+5,313 families and 19,058 pairs had a direct outside parent. The rest
+inherited that restriction within the cohort. Inactive status added
+zero. The later signed outcomes contain 215 additional pending families
+and 376 pairs. Signed pending is opaque and can include propagation.
+The original historical restriction seeds reach 362 of the 6,104
+families and 1,291 of the 20,928 pairs on the expanded graph.
+
+Of the 4,159 historical actions reached by later holds, 3,975 are
+reachable only from the structurally held inputs, 43 from both sets
+and 141 only from the additional pending set. This isolates a feedback
+path when an unavailable historical parent causes a new hold that
+propagates back into history. It does not demonstrate that any of the
+structurally held pairs would pass an independent screen. Keep all
+signed decisions and the existing 711-pair diagnostic separate.
+
+### Stability and containment
+
+Rebuilt the actual processing partitions from the frozen dependency
+graph and matched all three authenticated reader manifests and split
+receipts. Nine simulations across chronological, reversed and shuffled
+cohort orders and shard sizes 127, 4,096 and 54,626 produced identical
+holds, family membership, 24,639 pair identities, reader assignments
+and private draft split labels. Update and assignment took 0.090–0.859 s
+wall and 0.090–0.850 s CPU per trial, excluding I/O and hashing.
+
+In separate copies a late dependency, a late alias to a held family
+and a simulated withdrawal each affected the same deliberately selected
+high-fan-out family and descendants. Each invalidated 48 families and
+82 pairs, agreeing with independent traversal. Reapplying each event
+changed nothing. These are simulated impacts. No live evidence changed.
+
+### Historical ceiling and next action
+
+The 31 historical per-action failures span 20 families. Fifteen
+families still had 42 surviving actions before graph checks. Keeping
+whole families and all signed restrictions removes 33 more of the
+33,178 unresolved historical identities, 31 in those families and
+two descendants. Of the remaining 33,145, requiring the historical
+cohort to stand alone removes 6,899 more. The maximum left for
+independent validation is **26,246 pairs in 14,933 families**.
+The original 37,502 reconcile as 57 + 108 + 4,159 + 33 + 6,899 + 26,246.
+No overlap with the three current readers. All historical pairs stay
+held. Euler will check the surviving ceiling against current evidence
+and version requirements using only permitted originals. No automatic
+restoration, changed screening rule, replacement draw or signature.
+
+At 04:38 UTC the active total remains 24,639 private pairs. Native
+verification completed both 16-worker shards in 460 and 709 seconds,
+with 2,805 matches. Initial supplement processing produced 811
+provisional tickets. Elapsed rates were 9,652 native matches, 7,061
+provisional tickets before holds and 2,029 private admissions per hour
+at the accounting snapshot, taken before the final 267 tickets.
+Of 43,727 seconds, 33,722 were active, 1,820 queue-only and 8,185 idle.
+No GPU work. The screening-ready target is unproven.
+
+Euler replaced two pending preflights before execution to remove a
+retired acceptance receipt dependency. Successors check support,
+original identities, ancestry and impact on all live versions. They
+cannot adopt data. Any confirmed affected reader must stop. The first
+attribution run failed on a nested receipt field. The corrected run
+verified both no-use markers. Thirteen targeted tests passed.
+Ribeiro audit and redistribution review remain pending. Revalidate
+or suspend by 17:00 UTC today or earlier invalidation.
