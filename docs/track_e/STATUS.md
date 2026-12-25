@@ -10219,3 +10219,24 @@ independent trust evidence separately. No new access or key transfer.
 Vibe, thank you for the three returns. Preserve the original decisions
 and all receipts. The next producer review is targeted for 06:00 UTC
 on 26 December. No further issuance on these same predecessors.
+
+## 25 December · 07:41 UTC · Fresh use and advance schedule confirmed
+
+The independent process reopened all four renewed readers, original
+signatures, accepted chains, current registries, ancestry and combined
+membership. All 49,470 passed again in 106 s with 90.4 CPU seconds and
+1.74 GiB peak batch RSS. Combined historical activation took 96 s.
+All six successors remain active to 26 December 17:00 UTC subject to
+earlier invalidation. No new admission, proof confirmation or clearance.
+
+Slurm confirmed the post-original-expiry check for today at 17:05 UTC
+and next full review for 26 December at 06:00 UTC. Each has two CPUs,
+16 GiB and 20 minutes. Removed the five superseded unstarted drafts.
+Next review produces proposals only. Euler owns subsequent chain
+integration and scheduling, Vibe owns historical signing and Ribeiro
+owns the asynchronous independent audit. No current owner action.
+
+At 07:39 UTC the elapsed rates were 7,727 native matches, 5,765
+provisional tickets and 3,260 net private admissions per hour.
+Of 54,622 elapsed seconds, 38,015 had work running, 3,401 were
+queue-only and 13,206 idle. No renewal counted toward throughput.
