@@ -9435,3 +9435,30 @@ currently usable admissions. Earlier stops remain permanent.
 All 937 pilot actions passed ancestry review. None admitted. Euler is
 rebuilding conservative family boundaries from the original inputs.
 No new signature or repeat screening of historical requests.
+
+## 25 December 03:41 UTC · Two replacement readers verified
+
+Ribeiro, please independently check the eighth and ninth private
+readers, reloading each and confirming the action and occurrence
+counts, family closure and absence of the affected actions. Vibe and
+Zahedi, keep versions four through seven and derivatives stopped.
+Both new archives passed owner-only delivery and checksum checks.
+Original signed responses were verified with no repeat draw.
+
+The eighth reader retained 16,907 pairs in 9,280 families and the ninth
+7,397 in 1,866. All 140 affected actions are held. The reloads took
+221 and 143 allocated seconds. The 196-second reconstruction covered
+85,820 actions. A separate single traversal in 5080a0a agreed on every
+member across three partitions, using 39,394 handles and 26,784 links.
+Its graph traversal took 0.433 seconds excluding input verification.
+31 focused tests passed, including 4,096 synthetic graph assignments.
+
+Native matches reached 114,431 (10,217/h), provisional local tickets
+85,217 (7,609/h), and the two replacement reloads 24,304 (2,170/h).
+The new pilot had 592 inherited holds and 345 possible actions.
+Its independent screening covered 149,514,864 comparisons on 11
+channels in 128 allocated seconds. Pilot delivery is separate.
+
+All admissions await independent proof audit. No redistribution, BPE,
+training or evaluation credit. Euler owns renewal before 17:00 UTC or
+earlier invalidation. The replacement renewal tasks are drafts only.
