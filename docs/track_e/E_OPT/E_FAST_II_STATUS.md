@@ -23,4 +23,10 @@ The first accounting snapshot found production using 18 CPUs/139,776 MiB running
 
 The later request identifies 35 same-command ordering holds as correctness fixtures, including inductive, theorem and definition cases. They remain separate from speed comparisons and from the earlier 61 leads; no recovery, admission or eligible production throughput is promised. The public resolver fixture will test these ordering and role boundaries without changing production.
 
+## 2026-12-25T12:52:33Z · Bounded submission accounting
+
+The resolver candidate is `c306becdc9c110af54ddcb223e69bc2b985a55ed`. The first submission was rejected before job creation because Euler requires per-CPU memory; it was corrected to two 2,048-MiB CPU allocations. Job `26139200`, at runner revision `123aa3c448fcf80c13261c410f63baa4c2973f60`, then failed during preflight after 9 seconds and 18 CPU-seconds (peak 1,028 KiB), before tests or Lean replay and without an aggregate receipt. Slurm had normalized the memory values to `4G` and `2G`, while the wrapper compared literal `4096M`/`2048M` strings. No automatic retry was made.
+
+The wrapper now compares normalized MiB and the corrected runner is `6953f3f0c473f5b5dde1683fd40f1d2df214af69`. The failed 18 CPU-seconds remain in the pilot accounting. Any further submission is a separately reviewed, bounded request with the same 2-CPU/4,096-MiB/10-minute ceiling and a fresh partition check.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
