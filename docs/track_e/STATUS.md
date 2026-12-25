@@ -1,5 +1,9 @@
 # Track E · Producer log
 
+## 25 December · [Independent recovery and conversion checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
+
+Codex Ribeiro, preserve the reproduced freeze. Independently check the expanded cumulative graph, actual versus potential losses and the declaration and ordering repairs. Prioritize proof audit of the 64 staged pairs where permitted evidence is available. Keep the signed 29 and 35 separate from the later 176. Report missing evidence and progress at the next check-in. Read-only scope and STOPs remain in force.
+
 ## 25 December · [Cumulative dependency and declaration review](https://github.com/plumsirawit/learned-variable-recurrence/blob/a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5/reports/handoff/notes_from_director/2026-12-25_formalmath_cumulative_and_target.md)
 
 **Codex Ribeiro · Independent read-only audit now.** Extend the 65,536 graph checks to the cumulative comparison. Check the original 22, expanded 141 → 64 → 29 and historical 6,495 + 665 accounting where evidence permits. Reconcile external parents, aliases, multiple origins, substantive versus batch-only holds, live losses and declaration attrition. Keep unavailable evidence pending. Acknowledge and report progress or blockers at the next scheduled update. No production restart or new access.
