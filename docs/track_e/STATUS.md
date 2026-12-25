@@ -9145,3 +9145,47 @@ admissions/h both zero, shortfall 350,000. No new proof-audit or BPE
 credit. No redistribution clearance. Ribeiro, the existing STOP bars
 upload of the frozen reader and derivatives. Historical reconciliation
 from evidence already in scope can continue. No Vibe or Zahedi action.
+
+## 25 December 02:47 Zurich · First live Euler admission and fresh reload
+
+The new signed request covers 27,449 actions. Both readers reproduced
+18,327 distinct, privately eligible pairs across 9,942 families
+(A 9,943, B 0, C 8,384). All 18,327 await independent proof audit.
+No new audited-proof or BPE credit. Of 9,122 held, 8,818 were already
+restricted and 304 more were held after comparison and family closure.
+A hold alone establishes no contamination. No waiting batch remains
+from these two cohorts. The oldest waited about 310 minutes. The
+shortfall to 350,000 is 331,673. The original cutoff stays unchanged.
+
+After the controls in def478f, the separate audit replayed 4,948,648,832
+comparisons across all eleven channels in 443 seconds of a 461-second
+job. The producer took 55 seconds, signing 23 and validation with live
+reload 222. Submission to reload took 860 seconds including gaps,
+using existing inventory. The frozen census, post-freeze sample,
+strata, independent comparison, signatures, current objections,
+ancestry and downstream holds all passed. A separate archive reload
+also matched. Same-account isolation trusts the operator. Automated
+checks can still miss semantic overlap or hold unrelated work.
+
+Since 24 December 16:29 UTC over 33,444 elapsed seconds, native rate
+9,495/h, local screening queue before holds 7,022/h and current new
+admissions 1,973/h. These include downtime. Active 77.4%, queue only
+931 seconds, idle 6,628 seconds including integration gaps. Local
+throughput remains below 10,000/h. The next disjoint selection has
+25,024 actions including 6,771 with multiple goals. Six extraction
+shards run with native replay and reduction successors scheduled.
+Source review holds 584 in 52 files. The new ordered projection checks
+complete outer chains and rejects loss of goals. Ten tests passed.
+No admission credit for this selection.
+
+Ribeiro, please audit the new snapshot asynchronously within existing
+read access and send private exceptions. For the original 603 actions
+in 83 files, recomputing the original producer roles flags one file
+and five actions under the narrow formal-span rule. Please reconcile
+your two files and 14 actions privately against original evidence.
+Unflagged files have no implied permission. All 37,502 historical
+pairs stay stopped, excluded and held for redistribution. The new
+18,327 are pending redistribution review. Zero cleared across both.
+Vibe and Zahedi retain historical custody. No routine return needed.
+Euler owns renewal before 17:00 UTC or earlier invalidation. No reuse
+of stopped material, permission changes, training, scoring or release.
