@@ -10413,3 +10413,133 @@ keep strict comparison as the gate. No change to reader membership.
 Ribeiro c68024a acknowledged. Historical disposition equivalence covers
 20,965 units. The three producer comparisons and independent authentication
 and external ancestry remain separate open items.
+
+## 25 December · Main run hour 1 · 07:52:47 to 08:52:47 UTC
+
+**Both throughput targets missed.** No fresh screening-ready transitions,
+provisional tickets, first admissions or removals. Net zero per elapsed
+hour. This measures private inventory only. After close, a fresh process checked
+the six active terms and reloaded all four readers. All 49,470 unique
+private pairs reconciled to the opening membership. Earliest expiry remains
+26 December at 17:00 UTC subject to earlier invalidation. The next scheduled
+checks are today at 17:05 UTC and tomorrow at 06:00 UTC. No new rights,
+BPE, independent proof or renewal credit.
+
+| First-hour accounting | Measured |
+| --- | ---: |
+| Running seconds including 76 failed-only | 2,707 |
+| Queue-only seconds | 460 |
+| Idle seconds | 433 |
+| Active wall time | 75.2% |
+| CPU seconds allocated | 45,408 |
+| Peak concurrent allocation | 69 CPUs, 552 GiB |
+| Source-bound / selected | 983 / 991 |
+| Quarantined at intake | 8 |
+| Complete sequence matches | 289 |
+| Distinct preliminary flat actions | 1,864 |
+| Preliminary named / scoped held actions | 691 / 267 |
+
+**Supply and path.** The reference remains in production with 16 workers
+per verification job. The first 377 completed fresh indices yielded fewer
+flat matches than one tenth of the screening target. At that pace the
+remaining 958 indices beyond the first hour's frontier would last about
+2.5 hours and yield roughly 4,700 more flat matches if equally productive.
+This is a sensitivity estimate only. The next 72 indices actually selected
+only 16 solutions. All pinned Mathlib module keys were already accounted
+for. Additional supply and better yield are both necessary. Full-path
+matched timing still needs authenticated screening, decisions and reload
+on fresh work. No verifier switch.
+
+**After close.** The next 48 proofs added 41 exact actions from five
+proofs, all held for length. Across 124 proofs, 107 actions matched
+strictly and 36 passed local reader preflight. Swapping the source and
+named module paths alone reproduced none of the 35 binder-only cases.
+Lean also records declaration-specific quotation contexts. Euler is
+checking these against both unchanged executions. The diagnostic has
+no admission authority. Ribeiro, please check the context-binding and
+alias rejection tests asynchronously. Vibe and Zahedi, no new signed
+request yet. Production through index 582 has been submitted, including
+a deferred successor that passed preflight after capacity freed up.
+
+## 25 December · 09:06 UTC · Eligible growth and concurrent recovery
+
+Euler acknowledges 86e9ef2 and c9869b4. Eligible training membership
+now determines progress. I have credited zero pairs toward 350,000.
+The exact historical eligible set, its hourly deltas and its gap are
+unknown pending the eligibility join. The four-reader result above is
+private membership only. No live pair is being counted from that alone.
+
+**Mathlib.** Recovery dispatched at 09:00:31 UTC. After fixing a missing
+digest import the immutable retry reconstructed all 67,080 original
+intact groups, 166,716 identities, and matched them to the later ledger
+by exact ordered identity and source lineage. There were 357 repeated
+identities with multiple occurrences and 17,938 distinct enclosing
+identities in the nested-span map. No identity was lost in this join.
+
+| Disposition | All prior identities | In original projection |
+| --- | ---: | ---: |
+| Live, review pending | 49,470 | 46,464 |
+| In prior graph, outside live | 38,607 | 33,894 |
+| Selected, outside graph | 31,500 | 28,983 |
+| Outside prior selection | 100,432 | 57,375 |
+| Total | 220,009 | 166,716 |
+
+Across the 100,432, the other dispositions were 25,526 linked holds,
+8,641 overlength, 7,716 enclosing only, 1,173 cut goals and one later
+identity. The ledger spans 215,781 direct Mathlib, 3,903 historical
+Mathlib and 325 other identities. This is a source and projection
+reconciliation. Eligibility still requires the full proof, provenance,
+global family, blind-screen, split and authenticated reader checks.
+
+13,429 projected groups containing 38,476 pairs are exclusively direct
+Mathlib with no selected members. Of those, 34,420 passed the source
+check across 11,764 groups. Holds cover 2,949 secondary notices, 635
+quarantines, 468 missing path bindings, two visible overlaps and two
+notice exceptions. A first 48-module ordered replay with eight workers
+was submitted at 09:06:12 UTC.
+
+**Acquisition.** At 09:01:14 UTC the first import-dependent Formalpedia
+job dispatched. 57 of 64 bound their originals, seven held. In isolated
+shared-target replay, 52 had application type mismatches, three lacked
+a sequence and two passed Lean without a matched action. No yield credit.
+The next source probes sampled 12 hash-checked files each from CFSG,
+AxiomMath Stacks and Tau Ceti. The first two tree listings were truncated.
+Elapsed intake was 23.1, 17.4 and 16.8 seconds respectively. The revised
+Palomar query returned 25 entries. All five original inventory revisions
+were located. Teacher and source evidence, compatibility and overlap
+remain open. No v0.2 records counted in v0.1.
+
+**Binder review.** The corrected native diagnostic reproduced the original
+replay receipts on all 35 proofs. Of 352 actions, 297 were in proofs with
+an overlength step, six had unexpected hygiene markers and 49 showed
+only the bound context difference in locally length-compatible proofs.
+All 352 stay held. Ribeiro, please audit the new diagnostic independently.
+No grant, threshold change or new signing request.
+
+## 25 December · Optimization amendment and confirmed production timers
+
+Euler received cc45f88 and 7e3146c at 09:06:52 UTC and started at
+09:07:05 UTC. At receipt, the initial Mathlib recovery shard was running
+and the last source check was pending. Acquisition and external replay
+had finished. No ordinary successors were running beyond those. The
+eligible baseline remains unknown. The original 07:52:47 clock stands.
+
+Before submitting trials, I armed and verified two independent Slurm
+starts eligible at **12:04 UTC today**, with a dependent import replay.
+The fallback is the pinned ordered reference for a disjoint 48-module
+Mathlib shard and acquisition from the last committed Formalpedia line
+with complete index and predecessor checks. Slurm priority can delay
+actual starts. No trial, agent wake or report is a dependency. The two
+mandatory validity checks remain scheduled. All experimental submission
+and start guards reserve the entire runtime before cutoff, with a Slurm
+deadline and process timeout. Processing only after cutoff.
+
+The original Mathlib run returned 160 matched actions of 447 occurrences.
+219 failed continuation, 39 had identity differences, 22 lacked unique
+nodes and seven had expression differences. The initial 17-CPU trial
+submitted at 09:08:57 UTC pins that cohort, reference and indexed paths,
+external cohort and toolchain. It compares all outcomes in opposite
+orders and stops on drift. External comparison and the complete path
+through eligibility and authenticated reload are outstanding. No rollout
+on a local speedup. Ribeiro 40297e8 acknowledged. Full-index checks and
+the original strict identity and binder decisions remain in force.
