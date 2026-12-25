@@ -50,6 +50,25 @@ class EdgeOrigins(unittest.TestCase):
             with self.assertRaises(ValueError):
                 attribute(**dict(self.args, **{field: self.args[field] * 2}))
 
+    def test_cross_cohort_subset_is_not_the_full_boundary(self):
+        # A current parent reaches A. An older parent also reaches B directly.
+        # B is one hop downstream of the current parent’s entry point.
+        from lean_corpus.track_e.formalmath_hold_origins import witnesses
+
+        self.args["names"]["older"] = "H"
+        self.args["projected"][3] = ("B", "downstream", ["first", "older"], [4])
+        self.args["observed"][3] = ("downstream", ["older"], ["first"])
+        self.args["incoming"].append(("H", "B"))
+        with self.assertRaisesRegex(ValueError, "edge mismatch"):
+            attribute(**self.args)
+        cross = set(self.args["external"])
+        self.args["external"].append(("H", "B"))
+        weights, reasons, paths = attribute(**self.args)
+        self.assertEqual(paths, {"A": None, "B": None})
+        current = witnesses(set(weights), reasons.keys() - set(self.args["external"]),
+                            {q for _, q in cross}, guard=self.args["guard"])
+        self.assertEqual(current, {"A": None, "B": "A"})
+
     def test_orphan_family(self):
         self.args["projected"][3] = ("B", "downstream", [], [4])
         self.args["observed"][3] = ("downstream", [], [])
