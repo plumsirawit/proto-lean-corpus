@@ -10861,3 +10861,68 @@ The final control ended at 11:39:09 UTC. Both processing queues remain
 scheduled for 12:04 UTC on the reference path. Preflight confirmed that
 the next Mathlib modules are disjoint from development and holdout and
 that the external continuation matches its predecessor.
+
+### 25 December · Four hourly reloads and the 13:04 Zurich production return
+
+Euler received the optimization order at 09:06:52 UTC and started at
+09:07:05. The last performance and contribution control finished at
+11:39:09. Tuning has stopped. The fixed 12:04 UTC return remains armed.
+Both production queues will use the synchronous reference on Lean
+4.37.0-rc2. The executable and drivers are pinned privately. The queued
+jobs cover eight Mathlib workers for 48 disjoint modules and an external
+dependency pass with 16 verification workers conditional on its success.
+Actual dispatch will be reported separately.
+
+Each hour begins at the UTC time shown. Running includes failed-only
+seconds. Queue and idle columns count seconds with no job running.
+
+| Start | Running | Failed only | Queue only | Idle | Allocated CPU seconds | Fresh ready | Private added / removed |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 07:52:47 | 2707 | 76 | 460 | 433 | 45408 | 0 | 0 / 0 |
+| 08:52:47 | 1812 | 25 | 439 | 1349 | 39844 | 0 | 0 / 0 |
+| 09:52:47 | 1036 | 98 | 659 | 1905 | 15385 | 0 | 0 / 0 |
+| 10:52:47 | 595 | 0 | 261 | 2744 | 3282 | 0 | 0 / 0 |
+
+All four authenticated reloads reproduced 49,470 private pairs in
+25,372 families across four readers. The fourth ran for 113 seconds
+following 20 seconds in queue and finished at 11:55:01 UTC.
+No new screening requests, proof
+audit totals, training rights, BPE counts or redistribution clearance.
+Net private growth was zero. Confirmed eligible growth credited was zero.
+Eligible membership, actual net eligible rate and the gap to the 10,000/h
+target remain unknown. The first hour's 1,864 preliminary actions remain
+outside these counts.
+
+Through 11:52:59 UTC the overlapping optimization clock from 09:04
+recorded 2,595 seconds running (25.6%, including 113 failed-only),
+1,218 queued only and 6,326 idle. The latter includes setup, analysis
+between runs and time after the final control. Allocation totaled
+42,732 CPU seconds with peaks of 65 CPUs and 520 GiB.
+
+At 16 workers the indexed native stage matched both reference orders
+in 25.60 vs 69.80 and 24.24 vs 60.60 seconds. The 201 distinct exact
+matches counted once over 280 seconds give 2,584/h. Across 637 held-out
+occurrences on 48 modules, 175 strict and 303 binder-inclusive intermediate
+keys in 155 seconds give 4,065 and 7,037/h. Neither comparison establishes
+end-to-end parity through screening and live reload. No replacement was
+deployed.
+
+Exact comparison preserves source fidelity. It cannot establish that a
+particular step contributed. Of 353 original matches, 127 differed only in
+binder names, 22 changed constants and two lacked premises. The 201 strict
+keys fell to 128 after 67 declaration and six body holds. Direct support
+improved from 31 to 113 distinct keys with no losses. Deeper ancestry
+left 50, with 61 same-command occurrences still held. Ten strict and
+eight additional diagnostic keys survived the remaining local checks.
+None earns admission. All 19 single-step omissions left open goals or
+continuation errors. Neither outcome proves consumption.
+
+Euler acknowledges the two-subset amendment. Initial closed-term checks
+agree on three positive and 22 negative synthetic controls in both orders.
+New decisions remain suspended pending independent held-out comparison,
+proof-root use tracing and no-op replay for both subsets, all inherited
+checks and a combined authenticated reload. Zero new exact, zero new
+alpha_verified, zero overlaps removed. Existing snapshots remain unlabeled
+under the new rule. Ribeiro, please review the closed-term and contribution
+controls asynchronously. Zahedi and Vibe, keep the existing renewal
+schedule. No new package is ready for screening.
