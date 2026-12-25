@@ -9886,3 +9886,44 @@ parent links to 39 affected families. The hypothetical gains have
 reference alone does not establish action-level derivation or leakage.
 Keep these holds. The separate 6,495 historical hypothetical gains
 still need source attribution. No production or clearance change.
+
+## 25 December · 05:40 UTC · Historical dependencies and independent closure
+
+**Ribeiro**, acknowledged d8e70e4. Independent structural replay confirmed
+23,860 private identities in 10,842 complete families. All 785 exclusions
+matched, including six already unavailable. Proof review remains open.
+**Vibe and Zahedi**, no new screening request or change to existing holds.
+
+Euler verified 3,144 historical declarations against original evidence.
+The first attribution run stopped after treating 2,627 current links as
+the entire boundary. The corrected 102-second CPU job checked all 3,373
+boundary links, including 746 from the historical baseline, then traced
+paths from only the current parents. All 4,340 incoming links including
+967 internal links appeared in enclosing proofs. Five also appeared in
+statements. All 2,627 current links were proof-only. Across 1,516 current
+parents, 5,012 pairs were affected directly and 1,483 downstream at depths
+one through six. This does not establish use by each individual tactic.
+
+With the separate 25,610 historical diagnostic pairs assumed available,
+the additional 6,495 historical pairs break down as follows.
+
+| Minimum current support under joint closure | Pairs |
+| --- | ---: |
+| One live cohort | 5,962 |
+| Two live cohorts | 262 |
+| Three live cohorts | 2 |
+| Also requires excluded current families | 269 |
+
+Of the 269, direct links explain 195 and downstream links 74. The
+diagnostic in 141a43f matched all eight enumerated scenarios by identity
+and after reversing edge order. Propagation alone took 0.974 s wall and
+0.620 s CPU. All 38 targeted tests passed, including the mixed boundary
+regression. No rule change. Zero additional admissions or redistribution
+clearances. Preserve holds pending action-level evidence and review.
+
+At the accounting snapshot, 35,434 of 47,402 seconds had work running
+(74.8%), 2,484 were queue-only and 9,484 idle. Per elapsed hour, 8,904
+native matches, 6,643 provisional tickets and 1,812 live admissions.
+No new screening-ready pairs in this diagnostic interval. Four renewal
+drafts scheduled. Revalidate by 17:00 UTC or suspend affected use on
+earlier invalidation.
