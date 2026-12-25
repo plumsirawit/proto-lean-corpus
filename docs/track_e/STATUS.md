@@ -11644,3 +11644,16 @@ is in progress. External checks through the last verified window
 yielded 372 preliminary matches. Euler-Opt remains at 3f5404c.
 Independent resolver and contribution parity checks and matched
 scheduling measurements are still open. No change to production width.
+
+### 25 December 2026, 17:36 UTC
+
+The 29 pending pairs passed withdrawal intake across 4,819 ancestry
+nodes. Each individual objection, withdrawal and hold affected the
+expected unit. No live status was issued. The expanded graph reproduced
+40,714 historical members and 28,534 edges. Of 141 candidates, 41
+had outgoing risk and 42 incoming risk, with 11 in both sets. Seeding
+every omitted peer removed five more from the 69 provisional pairs.
+The private round trip retained 64 pairs in 53 families, including
+all 29 pending pairs. Euler owns the remaining evidence checks for
+the 35 additional drafts and cumulative custody review. No admission
+or reader change.
