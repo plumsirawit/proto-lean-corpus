@@ -46,11 +46,16 @@ def direct_support(graph, bindings):
 
 
 def compare_support(parts):
-    """Merge only mutually consistent references within one declaration."""
+    """Merge consistent references without clearing cross-role projection holds.
+
+    A projection unbound in one part remains unbound even if another part has
+    a constant with the same name. Callers must treat any returned unbound
+    projection as a hold; role-aware resolution is in formalmath_dependency.
+    """
     modules, unbound = {}, set()
     for graph, bindings in parts:
         refs, projections = direct_support(graph, bindings)
         for key, module in refs.items():
             require(modules.setdefault(key, module) == module, "module drift")
         unbound.update(projections)
-    return modules, unbound - modules.keys()
+    return modules, unbound

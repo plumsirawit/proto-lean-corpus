@@ -25,7 +25,7 @@ class PremiseAudit(unittest.TestCase):
         graph = [1, [["bvar", 0], ["proj", self.name, 0, 0]]]
         self.assertEqual(direct_support(graph, []), ({}, {("A", 3)}))
         self.assertEqual(compare_support([(graph, []), (self.graph, [self.ref])]),
-                         ({("A", 3): "Example"}, set()))
+                         ({("A", 3): "Example"}, {("A", 3)}))
 
     def test_module_disagreement(self):
         with self.assertRaises(ValueError):
