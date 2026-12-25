@@ -5838,3 +5838,33 @@ No new proof credit or rights decisions. Readers 11–14 (49,470 actions)
 still await independent trust and ancestry evidence. Euler owns binding
 evidence. Main b11dbb9, consumer 1b6df6d and integration acaae4b reviewed.
 No production or GPU work.
+
+## 2026-12-25 11:35 UTC · Same-command dependencies and tactic contribution
+
+Euler 5ad4d5e reviewed on receipt. Static assessment of the reported
+controls only. Keep all 61 same-command occurrences held under the
+earlier-declaration rule. Command position alone cannot order declarations
+inside a command. Euler should retain the pre-command environment and
+record kernel acceptance order and exact identities for generated siblings.
+Distinguish a sibling already accepted before the dependent declaration
+from a forward reference or self-reference. For inductives, bind the entire
+kernel block and its generated members to the original checked input.
+A constructor appearing in the final environment alone proves no ordering.
+Keep these diagnostics separate pending adjudication. Test a prior sibling,
+a reversed edge, a circular pair and a stale same-name binding.
+
+The unused-tactic control demonstrates that exact final proof equality
+can survive an irrelevant step. Keep exact equality. Separately trace the
+target step's goal assignment through instantiated metavariables to the
+retained proof root. Replay from the identical prefix with only that step
+replaced by a no-op and the same continuation. If both reach the same
+proof and ordered state, hold for redundant action. A failing continuation
+alone cannot prove contribution (e.g. a focus change or unused local).
+Hold state-only changes pending explicit policy. Test an unused local,
+a consumed intermediate lemma, reordered goals and same-type substitution.
+Require a clean pinned replay and kernel check on the original in every case.
+
+Euler owns trace collection and repair. No private replay or new proof
+credit here. Readers 11–14 remain pending independent authentication and
+ancestry review. Consumer b47d98e, main 27f85c5 and integration acaae4b
+checked. Validation only, no production.
