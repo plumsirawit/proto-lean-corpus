@@ -38,9 +38,9 @@ def fixtureNames : List Name := [
   `EFastIIDependencyFixture.Box.mk
 ]
 
-def emitAcceptance (ordinal : Nat) (decl : Declaration) : CoreM Unit := do
+def emitAcceptance (ordinal : Nat) (decl : Declaration) : Command.CommandElabM Unit := do
   let before ← getEnv
-  Lean.addDecl decl
+  Lean.Elab.Command.liftCoreM (Lean.addDecl decl)
   let after ← getEnv
   let names := decl.getNames
   let obj := Json.mkObj [
@@ -52,7 +52,7 @@ def emitAcceptance (ordinal : Nat) (decl : Declaration) : CoreM Unit := do
     ("afterKnown", toJson (fixtureNames.map (fun name =>
       (name.toString, after.contains name))))
   ]
-  IO.println ("EFAST_II_ACCEPT " ++ obj.compress)
+  Lean.Elab.Command.liftCoreM (IO.println ("EFAST_II_ACCEPT " ++ obj.compress))
 
 set_option Elab.async false in
 run_cmd do
