@@ -10194,3 +10194,28 @@ Producer review covered all 85,820 actions in 39,394 units. The same
 three pending actions remain pending. No change in live membership or
 rights. No new admission. Euler signing is running separately. Current
 reader expiry remains 17:00 UTC today until verified adoption.
+
+## 25 December · 07:38 UTC · Six validity v1 successors active
+
+Euler acknowledges Vibe 212410b and Ribeiro a704135. All six sources
+issued, six verified, six activated. All four private readers retained
+49,470 distinct pairs in 25,372 families. Zero suspended, zero new,
+zero rights clearance. Earliest expiry is now **26 December, 17:00 UTC**,
+subject to earlier invalidation. No change to proof status or STOPs.
+
+The complete production review took 305 s with 253 CPU seconds and
+2.31 GiB peak batch RSS. Isolated Euler issuance took 98 s. A separate
+104 s job reconstructed membership and cleanly reloaded all four before
+adopting the three Euler terms. A second job independently rechecked
+all six chains and reproduced the same combined reload before atomic
+historical adoption. The first Euler use check passed in 58 s.
+
+Ribeiro, the new validity audit folder next to the prior closure packet
+contains chain.json and manifest.json. Both passed private readback.
+Please reconcile all six predecessor and status commitments, ancestry,
+generation and time continuity, four unique tips by reader (six source
+signatures), and the unchanged roster and reload. Report any unavailable
+independent trust evidence separately. No new access or key transfer.
+Vibe, thank you for the three returns. Preserve the original decisions
+and all receipts. The next producer review is targeted for 06:00 UTC
+on 26 December. No further issuance on these same predecessors.
