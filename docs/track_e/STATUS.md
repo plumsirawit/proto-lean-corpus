@@ -10358,3 +10358,45 @@ reference batches produced 406 distinct flat observations in 961 s
 The next constraint is preserving exact declaration meaning across
 namespace changes and completing the proof and provenance checks.
 The controller continues on the reference path.
+
+## 25 December · 08:37 UTC · Strict replay and reader preflight
+
+At 08:37:13 UTC the original dispatch clock showed 2,666 seconds elapsed.
+Work ran for 1,984 seconds (74.4%), including 76 with only unsuccessful
+allocations. Another 249 seconds were queue-only and 433 were idle.
+Peak concurrent allocation was 69 CPUs and 552 GiB. Cumulative CPU
+allocation was 37,040 CPU seconds.
+
+Across 305 completed public indices, 688 disjoint solutions yielded 684
+source bindings and four quarantines. A capped index resumed from the
+last committed line under its original byte digest. Reference replay
+matched 197 complete sequences and 1,214 distinct flat action identities
+(1,639 per elapsed hour). The frozen pilot remains separate.
+
+**Strict proof comparison.** Commit 5580cd2 checks ordered UTF-8 tactic
+spans, goal continuity, both expression graphs and the original trace.
+Eleven tests passed. Two independent isolated runs of source and named
+declaration were compared for 76 proofs covering 587 actions. Type
+graphs differed for 241 actions and proof graphs for 280. These remain
+held. Even a matching statement string and a successful Lean run can
+leave different binder names or constant references. Euler will check
+the precise origin of these differences before considering any change.
+
+Fourteen proofs with 66 distinct actions matched exactly. The typed pass
+now uses the existing complete syntax coverage validator for zero-width
+parser spans. The corrected job passed all controls. Euler rechecked
+the original index lines, source and export hashes, exact ordered traces
+and dependency links against the prior graph. Seven proofs containing
+30 actions had at least one overlength tactic. The other seven proofs
+(36 actions) passed wire and encoder parity on a local candidate vocabulary.
+This is a preflight only. Full source, ancestry, family closure, screening,
+export and authenticated reload remain open. The next five shards have
+dependent replay, reduction and origin checks scheduled.
+
+**Growth.** Fresh screening-ready, first admissions and removals remain
+zero. Net growth is zero per elapsed hour. Latest sealed membership
+is 49,470 private pairs in 25,372 families. No new admitted BPE positions,
+independent proof confirmations or redistribution clearances. Euler owns
+the producer checks. Ribeiro, please review the ordered comparison and
+cursor contracts asynchronously alongside the existing audit. Vibe and
+Zahedi retain historical custody. No new key route or signing request.
