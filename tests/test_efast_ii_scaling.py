@@ -1,0 +1,169 @@
+"""Lightweight controls for the public scaling driver; no Lean invocation."""
+
+import asyncio
+import importlib.util
+import json
+import os
+from pathlib import Path
+import tempfile
+import time
+import unittest
+from unittest.mock import patch
+
+SPEC = importlib.util.spec_from_file_location(
+    "efast_ii_scaling", Path(__file__).parents[1] / "scripts" / "efast_ii_scaling.py")
+scaling = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(scaling)
+
+
+def acceptance_line(ordinal, names):
+    return "EFAST_II_ACCEPT " + json.dumps({"ordinal": ordinal, "names": names})
+
+
+def fake_record(index, **changes):
+    row = {"index": index, "id": f"calibration-{index:04d}", "pool": 0, "slot": 0,
+           "worker_instance": "0:0", "batch": None, "submitted": 1.0,
+           "start": 2.0 + index / 100, "finish": 2.1 + index / 100,
+           "wall_seconds": 0.1, "queue_wait_seconds": 1.0 + index / 100,
+           "passed": True, "hold": None, "stdout_sha256": "same",
+           "cpu_seconds": 0.08, "peak_rss_mib": 100.0}
+    row.update(changes)
+    return row
+
+
+class ScalingControls(unittest.TestCase):
+    def test_01_acceptance_shape_and_process_failures(self):
+        lines = [acceptance_line(0, [scaling.NAMES[0]]),
+                 acceptance_line(1, [scaling.NAMES[1]]),
+                 acceptance_line(2, scaling.NAMES[2:])]
+        result = scaling.acceptance("\n".join(lines) + "\n", "", 0, False)
+        self.assertTrue(result["passed"])
+        self.assertEqual(result["acceptance_records"], 3)
+        self.assertEqual(result["inductive_members"], 3)
+        self.assertFalse(scaling.acceptance("\n".join(lines), "error", 0, False)["passed"])
+        self.assertFalse(scaling.acceptance("\n".join(lines), "", 1, False)["passed"])
+        self.assertFalse(scaling.acceptance(lines[0], "", 0, False)["passed"])
+
+    def test_02_duration_and_logical_queue_summaries(self):
+        self.assertEqual(scaling.percentile([4, 1, 3, 2], 0.95), 4)
+        self.assertEqual(scaling.percentile([4, 1, 3, 2], 0.5), 2)
+        rows = [fake_record(0, submitted=0.0, start=1.0, finish=2.0),
+                fake_record(1, submitted=0.0, start=2.0, finish=3.0)]
+        result = scaling.queue_summary(rows)
+        self.assertEqual(result["logical_max"], 2)
+        self.assertAlmostEqual(result["logical_mean"], 1.0)
+        self.assertEqual(result["wait_seconds"]["max"], 1.01)
+
+    def test_03_continuous_replenishes_four_balanced_pools(self):
+        active = 0
+        maximum = 0
+        lock = asyncio.Lock()
+
+        async def runner(config, item):
+            nonlocal active, maximum
+            async with lock:
+                active += 1
+                maximum = max(maximum, active)
+            await asyncio.sleep(0.002)
+            async with lock:
+                active -= 1
+            now = time.monotonic()
+            return fake_record(item["index"], pool=item["pool"], slot=item["slot"],
+                               worker_instance=item["worker_instance"], submitted=item["submitted"],
+                               start=now - 0.002, finish=now)
+
+        async def run():
+            return await scaling.continuous({"workers": 8, "pools": 4},
+                                            [{"index": i, "id": str(i)} for i in range(32)],
+                                            runner=runner)
+
+        records, metadata = asyncio.run(run())
+        self.assertEqual(len(records), 32)
+        self.assertEqual({row["index"] for row in records}, set(range(32)))
+        self.assertEqual([sum(row["pool"] == pool for row in records) for pool in range(4)],
+                         [8, 8, 8, 8])
+        self.assertLessEqual(maximum, 8)
+        self.assertEqual(metadata["worker_lifetime"], "arm")
+
+    def test_04_batch_waits_at_each_barrier(self):
+        active = 0
+        maximum = 0
+        lock = asyncio.Lock()
+
+        async def runner(config, item):
+            nonlocal active, maximum
+            async with lock:
+                active += 1
+                maximum = max(maximum, active)
+            await asyncio.sleep(0.002)
+            async with lock:
+                active -= 1
+            now = time.monotonic()
+            return fake_record(item["index"], worker_instance=item["worker_instance"],
+                               batch=item["batch"], submitted=item["submitted"],
+                               start=now - 0.002, finish=now)
+
+        async def run():
+            return await scaling.batch({"workers": 8, "pools": 1},
+                                       [{"index": i, "id": str(i)} for i in range(16)],
+                                       runner=runner)
+
+        records, metadata = asyncio.run(run())
+        self.assertEqual(metadata["batches"], 2)
+        self.assertEqual(metadata["worker_lifetime"], "batch")
+        self.assertLessEqual(maximum, 8)
+        first = [row for row in records if row["batch"] == 0]
+        second = [row for row in records if row["batch"] == 1]
+        self.assertEqual((len(first), len(second)), (8, 8))
+        self.assertLessEqual(max(row["finish"] for row in first),
+                             min(row["start"] for row in second))
+
+    def test_05_proxy_counts_never_become_eligible_rates(self):
+        rows = [fake_record(i, start=2.0 + i, finish=2.5 + i,
+                            submitted=1.0 + i / 10) for i in range(8)]
+        result = scaling.summarize(rows, {"workers": 8, "steady_trim": 0.1},
+                                   0.0, 1.0, 11.0)
+        self.assertEqual(result["completed_executions"], 8)
+        self.assertEqual(result["unique_input_identities"], 1)
+        self.assertEqual(result["distinct_verified_matches"], 0)
+        self.assertEqual(result["net_eligible_pairs"], 0)
+        self.assertIsNone(result["production_rate"])
+        self.assertTrue(result["output_parity"])
+        self.assertGreater(result["steady_state"]["proxy_process_completions_per_hour"], 0)
+        self.assertEqual(result["steady_state"]["distinct_verified_matches_per_hour"], 0)
+
+    def test_06_config_rejects_imbalance_and_accounting_drift(self):
+        revision = "a" * 40
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary).resolve()
+            (root / ".work").mkdir()
+            env = {"EOPT_ROOT": str(root), "EOPT_REVISION": revision,
+                   "EOPT_RECEIPT": str(root / ".work" / "receipt.json"),
+                   "EOPT_JOB_LOCAL": str(root / "job"), "EOPT_WORKERS": "8",
+                   "EOPT_SCHEDULE": "continuous", "EOPT_TASKS": "16", "EOPT_POOLS": "1",
+                   "EOPT_ARM": "strong-8", "EOPT_ROUND": "forward",
+                   "EOPT_SUBMITTED_UTC": str(int(time.time()) - 2),
+                   "EOPT_ALLOCATION_START_UTC": str(int(time.time()) - 1),
+                   "SLURM_CPUS_PER_TASK": "9"}
+
+            def output(command, **kwargs):
+                if "branch" in command:
+                    return "lvr-formalmath-euler-opt\n"
+                if "rev-parse" in command:
+                    return revision + "\n"
+                if "status" in command:
+                    return ""
+                raise AssertionError(command)
+
+            with patch.object(scaling.subprocess, "check_output", side_effect=output):
+                self.assertEqual(scaling.validate_config(env)[2:], (8, 16, 1))
+                for key, value in (("EOPT_TASKS", "15"), ("EOPT_WORKERS", "4"),
+                                   ("SLURM_CPUS_PER_TASK", "8")):
+                    with self.subTest(key=key):
+                        changed = dict(env, **{key: value})
+                        with self.assertRaises(ValueError):
+                            scaling.validate_config(changed)
+
+
+if __name__ == "__main__":
+    unittest.main()
