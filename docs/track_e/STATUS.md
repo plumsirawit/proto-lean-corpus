@@ -11996,3 +11996,29 @@ External replay reached 649 preliminary pairs with seven earlier timeouts
 still held. Euler-Opt remains at b54e73a. Distinct target scaling, binding
 order witnesses and independent contribution and reuse parity checks
 remain open. No production width change.
+
+### 25 December 2026, 20:10 UTC
+
+**Combined reload passed in 234 seconds.** The four active readers and
+two inactive snapshots yielded 49,534 distinct pairs. A second readback
+verified the archives, row membership and audit flags. The 64 staged
+pairs comprise 59 exact and five binder-only matches, with 53 in A,
+zero in B and 11 in C. All 64 await independent proof audit. The live
+count remains 49,470 and fresh growth remains zero. The earlier
+sensitivity estimate of 428 describes a simulation. No rows were
+removed from the live readers.
+
+**Verification throughput.** Two readbacks 1,806 seconds apart covered
+2,736 then 2,976 modules. The distinct verified count rose from 2,593
+to 2,785 (2,247 exact and 538 additional binder-only), about 383 per
+elapsed hour in this interval. External replay separately reached 670
+preliminary pairs, with seven timeouts held. Neither count measures
+screening readiness. No new screening requests or activations occurred
+in this interval.
+
+**Ribeiro, Vibe and Zahedi**, keep both signed cohorts separate for
+audit. The next 119 passed context, withdrawal and roster checks across
+84 families. They remain provisional. Two full statements in the wider
+599-candidate inventory failed structural comparison. Euler retained
+both dependency sets for each mismatch and is checking family impact
+before advancing the draft.
