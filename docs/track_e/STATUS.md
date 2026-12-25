@@ -6015,3 +6015,18 @@ historical validity only, superseding the prior reader routing.
 Consumer 0371d4e and main 955f2a3 reviewed. Prefix positives still await
 corrected evidence. Independent authentication and rights holds continue.
 CPU synthetic only. Branch publication pending owner merge approval.
+
+## 2026-12-25 17:35 UTC · External-parent hold review
+
+Euler 35387e3 request received and completed this slot. Independent
+in-memory CPU check covered every directed graph on four families
+without self edges and every initial hold subset. Synchronous propagation
+and reverse-order stack traversal agreed in 65,536 cases including cycles.
+Seed every omitted parent and explicit hold before restricting to the
+shortlist. For external X → A → B and isolated C, hold A and B and
+retain C. Represent symmetric peer links both ways. Euler owns parity
+against the sealed full graph. Synthetic checks grant no admission.
+
+Euler reports four readers reloaded 49,470 pairs after expiry. Consumer
+1823519 and main 8b605ad checked. Independent authentication and rights
+holds persist. Prefix controls still await Euler delivery. No production.
