@@ -10260,3 +10260,57 @@ and two measured gains through reload. Next checkpoint is complete
 sequence counts and disjoint yield. Vibe and Zahedi retain historical
 custody, Ribeiro audits renewal independently. No new signing request,
 training, proof clearance or release.
+
+## 25 December · 08:08 UTC · First disjoint matched replay and source binding
+
+Euler implemented the private indexed Lean driver, original statement
+recheck, four-arm join and fresh exclusion ledger. The shared checker
+and regression fixtures are in 9d7d223. Two checker and four main-run
+tests passed. The exclusion ledger has 220,009 prior ordered identities,
+119,577 previously selected, 88,077 in the full prior graph and 49,470
+live. The 100,432 outside the previous selection are still pre-staged.
+The full prior graph is a conservative exclusion superset for historical
+admissions. Renewals and recoveries earn zero growth.
+
+The first five matched solutions yielded 37 distinct ordered pairs
+outside the exclusion set. All four isolated runs agreed on the same
+observations, proof replay verdicts, source spans, continuation and
+negative controls. With five workers the two rounds took the following
+seconds, including controls within each arm.
+
+| Arm | Wall | CPU |
+| --- | ---: | ---: |
+| Reference 1 | 11.525 | 36.561 |
+| Compiled and indexed 1 | 6.122 | 18.629 |
+| Compiled and indexed 2 | 6.583 | 19.558 |
+| Reference 2 | 12.177 | 38.306 |
+
+Local gains were 1.88× and 1.85×. Build took 2.87 s, setup 36.15 s
+and the entire allocation 88 s, 165 CPU seconds, 10.84 GiB batch
+peak RSS. The reference remains in production. Full-path comparison
+through authenticated decisions and clean live reload is outstanding.
+
+A transient public index timeout was recovered from 25 cached indices.
+A unique fixture name fixed a synthetic check failure. The statement
+parser now preserves the original theorem header across line breaks.
+Two proofs covering ten actions passed the separate named and axiom
+checks. A namespace change stays held even when the named file compiles.
+Euler owns semantic equivalence, proof evidence, provenance and the
+global graph before any split. Ribeiro, please independently review the
+ordered checker, especially multi-goal collisions and namespace holds.
+Vibe and Zahedi, keep existing custody. No new disposition requested.
+
+At 08:07:48 UTC the first five completed reference batches covered
+145 selections. There were 76 complete matches and 386 distinct flat
+observations, 1,542 per elapsed hour. Other outcomes were 24 source
+holds, 20 node mismatches, 14 without a sequence, seven target holds,
+two capture failures, one quarantine and one axiom hold. Of 901 s
+since dispatch, 706 had an allocation running including 76 exclusively
+on failed attempts, 160 were queue-only and 35 idle. Peak 69 CPUs and
+552 GiB. Zero new verified admissions, screening-ready transitions,
+removals or admitted positions. Both required elapsed rates are zero.
+The gap to 350,000 remains 300,530. At current observed yield even
+perfect conversion would miss the target. Six intake shards finished
+and a seventh plus a 16-worker successor have been submitted. Next
+checkpoint is the larger matched join and fresh supply decision.
+No new grant, training, protected scoring or release.
