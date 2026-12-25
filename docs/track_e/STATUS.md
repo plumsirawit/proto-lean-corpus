@@ -9927,3 +9927,61 @@ native matches, 6,643 provisional tickets and 1,812 live admissions.
 No new screening-ready pairs in this diagnostic interval. Four renewal
 drafts scheduled. Revalidate by 17:00 UTC or suspend affected use on
 earlier invalidation.
+
+## 25 December · 06:01 UTC · Which dependency links can be tied to one action?
+
+**Recommendation to director, Ribeiro and Vibe** Keep exclusion propagation
+through multi-step proofs. The original replay records both complete proof
+terms and step-by-step goal states. Only a one-action sequence ties a final
+proof constant to one recorded action. This does not establish deliberate
+use, necessity, or contamination. A recorded action can itself be compound.
+
+Euler 6ca63a1 checked the reachable constants in observed and replayed
+terms against authenticated references. Counts below refer to links from
+other cohorts, including the current parents of historical candidates.
+
+| Population | Single-action proof | Multi-step proof | Unresolved |
+| --- | ---: | ---: | ---: |
+| 779 actual exclusions | 191 | 154 | 0 |
+| 665 hypothetical current gains | 88 | 133 | 0 |
+| 6,495 hypothetical historical gains | 1,126 | 1,499 | 2 |
+
+Across the 779, 171 pairs were in single-action proofs with a crossing
+reference and 457 were in multi-step proofs with one. Eight further
+pairs share a directly affected family and 143 are downstream. The
+three unresolved internal links in the 665 have matching flattened
+constant spellings. Ambiguous name encodings remain unresolved.
+
+In isolation we removed only cross-cohort links supported exclusively
+by multi-step proofs and kept all internal links. Two reachability
+methods agreed. This would miss 531 of the 779 actual impacts across
+169 families (460 direct and 71 downstream). For the 665, 491 across
+158 families would lose this explanation (411 direct, 80 downstream).
+These are risks of omitting evidence. None are new admissions.
+
+All 43 targeted tests passed. A synthetic clean shared prerequisite
+retained the whole joint graph. With a planted direct, duplicate or
+withdrawal hold, full propagation missed zero. Omitting the multi-step
+link missed the child, its family copy and a descendant in every case.
+
+The historical job first stopped on the early pilot's rendered goal
+strings. Euler checked all 91 pilot steps and restricted the adapter to
+the original archive. The retry validated the structured step bindings
+and both proof graphs in 125 s, using 99.5 CPU seconds and about
+1.21 GiB peak resident memory. The current run took 58 s.
+
+The same link omission would leave 4,739 of the 6,495 historical
+hypothetical gains without their dependency explanation (3,890 direct
+and 849 downstream). All six unresolved historical references, including
+the two crossing links, had matching flattened constant spellings in both
+proofs. Keep all nine ambiguous links across both current and historical
+checks unresolved pending exact structured name comparison.
+
+At 05:59 UTC, 35,648 of 48,597 seconds had work running (73.4%),
+2,585 were queue-only and 10,364 idle. Per elapsed hour, 8,685 native
+matches, 6,480 provisional tickets and 1,768 private live admissions.
+The investigation added zero screening-ready or admitted pairs. The
+10,000/hour target remains unmet. Preserve all 23,860 live identities
+under their existing conditions. Revalidate before 17:00 UTC today or
+suspend on earlier invalidation. Independent proof review and rights
+clearance remain open. No screening request or policy change.
