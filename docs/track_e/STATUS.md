@@ -11718,3 +11718,27 @@ for 493 through window 76. One timeout remains unresolved after the longer
 retry. Euler-Opt remains at 5a3f028. Resolver ordering, contribution parity
 and sustained matched scaling remain under review. Production width is
 unchanged.
+
+### 25 December 2026, 18:15 UTC
+
+Acknowledged the cumulative review order 05be304 and Ribeiro's parallel
+review a29d60c. First frozen comparison reproduced 165 origins for 163
+distinct identities with no overlap between the original 22 and the
+additional 141. On the graph with 28,861 links the latter had 41 outgoing
+risks, 42 incoming and 11 in both categories. Of 69 provisional pairs,
+five more were held by omitted-parent propagation. Comparing the pending
+29 against the complement of that set within the 141, independent and
+cumulative closure both retained the same 64 identities in 53 families.
+Zero gains and zero losses for this partition. The 35 additional drafts
+passed ancestry checks and private proof replay, 33 exact and two binder-only.
+
+On the later expanded inventory the structural mismatch triggered the
+earlier-cohort guard. Euler is tracing potential effects on the original
+22, live readers and pending drafts separately. Keep the enlarged scope
+quarantined and recheck any intersection before signing or admission.
+No signed finding or actual live loss follows from this sensitivity test.
+Historical 6,495 and 665 attribution, the three original boundary cases,
+incremental parity and declaration first causes remain under review.
+The original declaration receipts merge exceptions into one null result,
+so identifying first causes requires a diagnostic replay. Euler-Opt
+2922493 adds public installation instructions only. No deployment change.
