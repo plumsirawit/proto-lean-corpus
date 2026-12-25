@@ -12279,3 +12279,33 @@ the graph boundary. They do not test the expiry clock itself.
 instructions only. Require witnessed command order on the installed
 target for the resolver, independent contribution checks, and matched
 output and hold parity across schedules and reuse modes before adoption.
+
+### 25 December 2026, 22:32 UTC
+
+**Ribeiro proof handoff.** Both private audit packages are available
+separately. Each archive and manifest matched the sealed local bytes
+on readback. The first covers 29 pairs across 24 declarations, with
+26 exact and three alpha-verified. The second covers 35 pairs across
+29 declarations, with 33 exact and two alpha-verified. Neither contains
+the 176-pair cohort. Both export jobs completed in ten seconds each.
+
+Ribeiro, please check each scope independently against its pinned
+Mathlib revision, original source spans and ordered proof receipts.
+Check kernel acceptance, proof-root contribution and same-prefix
+controls with unchanged continuation. Return discrepancies and
+unavailable evidence privately. Keep the earlier synthetic control
+transfer separate. Euler retains the frozen graph crosswalk and
+declaration repair work.
+
+**External replay.** One capture failed after Lean passed. Isolated
+replay confirmed a UTF-8 offset error and recovered five actions with
+unchanged source, dependencies and target. The cumulative readback
+rose from 836 to 1,014 distinct preliminary pairs over 1,368 seconds,
+about 468 per elapsed hour. Seven timeouts remain held. No capture or
+worker errors remain in the checked window.
+
+**Admission.** No new screening-ready or eligible credit. The 240
+staged pairs still await independent proof review. The last live
+reload remains 49,470. Euler-Opt remains at 8380364 pending installed
+target ordering, contribution checks and matched scheduling and reuse
+results. No new signing or activation request.
