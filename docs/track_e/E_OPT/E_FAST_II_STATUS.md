@@ -948,3 +948,53 @@ At **20:07:32Z**, aggregate active+pending accounting showed **0 Euler-Opt CPUs/
 Immediately stage the exact public Mathlib commit and locked dependency revisions through the isolated login-side route, inspect and stage the matching public build cache without running a build on the login node, then submit a fresh-root Slurm local-install/import/small-public-replay attempt. Verify actual compiler, source and lock hashes, every dependency revision, cache content, output/hold parity, and default-environment non-modification. If a prerequisite fails, preserve its receipt and report the exact approval or resource needed; do not retry automatically. Distinct-module 48-module-barrier versus continuous scaling and shared-32 versus four-pools-of-8 remain pending target availability and take priority over more repeated-input proxies.
 
 No urgent email, new agent, scheduler, private/protected access, production control, training, scoring, admission, signature, permission change, or release occurred. Work continues under midnight continuity and the original hard stop.
+
+## 2026-12-25T20:19:33Z · Isolated public target installed; small Slurm replay passed
+
+**Routine observation.** The explicitly authorized isolated public target is now available under gitignored `.work/eopt-target-staged-v2-v4.37.0-rc2`. Lean **4.37.0-rc2**, commit `97c12b4b3a30da846df0acb6ea9bedffa21428ea`, successfully imported `Mathlib.Data.Nat.Basic` and proved `example : 2 + 2 = 4 := by decide` on Slurm; `#eval 2 + 2` returned `4`. This is a small public-module verification, not a full-Mathlib import, distinct-module scaling result, production validation, admission, or eligible-growth claim. The default Lean 4.19 environment and production were not changed. The original stop remains **2026-12-26T00:35:11Z** or any earlier limit.
+
+### Verified source and toolchain chain
+
+- The official Linux archive SHA-256 is `21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6`, matching the official GitHub release asset digest. Mathlib HEAD is `0c200c9b54fe785fbaeea52be8f47c60245788bc`; `lean-toolchain` is `leanprover/lean4:v4.37.0-rc2`; and `lake-manifest.json` SHA-256 is `1248d33d3a6dcea8891d2144373c3b22d608df2f414a1efac9eb9050a8aa5b65`.
+- Login-side source staging downloaded only public Git inputs and ran no build or replay. `.work/eopt_stage_public.py` SHA-256 is `332058464a06dc427087ee14cd6a3143be5664add15fdd4d73c83ace3d4889a1`. Its receipt `.work/eopt-public-downloads/staging-receipt.json` SHA-256 is `358cfbec118a588a1a129e3ad525dd361c5b5ac3700858a14dde44da6cec648f`. Independent readback verified all nine repositories (Mathlib plus eight locked dependencies) at their exact expected revisions with clean Git status.
+- Corrected Slurm preparation job `26180305` completed in **119.693950 seconds** and charged **1,048 CPU-seconds**. Receipt `.work/eopt-target-prepare-26180305.json` SHA-256 is `f6ccec651a09c19fbb161e8ade93748ad2a18069bcf6ad7d932585b1bdf96f9b`. Corrected preparer SHA-256 is `24b36348a5a88bdfcc7d4f4805c6b08e26a541ba8e2109511d4ca117dc635ec1`; sbatch SHA-256 is `e720b244bfc9132342685ef3806ddfc982ab55dab276d8bc0713c76232551a80`. It extracted the official archive locally, verified Lean/Lake, preserved symlinks, built only the cache CLI with `--no-cache`, and recorded clean status for all nine repositories both after copying and after building.
+- The actual Lean executable SHA-256 is `d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490`. The cache CLI SHA-256 is `6f6d5c5c52951a8accf8c83212ddbf63d9229c831d0070f70ed492d913d81ed4`. The default-toolchain before/after probes matched exactly.
+
+### Quarantined first preparation and corrected defect
+
+The first local preparation job `26179773` charged **1,216 CPU-seconds** and is retained in the ledger, but its artifacts are **quarantined and were not used for replay**. Its receipt `.work/eopt-target-prepare-26179773.json` SHA-256 is `092a60af921e10b83005a3a2b4ff4f6fa71135a01f1f695e4a75434254282d35`. Although the compiler and cache CLI built, `shutil.copytree` followed the tracked Batteries symlink `docs/README.md -> ../README.md` and converted it to a regular file. Git reported ` T docs/README.md`; the commit remained `e8e5cbcdeaa844fd93d3b5cab6b64b05f16d633b`. This was source-representation drift, not a valid target.
+
+The first direct login cache invocation then failed before download with `unknown module prefix 'Mathlib'`; log SHA-256 is `0358d04f4c888eefe564359d920fdeff2b621cff9f8283204035977fa8e78a1d`. A second invocation through `lake env` exposed the Batteries warning and was intentionally stopped when the symlink drift was confirmed; log SHA-256 is `874cd652f2305ccfc1f0d7bd8b185483929d527232976937c424e794b5ba8b98`. The old root `.work/eopt-target-staged-v4.37.0-rc2` is preserved only as failed evidence. The corrected route uses a fresh root, `symlinks=True`, and clean-status assertions for every dependency before and after building. These were separately diagnosed actions, not automatic retries.
+
+### Public cache and successful replay
+
+The clean cache CLI was run through `lake env` on the login node **only to download public artifacts**, not to build or replay. It requested the closure for `Mathlib.Data.Nat.Basic`: **176 files attempted, 176 downloaded, 176 decompressed**. The resulting build tree contains 102 `.olean` files including prior cache-CLI build artifacts. `Mathlib/Data/Nat/Basic.olean` is 50,624 bytes with SHA-256 `1c3cecda6e1214f8a4198fb83adc58f5a260146461316b1b53b4bff0800dea40`.
+
+Cache receipt `.work/eopt-target-staged-v2-v4.37.0-rc2/cache-get-receipt.json` SHA-256 is `4e92c453d39f1e2c497842be3e0cf3e54edaab54e8a945a45a740bf3cfa9dcc8`; download log SHA-256 is `9d971329907bba166a11a101c78ca5c663daab40f6138a1348cd875ec27ccc38`. All nine source repositories were clean after download.
+
+Slurm replay job `26180749` then passed with 2 CPUs/4,096 MiB:
+
+| Field | Verified value |
+|---|---|
+| Job state / charge | `COMPLETED`, exit `0:0`, **46 CPU-seconds** |
+| Receipt elapsed | **17.029231 s** |
+| Lean import/proof elapsed | **13.542596 s** |
+| Child CPU | **3.688790 s** |
+| Peak child RSS | **897.761719 MiB** |
+| Stdout | `4\n`, SHA-256 `7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d` |
+| Stderr | empty, SHA-256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| Replay file SHA-256 | `994b40587855a459d8cfa3c9021f58921114168551ec32b2b6e070ab9430504e` |
+| Replay log SHA-256 | `9cb2ba2b2afef6fa85605db1e79eb634744bd08612035847aedf7978a6d7986e` |
+| Receipt SHA-256 | `03aaadb2f695c9b2a3fbb2ec80dc0f7c911a90881486c0b011a7f4d60444d012` |
+
+Replay script/sbatch SHA-256 values are `79ec1cac360cddf707035176d5d0ebd4cedbe78fb439f5238240e500c488b176` and `370d2f73f7d20ea149604f0a10b0bd5ace240eca801830197d1d7e36804a7178`. All nine repositories were clean before and after replay, and the default environment was unchanged.
+
+### Accounting, reproduction, rollback, and next action
+
+The recorded pilot total is now **194,502 Slurm batch CPU-seconds**: 192,192 at the late +6 h checkpoint, plus 1,216 for the quarantined first preparation, 1,048 for corrected preparation, and 46 for replay. Local public downloads, login-side cache transfer, local controls, and model cost are unmetered. Failed and invalidated work remains charged and visible; `sacct -X CPUTimeRaw` is not multiplied by width again.
+
+Reproduce only in a new dedicated public clone and fresh target root. Verify the official asset digest and manifest before extraction; stage each manifest `url`/`rev` with `git init`, `git fetch --depth=1 origin <rev>`, and `git checkout --detach FETCH_HEAD`; use `cp -a` or `shutil.copytree(..., symlinks=True)`; require clean Git status for every repository; extract with `tar --zstd -xf <verified-asset> -C <fresh-toolchain-root>`; build only `lake --no-cache exe cache --help` on Slurm; use `lake env <cache-cli> get Mathlib.Data.Nat.Basic` only for the login-side public download; then run `lake env lean EOPT_PUBLIC_REPLAY.lean` on Slurm with the file content recorded above. Compute-node egress is refused, so do not attempt direct compute downloads. Keep `HOME`, `LAKE_HOME`, `XDG_CACHE_HOME`, Git config, toolchain, package, and cache roots dedicated to the target.
+
+**Rollback:** no default or production change needs rollback. Preserve receipts, then remove only a dedicated failed target root after review; never alter the default elan root or production caches. The quarantined root must not be reused. Codex Euler should independently validate the target and any subsequent scaling candidate before integration.
+
+Next priority is distinct public modules with the real one-process-per-module dispatch and 48-module barrier versus continuous replenishment at 8/16/32 workers, followed by sustained fixed/proportional loads and shared-32 versus four-pools-of-8 as time allows. Output/hold parity, matched cache/placement, opposite orders, full wall/CPU costs, and clean source states remain mandatory. No additional repeated-input proxy run takes priority over this target work.
