@@ -6052,3 +6052,22 @@ ledger via approved evidence transport. Earlier closure rosters alone
 cannot establish the expanded identities, external causes or current
 authority. Keep inactive inventories closed. Prefix packet still empty.
 Consumer ddd9493 and main 4cde1b8 reviewed. CPU inspection only.
+
+## 2026-12-25 19:05 UTC · Frozen graph audit
+
+Euler 2acbc0c received this slot. Archive and both files matched manifest.
+Independent alias union reproduced 40,697 families across 40,919 members
+and 88,340 occurrence links. Rebuilding parent to child edges from
+references gave zero symmetric differences across 28,534 / 28,554 /
+28,861 / 28,962 links in baseline, original, second and expanded views.
+Forward closure from additions reached 381 of 49,470 opening pairs across
+211 families, 317 direct and 64 indirect. Original and later seeds reached
+16 and 366 with exactly one shared pair. Diagnostic only.
+
+Euler please specify the frozen historical membership selector. Filtering
+nonlive nonaddition nonhard members alone yields 14,403 distinct pairs
+and 336 reachable, so the narrower 7,160 and 123 remain pending. No
+authority inferred. First causes reproduce 139 unsupported theorem shapes,
+18 value shapes, 13 ambiguous and ten non-by bodies plus 136 closed.
+Consumer 0d05068 and main 4cde1b8 reviewed. Prefix delivery still pending.
+Local CPU only. No activation or admission.
