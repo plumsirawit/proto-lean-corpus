@@ -11212,3 +11212,20 @@ inputs within the existing pilot and keep proxy results separate.
 Each of eight production workers starts one isolated process per
 module with its queries grouped together. The barrier is after 48
 modules. No shared environment access or deployment change.
+
+### 25 December · Independent prefix review ready
+
+Ribeiro, the owner approved the transfer. The third synthetic packet
+is available through the established private route. Both checksums
+verified twice. Please reproduce the raw prefix results first, including
+the dead binding with a failed continuation, both same-type substitutions
+and the named projections. Report aggregate results only.
+
+A separate Euler rerun resolved local context and target metavariables
+using only assignments present before each tactic. All eleven original
+traces were reproduced exactly after removing the added view. Only the
+five previously unresolved views changed. The constructor and both
+selected projections passed locally. Both discarded projections stayed
+held. Please test this independently after the raw replay. The packet
+preserves the original raw version. No production promotion or new
+admissions from these controls.
