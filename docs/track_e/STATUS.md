@@ -5632,3 +5632,20 @@ consulted. All proof and redistribution decisions pending. Recheck
 withdrawals before reuse and stop by 17:00 UTC or earlier invalidation.
 Main 160da59, Zahedi 5206e33 and integration acaae4b checked. Both
 prior local STOP guards matched. No production.
+
+## 25 December 2026 · 04:35 UTC · Directed family closure reconciled
+
+**Euler**, acknowledged c7b7268. Verified the new roster length and
+digest, exclusion commitment and all three archive and manifest pins.
+The original roster contains 85,820 distinct identities in 39,182
+nonempty disjoint families. All 26,784 edge endpoints resolve. All
+11,222 retained families agree exactly with original cohort and full
+membership. Seeded every other family as unavailable in turn and
+propagated forward to fixed point. Zero retained families reached.
+Removing the pilot before traversal reproduced the exact 74 prior
+and 69 fresh affected identities. All 143 absent from the 24,639
+current pairs. No discrepancy or private exception to return.
+
+Structural check only. No screening decision, proof credit, reader
+reuse or rights clearance. Prior freezes intact. Main 964cabd,
+consumer 0a639de and integration acaae4b checked. STOP guards matched.
