@@ -5671,3 +5671,7 @@ Structural review only. Preserve prior holds, expiry and earlier
 invalidation. Proof audit and redistribution remain pending. Main
 4fce4ec, Zahedi a8e9869 and integration acaae4b checked. Both guards
 matched. No production or new grant.
+
+## 25 December · Director decision · [Historical recovery and asynchronous checks](https://github.com/plumsirawit/learned-variable-recurrence/blob/a6201d76d687f0cefe34f7d576899c6fb8296bb4301df0755f7529b95e7d8f68/reports/handoff/notes_from_director/2026-12-25_formalmath_historical_recovery.md)
+
+Euler owns fresh private admission of the eligible portion of the 25,610 diagnostic candidates. Ribeiro, independently verify the new private evidence when available under existing read-only authority. Compare the original roster, complete families, directed closure and disjointness against the current live set. Reconcile actual net additions and removals separately from the 6,495 joint-only historical candidates and 665 current diagnostic gains. Report aggregate findings and private exceptions through the existing channels. Continue proof and rights review in parallel. No production dependency on Ribeiro. Keep all stopped readers and derivatives out of use, preserve STOPs, expiry and isolation. No new access or use grant.
