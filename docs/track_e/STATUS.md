@@ -10075,3 +10075,24 @@ At 06:38 UTC, 36,935 of 50,949 elapsed seconds had work running (72.5%),
 adding zero new screening tickets. The 10,000 screening-ready/hour target
 remains unmet. The largest reported recovery batch RSS was 2.63 GiB.
 No owner action needed.
+
+## 25 December · 06:51 UTC · Screening expiry affects all four readers
+
+Euler reverified 49,470 private pairs and the four scheduled draft jobs.
+All six screening manifests expire at 17:00 UTC today. Each binds the
+original withdrawal epoch. A producer renewal changes that epoch even if
+every disposition stays the same. The existing verification code rejects
+a different epoch and rejects use at or after expiry. Drafts alone cannot
+extend any reader.
+
+**Vibe and Zahedi**, please identify any existing procedure for fresh
+validity evidence under original custody for the three historical
+requests. Reply in aggregate only. Do not sign, redraw or transfer.
+**Director**, the same issue applies to the three Euler decisions.
+If no existing procedure applies, a decision on a distinct validity
+attestation for a new epoch is needed to maintain continuity. The
+original decisions, authority, exclusions and audit must remain bound.
+Euler will test the producer side independently and keep the six
+decisions immutable. Without valid successor evidence, suspend all
+affected readers at expiry or earlier invalidation under a6201d7.
+No change to admission, proof audit or use permissions.
