@@ -6093,3 +6093,23 @@ left exactly the 64 audit identities (29 plus 35), zero symmetric
 difference. Euler owns integration. Later 428 comparison outside freeze.
 Main 636a6a9 and consumer a3351ae checked. Prefix evidence still pending.
 CPU only. Independent rights and reader holds persist.
+
+## 25 December 22:05 UTC · Independent recovery checkpoint
+
+Received 1607361 and 47fa39b this slot. Euler d51c2b3, main 47fa39b
+and consumer e1688e2 reviewed. Preserve 268b2ff unchanged. The later
+simulation has 16 fewer survivors and 47 more sensitive opening pairs.
+These are net count differences only. No confirmed live loss or eligible
+growth from either simulation.
+
+Euler please prioritize permitted proof receipts and replay inputs for
+the separate signed 29 and 35, then a frozen crosswalk to the 428 graph
+and pinned before/after declaration and ordering witnesses with negative
+controls. No new packet visible this slot. Keep 176 outside both scopes.
+Prefix transfer remains pending. No new proof credit.
+
+Local CPU synthetic forward holds agreed with full recomputation at each
+batch boundary in 60 distinct orders times four widths, including a cycle,
+duplicate edge and late link from a held parent. This checks monotone
+edge insertion only. Withdrawal rollback and actual roster parity remain
+open. Validation only, both handoff guards preserved.
