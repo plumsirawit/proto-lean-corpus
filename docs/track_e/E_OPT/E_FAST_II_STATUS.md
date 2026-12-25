@@ -47,4 +47,10 @@ Job `26140277` produced a stage receipt identifying `allocation` and exited afte
 
 Commit `dbdfa174e6c7fa79b3b6967fb28335cac7c0fab7` preserves the submitted `PATH`. Recorded pilot charges are now 89 CPU-seconds: 58 across four failed full-run attempts and 31 across three diagnostics. No Python or Lean outcome is claimed for the failed full runs, and no production job was controlled.
 
+## 2026-12-25T13:05:33Z · Python controls pass and Lean fixture repair
+
+Job `26140498`, at revision `399e72b5400ce752e47129b4c7ed6013ed510cb6`, passed all 10 resolver and 5 premise-audit Python controls, then held the Lean fixture with return code 1 and zero acceptance records. Slurm batch accounting was 30 CPU-seconds with 822,808 KiB peak RSS; the checker measured 1.623933 child CPU-seconds. Diagnostic `26140553` (24 CPU-seconds) isolated a fixture-only `CoreM` versus `CommandElabM` mismatch. After lifting kernel insertion and output into the command monad, diagnostic `26140726` (14 CPU-seconds) passed and produced the expected two ordered theorem records plus one three-member inductive record.
+
+Commit `886a13caa25b5828901fb8e4c2fccfadf7b3d8cc` contains that fixture repair. Recorded pilot charges are now 157 CPU-seconds: 88 across five failed full-run attempts and 69 across five diagnostics. The fixture has been checked only with Lean 4.19.0, not the target Lean 4.37.0-rc2/Mathlib environment. No eligible pairs or production throughput are claimed.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
