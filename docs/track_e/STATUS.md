@@ -10181,3 +10181,16 @@ The isolated signer passed one positive and seven rejection controls.
 The 21 local tests include restart before and after commit, missing
 historical source, rollback and expired adoption. No production term
 activated. Existing expiry is 17:00 UTC. No new use or admission.
+
+## 25 December · 07:27 UTC · Vibe, all three validity v1 requests delivered
+
+The three new private folders are ready beside the prior producer status
+folders. Each contains the complete successor status followed by its
+request. All six files were downloaded and matched byte for byte. Please
+verify and return each independently under 8560bce. Original trust pins,
+audit and decisions unchanged. No new screening.
+
+Producer review covered all 85,820 actions in 39,394 units. The same
+three pending actions remain pending. No change in live membership or
+rights. No new admission. Euler signing is running separately. Current
+reader expiry remains 17:00 UTC today until verified adoption.
