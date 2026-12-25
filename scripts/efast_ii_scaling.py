@@ -243,7 +243,8 @@ async def continuous(config, items, runner=run_task):
         for _ in range(slots):
             queue.put_nowait(None)
     await asyncio.gather(*workers)
-    return records, {"worker_lifetime": "arm", "batches": 0, "barrier": "none"}
+    return records, {"worker_lifetime": "arm", "batches": 0, "batch_sizes": [],
+                     "final_batch_size": None, "barrier": "none"}
 
 
 async def batch(config, items, runner=run_task):
@@ -252,6 +253,7 @@ async def batch(config, items, runner=run_task):
     records = []
     size = config["workers"]
     batches = 0
+    batch_sizes = []
     for start in range(0, len(items), size):
         queue = asyncio.Queue()
         submitted = time.monotonic()
@@ -265,7 +267,9 @@ async def batch(config, items, runner=run_task):
             queue.put_nowait(None)
         await asyncio.gather(*workers)
         batches += 1
+        batch_sizes.append(len(items[start:start + size]))
     return records, {"worker_lifetime": "batch", "batches": batches,
+                     "batch_sizes": batch_sizes, "final_batch_size": batch_sizes[-1],
                      "barrier": "all_workers_each_batch"}
 
 
@@ -373,7 +377,7 @@ def validate_config(env):
                              ("EOPT_WORKERS", "EOPT_TASKS", "EOPT_POOLS"))
     if (workers not in (8, 16, 32) or pools not in (1, 2, 4)
             or workers % pools or tasks < workers or tasks > 512
-            or tasks % workers or tasks % pools):
+            or tasks % pools):
         raise ValueError("unbalanced or unbounded scaling request")
     if env["EOPT_SCHEDULE"] not in ("continuous", "batch"):
         raise ValueError("schedule")

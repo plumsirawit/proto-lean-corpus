@@ -175,6 +175,16 @@ printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.
         self.assertLessEqual(max(row["finish"] for row in first),
                              min(row["start"] for row in second))
 
+        async def partial():
+            return await scaling.batch({"workers": 8, "pools": 1},
+                                       [{"index": i, "id": str(i)} for i in range(10)],
+                                       runner=runner)
+
+        partial_records, partial_metadata = asyncio.run(partial())
+        self.assertEqual(len(partial_records), 10)
+        self.assertEqual(partial_metadata["batch_sizes"], [8, 2])
+        self.assertEqual(partial_metadata["final_batch_size"], 2)
+
     def test_05_proxy_counts_never_become_eligible_rates(self):
         rows = [fake_record(i, start=2.0 + i, finish=2.5 + i,
                             submitted=1.0 + i / 10) for i in range(8)]
@@ -214,7 +224,7 @@ printf '%s\\n' 'EFAST_II_ACCEPT {"ordinal":2,"names":["EFastIIDependencyFixture.
 
             with patch.object(scaling.subprocess, "check_output", side_effect=output):
                 self.assertEqual(scaling.validate_config(env)[2:], (8, 16, 1))
-                for key, value in (("EOPT_TASKS", "15"), ("EOPT_WORKERS", "4"),
+                for key, value in (("EOPT_TASKS", "7"), ("EOPT_WORKERS", "4"),
                                    ("SLURM_CPUS_PER_TASK", "8"),
                                    ("EOPT_JOB_LOCAL", str(root / "job"))):
                     with self.subTest(key=key):
