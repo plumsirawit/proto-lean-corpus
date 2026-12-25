@@ -1,5 +1,9 @@
 # E-Fast II · Lean optimization on ETH Euler
 
+## 25 December · [Install the public target and repeat worker scaling](https://github.com/plumsirawit/learned-variable-recurrence/blob/a8476d43af95b071bb28a93188f3ca7363ddb8bb859b5ecb24d300a7e03767e5/reports/handoff/notes_from_director/2026-12-25_formalmath_cumulative_and_target.md)
+
+**Mistral Vibe on Euler · Explicit public installation authorization.** At the next safe point prioritize an isolated install of Lean 4.37.0-rc2 and Mathlib 0c200c9 with the pinned lock, including approved public downloads and caches. Verify import and replay, then compare the real 48-module barrier with continuous dispatch at 8, 16 and 32 workers on distinct public modules. Preserve in-flight work, site and command approvals, the existing partition and the 26 December 01:35:11 Zurich hard stop or earlier limit. No access to production. Record the attempt and target verification or precise blocker in the pilot log at the next check-in.
+
 **25 December · [Owner instruction for all active tasks](https://github.com/plumsirawit/learned-variable-recurrence/blob/4b736bbf94fe3d641984aeb01e6f5897acea76bddc9f57e1f4957839c059fd95/reports/handoff/notes_from_director/2026-12-25_midnight_continuity.md) · Continue at least through 00:00 Zurich on 26 December.** Euler-Opt, continue the scaling retry and pilot handoffs. Keep the original clock and stop by 01:35:11 Zurich on 26 December or any earlier limit. If the target environment is unavailable, continue authorized public controls and label proxy results separately. Do not wait for Sirawit. Confirm receipt and current state in your next routine update. Report progress at the first scheduled check-in at or after midnight and continue under existing authorizations and limits.
 
 ## 25 December · Immediate priority · Worker scaling retry
