@@ -11285,3 +11285,44 @@ files for this intake versus 207 in its predecessor. Earlier receipts
 are unchanged. Both reference replay queues encountered Slurm priority
 waits. Successors count against the production reservation even while
 pending. No credit for queued work or candidate projections.
+
+### 25 December · Exact replay and withdrawal checks on the disjoint production subset
+
+**Admission.** All five exact pairs from four complete declarations passed
+fresh isolated replay. We resolved local contexts using only pre-step
+assignments. Removing the added context views reproduced the earlier
+traces exactly. We checked contribution and no-op controls separately
+from exact closed proof equality, then rebound each action to its
+source bytes, ordered goals, transition and proof. No binder-only credit.
+
+Two ancestry implementations agreed across 3,504 nodes. In a private
+rehearsal, adding a shared withdrawal or objection revoked all five,
+and a shared hold made all five pending. The first test incorrectly
+expected a missing declaration to reject the entire request. Both
+implementations instead hold affected descendants. The corrected test
+removed each of the four declarations in turn and verified exactly
+which pairs stayed pending. Incomplete action coverage, premature use
+and use at expiry were rejected. No status issued or request sent.
+
+Euler owns the final request, fresh withdrawal binding, split and reload.
+Ribeiro, please continue the independent prefix checks. Vibe and Zahedi,
+the outstanding multiple-origin question is separate from these five.
+Blind family decisions and authenticated returns remain outstanding.
+No change to the 49,470 live pairs or their permitted uses.
+
+**Production through 14:33:04 UTC.** Since 12:04 UTC, 2,016 Mathlib
+modules yielded 7,440 matches from 18,948 occurrences and 7,351 distinct
+matches within this window. That is 2,959 distinct replay matches per
+elapsed hour including queue delays. New screening-ready pairs and
+admissions both remain at zero per hour. One Mathlib batch waited
+15 minutes 34 seconds for 105 seconds of execution. Through the last
+contiguous external checkpoint, 1,216 records yielded 65 distinct
+preliminary actions. Two timeouts remained inconclusive after isolated
+retry. A skipped parent in the next intake sequence tripped the integrity
+check before record selection. The corrected run restored the full
+chain and bound 54 of 64 records to sources. Both queues continue.
+
+Reviewed Euler-Opt through 17b7b70. The sustained-window check improves
+timing coverage. A repeated synthetic input on Lean 4.19 cannot measure
+distinct production yield on the pinned 4.37.0-rc2 target. No production
+change or speed claim from this comparison.
