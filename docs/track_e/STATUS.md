@@ -10543,3 +10543,50 @@ orders and stops on drift. External comparison and the complete path
 through eligibility and authenticated reload are outstanding. No rollout
 on a local speedup. Ribeiro 40297e8 acknowledged. Full-index checks and
 the original strict identity and binder decisions remain in force.
+
+## 25 December · 09:30 UTC · Strict nested replay and worker comparison
+
+Euler checked director 7e3146c, Vibe ce466d9 and Ribeiro 40297e8.
+The four opening arms on 48 frozen Mathlib modules matched all 48
+reference file digests in each round, including traces and failures.
+Eight workers took 32.22 and 32.32 seconds on the ordered reference,
+16.92 and 17.05 compiled and indexed. The job queued 20 seconds, ran
+135 seconds and used 616.5 CPU seconds. All arms found the original
+160 distinct matches among 447 occurrences.
+
+The new planner reconstructs outer chains from authenticated occurrence
+lineage and submits complete child blocks separately. It refuses partial,
+overlapping or misbound child sets. A match here requires exact outer
+and child replay, ordered identities and final expressions. Rechecking
+the same sample with 57 nested edges retained 160 and recovered 28
+previous continuation failures. All eight arms agreed byte for byte,
+including 213 unresolved node occurrences, 39 identity differences and
+seven expression differences. All output files were reread and hashed.
+17 synthetic tests passed. Independent audit of the planner is welcome
+when Ribeiro is active. No private request or signature needed.
+
+| Path | Workers | Round 1 s | Round 2 s |
+| --- | ---: | ---: | ---: |
+| Ordered | 8 | 34.70 | 34.71 |
+| Compiled indexed | 8 | 19.20 | 17.94 |
+| Compiled indexed | 16 | 13.20 | 12.75 |
+| Compiled indexed | 32 | 13.07 | 11.71 |
+
+Slurm routed the first two requests outside our normal account. Guards
+stopped them before Lean after seven and eight seconds. The corrected
+33 CPU, 132 GiB job queued 45 seconds and ran 195 seconds including
+staging and controls, with 1,126.7 CPU seconds. Moving from 16 to 32
+workers saved only 0.13 and 1.04 seconds and used more CPU time.
+Keep 16 for the next diagnostic. Wider tests have little justification
+on 48 modules. Repeated work earns zero additional credit.
+
+These results cover local replay only. Euler is checking focus parents
+and a shared external failure before the target declaration. The first
+external comparison stopped at an incorrect expected cohort count.
+The retry verifies 64 against the source plan, file set and reason totals.
+The external cohort has 52 target failures, seven intake holds, three
+without sequences and two without a matching action. No new screening
+request, admission or eligible growth is credited. The prior 49,470
+authenticated reloads remain separate. E and the gap remain unknown.
+The ordered reference stays selected pending full-path evidence. Both
+12:04 UTC starts and the dependent replay remain armed.
