@@ -22,6 +22,8 @@ TARGET_TOOLCHAIN = "leanprover/lean4:v4.37.0-rc2"
 PARTITION_COMMIT = "359e4e67dc8a463ac0fadf028a36e049d11bb739"
 FROZEN_HOLDOUT = "tests/test_formalmath_contribution_holdout.py"
 FROZEN_HOLDOUT_SHA256 = "fd9e19f579608f1387d4c983a44f35821e1d15dd3930a8efa2672a7de31d6192"
+FROZEN_HOLDOUT_V2 = "tests/test_formalmath_contribution_holdout_v2.py"
+FROZEN_HOLDOUT_V2_SHA256 = "855d830abc66a0bc73a4d16223ca552940bdde8312d45d1e4122af1ae84e26d8"
 EXPECTED = {"python_runner": 4, "python_development": 12, "python_holdout": 8}
 COMMAND_TEXT = {
     "python_runner": "python3 -B -m unittest discover -s tests -p test_efast_ii_contribution_runner.py -v",
@@ -41,6 +43,23 @@ INPUT_FILES = (
     "scripts/efast_ii_contribution.sbatch",
     "lean-toolchain",
 )
+
+
+def configuration(version):
+    if version == "v1":
+        return {"expected": EXPECTED, "input_files": INPUT_FILES,
+                "holdout": FROZEN_HOLDOUT, "holdout_sha256": FROZEN_HOLDOUT_SHA256,
+                "command_text": COMMAND_TEXT}
+    if version == "v2":
+        return {"expected": dict(EXPECTED, python_holdout=16),
+                "input_files": INPUT_FILES + (FROZEN_HOLDOUT_V2,),
+                "holdout": FROZEN_HOLDOUT_V2, "holdout_sha256": FROZEN_HOLDOUT_V2_SHA256,
+                "command_text": dict(COMMAND_TEXT, python_holdout=(
+                    "python3 -B -m unittest discover -s tests -p "
+                    "test_formalmath_contribution_holdout_v2.py -v"))}
+    raise ValueError("holdout version")
+
+
 STAGE = "start"
 
 
@@ -116,16 +135,17 @@ def check_unit_output(output, expected_tests):
     return {"passed": passed, "tests": tests, "expected_tests": expected_tests}
 
 
-def command_plan(order):
+def command_plan(order, version="v1"):
     if order not in ("forward", "reverse"):
         raise ValueError("order")
+    holdout = Path(configuration(version)["holdout"]).name
     commands = [
         ("python_runner", [sys.executable, "-B", "-m", "unittest", "discover",
                            "-s", "tests", "-p", "test_efast_ii_contribution_runner.py", "-v"], 120),
         ("python_development", [sys.executable, "-B", "-m", "unittest", "discover",
                                 "-s", "tests", "-p", "test_formalmath_contribution.py", "-v"], 120),
         ("python_holdout", [sys.executable, "-B", "-m", "unittest", "discover",
-                            "-s", "tests", "-p", "test_formalmath_contribution_holdout.py", "-v"], 120),
+                            "-s", "tests", "-p", holdout, "-v"], 120),
     ]
     return list(reversed(commands)) if order == "reverse" else commands
 
@@ -139,6 +159,8 @@ def main():
     receipt = Path(os.environ["EOPT_RECEIPT"]).resolve()
     revision = os.environ["EOPT_REVISION"]
     order = os.environ.get("EOPT_ORDER")
+    version = os.environ.get("EOPT_HOLDOUT_VERSION", "v1")
+    config = configuration(version)
     submitted = int(os.environ["EOPT_SUBMITTED_UTC"])
     allocated = int(os.environ["EOPT_ALLOCATION_START_UTC"])
     STAGE = "preflight"
@@ -164,7 +186,7 @@ def main():
     report = {"schema": "efast-ii-contribution-receipt/v1", "revision": revision,
               "partition_commit": PARTITION_COMMIT, "proxy_only": True,
               "net_eligible_pairs": 0, "production_rate": None, "admission": "not_granted",
-              "order": order, "expected": EXPECTED,
+              "order": order, "holdout_version": version, "expected": config["expected"],
               "resource_request": {"cpus": 2, "memory_mib": 4096, "seconds": 600, "gpus": 0},
               "resource_cap": {"cpus": 64, "memory_mib": 244140},
               "target_toolchain": TARGET_TOOLCHAIN, "target_validated": False,
@@ -173,12 +195,13 @@ def main():
               "slurm_queue_seconds": allocated - submitted,
               "wrapper_setup_seconds": round(process_started - allocated, 6),
               "stage": STAGE, "inputs": {}, "checks": [], "ok": False}
-    for relative in INPUT_FILES:
+    for relative in config["input_files"]:
         report["inputs"][relative] = file_sha(root / relative)
-    report["holdout_freeze_passed"] = report["inputs"][FROZEN_HOLDOUT] == FROZEN_HOLDOUT_SHA256
+    report["holdout_freeze_passed"] = (report["inputs"][config["holdout"]]
+                                       == config["holdout_sha256"])
     report["protocol_sha256"] = sha(json.dumps(
-        {"order": order, "expected": EXPECTED, "inputs": report["inputs"],
-         "frozen_holdout_sha256": FROZEN_HOLDOUT_SHA256},
+        {"order": order, "holdout_version": version, "expected": config["expected"],
+         "inputs": report["inputs"], "frozen_holdout_sha256": config["holdout_sha256"]},
         sort_keys=True, separators=(",", ":")).encode())
 
     STAGE = "toolchain"
@@ -195,9 +218,9 @@ def main():
         report["toolchain_matches_target"] = False
     report["toolchain_check"] = toolchain_record
 
-    commands = command_plan(order)
+    commands = command_plan(order, version)
     report["command_order"] = [row[0] for row in commands]
-    report["commands"] = {row[0]: COMMAND_TEXT[row[0]] for row in commands}
+    report["commands"] = {row[0]: config["command_text"][row[0]] for row in commands}
     if not report["holdout_freeze_passed"] or not toolchain_record["passed"]:
         report["not_run"] = [row[0] for row in commands]
     else:
@@ -205,7 +228,7 @@ def main():
             STAGE = label
             report["stage"] = STAGE
             record, output = execute(label, command, root=root, env=env, timeout=timeout)
-            record.update(check_unit_output(output, EXPECTED[label]))
+            record.update(check_unit_output(output, config["expected"][label]))
             report["checks"].append(record)
             if not record["passed"]:
                 report["not_run"] = [row[0] for row in commands[index + 1:]]
@@ -239,6 +262,7 @@ def entrypoint():
         report = {"schema": "efast-ii-contribution-receipt/v1",
                   "revision": os.environ.get("EOPT_REVISION"),
                   "order": os.environ.get("EOPT_ORDER"),
+                  "holdout_version": os.environ.get("EOPT_HOLDOUT_VERSION", "v1"),
                   "partition_commit": PARTITION_COMMIT, "proxy_only": True,
                   "net_eligible_pairs": 0, "production_rate": None, "admission": "not_granted",
                   "resource_cap": {"cpus": 64, "memory_mib": 244140},

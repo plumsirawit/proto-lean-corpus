@@ -55,8 +55,15 @@ class ContributionRunnerControls(unittest.TestCase):
         self.assertEqual([row[0] for row in reverse], list(reversed(labels)))
         self.assertEqual([row[1] for row in reverse], list(reversed([row[1] for row in forward])))
         self.assertEqual(set(runner.COMMAND_TEXT), set(labels))
+        forward_v2 = runner.command_plan("forward", "v2")
+        reverse_v2 = runner.command_plan("reverse", "v2")
+        self.assertIn("test_formalmath_contribution_holdout_v2.py", forward_v2[-1][1])
+        self.assertEqual([row[1] for row in reverse_v2],
+                         list(reversed([row[1] for row in forward_v2])))
         with self.assertRaises(ValueError):
             runner.command_plan("sideways")
+        with self.assertRaises(ValueError):
+            runner.command_plan("forward", "v3")
 
     def test_04_frozen_holdout_and_input_inventory(self):
         root = Path(__file__).parents[1]
@@ -68,6 +75,18 @@ class ContributionRunnerControls(unittest.TestCase):
         for relative in runner.INPUT_FILES:
             with self.subTest(relative=relative):
                 self.assertTrue((root / relative).is_file())
+        config = runner.configuration("v2")
+        self.assertEqual(config["expected"]["python_holdout"], 16)
+        self.assertEqual(config["holdout"], runner.FROZEN_HOLDOUT_V2)
+        self.assertEqual(runner.file_sha(root / config["holdout"]), config["holdout_sha256"])
+        self.assertIn(runner.FROZEN_HOLDOUT, config["input_files"])
+        self.assertIn(runner.FROZEN_HOLDOUT_V2, config["input_files"])
+        self.assertEqual(len(config["input_files"]), len(set(config["input_files"])))
+        for relative in config["input_files"]:
+            with self.subTest(v2_relative=relative):
+                self.assertTrue((root / relative).is_file())
+        with self.assertRaises(ValueError):
+            runner.configuration("v3")
 
 
 if __name__ == "__main__":

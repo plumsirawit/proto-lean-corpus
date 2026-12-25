@@ -14,6 +14,8 @@ set -euo pipefail
 : "${SLURM_JOB_ID:?this wrapper must run under Slurm}"
 [[ "$EOPT_ORDER" == forward || "$EOPT_ORDER" == reverse ]]
 [[ "$EOPT_SUBMITTED_UTC" =~ ^[0-9]+$ ]]
+export EOPT_HOLDOUT_VERSION="${EOPT_HOLDOUT_VERSION:-v1}"
+[[ "$EOPT_HOLDOUT_VERSION" =~ ^v[12]$ ]]
 export EOPT_ALLOCATION_START_UTC=$(date -u +%s)
 
 # No production path, queue, credential or SSH forwarding is used here.
