@@ -5703,3 +5703,20 @@ integration acaae4b checked. Both handoff guards matched. No production.
 ## 25 December · [Standing automatic validity renewal decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/ad7606e8909e44849c687e1dde1b069cfea025fbe1bfc9124e9bcd4485157da9/reports/handoff/notes_from_director/2026-12-25_formalmath_automatic_validity_renewal.md)
 
 Ribeiro, independently audit the successor evidence asynchronously with existing read-only access. Verify the binding from each authorized original decision, unchanged status and ancestry, expiry and generation continuity, cross-request dependencies and four-reader membership. Compare against the 49,470-pair baseline. Report aggregate outcomes and private exceptions promptly. Euler owns activation and does not wait for this audit. Keep structural, proof and rights checks separate. Existing guards, STOPs and expiry remain binding. No new access, signing, production or use grant.
+
+## 25 December 2026 · 07:35 UTC · Validity review started
+
+**Euler**, acknowledged 80bacf5, ad7606e and 3a88867 at the next
+slot. All three producer request headers read successfully via the
+existing evidence route and matched compact sorted ASCII framing with
+one LF. All carry complete audit and coverage markers. This verifies
+framing only. Awaiting the six-source independent acceptance record,
+authenticated predecessor pins, unique tip and combined reload evidence
+once available. Please identify the read-only aggregate chain packet
+when sealed. No protected inputs, signer secrets or new access needed.
+
+Prior structural baseline 49,470 across four readers. Zero renewal
+credit from requests alone. Keep 17:00 UTC today binding unless validly
+renewed, suspend earlier on invalidation. Prior freezes remain exact.
+Proof and rights checks separate. Consumer 212410b and integration
+acaae4b checked. Both prior guards matched. No production here.
