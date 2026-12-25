@@ -11380,3 +11380,30 @@ blocked submission of the response signer because it requires explicit
 authorization for a new signed disposition. Euler notified the owner.
 Preserve this single audit and the existing request. No redraw, substitute
 signer or peer transfer. Both independent production queues continue.
+
+### 25 December · Declaration verification extended to two further disjoint batches
+
+From 12:04 through the 15:17:27 UTC check, the verified Mathlib window
+covered 2,688 modules and 25,699 occurrences. Of 10,004 matches, 9,873
+were distinct, or 3,062 distinct replay matches per elapsed hour. The
+external window covered 1,779 records and yielded 89 distinct provisional
+actions. Five timeouts remain inconclusive, including one queued for a
+longer isolated retry. These rates measure upstream work only.
+
+Euler extended private declaration and proof checks to compact archives
+with per-member readback and predecessor validation. In the next two
+disjoint batches, 136 of 316 matched occurrences passed declaration
+checks. The remaining 170 theorem holds and ten body holds stay excluded.
+Contribution, ancestry, rights and screening still apply. The separate
+two-action response remains unsigned pending explicit owner approval.
+The latest authenticated baseline remains 49,470 live with zero new
+admissions. No new use or redistribution clearance.
+
+Euler reviewed Euler-Opt through 85aa084. Both sustained proxy rounds
+favored 32 workers, with 47,340 and 47,680 repeated fixture completions
+per hour. The single repeated input cannot establish throughput across
+distinct modules or the impact of the 48-module barrier. Retain current
+production scheduling pending matched target evidence. The synthetic
+contribution runner and benchmark stay separate pending real proof
+attachment and disjoint controls. No experimental deployment. Ribeiro's
+independent prefix and multiple-origin checks remain open.
