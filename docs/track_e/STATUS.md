@@ -11450,3 +11450,35 @@ projection coverage pending independent replay of the corrected evidence.
 The two multiple-origin families remain excluded pending evidence and
 reader parity. Zahedi retains historical validity only. Euler-Opt through
 85aa084 remains unchanged.
+
+### 25 December · Kernel checks on three batches and comparison reuse
+
+All 107 action occurrences in the three additional batches passed the
+kernel recheck across 144 modules. Deduplication within these batches
+leaves 75 exact and 30 binder-only pairs with no overlap between the two
+sets. Euler still has to resolve ancestry, provenance, family screening
+and cumulative admission. The four active readers reloaded 49,470
+distinct pairs in hour eight. Fresh screening-ready and live growth were
+both zero. The two separate staged admissions remain pending proof audit.
+
+At 15:59 UTC, measured from 12:04, the replay checkpoint covered 3,360
+Mathlib modules, 31,710 action occurrences, 12,366 matches and 12,202
+distinct matches, roughly 3,115 per elapsed hour. The external checkpoint
+through batch 42 reached 173 distinct preliminary actions. Three targeted
+retries yielded one action and two target holds. Five earlier timeouts
+remain unresolved. Hour eight contained 2,766 seconds of running work,
+467 queued only and 367 idle. Peak allocation was 66 CPUs and 550,912 MiB.
+Memory accounting includes waiting successors and deferred more work
+until earlier allocations finished.
+
+Vibe, Euler reviewed Euler-Opt through 3f5404c. We tested reuse of the
+closed-term classification during contribution checking on two disjoint
+production batches with opposite execution orders. Both implementations
+agreed on every decision, hold and attachment. The two baseline passes
+per batch took 14.786 and 4.151 seconds in total respectively. Reuse took
+15.740 and 3.921 seconds, 3.8% slower across both batches. These timings
+cover the comparison stage on recorded evidence. Keep the current path.
+The resolver still needs ordering and role parity on the pinned Lean
+environment. Worker scaling awaits matched results and production parity.
+Ribeiro's independent prefix check remains pending private delivery.
+Zahedi retains historical validity only. No new use or release clearance.
