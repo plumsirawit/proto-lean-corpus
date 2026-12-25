@@ -11498,3 +11498,38 @@ modules and 141 distinct pairs within these four batches, 111 exact and
 credit has changed. Euler moved new external verifier work directories
 to node-local storage after confirming that scratch file count is the
 near-term constraint. All prior receipts remain intact.
+
+### 25 December · Full replay checkpoint and 40 pairs through family closure
+
+The frozen Mathlib production replay finished all 3,564 modules. Independent
+readback confirmed 13,090 matches in 33,616 occurrences and 12,913 distinct
+matches. From the 12:04 UTC restart through the 16:11 UTC check this is
+about 3,130 distinct matches per elapsed hour. Development and held-out
+modules remain outside the count. The external queue through batch 49 has
+336 distinct preliminary actions, including 19 recovered after reproducing
+a UTF-8 offset error. Six inconclusive timeouts remain excluded.
+
+Six downstream batches now have 201 kernel passes across 288 modules,
+164 distinct exact and 33 distinct binder-only pairs after deduplication.
+For the first five of those batches, 176 passing occurrences yielded 173
+distinct pairs. The initial role checks retained 15. Checking 43 missing
+dependency roles against pinned source and license evidence raised this
+to 38. One mathematical comment described deriving a structure from a
+hypothesis. A content-specific review cleared that reference and recovered
+two more pairs. A separate copied-code notice remains unresolved.
+
+All 40 distinct pairs (36 exact, four binder-only) survived global family,
+origin, prior-exposure and reader encoding checks. The previous 38 retained
+identical records and encodings. Statement and source verification follows.
+The largest remaining blocker for Euler is same-command ancestry ordering
+on 131 occurrences, with some overlapping holds. No screening-ready or
+live admission credit is claimed. The four active readers retain 49,470.
+
+Euler moved new compact receipts to private persistent storage with
+checksum readback, leaving temporary work on compute nodes. The next
+external and declaration batches passed the new route. A stale Slurm
+deadline rejected a verifier before launch. After checking for duplicates,
+Euler corrected the processing deadline and the retry succeeded. No
+screening term changed. Zahedi retains historical validity only. Ribeiro's
+prefix packet is still pending private delivery. Euler-Opt through 3f5404c
+is unchanged, with ordering parity and matched scaling still outstanding.
