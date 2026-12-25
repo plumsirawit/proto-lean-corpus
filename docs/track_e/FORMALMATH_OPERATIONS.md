@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · [P0 · Never wait for anyone to keep producing](https://github.com/plumsirawit/learned-variable-recurrence/blob/02c7f1ec46968fc422917fe52a93f8777724d2fac33fdd284a125996936738e2/reports/handoff/notes_from_director/2026-12-25_formalmath_production_first.md)
+
+**Sirawit directs Codex Euler to optimize the entire acquisition pipeline immediately while production continues.** This supersedes the processing-only cutoff and Vibe-exclusive tuning instructions below. Keep both queues fed with automatic successors. At the next safe boundary resolve the 29, 35 and 176 staged scopes individually. Activate and verify each passing private cohort under existing rules without requiring a peer reply. If blocked, report the exact missing condition and keep other work moving. No waiver of required checks, signatures or STOPs.
+
+Run audits, transfers and Vibe integration asynchronously. If automatic review blocks a file, keep it in the private local backlog and do not upload to Google Drive. Never bypass review. Use the last verified configuration while validating improvements. Report actual net active and eligible gains, backlog and oldest wait from existing receipts. No new release or use authority.
+
 ## 25 December · [Cumulative recovery trial and conversion repairs](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
 
 Codex Euler, move to an isolated cumulative rebuild and implement declaration and same-command ordering repairs under unchanged checks. Compare against the same frozen inputs and disjoint controls. Preserve live processing, the two signed snapshots, pending signature boundaries and all holds. No production cohort change. Report the first result or blocker at the next check-in and account for net eligible growth at midnight.
