@@ -10117,3 +10117,35 @@ redistribution. At 06:57 UTC, elapsed rates were 8,102 native matches,
 6,045 provisional local tickets and 3,419 net live admissions per hour.
 Of 52,093 seconds, 37,141 had work running, 3,061 were queue-only and
 11,891 idle. No new screening tickets in this renewal check.
+
+## 25 December · 07:05 UTC · Effect of losing screening validity
+
+Vibe confirmed in 353f4de that the existing historical material defines
+no renewal procedure. **Director**, the validity decision in a4b17d4
+therefore remains open. No signing request, new draw or transfer.
+All six original terms end at 17:00 UTC today. Without fresh valid
+evidence all four private readers must suspend by then. No data loss
+or deletion is implied.
+
+Euler f153158 tested all 64 combinations of missing requests on each of
+the separate and hypothetical joint graphs. Propagating source dependencies
+agreed with full family reconstruction in all 128 cases. The job took 47 s,
+32.6 CPU seconds and 618 MiB peak batch RSS. All 25 targeted tests passed.
+
+* Loss of any one historical request invalidates the entire 25,610-pair
+  reader. If rebuilding from originals were appropriate, removing just
+  one request would affect 444, 15,684 or 11,572 pairs including inherited
+  holds, depending on the request. These counts overlap. No partial
+  reader is authorized.
+* Euler's three readers account for 23,860 pairs with separate bindings.
+  Across all 49,470 live pairs, 47,398 require one source request, 2,054
+  require two and 18 require three for full family closure.
+* All 6,495 hypothetical historical gains depend on both authorities.
+  They require two to five requests. The 665 current hypothetical gains
+  require two or three Euler requests. Both groups remain held.
+
+Zero live changes, new tickets or clearance. All proof audits remain
+pending. At 07:04 UTC the elapsed rates were 8,039 native matches,
+5,998 provisional local tickets and 3,392 net live admissions per hour.
+37,180 of 52,501 seconds had work running, 3,102 were queue-only and
+12,219 idle. Four status drafts and one dependent audit remain queued.
