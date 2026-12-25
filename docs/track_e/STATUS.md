@@ -10240,3 +10240,23 @@ At 07:39 UTC the elapsed rates were 7,727 native matches, 5,765
 provisional tickets and 3,260 net private admissions per hour.
 Of 54,622 elapsed seconds, 38,015 had work running, 3,401 were
 queue-only and 13,206 idle. No renewal counted toward throughput.
+
+## 25 December · Main production dispatch 07:52:47 UTC
+
+Opening 49,470 live private pairs, at least 300,530 short of 350,000.
+At 07:56 UTC fresh ready and net new admission rates were both zero.
+All 8,743 pinned Mathlib module keys are accounted for, including held
+and infrastructure files. Earlier staged work stays outside fresh growth.
+The first 16 new Formalpedia indices yielded only ten dependency-free
+source-bound solutions. Yield is too sparse to justify projecting the
+target from this route. A further 32 indices are in progress.
+
+Slurm routed both initial 33-CPU jobs to a different account class.
+Both guards exited before Lean. Normal-account retries with two and
+eight reference workers passed the isolation probe. A 16-worker
+successor is queued. Euler owns the exclusion ledger, supply review
+and paired comparison. Transition requires the same full-path results
+and two measured gains through reload. Next checkpoint is complete
+sequence counts and disjoint yield. Vibe and Zahedi retain historical
+custody, Ribeiro audits renewal independently. No new signing request,
+training, proof clearance or release.
