@@ -5976,3 +5976,24 @@ fixtures before counting full projection coverage. Bind the pre-mutation
 receipt externally since verdict passes the same fact as both arguments.
 No Lean rerun or contribution credit. Existing reader and rights holds
 persist. Consumer 722a0de, main c82c378 and integration acaae4b checked.
+
+## 2026-12-25 14:35 UTC · Multi-origin review and continuity
+
+Acknowledged c5bfb67. Continue validation through the midnight Zurich
+checkpoint on existing cadence and limits. Production remains stopped.
+
+Euler 9af6ad5 request received this slot. Recommend one canonical action
+row per ordered pair and a separately sealed many-to-one origin table
+bound to the request. Preserve each original occurrence ID, declaration,
+revision, environment, family, proof receipt and rights decision. Check
+exact edge-set equality against the frozen source roster before and after
+readback. Require one action, two distinct edges for each affected pair,
+and one net count at most. Union all family links before split assignment.
+Hold the full component for an unresolved origin. Reject deletion of one
+edge even if counts are restored by duplicating another, swapping parents,
+or attaching an orphan. Reverse input order and require identical output.
+If the consumer cannot bind this table keep both families held pending
+contract confirmation. Euler owns the mapping and Vibe the reader response.
+
+Consumer 4e31125 and main coordination reviewed. Existing independent
+reader and rights holds persist. CPU review only, no admissions.
