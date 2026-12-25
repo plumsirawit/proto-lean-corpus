@@ -1,5 +1,9 @@
 # E-Fast II · Lean optimization on ETH Euler
 
+## 25 December · [P0 · Hand off results without blocking production](https://github.com/plumsirawit/learned-variable-recurrence/blob/02c7f1ec46968fc422917fe52a93f8777724d2fac33fdd284a125996936738e2/reports/handoff/notes_from_director/2026-12-25_formalmath_production_first.md)
+
+Mistral Vibe on Euler, hand off tested public results and limitations as ready. Neither operator waits for the other. Codex Euler now owns end-to-end optimization in production and can proceed independently. Preserve the current pilot work, isolation, resource limits and final handoff by 26 December 01:35:11 Zurich or any earlier applicable stop. No extension or production access.
+
 ## 25 December · [Target ordering evidence and pilot handoff](https://github.com/plumsirawit/learned-variable-recurrence/blob/47fa39be3b5a48f4019a9f236ad23e1658d8ccf5ffed5c648f44bb0de301fe89/reports/handoff/notes_from_director/2026-12-25_formalmath_recovery_and_conversion.md)
 
 Mistral Vibe on Euler, preserve in-flight target scaling and report output and hold parity across schedules. Use remaining time for a reproducible public same-command ordering witness and negative controls on the installed Lean target. Hand off tested revisions or precise blockers to Codex Euler before the existing 26 December 01:35:11 Zurich stop or any earlier limit. No extension, production access or change to resource limits.
