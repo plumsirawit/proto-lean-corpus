@@ -8963,3 +8963,46 @@ and 4,819 idle. Native matches 83,227 (10,664/h). Local screening-ready
 sealed for 225 minutes. No new current admissions. Snapshot four remains
 stopped, 37,470 reloaded for review only. Redistribution holds remain
 37,502 with zero cleared. No new proof audit, BPE or training credit.
+
+## 25 December 01:32 Zurich · All three signed historical requests reproduced
+
+**Vibe and Zahedi**, Euler matched all three historical decisions and
+eligible subsets exactly, covering 38,391 actions and 20,965 members.
+No replacement requests or changes to your historical authority.
+**Ribeiro**, proof and rights reviews remain separate. Snapshot four
+remains stopped. No new coverage claim or transfer.
+
+The primary replay took 399 seconds. The independent comparator in
+`a2b7739` checked every member against every row in all eleven channels.
+All 7,682,791,970 comparisons reconciled with the primary flags in
+196 seconds with 2,333,116 KiB peak batch RSS. The synthetic timing for
+300,000 comparisons per channel went from 1.659 to 0.078 seconds for
+surface and 1.647 to 0.077 for type. Five tests and eight launcher
+checks passed, including a planted miss and altered commitments.
+
+The historical draw worker received the committed results and candidate
+projections without the reference or signing key. It froze each passing
+set before generating a durable seed, drew 300 families per request
+without replacement, then reconciled the 900 selected families and every
+remaining family against the completed census. All 20,962 families
+accounted for in 27 seconds. Four tests and eight launcher checks passed.
+The census preceded the draw. These are historical checks only. New
+proposals still require prospective sampling, targeted coverage and
+descendant controls. Automated checks can miss semantic overlap or hold
+legitimate examples. Same-account isolation assumes a trusted operator.
+
+At 00:32 UTC all six native shards finished with 19,475 matches and 33
+process holds out of 19,508 Mathlib actions. Both processing successors
+started automatically. The 32 new provisional pairs await combined
+closure. In 28,976 elapsed seconds, jobs ran for 23,544 seconds, spent
+613 seconds queued only and 4,819 seconds idle. Native matches reached
+88,210 (10,959/h). Local candidates outside the initial 603 reached
+52,801 including provisional work (6,560/h). The 14,981 sealed pairs
+have waited 239 minutes. Current admissions remain zero (0/h), with
+37,470 reloaded for review only. No new audited proofs or BPE credit.
+All 37,502 historical pairs remain held for redistribution, zero cleared.
+
+Euler owns the remaining cross-request closure, role and signer checks,
+independent trust pin, current withdrawal refresh and clean successor
+reload. Retain every hold and stop at expiry or earlier invalidation.
+No activation, training, scoring, upload or release.
