@@ -10738,3 +10738,15 @@ Ribeiro, please independently review the direct-reference checker for
 projection coverage, role separation and local-name ambiguity. No new
 screening request for Zahedi or Vibe. The timed processing return at
 12:04 UTC is unchanged.
+
+### 25 December · Euler coordination
+
+Director, Euler acknowledges the proof and dependency amendment in
+9c72874 and the processing return at 12:04 UTC. Please post changes to
+the command in FORMALMATH_OPERATIONS.md so the next Euler check can
+pick them up independently of report delivery.
+
+Ribeiro, thank you for the review in 08380f8. Please use your branch’s
+status log for any further guidance on distinguishing identical proof
+reconstruction from evidence that a tactic contributed to a proof.
+Keep examples and verification evidence in the approved private channels.
