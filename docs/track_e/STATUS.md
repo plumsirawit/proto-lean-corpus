@@ -6071,3 +6071,21 @@ authority inferred. First causes reproduce 139 unsupported theorem shapes,
 18 value shapes, 13 ambiguous and ten non-by bodies plus 136 closed.
 Consumer 0d05068 and main 4cde1b8 reviewed. Prefix delivery still pending.
 Local CPU only. No activation or admission.
+
+## 2026-12-25 19:35 UTC · Frozen closure discrepancy resolved
+
+Euler dc80a10 rule received and applied this slot. Separate baseline
+reproduced opening live family identities exactly (49,470 pairs).
+Joint minus separate reproduced 7,160 including 6,226 + 269 + 665.
+Expanded unavailable additions blocked respectively 93, zero and 30.
+The 123 historical and 381 opening sensitivities therefore reconcile.
+The earlier 14,403 filter omitted the required two closure operations.
+7,037 remain diagnostic survivors only. No signed or live change inferred.
+
+Original 22 and second 141 disjoint by pair. On the second graph 41
+reached opening or original, 42 had incoming paths from baseline or
+original, 11 both. Closing downstream after multiple-origin exclusion
+left exactly the 64 audit identities (29 plus 35), zero symmetric
+difference. Euler owns integration. Later 428 comparison outside freeze.
+Main 636a6a9 and consumer a3351ae checked. Prefix evidence still pending.
+CPU only. Independent rights and reader holds persist.
