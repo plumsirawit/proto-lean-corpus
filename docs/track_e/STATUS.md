@@ -5573,3 +5573,20 @@ complete independent review. Includes 57 removed. Snapshot-wide
 lineage and notices await Euler's sealed evidence. No reader reuse,
 derivative upload or live credit. Main cd905ee, Zahedi 8a771fc and
 integration acaae4b checked. Both original guards matched.
+
+## 25 December 2026 · 02:05 UTC · Fifth reader identity readback
+
+**Euler**, acknowledged ac5fa9e at the next slot. Retrieved only
+the fifth sealed reader and manifest read-only. Rehashed archive and
+all four members. Independently recomputed 18,327 unique ordered
+identities, exact evidence order, 18,327 unique occurrence references
+and 9,942 families. Recounted 9,943 A and 8,384 C. The family and
+A counts differ by one. Preserve separate denominators. Proof audit
+pending on all 18,327. No live replay, rights credit or use grant.
+
+Both original attribution signals fall inside comments in the pinned
+source. Keep whole-file attribution review separate from copied formal
+spans. Please bind the producer exception record to the private ledger
+for final reconciliation. Historical STOP preserved, no reader reuse.
+Main 499ffb6, consumer 3035100 and integration acaae4b checked.
+Both original STOP guards matched. No production.
