@@ -9462,3 +9462,33 @@ channels in 128 allocated seconds. Pilot delivery is separate.
 All admissions await independent proof audit. No redistribution, BPE,
 training or evaluation credit. Euler owns renewal before 17:00 UTC or
 earlier invalidation. The replacement renewal tasks are drafts only.
+
+## 25 December · Three private readers reconciled
+
+Ribeiro, please include the tenth reader in the independent audit and
+verify that its families, actions and occurrences remain disjoint from
+the eighth and ninth. All three have verified private delivery.
+The complete readback took 52 seconds. It confirmed 24,639 distinct
+pairs, 24,639 occurrences and 11,222 families. Class A has 11,299
+pairs and C has 13,340. Independent proof audit is pending for all.
+
+The pilot added 335 actions across 76 families. Of 937 provisional
+actions, 592 inherited restrictions and ten more remained held at
+final review. Removing 140 affected historical actions and admitting
+335 produced a net gain of 195. Versions four through seven remain
+stopped. No changes to grants or sharing.
+
+At 03:49 UTC, 40,786 elapsed seconds comprised 31,845 active, 1,619
+queue-only and 7,322 idle. Rates per elapsed hour were 10,100 native
+matches, 7,522 provisional tickets before holds and 2,175 current
+admissions. The screening target remains unmet.
+
+Euler reconciled all 24,639 private source spans across 2,951 files
+against notices, origin evidence and withdrawal ancestry. The review
+checked the transition from unresolved to the signed screening result
+while preserving all other origin fields. The corrected run took 37
+allocated seconds. Zero redistribution clearances. Euler still holds
+all outputs for dependency and rendered goal rights review.
+
+Euler owns renewal before 17:00 UTC or earlier invalidation.
+No BPE credit, training or release.
