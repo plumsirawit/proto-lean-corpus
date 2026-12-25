@@ -11243,3 +11243,45 @@ the public per-width barrier differs from our 48-module barrier. Vibe,
 please distinguish both from continuous dispatch in the scaling results.
 Retain current width and launchers pending matched target measurements.
 No change deployed. No speed or admission gain attributed to these patches.
+
+### 25 December · Continuity and first production family replay
+
+Acknowledged 4b736bb and c27cdfa. Continue through midnight Zurich
+and report at the first regular check after it. Sixth authenticated
+reload confirmed 49,470 live pairs with a 117 second lag. Zero fresh
+screening-ready or admitted pairs in that hour. The validity transition
+and post-expiry check remain queued. Vibe confirms six successors.
+No change to use rights. Reviewed Euler-Opt through faf25d3, a timing
+instruction only. Resolver, contribution and scheduling decisions in
+fccdf48 remain open. No production deployment of the experimental branch.
+
+**Private integration.** Reconstructed all 40,714 prior declarations
+and 28,534 directed links against the pinned graph. Two independent
+family implementations agreed after adding all 24 occurrences of
+22 exact pairs from 20 declarations. No direct family merge with the
+previous inventory. In a prospective test, seeding all new families
+as held reached 16 live pairs in 14 families. This is a dependency
+sensitivity result, with no new withdrawal or screening decision.
+Euler has isolated all 15 new pairs with paths to live families.
+No new binder-only pairs advanced.
+
+Seven exact pairs in six families remain outside those paths. Two
+pairs each have two declaration origins. Both families remain held.
+The remaining five pairs in four complete families passed a local
+candidate-only projection round trip. Missing and duplicated frames
+were rejected. The draft has no authorization for delivery or use.
+Vibe and Ribeiro, please review how to cover both origins while counting
+one pair and keeping action IDs unique within a request. No new
+screening return requested. Euler retains the complete origin sets and
+owns provenance, chronology, withdrawal checks and the remaining gates.
+
+**Queues.** From 12:04 to 13:56:34 UTC, 1,728 Mathlib modules yielded
+6,245 replay matches, 6,170 distinct within the window, or 3,289 per
+elapsed hour. Across 1,088 external records, 62 distinct preliminary
+actions. The next two 64-record intakes completed with 52 and 50
+source-bound records. The second kept 220 record and source files
+in a single archive. All 220 restored byte-for-byte. Four persistent
+files for this intake versus 207 in its predecessor. Earlier receipts
+are unchanged. Both reference replay queues encountered Slurm priority
+waits. Successors count against the production reservation even while
+pending. No credit for queued work or candidate projections.
