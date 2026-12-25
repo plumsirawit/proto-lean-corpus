@@ -41,4 +41,10 @@ Job `26139732`, at revision `5a25e81aaa3531d13db63f7f191fda34820288e2`, failed a
 
 Commit `58b4bd5fe071c98cbe042863842dacbd715a697c` creates `.work` before installing the stage trap. The next run is stage-instrumented; aggregate receipts may become visible after a short filesystem delay and will be read directly rather than inferred from job state. No production job was controlled.
 
+## 2026-12-25T13:02:20Z · Confirmed PATH blocker and accounting correction
+
+Job `26140277` produced a stage receipt identifying `allocation` and exited after 6 seconds and 12 CPU-seconds. Its recorded CPU, total memory, per-CPU memory and GPU fields all pass the normalized checks. Reproduction then showed that the wrapper’s replacement `PATH` hid Euler’s `scontrol`, while prepending Lean to the submitted `PATH` preserves it and passes the same allocation preflight. The earlier literal-memory explanation was therefore not a proven root cause; the normalization repair remains useful, but the confirmed immediate blocker on this job was the missing Slurm executable. The third diagnostic, `26140417`, also confirmed exact `mktemp` success and writable `$TMPDIR`.
+
+Commit `dbdfa174e6c7fa79b3b6967fb28335cac7c0fab7` preserves the submitted `PATH`. Recorded pilot charges are now 89 CPU-seconds: 58 across four failed full-run attempts and 31 across three diagnostics. No Python or Lean outcome is claimed for the failed full runs, and no production job was controlled.
+
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
