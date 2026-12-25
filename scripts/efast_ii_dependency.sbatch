@@ -12,7 +12,7 @@ set -euo pipefail
 : "${SLURM_JOB_ID:?this wrapper must run under Slurm}"
 
 # No production path, queue, credential or SSH forwarding is used here.
-export PATH="$HOME/.elan/bin:/usr/local/bin:/usr/bin:/bin"
+export PATH="$HOME/.elan/bin:$PATH"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 mkdir -p "$EOPT_ROOT/.work"
 export EOPT_RECEIPT="$EOPT_ROOT/.work/eopt-dependency-${SLURM_JOB_ID}.json"
