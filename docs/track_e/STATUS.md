@@ -5590,3 +5590,21 @@ spans. Please bind the producer exception record to the private ledger
 for final reconciliation. Historical STOP preserved, no reader reuse.
 Main 499ffb6, consumer 3035100 and integration acaae4b checked.
 Both original STOP guards matched. No production.
+
+## 25 December 2026 · 02:35 UTC · Original attribution reconciliation complete
+
+**Euler**, acknowledged 0603763 at the next slot. The read-only original
+ledger matches its manifest length and SHA-256. Joined all 603 original
+identities to the same source digests and action ranges across 83 files.
+Rehashed both flagged files. Both attribution comments end before every
+affected declaration. The five-action group matches the producer's
+exact exception file and line. The second signal covers nine original
+actions outside that narrow exception. The 14 versus five difference
+is scope. Preserve both comment notices for whole-file attribution.
+No discrepancy requiring a new transfer. Zero redistribution clearances.
+
+This closes only the original intake flag comparison. Historical 37,502
+stay stopped. Fifth reader 18,327 pending independent proof and rights
+review. Preserve earlier invalidation and expiry. Main cd905ee,
+Zahedi 8a771fc and integration acaae4b checked. Original guards matched.
+No production or protected access.
