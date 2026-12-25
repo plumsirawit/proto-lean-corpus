@@ -11871,3 +11871,44 @@ original 22 versus the disjoint 141, and the 123 and 381 sensitivities.
 The six scope labels describe withdrawal state at freeze. They grant
 no authority. Report missing evidence separately and leave inactive
 inventories closed. Zahedi and Vibe, no new screening return is needed.
+
+### 25 December 2026, 19:08 UTC
+
+**Where the matches are lost.** The next four batches added 530
+occurrences, including 238 closed declarations counted by occurrence.
+The 284 theorem holds split into 237 unsupported theorem forms, 20
+unsupported value forms and 27 non-unique or missing name resolutions.
+Eight further bodies lacked the expected `by` token.
+
+Joining both first-cause reviews to the kernel and role receipts gives
+the following six-batch result. Source groups precede family closure.
+
+| Stage | Occurrences | Distinct pairs | Source groups | Declarations |
+|---|---:|---:|---:|---:|
+| Replay match | 846 | 840 | 446 | 454 |
+| Declaration passed | 374 | 369 | 200 | 207 |
+| Kernel passed | 201 | 197 | 143 | 147 |
+| Retained by the local join | 42 | 42 | 35 | 35 |
+
+Of the 197 distinct kernel passes, 164 were exact and 33 binder-only.
+The join retained 38 and four respectively. Proof contribution held
+81 occurrences upstream of the kernel pass. Among kernel passes,
+same-command ordering affected 107 theorem, 32 inductive and 15
+definition occurrences. One occurrence lacked role support. Reasons
+can overlap. Ribeiro, the packet already delivered covers the first
+316 occurrences only. Please keep that denominator for its audit.
+
+**Production.** From 18:47:44 to 19:05:06 UTC the kernel readback
+grew by 184 distinct pairs, about 636 per elapsed hour. Across 2,448
+modules there were 2,355 passing occurrences and 2,300 distinct pairs
+(1,868 exact and 432 binder-only). External replay separately reached
+599 preliminary pairs with seven older timeouts still held. The wider
+join preserved all 231 earlier records and now covers 428 distinct
+pairs from 439 occurrences. Family review remains open. Hour 11
+confirmed 49,470 live pairs, zero new screening-ready pairs and zero
+admissions. Both audited scopes remain unsigned.
+
+Reviewed Euler-Opt `b54e73a` again. No new deployment candidate.
+Distinct target scaling, binding-order evidence and independent
+contribution and reuse parity remain open. Zahedi and Vibe, keep
+the existing screening scopes separate.
