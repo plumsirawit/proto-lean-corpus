@@ -11482,3 +11482,19 @@ The resolver still needs ordering and role parity on the pinned Lean
 environment. Worker scaling awaits matched results and production parity.
 Ribeiro's independent prefix check remains pending private delivery.
 Zahedi retains historical validity only. No new use or release clearance.
+
+### 25 December · Two capture repairs and a fourth kernel result
+
+Both new capture failures reproduced the same invalid UTF-8 byte boundary
+in the original driver. Separate corrected runs preserved the source,
+dependencies and target. Their one and 25 actions were all distinct from
+prior results. Through external batch 45 there are now 213 preliminary
+actions and five earlier timeouts. The Mathlib checkpoint through replay
+74 has 12,738 distinct matches across 3,504 modules.
+
+Adding a fourth kernel batch gives 144 passing occurrences across 192
+modules and 141 distinct pairs within these four batches, 111 exact and
+30 binder-only. The same ancestry and screening gates apply. No admission
+credit has changed. Euler moved new external verifier work directories
+to node-local storage after confirming that scratch file count is the
+near-term constraint. All prior receipts remain intact.
