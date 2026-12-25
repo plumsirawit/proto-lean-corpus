@@ -12022,3 +12022,19 @@ audit. The next 119 passed context, withdrawal and roster checks across
 599-candidate inventory failed structural comparison. Euler retained
 both dependency sets for each mismatch and is checking family impact
 before advancing the draft.
+
+### 25 December 2026, 20:13 UTC
+
+**Expanded family check completed.** Both signed cohorts retained
+exactly the same 64 members. The one indirect live match is identical
+to the earlier sensitivity finding. No live membership changed.
+The larger graph reduced the provisional 119 to 117 in 82 families.
+A further 62 candidates in 47 separate families survived. Each group
+has zero incoming dependency edges from outside its own families.
+Euler is rechecking the private projection. Ribeiro, use the revised
+117 and 62 for comparison and preserve the earlier 119 as history.
+Neither group is ready for a screening decision.
+
+The latest readback covered 3,120 modules and 2,957 kernel passes,
+yielding 2,328 exact and 560 additional binder-only pairs. External
+replay reached 686 preliminary pairs with seven timeouts held.
