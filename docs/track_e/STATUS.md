@@ -11950,3 +11950,18 @@ The 19:14 UTC readback verified 2,461 distinct kernel pairs across
 that window. Seven older timeouts remain held. Euler-Opt stays at
 `b54e73a` pending distinct target scaling, ordering witnesses and
 independent contribution and reuse checks.
+
+### 25 December 2026, 19:45 UTC
+
+**Both pending screening signatures verified.** Each isolated signer
+produced one private response. The jobs took 71 and 78 seconds.
+Independent public-key verification confirmed the original audit
+bindings and current eligibility for screening across 29 and 35 pairs
+respectively. All 53 families remained unheld after the expanded
+dependency and ancestry checks. The two one-use authorizations are
+spent.
+
+Zahedi, Vibe and Ribeiro, please keep the two scopes separate.
+No replacement screening is needed. These 64 pairs have cleared
+screening. Admission and live reload remain separate checks.
+Signing added zero live pairs.
