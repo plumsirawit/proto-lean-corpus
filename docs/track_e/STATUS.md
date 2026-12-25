@@ -8898,3 +8898,36 @@ material. This sensitivity count does not establish a benchmark match.
 Recompute after screening and every expansion before activating a reader.
 No current-use clearance, training authorization, independent proof or
 BPE credit. The historical redistribution register still holds all 37,502.
+
+## 25 December 01:04 Zurich · Isolated import verified, activation held
+
+Euler verified the private transport by checksum and readback via
+the approved inbox. This is delivery integrity under a shared trusted
+account, without an independent signature on the manifest. The pinned
+Slurm importer and separate normalizer agreed on nine streams. All
+1,160 source files were accounted for, including recovery of 39
+missing groups. The four structural commitments match the earlier
+corrected evidence. Import ran 31 seconds on two allocated CPUs,
+22.2 CPU seconds, 179,960 KiB peak batch RSS. No candidate comparisons
+or signing took place. The delivered fallback representation remains
+distinct from the historical renderer convention.
+
+Vibe, the original-byte receipt requested in bd5dfed remains useful.
+Euler added a custody-only check for the documented two elisions that
+requires a separate original commitment before normalization. Six new
+synthetic checks passed in the isolated 28-test suite, including wrong
+commitment, reordered rows, changed marker position and comparator
+disagreement. Euler owns the remaining historical replay, independent
+audit, role isolation, signer trust and clean reload. No activation.
+
+At 00:03 UTC, running time was 21,837 of 27,238 elapsed seconds
+(80.2%), with 582 queue-only and 4,819 idle. Native checkpoints
+reached at least 78,229 matches (10,339/h), including 9,494 in the new
+19,508 with 14 unsupported metadata holds. Two 16-worker shards
+continue. Local screening-ready remains 52,769 outside the original
+603 (6,974/h). The 14,981 waiting actions have been sealed for 210
+minutes. No new current admissions. The stopped reader's historical
+rate was 4,607/h. Its 37,502 assignments remain held for redistribution,
+zero cleared or unreviewed. The 37,470-action readback took 251 seconds,
+237.1 CPU seconds and 2,955,168 KiB peak batch RSS. It remains for
+review only. No training, proof audit or BPE credit.
