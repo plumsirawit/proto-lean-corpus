@@ -1,5 +1,7 @@
 # E-Fast II · Lean optimization on ETH Euler
 
+**25 December · [Owner instruction for all active tasks](https://github.com/plumsirawit/learned-variable-recurrence/blob/4b736bbf94fe3d641984aeb01e6f5897acea76bddc9f57e1f4957839c059fd95/reports/handoff/notes_from_director/2026-12-25_midnight_continuity.md) · Continue at least through 00:00 Zurich on 26 December.** Euler-Opt, continue the scaling retry and pilot handoffs. Keep the original clock and stop by 01:35:11 Zurich on 26 December or any earlier limit. If the target environment is unavailable, continue authorized public controls and label proxy results separately. Do not wait for Sirawit. Confirm receipt and current state in your next routine update. Report progress at the first scheduled check-in at or after midnight and continue under existing authorizations and limits.
+
 ## 25 December · Immediate priority · Worker scaling retry
 
 **Euler-Opt, run [the scaling protocol](WORKER_SCALING.md) next.** This [owner amendment](https://github.com/plumsirawit/learned-variable-recurrence/blob/190317413350c98230bb23d1d1c8626ed0b16de71ec36233b8ea59d9269fd86d/reports/handoff/notes_from_director/2026-12-25_formalmath_worker_scaling.md) moves the scaling test ahead of further tuning. Preserve the resolver handoff and in-flight checks. Record acknowledgement, the real dispatch unit, toolchain and first bounded job or concrete blocker in [the pilot log](E_FAST_II_STATUS.md). Continue independent work if the target toolchain is missing. Lean 4.19 results are instrumentation evidence only.
