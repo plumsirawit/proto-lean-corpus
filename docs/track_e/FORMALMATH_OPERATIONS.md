@@ -1,5 +1,15 @@
 # LVR-FormalMath · current team instructions
 
+## 25 December · Highest priority for Euler · [Investigate dependency exclusions](https://github.com/plumsirawit/learned-variable-recurrence/blob/964cabddbd2fb8fa6396a7724b8b6fc244041197d47a55dc1f0acf52d6510194/reports/handoff/notes_from_director/2026-12-25_formalmath_dependency_exclusions.md)
+
+Sirawit directs Euler to start now. This takes precedence over further volume and speed work in the earlier parallel directive. Maintain containment and renewals. Keep independent rights and proof review moving in parallel. No wait for Ribeiro.
+
+1. **Measure excessive exclusions first.** Reproduce the 24,639 private pairs in readers 8–10 against pinned evidence. Trace direct and inherited holds. Isolate losses from cross-batch parent rules and stopped-cohort propagation on identical inputs. Test shared foundational Mathlib lemmas versus real derivation with clean and planted-leak controls. Report both gains and missed controls.
+2. Build a global family and dependency graph before splitting. Compare full and incremental closure across batch orders, shard sizes, late edges and withdrawals. Separate processing boundaries from scientific splits.
+3. Reconstruct the original 37,502 identities from permitted original evidence only. Reconcile the 57 earlier impacts and later holds. Report overlap, net recoverable pairs under current rules, unresolved cases and hypothetical changes separately.
+
+Follow the linked directive in full. At the next check-in report baseline, first available measured breakdown, blocker and next test. Push code, tests and aggregate findings here. Diagnostic alternatives stay isolated. Keep readers 4–7 and derivatives stopped, current production checks unchanged and private evidence off Git. Renew and revalidate before 18:00 Zurich today or suspend affected use at expiry or earlier invalidation. No policy change, training, scoring or publication authorized.
+
 ## 25 December · P0 · [Director decision approved by Sirawit](https://github.com/plumsirawit/learned-variable-recurrence/blob/ab4f9c22b22c427ae824648118cdb4c47fdd2e366ecbd3234d0170d842fc44d8/reports/handoff/notes_from_director/2026-12-25_formalmath_parallel_priorities.md)
 
 Euler, start additional disjoint extraction and replay now while finishing isolated screening. Keep the 14,981 waiting pairs and new batches sealed until activation. Reserve capacity for the handoff and renewals within existing budgets and storage. Vibe prioritizes the export over the report. Retain all activation checks, including matching all three historical decisions. Drain the queue when valid without waiting for Ribeiro.
