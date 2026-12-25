@@ -89,4 +89,199 @@ The synthetic contribution implementation and its 12 development plus 8 disjoint
 
 **Concrete prerequisite blocker.** `elan toolchain list` shows Lean 4.15.0, 4.19.0, 4.33.1 and 4.35.0 only. The default is Lean 4.19.0, commit `6caaee842e94`, and this public clone pins 4.19.0 with no Lakefile or lake manifest. Production-target Lean **4.37.0-rc2** and the pinned Mathlib environment are therefore unavailable. Production scaling is blocked pending that prerequisite; only explicitly labelled public synthetic instrumentation may proceed after a fresh resource preflight. No throughput or production scaling claim is made.
 
+## 2026-12-25T14:11:49Z · Worker-scaling matched rounds and midnight continuity · public proxy only
+
+Received owner relay `faf25d3f173311a6f802db2d5aae449e307c3a10` and its linked midnight-continuity instruction. Current state at this update: the matched forward/reverse proxy sequence is complete, no Euler-Opt job is intentionally left running, and the next action is a separately versioned sustained public-proxy comparison followed by bounded contribution validation. Continuity risks are the unavailable target toolchain and unexplained short-arm drift. Work continues through the midnight checkpoint under existing authorizations; the original absolute stop remains **2026-12-26T00:35:11Z (01:35:11 Zurich on 26 December)** or any earlier limit. No new compute, data, training, scoring, admission or release authority is inferred.
+
+### Driver, controls, pins, and accounting
+
+Forward arms used revision `33c6ade5715b4f2379c224198903751b20db8647`; reverse arms used `faf25d3f173311a6f802db2d5aae449e307c3a10` after a clean fast-forward of the owner relay. The driver Python, sbatch and test Git blobs are identical at those revisions: `f1ee75bbe04246e401ef36f5a12f201c343710d6`, `c7b8cecbf78549f6e960069d8a187ae6d547cb77`, and `d6f0852f8e318125e27a5855061e44a5c9633d10`. Implementation commits are `bbd55b67632b44232dc03aa049a4f5283f75fe27`, `3be064622eeab81c60d3202a59abe931d6ca3cf2`, `f20e32399dcce08815ec8137b167a0e67ee3e749`, and `33c6ade5715b4f2379c224198903751b20db8647`.
+
+Every successful matched receipt records six passing lightweight controls. Negative controls cover output drift, nonzero/missing process output, worker exceptions, batch barriers and partial batches, impossible proxy-to-eligible conversion, imbalanced pools, wrong CPU allocation, wrong revision/cleanliness, and job-local paths outside the dedicated root. The local command is `python3 -B -m unittest discover -s tests -p test_efast_ii_scaling.py -v`; the same six controls ran inside each successful bounded job. Unittest elapsed-time text can change stderr hashes, so byte-identical Python logs are not claimed.
+
+Matched SHA-256 pins: fixture `3b7f4d7c4dec5cfed8e0e3d4cfa81205d4b13e85ded9093b54da3d82ad6a2c98`; expected stdout `448578134076325639e5e83f7b0e7783af38104002d2383d10e2d17bfbeebdfc`; toolchain file `55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea`; Lean executable `92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023`; elan launcher `e0f4b30b29c565625189744847dfef5f132b6322c5e452dbebfeae780c9749e5`; GNU time `7310b9b4c51a8f4d26c1af0da250f03a49ec8a8141033123e79196ad18f6c81b`; driver Python `816c20b7c9b14070658af0d9821b8eb90f7ed4b9962be3682ac22a7ad3012a06`; sbatch `dfa1a126d186b0a4550dabae30acd64688be1436d1933dbe9788dde38a29684f`; tests `8a493a159f117b78800eff9f84d31de13dca779547ca48dba612bab97a51c5b0`. Toolchain: **Lean 4.19.0, commit `6caaee842e94`**. Target Lean 4.37.0-rc2/Mathlib remains unavailable and `target_validated=false`.
+
+These are short, repeated-public-fixture instrumentation proxies, not the required sustained distinct-module replay. Every matched arm has `unique_input_identities=1`, `distinct_verified_matches=0`, `net_eligible_pairs=0`, and `production_rate=null`; all expected stdout hashes and three acceptance records per execution match, with no holds. Proxy process rates below are not eligible pairs/hour and eligible Rp/R8 is undefined rather than zero-denominator evidence. No production width, verifier, admission, or eligibility changes were made.
+
+Recorded charge is **18888 Slurm batch CPU-seconds**: 249 for the earlier dependency pilot plus 18639 for scaling failures, diagnostics, calibrations, and completed arms. `sacct -X` CPUTime is already aggregate batch CPU time and is not multiplied by allocation width again; `extern` is not added separately. Local lightweight controls and model cost are not fully metered. No automatic retry was made; each repaired diagnostic or candidate was a new bounded submission after fresh active+pending accounting, including watchdog/shared overhead. All requests stayed within Euler-Opt 64 CPUs/244,140 MiB, production 192/732,421 MiB, and combined 256 CPUs/1,048,576 MiB, with zero GPU and no reservation.
+
+### Strong scaling: fixed 256 repeated executions
+
+Actual submission order was forward continuous 8→16→32 then batch 8→16→32; reverse batch 32→16→8 then continuous 32→16→8. `Full s` is submission through final receipt. `T8/Tp` uses execution seconds. `proxy Rp/R8` and efficiency use the receipt's 10%-trimmed steady proxy process rate, not distinct verified matches; ideal 32-worker efficiency is 1.0.
+
+| Round | Schedule | Workers | Job | Exec s | Full s | Proxy/h | T8/Tp | proxy Rp/R8 | Efficiency | Child CPU s | Slurm CPU s | Peak MiB | Arm busy |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| forward | continuous | 8 | 26143682 | 42.511209 | 65.546328 | 23643.498 | 1.0000 | 1.0000 | 1.0000 | 206.38 | 486 | 900.316 | 0.9945 |
+| forward | continuous | 16 | 26143777 | 29.558428 | 52.116235 | 34158.506 | 1.4382 | 1.4447 | 0.7224 | 248.28 | 714 | 890.574 | 0.9807 |
+| forward | continuous | 32 | 26143885 | 25.764476 | 40.676054 | 30764.778 | 1.6500 | 1.3012 | 0.3253 | 323.08 | 1089 | 888.652 | 0.9683 |
+| forward | batch | 8 | 26143949 | 60.585218 | 82.491675 | 15986.243 | 1.0000 | 1.0000 | 1.0000 | 299.69 | 621 | 894.695 | 0.9195 |
+| forward | batch | 16 | 26144146 | 36.455862 | 50.567515 | 26946.338 | 1.6619 | 1.6856 | 0.8428 | 261.63 | 1122 | 894.316 | 0.9229 |
+| forward | batch | 32 | 26144273 | 33.593713 | 87.018996 | 22375.915 | 1.8035 | 1.3997 | 0.3499 | 389.49 | 1419 | 895.695 | 0.8979 |
+| reverse | continuous | 8 | 26145761 | 45.175191 | 59.515269 | 22197.109 | 1.0000 | 1.0000 | 1.0000 | 232.17 | 477 | 902.023 | 0.9837 |
+| reverse | continuous | 16 | 26145663 | 32.674671 | 52.427744 | 32259.042 | 1.3826 | 1.4533 | 0.7266 | 279.28 | 850 | 896.184 | 0.9760 |
+| reverse | continuous | 32 | 26145551 | 19.349816 | 40.508309 | 41883.670 | 2.3347 | 1.8869 | 0.4717 | 251.72 | 957 | 893.656 | 0.9601 |
+| reverse | batch | 8 | 26145424 | 50.842492 | 68.744601 | 19350.209 | 1.0000 | 1.0000 | 1.0000 | 223.47 | 513 | 897.371 | 0.9241 |
+| reverse | batch | 16 | 26145361 | 37.468314 | 60.085967 | 25997.630 | 1.3569 | 1.3435 | 0.6718 | 273.88 | 765 | 893.516 | 0.9291 |
+| reverse | batch | 32 | 26145274 | 21.819141 | 35.324617 | 34544.107 | 2.3302 | 1.7852 | 0.4463 | 263.33 | 924 | 900.738 | 0.8999 |
+
+### Weak, 48-execution, and pool arms
+
+| Arm | Job | Workers | Tasks | Pools | Exec s | Full s | Proxy/h | Child CPU s | Slurm CPU s | Peak MiB | Arm busy | Batch sizes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| control-48-8-continuous | 26144456 | 8 | 48 | 1 | 11.408743 | 30.843109 | 12715.601 | 43.74 | 171 | 899.992 | 0.9911 | — |
+| control-48-16-continuous | 26144510 | 16 | 48 | 1 | 5.589105 | 19.114029 | 26044.908 | 43.64 | 221 | 884.152 | 0.9578 | — |
+| control-48-32-continuous | 26144544 | 32 | 48 | 1 | 11.039383 | 126.095141 | 13076.618 | 118.28 | 561 | 873.891 | 0.8916 | — |
+| control-48-8-batch | 26144709 | 8 | 48 | 1 | 12.945224 | 27.474595 | 11206.697 | 45.70 | 180 | 896.168 | 0.9560 | 8,8,8,8,8,8 |
+| control-48-16-batch | 26144799 | 16 | 48 | 1 | 8.965911 | 32.730152 | 16237.941 | 52.20 | 272 | 895.539 | 0.9681 | 16,16,16 |
+| control-48-32-batch | 26144811 | 32 | 48 | 1 | 6.026551 | 48.615153 | 24149.143 | 63.75 | 396 | 895.281 | 0.7379 | 32,16 |
+| weak-64-8-continuous | 26144860 | 8 | 64 | 1 | 13.105485 | 35.419611 | 14696.969 | 70.40 | 162 | 896.422 | 0.9795 | — |
+| weak-128-16-continuous | 26144907 | 16 | 128 | 1 | 18.461802 | 36.619007 | 20683.413 | 146.52 | 663 | 897.711 | 0.9872 | — |
+| weak-256-32-continuous | 26144996 | 32 | 256 | 1 | 28.978373 | 45.734026 | 27670.816 | 377.01 | 1221 | 901.406 | 0.9649 | — |
+| shared-256-32-continuous | 26145049 | 32 | 256 | 1 | 25.909516 | 51.816917 | 30970.660 | 320.05 | 1122 | 895.113 | 0.9604 | — |
+| pools4-256-32-continuous | 26145172 | 32 | 256 | 4 | 24.064462 | 43.030460 | 33138.423 | 304.66 | 1056 | 890.309 | 0.9673 | — |
+| reverse-pools4-256-32-continuous | 26145836 | 32 | 256 | 4 | 24.108624 | 41.371498 | 33190.115 | 301.50 | 1221 | 899.695 | 0.9688 | — |
+| reverse-shared-256-32-continuous | 26145928 | 32 | 256 | 1 | 23.077332 | 42.769952 | 34624.166 | 287.37 | 1056 | 899.555 | 0.9655 | — |
+
+The 48-execution arms are repeated-input execution controls, not 48 distinct modules. The 32-worker/48-task batch arm produced `[32,16]`; its arm-wide busy fraction is 0.7379 because the final batch is half full. Weak arms use 64/128/256 executions at 8/16/32 workers. Pool arms use 32 total workers and 256 executions; four-pool arms have 64 tasks and eight slots per pool, with no gaps or duplicates.
+
+### Task tails, logical queue, and arm-wide slot utilization
+
+Arm-wide busy intervals were recomputed offline by merging each `(pool,slot)` task `[start_offset,finish_offset]` intervals and dividing by total execution seconds; idle is one minus busy. This matches `allocated_busy_fraction` within 1e-6 and avoids the misleading near-100% within-batch-lifetime metric. Wall is claim-to-finish `task_wall_seconds`; CPU is GNU time child CPU. Queue is logical ready depth.
+
+| Job | Wall med | p95 | p99 | max | CPU med | p95 | max | Queue mean | max | Busy min | mean | max | Idle mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 26143682 | 1.193404 | 1.403623 | 5.089363 | 5.094055 | 0.78 | 0.90 | 1.41 | 136.391 | 256 | 0.9880 | 0.9945 | 0.9995 | 0.0055 |
+| 26143777 | 1.549751 | 6.012989 | 6.101109 | 6.138688 | 0.91 | 1.83 | 1.94 | 138.919 | 256 | 0.9513 | 0.9807 | 0.9973 | 0.0193 |
+| 26143885 | 2.387875 | 8.842771 | 9.049166 | 9.133276 | 1.07 | 2.62 | 2.69 | 142.021 | 256 | 0.9272 | 0.9683 | 0.9992 | 0.0317 |
+| 26143949 | 1.611106 | 1.924915 | 5.411068 | 5.426847 | 1.15 | 1.45 | 1.73 | 0.153 | 8 | 0.9100 | 0.9195 | 0.9264 | 0.0805 |
+| 26144146 | 1.794597 | 6.759875 | 6.829102 | 6.844218 | 0.95 | 2.00 | 2.10 | 0.330 | 16 | 0.9122 | 0.9229 | 0.9312 | 0.0771 |
+| 26144273 | 2.990556 | 9.266279 | 9.329278 | 9.337418 | 1.28 | 3.32 | 3.37 | 1.028 | 32 | 0.8693 | 0.8979 | 0.9227 | 0.1021 |
+| 26145761 | 1.263919 | 1.433847 | 5.237955 | 5.290582 | 0.89 | 0.99 | 1.58 | 135.057 | 256 | 0.9744 | 0.9837 | 0.9983 | 0.0163 |
+| 26145663 | 1.703699 | 6.757671 | 6.868307 | 6.895542 | 1.03 | 2.02 | 2.09 | 138.570 | 256 | 0.9538 | 0.9760 | 0.9983 | 0.0240 |
+| 26145551 | 2.300809 | 3.207116 | 3.347855 | 3.456611 | 0.98 | 1.09 | 1.14 | 118.729 | 256 | 0.8897 | 0.9601 | 0.9995 | 0.0399 |
+| 26145424 | 1.341373 | 1.513849 | 5.219433 | 5.242217 | 0.85 | 0.96 | 1.54 | 0.129 | 8 | 0.9092 | 0.9241 | 0.9363 | 0.0759 |
+| 26145361 | 1.756915 | 6.906148 | 6.982015 | 6.994329 | 0.97 | 2.15 | 2.20 | 0.351 | 16 | 0.9233 | 0.9291 | 0.9356 | 0.0709 |
+| 26145274 | 2.379889 | 3.087543 | 3.161544 | 3.202580 | 1.02 | 1.12 | 1.16 | 1.290 | 32 | 0.8711 | 0.8999 | 0.9138 | 0.1001 |
+| 26144456 | 1.247290 | 5.147993 | 5.157515 | 5.157515 | 0.81 | 1.44 | 1.46 | 26.769 | 48 | 0.9822 | 0.9911 | 0.9975 | 0.0089 |
+| 26144510 | 1.709037 | 2.038778 | 2.094139 | 2.094139 | 0.92 | 0.99 | 1.00 | 16.678 | 48 | 0.9142 | 0.9578 | 0.9843 | 0.0422 |
+| 26144544 | 8.747820 | 8.974707 | 8.985022 | 8.985022 | 3.07 | 3.11 | 3.17 | 13.292 | 48 | 0.7918 | 0.8916 | 0.9975 | 0.1084 |
+| 26144709 | 1.307167 | 5.762711 | 5.776320 | 5.776320 | 0.83 | 1.61 | 1.62 | 0.093 | 8 | 0.9491 | 0.9560 | 0.9669 | 0.0440 |
+| 26144799 | 1.522692 | 5.714847 | 5.727007 | 5.727007 | 0.85 | 1.59 | 1.61 | 0.221 | 16 | 0.9612 | 0.9681 | 0.9850 | 0.0319 |
+| 26144811 | 3.297592 | 3.554500 | 3.602771 | 3.602771 | 1.33 | 1.43 | 1.45 | 0.830 | 32 | 0.5254 | 0.7379 | 0.9448 | 0.2621 |
+| 26144860 | 1.592572 | 1.828755 | 1.894398 | 1.894398 | 1.09 | 1.20 | 1.34 | 27.664 | 64 | 0.9557 | 0.9795 | 0.9973 | 0.0205 |
+| 26144907 | 1.698571 | 6.404034 | 6.464832 | 6.505152 | 1.02 | 2.07 | 2.10 | 70.158 | 128 | 0.9572 | 0.9872 | 0.9963 | 0.0128 |
+| 26144996 | 2.888195 | 9.074735 | 9.253901 | 9.290365 | 1.25 | 3.13 | 3.15 | 136.864 | 256 | 0.9226 | 0.9649 | 0.9979 | 0.0351 |
+| 26145049 | 2.434008 | 8.687707 | 8.782456 | 8.817099 | 1.06 | 2.64 | 2.70 | 138.858 | 256 | 0.9181 | 0.9604 | 0.9983 | 0.0396 |
+| 26145172 | 2.238763 | 8.413567 | 8.547012 | 8.571609 | 0.99 | 2.70 | 2.73 | 141.921 | 256 | 0.9178 | 0.9673 | 0.9961 | 0.0327 |
+| 26145836 | 2.275576 | 8.127346 | 8.227232 | 8.324780 | 0.98 | 2.65 | 2.69 | 140.424 | 256 | 0.9191 | 0.9688 | 0.9956 | 0.0312 |
+| 26145928 | 2.166982 | 7.774120 | 7.948757 | 7.965057 | 0.96 | 2.31 | 2.34 | 140.593 | 256 | 0.9191 | 0.9655 | 0.9938 | 0.0345 |
+
+### Queue, setup, startup, execution, drain, and reconciliation
+
+Full elapsed equals Slurm wait + wrapper setup + driver elapsed. Driver elapsed decomposes into setup + startup/dispatch + execution + drain + reconciliation. Values are seconds; small display rounding can affect the last digit.
+
+| Job | Slurm wait | Wrapper | Setup | Startup | Execution | Drain | Reconcile | Full |
+|---|---|---|---|---|---|---|---|---|
+| 26143529 | 14 | 1.199783 | 0.450572 | 0.000933 | 5.086138 | 0.000707 | 0.000200 | 20.738337 |
+| 26143620 | 26 | 1.170599 | 0.238934 | 0.000676 | 1.527956 | 0.000836 | 0.000187 | 28.939191 |
+| 26143682 | 20 | 2.571625 | 0.457792 | 0.001444 | 42.511209 | 0.000928 | 0.003326 | 65.546328 |
+| 26143777 | 19 | 3.089017 | 0.463052 | 0.000952 | 29.558428 | 0.001507 | 0.003276 | 52.116235 |
+| 26143885 | 13 | 1.369907 | 0.534911 | 0.001144 | 25.764476 | 0.001628 | 0.003984 | 40.676054 |
+| 26143949 | 21 | 0.447665 | 0.452826 | 0.000751 | 60.585218 | 0.000957 | 0.004250 | 82.491675 |
+| 26144146 | 13 | 0.551686 | 0.552715 | 0.000924 | 36.455862 | 0.001246 | 0.005078 | 50.567515 |
+| 26144273 | 52 | 0.864155 | 0.551937 | 0.000984 | 33.593713 | 0.001862 | 0.006341 | 87.018996 |
+| 26144456 | 18 | 0.998205 | 0.433969 | 0.000536 | 11.408743 | 0.000867 | 0.000786 | 30.843109 |
+| 26144510 | 12 | 1.277862 | 0.244729 | 0.000571 | 5.589105 | 0.001039 | 0.000718 | 19.114029 |
+| 26144544 | 113 | 1.499916 | 0.551903 | 0.001063 | 11.039383 | 0.001622 | 0.001251 | 126.095141 |
+| 26144709 | 13 | 0.960860 | 0.566247 | 0.000769 | 12.945224 | 0.000758 | 0.000733 | 27.474595 |
+| 26144799 | 22 | 1.313104 | 0.448929 | 0.000560 | 8.965911 | 0.000977 | 0.000668 | 32.730152 |
+| 26144811 | 42 | 0.284208 | 0.300463 | 0.001020 | 6.026551 | 0.001558 | 0.001348 | 48.615153 |
+| 26144860 | 21 | 1.033601 | 0.277426 | 0.000870 | 13.105485 | 0.001071 | 0.001152 | 35.419611 |
+| 26144907 | 17 | 0.610816 | 0.541992 | 0.000814 | 18.461802 | 0.001163 | 0.002415 | 36.619007 |
+| 26144996 | 15 | 1.201721 | 0.544972 | 0.001636 | 28.978373 | 0.001761 | 0.005558 | 45.734026 |
+| 26145049 | 24 | 1.378621 | 0.521497 | 0.001386 | 25.909516 | 0.001521 | 0.004372 | 51.816917 |
+| 26145172 | 17 | 1.442391 | 0.515463 | 0.001509 | 24.064462 | 0.001599 | 0.005031 | 43.030460 |
+| 26145274 | 12 | 1.220526 | 0.278179 | 0.000795 | 21.819141 | 0.001340 | 0.004632 | 35.324617 |
+| 26145361 | 21 | 1.018376 | 0.591752 | 0.000944 | 37.468314 | 0.001271 | 0.005306 | 60.085967 |
+| 26145424 | 17 | 0.403815 | 0.493269 | 0.000873 | 50.842492 | 0.000924 | 0.003224 | 68.744601 |
+| 26145551 | 20 | 0.840155 | 0.307906 | 0.001411 | 19.349816 | 0.001846 | 0.007165 | 40.508309 |
+| 26145663 | 18 | 1.254611 | 0.491446 | 0.001345 | 32.674671 | 0.001758 | 0.003908 | 52.427744 |
+| 26145761 | 13 | 0.817858 | 0.515978 | 0.000984 | 45.175191 | 0.001037 | 0.004216 | 59.515269 |
+| 26145836 | 14 | 2.713570 | 0.542813 | 0.001165 | 24.108624 | 0.001314 | 0.004008 | 41.371498 |
+| 26145928 | 18 | 1.169531 | 0.515707 | 0.001106 | 23.077332 | 0.001473 | 0.004798 | 42.769952 |
+
+### Interpretation, variation, and decision
+
+- **Scheduling:** continuous replenishment has lower execution time and higher steady proxy rate than synchronized batching at 8, 16, and 32 workers in both opposite-order rounds. This supports continuous replenishment over batch barriers for this public proxy only. Scientific barriers and final deterministic reconciliation remain intact.
+- **Width:** forward continuous proxy rates are 23,643.498 / 34,158.506 / 30,764.778 per hour at 8/16/32; reverse rates are 22,197.109 / 32,259.042 / 41,883.670. Forward favors 16 over 32, reverse favors 32. The forward T8/T32 is 1.6501 and reverse is 2.3347; neither establishes sustained eligible scaling.
+- **Drift:** continuous 32 execution changes from 25.764476s forward to 19.349816s reverse and steady proxy rate from 30,764.778 to 41,883.670/h. Batch 32 changes from 33.593713s to 21.819141s and from 22,375.915 to 34,544.107/h. Compute-node identity varied and was not controlled; no causal node or shared-resource claim is made. I/O and memory-bandwidth causes are unmeasured. Under the protocol, this unexplained drift disqualifies promoting a width.
+- **Pools:** forward shared 32 versus four pools of eight is 25.909516s versus 24.064462s (30,970.660 versus 33,138.423 proxy/h); reverse order is 23.077332s versus 24.108624s (34,624.166 versus 33,190.115 proxy/h). The advantage reverses, so no pool configuration is recommended.
+- **Contention hypothesis:** some forward 32-worker arms have deep logical queues, busy workers, and increased per-task CPU/service time, which is consistent with service-time inflation rather than starvation. Opposite-order drift leaves the cause unresolved. Batch barrier cost is separately visible in arm-wide idle and is not conflated with that hypothesis.
+- **Sustained requirement:** these arms last seconds, not the requested minimum three minutes per sustained arm where feasible. They do not satisfy that requirement and do not measure the 3,000 or 10,000 net eligible pairs/hour goals. A separately versioned sustained public-proxy follow-up is next; target replay remains blocked.
+
+### Reproduction, rollback, and remaining independent checks
+
+For each table row, use its arm, round, workers, schedule, tasks, pools, and revision in this exact submission template after a fresh partition preflight and at a clean pinned checkout:
+
+```bash
+EOPT_ROOT=<dedicated-public-clone> \
+EOPT_REVISION=<33c6ade5715b4f2379c224198903751b20db8647-or-faf25d3f173311a6f802db2d5aae449e307c3a10> \
+EOPT_WORKERS=<workers> EOPT_SCHEDULE=<continuous-or-batch> \
+EOPT_TASKS=<tasks> EOPT_POOLS=<pools> EOPT_ARM=<arm> EOPT_ROUND=<forward-or-reverse> \
+EOPT_SUBMITTED_UTC=$(date -u +%s) \
+sbatch --export=ALL --cpus-per-task=<workers+1> --job-name=eopt-scaling-<label> \
+  <dedicated-public-clone>/scripts/efast_ii_scaling.sbatch
+```
+
+Memory is 2,048 MiB per requested CPU, including the coordinator. Successful jobs remove job-local copies; aggregate receipts remain in gitignored `.work/eopt-scaling-<job>.json`. Do not edit the pinned checkout while a job is queued/running. No absolute fixture path outside the task root and no node-local `/tmp` Python file may be substituted; those diagnosed variants fail.
+
+**Rollback:** no production change was made and Codex Euler should withhold this instrumentation-only candidate. To withdraw only the scaling driver on an integration branch, revert `33c6ade5715b4f2379c224198903751b20db8647`, `f20e32399dcce08815ec8137b167a0e67ee3e749`, `3be064622eeab81c60d3202a59abe931d6ca3cf2`, and `bbd55b67632b44232dc03aa049a4f5283f75fe27` in that order, then rerun the dependency, holdout, contribution, and scaling controls. Keep the owner relay and log updates separate.
+
+**Codex Euler private checks:** confirm the real private Lean dispatch unit/process lifetime and synchronization; provide and validate Lean 4.37.0-rc2 with pinned Mathlib; run frozen distinct development and disjoint holdout workloads for at least three minutes with matched placement/cache state and independent repeats; authenticate the receipt adapter; and separately validate exact/`alpha_verified` roles, ordering leads, ancestry, F2/rights/screening, net distinct eligible pairs through authenticated reload, adoption, deployment, and rollback. No remote completion or proxy result is admission.
+
+### Aggregate receipt and charge appendix
+
+| Job | Arm | Round | OK | Passed | Acceptance | Parity | Holds | Slurm state | CPU s | Receipt SHA-256 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 26142724 | calibration-8 | forward | False | 0/8 | 0 | False | {"timing_record": 8} | FAILED | 72 | 47076d6b9fe8cf7521861d9a0628f8673370893b7b9e42f8bbf26d1da6094d84 |
+| 26143263 | calibration-8-repaired | forward | False | 0/8 | 0 | False | {"process_failure": 8} | FAILED | 45 | 15c07dd7cde6d584fdbb59523bcd743aece19a0a603ea8e8d51dfbf4bfe145ec |
+| 26143529 | calibration-8-relative | forward | True | 8/8 | 24 | True | {} | COMPLETED | 126 | e343864f33f966fd0ba633e78dfbf9b391db6b40fcca938a5e8791f01942290e |
+| 26143620 | calibration-8-final | forward | True | 8/8 | 24 | True | {} | COMPLETED | 63 | 7b446f30efb477199680fb654050fa6d1580b16ad132dbc303585975140b75ba |
+| 26143682 | strong-8-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 486 | dedf6815de81725fe92ff08748662609d242cab4dfb5574faf6d935d17fd794e |
+| 26143777 | strong-16-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 714 | fd0964d8ff6317f5404e5faba4185e484fb457e0702581a4ccc53b779e5a5840 |
+| 26143885 | strong-32-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1089 | a2e7f65eacd60b146823bbe6f558291cf3f75373b1e37fe38103ac82882ff56c |
+| 26143949 | strong-8-batch | forward | True | 256/256 | 768 | True | {} | COMPLETED | 621 | 5864199ba0c6162e970b1fc386aeba4dafbc0b5b91dadc27e60858772f4143c1 |
+| 26144146 | strong-16-batch | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1122 | 291b9caca383fcfceed4104c3f615b9a43defa1a34859d397be1e264905a58c3 |
+| 26144273 | strong-32-batch | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1419 | 8596f5a88fd26aac3ec50dea5f888f18c94e49e43e219a71fbad92fe36494d63 |
+| 26144456 | control-48-8-continuous | forward | True | 48/48 | 144 | True | {} | COMPLETED | 171 | 67fc9348c61bed01d17d0c770955f1cac00877a71dd4be26fbb5f771b85f64e0 |
+| 26144510 | control-48-16-continuous | forward | True | 48/48 | 144 | True | {} | COMPLETED | 221 | e4e0e0a396865c5481c46b96fc947c9730ceaf1e67f055f4a503f5f058f19828 |
+| 26144544 | control-48-32-continuous | forward | True | 48/48 | 144 | True | {} | COMPLETED | 561 | d83d075e3a24339f98b12684e68b3bda5b340ed3332a6c4a5ea72224a87d2045 |
+| 26144709 | control-48-8-batch | forward | True | 48/48 | 144 | True | {} | COMPLETED | 180 | 02755d40ee5732133d21e23ac48c96cadf133c954421e7ada6ebee46f8ab04c0 |
+| 26144799 | control-48-16-batch | forward | True | 48/48 | 144 | True | {} | COMPLETED | 272 | 283afa3c4af030b79e1df2cb022f3cafac7ac4835aaad2df9181c4382c4f462e |
+| 26144811 | control-48-32-batch | forward | True | 48/48 | 144 | True | {} | COMPLETED | 396 | 0c7c8cef48a01cb0c5c8d5b5ea061a0980deb5f00a3fe6691a5534ea30dcd778 |
+| 26144860 | weak-64-8-continuous | forward | True | 64/64 | 192 | True | {} | COMPLETED | 162 | b6bbd2d5f64f7f5aa233d68750288679e4c96425d968d8544487e2c357a452e0 |
+| 26144907 | weak-128-16-continuous | forward | True | 128/128 | 384 | True | {} | COMPLETED | 663 | e4d42984086015afe9443afc3a6f12dfcdb92ea06d9300d23f8a87d21e140f6b |
+| 26144996 | weak-256-32-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1221 | dbcea029d8124829645da5a1c13d91bfddec4eb2e11ebf09e4763ac88bd59371 |
+| 26145049 | shared-256-32-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1122 | 8242c0cd6591834e92b5446189a7f8395257d1f8d5c33f353e1726b6abb52568 |
+| 26145172 | pools4-256-32-continuous | forward | True | 256/256 | 768 | True | {} | COMPLETED | 1056 | b1ec425a0e6f378abda24c176527c8fb57e589190bedd5bd977a0077fbd9c4b7 |
+| 26145274 | reverse-strong-256-32-batch | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 924 | 7121deb2a3a110791154e7a8e04670968086d295cc3046b5a5bcda1e0b62bf90 |
+| 26145361 | reverse-strong-256-16-batch | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 765 | 897e94de0149c79f34604846c39331749a5c8e9265c11e6c81a01d40f0bd0683 |
+| 26145424 | reverse-strong-256-8-batch | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 513 | 8e00ec032dada0d8377e73bbd172341ba08b8f6d8e19e2e490bee6c3a7fe341f |
+| 26145551 | reverse-strong-256-32-continuous | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 957 | 799775a98f24f1945cd5d6360bb47030b551d31f9fe3d7fc6950f17cd4ff8e17 |
+| 26145663 | reverse-strong-256-16-continuous | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 850 | f1fc20db4b66d3b9f54f36cd25e127ba443b773924469db356c09e399d262c86 |
+| 26145761 | reverse-strong-256-8-continuous | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 477 | dd2996fca9b05626cad82bbb2c1cf1af9612c78a0c0e298013da4a6bd2a8f369 |
+| 26145836 | reverse-pools4-256-32-continuous | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 1221 | b3b2fc804a3e841645232ccfba14297f2ad679d5069ad6cd8694a0ccdc91b901 |
+| 26145928 | reverse-shared-256-32-continuous | reverse | True | 256/256 | 768 | True | {} | COMPLETED | 1056 | 9ce44da8384ae292c46b9ecf2c03997cc590016d3427c40541c14a2f37e25237 |
+
+Additional diagnostics without aggregate scaling receipts:
+
+| Job | State | Exit | CPU s | Diagnostic receipt SHA-256 |
+|---|---|---|---|---|
+| 26142803 | FAILED | 2:0 | 10 | none |
+| 26142842 | FAILED | 2:0 | 12 | eopt-scaling-diagnostic-26142842-stage.json: 47a8f4471ff1dc7e2734fdc4e9c4aef88784b57562d82df624113f30c2979729 |
+| 26142929 | COMPLETED | 0:0 | 22 | eopt-scaling-diagnostic-26142929.json: bb582e17753d7778e7b9cdd41f3ea93d59910b666892d3cf74fce5f07f41ae48 |
+| 26143104 | COMPLETED | 0:0 | 28 | eopt-scaling-diagnostic-26143104.json: aa0905d6cc5eee3c1a5fba83ef866fe2916cd6cfb237c896d7dbd3c21b0f3347 |
+| 26143359 | COMPLETED | 0:0 | 22 | eopt-scaling-diagnostic-26143359.json: 0d4cff81fca688523ea5a1b798a591cadb9a00e94e1f2d651ba098da7b784ca8 |
+
+The failed absolute-input calibrations and diagnostics remain in accounting. The exact public synthetic error was `input file <PUBLIC_CLONE>/tests/fixtures/formalmath_dependency.lean must be contained in root directory <CWD>`; relative pinned fixture/toolchain copies inside each task root are the working fix. GNU time nonzero-status notices are parsed with `re.search`, and original process holds are preserved rather than overwritten by timing records.
 Append dated entries here. For each ready patch give its SHA, affected component, compatibility, exact test command, measured gain, limitations and the private checks left to Codex Euler. Separate proxy results from independently confirmed production rates. Never include private paths, identities, traces, credentials or raw logs.
