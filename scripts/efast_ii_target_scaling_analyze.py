@@ -22,23 +22,30 @@ def output(row):
 def check_arm(data, digest):
     assert data['schema'] == 'efast-ii-target-scaling/v1'
     assert data['ok'] and data['stage'] == 'complete'
-    assert data['module_set'] == 'development' and data['cycles'] == 48
-    assert data['pools'] == 1 and data['requested_executions'] == 2304
-    assert data['passed_executions'] == 2304 and data['distinct_verified_public_modules'] == 48
+    module_set = data['module_set']
+    assert module_set in ('development', 'holdout')
+    cycles, module_count = (48, 48) if module_set == 'development' else (128, 18)
+    assert data['cycles'] == cycles
+    if module_set == 'holdout':
+        assert data['schedule'] == 'continuous'
+    executions = cycles * module_count
+    assert data['pools'] == 1 and data['requested_executions'] == executions
+    assert data['passed_executions'] == executions
+    assert data['distinct_verified_public_modules'] == module_count
     assert data['output_parity'] and data['source_clean'] and not data['holds']
     assert data['sustained_requirement_met'] and data['execution_seconds'] >= 210
     assert data['net_eligible_pairs'] == 0 and data['production_rate'] is None
     assert data['distinct_verified_matches'] == 0
     rows = data['tasks']
-    assert len(rows) == 2304
-    assert sorted(row['index'] for row in rows) == list(range(2304))
+    assert len(rows) == executions
+    assert sorted(row['index'] for row in rows) == list(range(executions))
     modules = sorted(set(row['module'] for row in rows))
-    assert len(modules) == 48
-    for cycle in range(48):
-        assert sum(row['cycle'] == cycle for row in rows) == 48
+    assert len(modules) == module_count
+    for cycle in range(cycles):
+        assert sum(row['cycle'] == cycle for row in rows) == module_count
     for module in modules:
         selected = [row for row in rows if row['module'] == module]
-        assert len(selected) == 48
+        assert len(selected) == cycles
         assert len(set(output(row) for row in selected)) == 1
     steady = data['steady_state']
     assert steady['rate_basis'] == 'fixed_completion_window'
@@ -65,18 +72,22 @@ def main():
     arms = []
     outputs = {}
     revision = None
+    module_set = None
+    module_count = None
     for path in sys.argv[1:]:
         data, digest = load(path)
         if revision is None:
             revision = data['revision']
-        assert data['revision'] == revision
+            module_set = data['module_set']
+            module_count = 48 if module_set == 'development' else 18
+        assert data['revision'] == revision and data['module_set'] == module_set
         summary, module_outputs = check_arm(data, digest)
         for module, value in module_outputs.items():
             if module in outputs:
                 assert outputs[module] == value, f'cross-arm output drift: {module}'
             outputs[module] = value
         arms.append(summary)
-    assert len(outputs) == 48
+    assert len(outputs) == module_count
     result = {'schema': 'eopt-target-scaling-independent-analysis/v1', 'ok': True,
               'revision': revision, 'distinct_public_modules': len(outputs),
               'cross_arm_output_parity': True, 'arms': arms,
