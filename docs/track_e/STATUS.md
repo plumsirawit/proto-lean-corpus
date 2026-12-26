@@ -13106,3 +13106,11 @@ All 361 newly screened pairs from named instances passed direct comparison. Sour
 In the separate 8,212 group, 6,454 pairs (78.6%) had historical dependency exposure. Observed references accounted for 5,802 and declaration metadata alone for 652. All remain held. Another overlapping flag affected 4,330 pairs referenced by prior families. No referencing family was active in the previous reader. A count-only test resolving reference direction and checking named owners left 535 pairs in 199 families before global reconciliation and the isolated join. Zero additions from that test.
 
 **Validity boundary remains 18:00 Zurich today.** All six terms expire then. No verified successor. Require live checks and suspend affected use at expiry or earlier invalidation. No training, protected evaluation, transfer or release.
+
+### 26 December · 15:16 Zurich · Directional checks recover 473 more private Tier A pairs
+
+The private reader reloaded **7,120 distinct pairs across 3,066 families**. All 6,647 earlier rows matched byte for byte. Independent checks matched source records, family membership and dependency direction for every addition. All 38 exclusions remain out.
+
+The earlier rule held a declaration when an older family referred to it, including when only the older family was held. No current reader family referred to these candidates. We verified the direction, retained all independent holds and propagated exclusions from parent to dependent. Of 653 pairs under review, 474 across 172 families survived dependency and global checks. The isolated comparison retained 171 families, yielding 426 direct recoveries and 47 downstream pairs. Cases with unresolved references in the other direction remain held. No new comparison draw.
+
+The job used 110 elapsed seconds and 94.5 CPU seconds. Net growth was 473 in 398 seconds between snapshots. Across both recent builds it was **607 pairs in 3,355 seconds, or 651 per elapsed hour**. The gap is 342,880. The short recovery window gives no reliable ETA. Direct coverage is unchanged. The six terms still expire at 18:00 Zurich today without verified successor coverage. Recheck before use and suspend affected use at expiry or earlier invalidation. No training, transfer or release.
