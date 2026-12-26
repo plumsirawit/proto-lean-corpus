@@ -12889,3 +12889,13 @@ The two cohorts contributed 1,071 and 508 disjoint candidates. The isolated audi
 Seven additional standalone files passed pinned whole-file extraction under their original project options in 108.8 seconds including setup. They produced 345 observations and 256 provisional distinct pairs. The 15 supplemental files together yield 618 distinct provisional pairs with zero exact pair, normalized goal or visible goal overlaps against the new split. All remain held pending source, rights, family, exposure, isolated screening and quality checks.
 
 Current evidence requires live revalidation before use and expires at 18:00 Zurich today. Automated screening retains residual semantic risk. Consolidated review remains due at freeze. Retired dispatch remains stopped. No training, protected evaluation, uploads or release.
+
+### 26 December · 09:43 Zurich · Scope recovery and marginal yield of notice review
+
+The ten admitted cohorts still reload as **4,989 distinct Tier A pairs across 2,153 families** after checking the additional seven standalone files. Zero additions or losses since 09:26:22, about 683 net eligible pairs per elapsed hour since 02:25. The gap remains 345,011. No reliable completion estimate.
+
+Across the 42,393 candidate pairs in those cohorts, resolving the remaining dependency notices alone could recover at most 44 pairs from seven modules under the other recorded holds. This is a producer-side upper bound before screening, with no change to any hold. The high individual notice counts overlap other exclusions.
+
+On 2,170 unresolved declarations the parser recovered 224, covering 424 preliminary pairs. A new negative control stopped the first attempt before output. The corrected run reproduced 248 prior matches, retained eight control conflicts and excluded one new full-parse mismatch. Source, ancestry and overlap checks produced 149 disjoint candidates in 94 families. All 94 passed isolated screening, all encoder checks matched, and all eight layout flags resolved. Five historical type collisions remain flagged. No additional eligibility credit before the remaining checks and combined reload.
+
+Supplemental metadata now covers 2,249 revisions or paths across 1,730 repositories. Four additional projects match the pinned dependencies. Ordinary source intake is in progress under existing exclusions. Automated screening retains residual semantic risk. Revalidate before use with earliest expiry at 18:00 Zurich. Consolidated review remains due at freeze. No training, protected evaluation, uploads or release.
