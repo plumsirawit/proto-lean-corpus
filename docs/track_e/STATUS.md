@@ -13046,3 +13046,15 @@ A separate count verified that all 359 pairs from two fully held original roster
 
 
 The census remains 581,874 observations in 8,743 files. Direct screening covers 101,149 of 404,448 clean pairs with 303,299 unknown. No new draw. All six terms still require live checks and expire at 18:00 Zurich today. No verified successor. Suspend affected use at expiry or earlier invalidation. No training, transfers or release.
+
+### 26 December · 13:40 Zurich · source spans and dependency checks
+
+The isolated reader reloaded **5,617 distinct private Tier A pairs across 2,388 families**. Independent comparisons verified 142 additions against their provenance, all 5,475 previous rows byte for byte and all 38 recent exclusions. With zero losses over 1,166 seconds between builds, net growth was 438 net pairs per wall hour. The gap to 350,000 is 344,383. This interval does not establish a completion date.
+
+The 131-pair projection from the previous update yielded zero admissions. Of 20 potential helper links, 14 lacked direct evidence of use by the proposed owner, four had another consumer and two extended outside the candidate group. All remain unresolved.
+
+In a separate group of 105 references with observed owners, exact source spans and combined theorem and definition ranges established 20 local origins. This brought 63 candidate pairs across 22 families to review. After adding linked families and applying all holds, 23 families survived the global checks and both isolated comparisons. The reader added 60 pairs in 89 seconds of Slurm time. Four of the 23 families had previously been held through dependency links.
+
+Of 36 references flagged for source span differences, 27 passed after matching original source ranges and parsing multiline tactics. All 23 distinct syntax comparisons and 12 controls gave the expected results. This brought another 77 candidate pairs in 20 families to review. Of 37 families including linked descendants, 24 passed global checks and isolated comparison. The reader added 82 pairs across 16 newly attributed families and eight linked families.
+
+Across both corrections, 55 additional directed links now propagate exclusions. The original screening draws remain unchanged. The pinned census remains 581,874 observations across 8,743 files. Direct screening covers 101,149 of 404,448 clean pairs with 303,299 unknown. Live validation remains mandatory. Six terms expire at 18:00 Zurich today with no verified successor. Suspend affected use at expiry or earlier invalidation. No training, transfer or release.
