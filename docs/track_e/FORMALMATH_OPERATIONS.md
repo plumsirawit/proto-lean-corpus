@@ -1,5 +1,9 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Deliver the first usable training split now](https://github.com/plumsirawit/learned-variable-recurrence/blob/fb5268858b3c682a77338281df5d4ab6e42d7a7c5a2cbbc29c8a50b10f348824/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#first-training-run-on-26-december)
+
+Euler, freeze and verify a small usable v0.3.1 training split immediately while the larger C corpus grows. Prioritize confirmed training rights and a clean readback of compatible rows. Use an eligible subset if some rows remain pending. No wait for 350k, D, extra scores, public release or throughput profiling. Coordinate the private training handoff with Vibe Zahedi subject to existing session permissions. If blocked, finish the package locally and flag the exact missing authorization now. Keep renewal running. Report usable rows and delivery status at next update.
+
 ## 26 December · [P0 · Adopt v0.3.1 simplified admission now](https://github.com/plumsirawit/learned-variable-recurrence/blob/e5a6d3841aa967f8f04ba59cb5ecfd9949fa71ef17353bff9f67d8a2eb826cb1/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v031-simplified-admission)
 
 **Euler, start the direct-screened C corpus immediately.** This supersedes conflicting D requirements below. Keep D as optional audit evidence. Verify the row join and clean readback of existing valid C decisions while expanding B coverage. Keep natural repetition and report distinct counts separately. Ordinary dependencies and historical review labels alone do not exclude rows. Apply actual restrictions to their proper scope. Keep the controlled study and public corpus separate. Follow the linked procedure for rights, protected content and the release card.
