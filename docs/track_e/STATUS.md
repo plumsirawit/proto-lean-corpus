@@ -13003,3 +13003,13 @@ The new 745 pairs in 208 families passed isolated automated screening across 11 
 Historical dependency exposure affected 581 of 745 candidates. Notice checks flagged 355 and prior references affected 332, with overlap. The 49 remaining pairs in 16 families passed source review, screening intersection and isolated reload in a 12-second join. The combined job rechecked all 13 parents and reloaded the split in 47 seconds. The resulting rows exactly matched the restricted 4,969 plus the 49 new rows. The 38 recent exclusions stayed out and no duplicate visible goal and tactic pairs remained.
 
 No verified successor covers the 18:00 Zurich validity boundary today. Require live revalidation and suspend affected use at expiry or earlier invalidation. No training, protected evaluation, uploads or release. Consolidated review waits until freeze.
+
+### 26 December · 12:37 Zurich · scoped notation and early exposure checks
+
+The isolated reader reloaded all 5,018 distinct Tier A pairs in 2,165 families after both expansions. The 38 earlier exclusions stayed out. Net growth since 12:19 is zero pairs per elapsed hour. The gap to 350,000 remains 344,982 with no reliable completion estimate. The pinned census remains 581,874 raw observations in 8,743 files.
+
+Bound cardinality notation falls outside the clean 404,448-pair population. Of 260 possible recoveries, 249 survived the first source and linkage checks. Parsing and span checks yielded 32 pairs in 16 families. All 32 matched the encoder and passed isolated automated screening. Primary and independent comparisons took 66 and 55 seconds respectively. Historical dependency exposure blocked all 32. Overlapping flags included notice scope for 22 and name review for 13. No rows were exported.
+
+Restoring explicit source scopes recovered 31 more declarations covering 68 pairs in a 51-second check. All 19 previously parsed controls matched. Of the 58 remaining declarations, 56 failed parsing without an established explicit scope and two were unsupported. Family links held 12 of the 68 pairs. An early dependency check found exposure for all 56 remaining pairs in six seconds, so no additional isolated draw was needed. They remain unscreened. The next check separates missing names from ambiguous mappings in the historical cohorts.
+
+Live checks remain required. No verified successor covers 18:00 Zurich today. Suspend affected use then or on earlier invalidation. No training, protected evaluation, transfer or release.
