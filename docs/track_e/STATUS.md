@@ -12909,3 +12909,15 @@ Of 149 disjoint candidates, four across three families cleared producer review. 
 Ten further standalone files yielded 1,007 observations and 670 preliminary pairs. All 25 supplemental files now have checked source hashes, trace outputs and a consolidated origin ledger. From 1,822 observations, 92 exceeded the length cutoff, 241 were excluded by lexical checks and 199 otherwise formal observations await source alignment. The 1,290 literal observations yielded 1,288 distinct pairs with all origins retained. One failed the singleton goal check. The other 1,287 matched the encoder. No exact pair, normalized goal or visible goal collisions were found against the pilot or the staged Mathlib population. The registry and prior graph checks identified no additional direct holds. All supplemental rows remain pending affirmative rights and origin review, broader family and exposure checks, isolated screening, QC and reload.
 
 Current evidence requires live revalidation before use and expires at 18:00 Zurich. Automated screening retains residual semantic risk. Independent review remains due at freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
+
+### 26 December · 10:10 Zurich · supplemental provenance
+
+The last private reload remains **4,990 distinct training pairs in 2,154 families**. Net growth since 09:53 was zero. The average since the 02:25 reset is 644 pairs per elapsed hour. The gap is 345,010 with no defensible completion date. Mathlib remains at 8,743 files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged.
+
+Two parallel whole-file jobs completed 25 additional files in 138 seconds from start to last finish. They yielded 1,611 observations and 983 distinct literal pairs. All 983 matched the encoder. One goal matched staged Mathlib under both normalization and visible suffix comparison. No exact pair collision was found.
+
+Across all 50 supplemental files, 3,433 observations include 274 over length, 398 lexical exclusions, 486 requiring source alignment and 2,275 literal origins for 2,271 distinct pairs. Span checks located all 486, with 430 spacing matches and 56 structural differences. These counts confer no eligibility.
+
+The limiting step is affirmative provenance. Seven of nine projects disclose AI assistance. Those project disclosures cover 2,036 literal pairs pending teacher evidence. The other 235 still need origin evidence. File headers alone missed disclosures. All supplemental observations remain held pending rights, family and exposure checks, isolated benchmark screening, split checks, QC and reload. Disjoint source intake continues.
+
+Revalidate before use. Earliest expiry is 18:00 Zurich today. Residual semantic overlap risk remains. Consolidated independent review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
