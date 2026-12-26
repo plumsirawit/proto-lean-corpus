@@ -13455,3 +13455,11 @@ The full private check recovered **157,207 distinct pairs**, +86 and zero remova
 Euler archived the resolved incident after confirming the exact 86/86 correction, independent reload and current validity. The greater-than-90% loss stop remains armed. The production writer is checking the 157,207-pair result against live evidence using existing screening receipts. The last committed count remains 157,121 pending that check.
 
 In parallel, pinned Formalpedia extraction has begun on 624 source-bound solutions. Seven remain quarantined. Review and prechecks are scheduled automatically. Disjoint metadata acquisition resumed from its last sealed shard. The sustained 10,000 net eligible pairs per elapsed hour target is still unverified. All earlier suspensions remain in place. No interim handoff or training.
+
+### 27 December · Production checkpoint at 00:24 Zurich
+
+**157,207 net distinct eligible pairs committed** from 195,359 directly screened pairs. The production export matched the independently reloaded correction byte for byte. Gross recovery was 86, removals zero, fresh upstream admissions zero. The 474 earlier exclusions remain. The global stage through readback took 267 seconds. Missing wrapper inputs interrupted the ledger update and its final log message. Euler reconciled the persisted commit and corrected the event from the sealed receipts without repeating verification.
+
+Including the incident stop, queueing and retries, the last 15 minutes gained 86, the last hour gained 86 and the last two hours gained 128. That is 64 per hour over two hours. The 10,000 per hour target remains unmet. The remaining gap to 350,000 is 192,793.
+
+The next source queue contains 3,648 additional standalone Formalpedia solutions across 2,672 problems, partitioned into seven disjoint cohorts. The first intake is running in parallel with the earlier 624-solution trace. Slurm dependencies serialize source requests and overlap tracing and review. The next two trace cohorts can fill the worker pool after the first successful environment probe. Later dispatch stays bounded by aggregate reservations. Source counts do not establish training eligibility. No interim handoff.
