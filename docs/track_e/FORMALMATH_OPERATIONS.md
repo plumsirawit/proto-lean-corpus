@@ -1,12 +1,14 @@
 # LVR-FormalMath · current team instructions
 
-## 27 December · [P0 · v0.3.2 automatic trace admission](https://github.com/plumsirawit/learned-variable-recurrence/blob/66d71a93ff77c243d54d581a1d9e37b0fbf222f4c73ff70f11e13bc6dec5ee02/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v032-corpus-admission)
+## 27 December · [P0 · v0.3.2 rebuild with zero filtering](https://github.com/plumsirawit/learned-variable-recurrence/blob/b8a818cbbfb3756d878a846eab6676863727bcc92f3ea19cfddfbe54ecaae05f/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v032-corpus-admission)
 
-**Codex Euler, apply this now.** Reprocess all 353,589 staged Mathlib pairs under the linked corpus definition. Reuse successful pinned traces and the existing controller. Continue parallel supplementary extraction. Automatically admit authorized, well-formed goal–tactic observations with provenance, exact identity and verified shard readback. Preserve natural repetitions and all origins.
+**Owner clarification. Start now. Include every upstream and preserve every observed goal–tactic occurrence.** Replace the staged-only plan and the earlier well-formed/nonempty gate. Start a fresh manifest from the original source inventories, before any filters. Preserve prior work separately. The 353,589 staged Mathlib pairs and earlier C, D and training counts are comparisons only.
 
-Do not wait for C, D, family closure, graph recomputation, replay or manual semantic review. Ordinary lemma use alone never excludes an observation. Isolate malformed, restricted or protected material. Preserve applicable rights, withdrawals, evidence, all outstanding suspensions and the matched-loss safeguard in its actual scope. Run study filtering and leakage checks separately before training use. This supersedes conflicting acquisition instructions below.
+Use the existing workers and original environments. Reuse complete unfiltered traces. Re-elaborate wherever cached material is missing or lossy, including a full upstream rebuild if necessary. Process all solutions and variants across sources in parallel, including overlapping and different-toolchain sources. Capture full ordered goals, original tactics, nested events, repetitions, empty goal lists, placeholders and partial traces. Record failures without dropping earlier observations or fabricating pairs. Prevent only duplicate writes of the same event on retry.
 
-At the next update report the first verified v0.3.2 shard, staged reconciliation, losses by reason and net distinct growth per wall hour. Separate cached recovery from fresh acquisition and separate corpus counts from screening, training and redistribution. No interim delivery, pretraining or release. No wait for acknowledgement.
+No content filtering, screening, graph traversal, manual semantic inspection, deduplication by content or training checks in the raw writer. Keep custody, access and withdrawal obligations scoped to the affected material. Separate all downstream views. Preserve suspensions, pilot invalidation and training pause. No interim delivery or release.
+
+At the next update report the first committed raw shard, pre-filter upstream coverage, emitted versus reloaded occurrences, extraction failures, distinct pair counts and any unintended losses. Test duplicates, partial failure and retry alongside production. Continue without waiting for acknowledgement.
 
 ## 26 December · [Finalize v0.3 before pretraining](https://github.com/plumsirawit/learned-variable-recurrence/blob/758137bd14684b30d69d382e72cc2c1daf460580ceffebe470accc89299210b0/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#stop-pilot-03-and-defer-pretraining-until-v03-is-final)
 
