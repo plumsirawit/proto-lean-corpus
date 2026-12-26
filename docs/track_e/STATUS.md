@@ -12610,3 +12610,13 @@ The combined 581,874 observations reproduce the historical 542,686 after the bas
 The original Lean 4.33.1 Formalpedia pilot returned 282 observations from eight successful files. Ordered goal arrays agreed with the display on all 282. The private reader reloaded 240 distinct candidates. A further 1,023 solutions are processing across seven shards.
 
 These are private staging counts. The eligible total and eligible throughput remain unknown pending training rights, withdrawals, isolated benchmark exclusion, family and split checks, sample review and final reload. No training or release.
+
+### 26 December · 03:08 Zurich · v0.3 recovery and provenance
+
+The Mathlib reader verified 353,589 distinct staged pairs across 97,336 preliminary families and 353,577 visible inputs. Of 448,755 distinct records including review cases, 44,696 were flagged for historical dev/test exposure through family links. Zero historical dev/test origins entered staging. Of 41,224 nonliteral observations, 38,784 matched after spacing checks. After global regrouping, 323,347 literal and 30,242 recovered pairs remained, a net staging increase of 13,648. Position alone grants no clearance.
+
+Six registry checks and the prior graph comparison then set aside 83,397 staged pairs. The overlapping reasons include 46,485 with prior output rights holds, 36,779 requiring historical graph review, 147 affected by projection collisions, 92 needing source review and three needing registry review. The remaining 270,192 require further checks. The separate direct-source review passed 8,283 of 8,743 files for that limited scope only. The next work joins compiled declaration locations, notices and affected ancestry before isolated screening. Of 90,925 lexical holds, 60,642 involved abbreviated goals. All remain held.
+
+Separately, the Lean 4.33.1 Formalpedia reader verified 1,031 successful files, 78,132 observations and 49,313 distinct staged pairs. All five multi-goal pairs matched their structured REPL origins and the draft GSEP projection. Two lost a complete goal under truncation and remain under review. No live search or vocabulary fit was run. Keep this environment separate.
+
+From 02:25 to 03:08 Zurich, zero v0.3 admissions, additions or losses, net 0 eligible pairs per wall hour. The confirmed gap is 350,000. The 270,192 still under consideration would leave 79,808 even with perfect conversion. Actual eligible supply and ETA remain unknown. The private staging files passed readback. No training-ready freeze, training or release.
