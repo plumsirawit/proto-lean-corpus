@@ -12620,3 +12620,11 @@ Six registry checks and the prior graph comparison then set aside 83,397 staged 
 Separately, the Lean 4.33.1 Formalpedia reader verified 1,031 successful files, 78,132 observations and 49,313 distinct staged pairs. All five multi-goal pairs matched their structured REPL origins and the draft GSEP projection. Two lost a complete goal under truncation and remain under review. No live search or vocabulary fit was run. Keep this environment separate.
 
 From 02:25 to 03:08 Zurich, zero v0.3 admissions, additions or losses, net 0 eligible pairs per wall hour. The confirmed gap is 350,000. The 270,192 still under consideration would leave 79,808 even with perfect conversion. Actual eligible supply and ETA remain unknown. The private staging files passed readback. No training-ready freeze, training or release.
+
+### 26 December · 03:19 Zurich · v0.3 first screening scope
+
+Of 355,430 staged Mathlib origins, 318,737 mapped to a single compiled theorem by start position, 36,663 remained unresolved and 30 were ambiguous. Across 353,589 staged pairs, 128,786 had direct review flags. Conservative dependency propagation put another 152,122 on hold, including 119,980 one edge away. Of those propagated holds, 87,906 were reachable only from historical review seeds. They require scope reconciliation. An ordinary library reference by itself establishes neither leakage nor clearance.
+
+The remaining 72,681 pairs led to 26,772 declarations for candidate comparison. Reading compiled types and parsing source signatures took 94 seconds. The first pass covered 15,500 declarations and 41,367 pairs in complete families. After checking proof spans and affected ancestry, 32,382 pairs across 12,520 preliminary families are in the first private screening input. All 11 negative sandbox controls passed after repairing the synthetic reader. The first live preflight stopped before comparison because it applied the Zahedi policy formula to Euler receipts. The corrected check validates each authority against its pinned review.
+
+No admissions, training or release. Net eligible growth from 02:25 to 03:19 was zero per wall hour and the confirmed gap remains 350,000. The remaining gates include isolated comparison and audit, review of inherited holds and output rights, quality, split and final readback. No reliable completion ETA yet.
