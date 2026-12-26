@@ -7,7 +7,7 @@
 | First launch | 2026-12-25T12:35:11Z | Started | Base `9cb7a28effa3577daf46aa1cd19a277b93777fa6`; absolute stop `2026-12-26T00:35:11Z` |
 | +3 h | 2026-12-25T15:35:11Z | Reported | Sustained proxy, contribution controls and synthetic baseline; checkpoint entry below |
 | +6 h | 2026-12-25T18:35:11Z | Candidate | Patch commit, outcomes and controls |
-| +12 h or earlier cutoff | 2026-12-26T00:35:11Z | Final handoff | Holdout, cost, rollback and stop confirmation |
+| +12 h or earlier cutoff | 2026-12-26T00:35:11Z | Stopped 00:35:23Z | Final handoff `0d098bd`; holdout, cost, rollback and stop confirmation below |
 
 ## 2026-12-25T12:35:11Z · Launch and resource check
 
@@ -1084,3 +1084,7 @@ Every arm passed **2,304/2,304**, exact 18×128 coverage, complete fixed windows
 These holdout rates show module-set variation from development and remain below ideal width scaling at 16/32. They do not remove the development ABBA drift or justify production promotion. All values are public replay proxies: `distinct_verified_matches=0`, `net_eligible_pairs=0`, and `production_rate=null`; the 3,000/10,000 net-eligible objectives remain unmeasured. The six holdout arms charged **54,330 CPU-s**, bringing the final reconciled pilot ledger to **393,594 Slurm batch CPU-s**. Local controls, downloads, and model cost remain unmetered.
 
 **Handoff.** Independently selectable public patches are the scaling driver/tests in `80a427b` and `24535af`, generalized analyzer in `8585bfc` (superseding `b8ba417` for analysis only), and ordering witness in `61d2bc6`, `b7bc028`, and `9cda09a`. Their validated limitations are explicit: development schedule drift withholds promotion; holdout covers continuous dispatch only; shared-32 versus four-pools-of-8 remains unrun; six reserve modules remain untouched; and real Lean declaration/role receipts are not yet adapted into `resolve_support`. The target witness instead proves that failed forward/self `addDecl` attempts can leave held names in final membership, so final-environment inspection is unsafe. Codex Euler owns all production integration, exact/`alpha_verified` roles, rights/F2/screening, admission, authenticated reload, deployment, rollback, and net-eligible measurement. No production, default toolchain, protected input, or shared store was changed. No successor job is scheduled; the actual stop will be recorded separately at **2026-12-26T00:35:11Z** or any earlier applicable limit.
+
+## 2026-12-26T00:35:23Z · +12 h stop confirmed
+
+The original **2026-12-26T00:35:11Z** cutoff has passed. At **00:35:23Z**, `squeue` showed **no Euler-Opt job active or pending**, no successor had been started, and the dedicated checkout was clean at pre-stop HEAD `0d098bdc8827c6660b6b1eaa736602a756e82bc8`. The final reconciled charge remains **393,594 Slurm batch CPU-s**. Euler-Opt work is stopped; production and the default toolchain were not changed. Final public handoff is `0d098bd`, with analyzer `8585bfc` and the independently selectable scaling/ordering patches and limitations recorded above. Codex Euler continues independently; no admission, training, release, or net-eligible claim follows.
