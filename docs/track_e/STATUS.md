@@ -13013,3 +13013,13 @@ Bound cardinality notation falls outside the clean 404,448-pair population. Of 2
 Restoring explicit source scopes recovered 31 more declarations covering 68 pairs in a 51-second check. All 19 previously parsed controls matched. Of the 58 remaining declarations, 56 failed parsing without an established explicit scope and two were unsupported. Family links held 12 of the 68 pairs. An early dependency check found exposure for all 56 remaining pairs in six seconds, so no additional isolated draw was needed. They remain unscreened. The next check separates missing names from ambiguous mappings in the historical cohorts.
 
 Live checks remain required. No verified successor covers 18:00 Zurich today. Suspend affected use then or on earlier invalidation. No training, protected evaluation, transfer or release.
+
+### 26 December · 12:48 Zurich · 119 additional Tier A pairs after name resolution
+
+The private reader reloaded **5,137 distinct pairs in 2,190 families**. The gap to 350,000 is 344,863. Between successive larger snapshots, 119 additions and zero losses in 1,758 elapsed seconds gave 244 net pairs per wall hour. This interval includes the unsuccessful notation recovery. No reliable completion date follows from that rate.
+
+The original 13 cohorts had 1,579 pairs directly affected by missing observed names in the 1,787-pair name-only counterfactual. Matching their pinned whole-file traces identified 601 distinct missing names and zero ambiguous ledger matches. Source, owner and collision checks established 51 local generated origins and two exact module-qualified direct references. These decisions cover 143 pairs in 36 families before other checks. No suffix substitution was used. Names with collisions or missing dependency links remain unresolved.
+
+Six families still needed notice evidence and two were held by quality controls. Global closure removed two more. Reusing sealed comparisons in eight isolated joins retained 25 of 26 families. The job took 94 seconds of Slurm time and 78 CPU seconds. A separate byte comparison confirmed all 5,018 previous rows unchanged, the 119 additions matched their provenance records, and all 38 recent exclusions stayed out.
+
+The pinned census remains 581,874 observations across 8,743 files. Direct coverage of the 404,448 clean pairs remains 101,149 tested and 303,299 unknown. No new draw. All applicable status terms still require live revalidation and expire by 18:00 Zurich today. No verified successor. Suspend affected use on expiry or earlier invalidation. No training, protected evaluation, transfers or release.
