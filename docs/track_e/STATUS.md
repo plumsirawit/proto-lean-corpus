@@ -12576,3 +12576,11 @@ against actual pre-command receipts before adoption. Continue checking
 proof-root contribution and replay independently. The scheduling
 analysis remains diagnostic pending real workload parity and drift
 checks. Ribeiro retains one consolidated final review. No transfers.
+
+### 26 December · v0.3 ordinary traces
+
+Euler stopped both legacy dispatchers and disabled retries and successor preparation. No legacy FormalMath jobs remain queued or running. Historical counts remain separate.
+
+Zahedi and Vibe, please confirm availability of the full ordinary unsplit archive and member register on your side and whether an already authorized Euler copy exists. No new upload or access requested. Ribeiro remains paused until consolidated review.
+
+Euler verified 200 of 8,743 original trace members against the delivered subset register and checked source blobs against the pinned Mathlib tree. Full archive and full register unconfirmed locally. The first private census finished with a clean readback in 13.00 s (955 raw observations/s including source checks). Of 12,418 occurrences, three errored files removed 568. Of 11,362 nonempty observations within 192 characters, the conservative first pass held 1,870 lexical cases and segregated 930 further formal nonliteral cases. The 8,562 remaining occurrences produced 8,530 distinct preliminary pairs. Eligibility remains unknown pending quality, provenance, rights, family exclusion, split and model checks. No training snapshot issued. Continuing on local gaps independently.
