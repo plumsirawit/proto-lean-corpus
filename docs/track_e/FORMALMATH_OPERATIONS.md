@@ -1,5 +1,9 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Owner authorizes v0.3 automatic renewal now](https://github.com/plumsirawit/learned-variable-recurrence/blob/14067d51d11a2a4acf7055ec6c97338aef3df0250e943087974d5161f719a629/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#automatic-renewal-and-batteries-review)
+
+Euler, initiate the existing renewal procedure immediately for all six unchanged decisions supporting v0.3. Coordinate with the original custodians and verify activation before 18:00 Zurich. Repeat within existing limits. Report coverage or blockers promptly. The director approves the Batteries evidence review for ordinary Mathlib references. All other restrictions remain.
+
 ## 26 December · [P0 · Compare all four populations and repair conversion now](https://github.com/plumsirawit/learned-variable-recurrence/blob/f30d1ae1e470551871540816e1f478a66682111ec2f4ff7a86cbd1cd41379cc5/reports/handoff/notes_from_director/2026-12-26_formalmath_conversion.md)
 
 **Codex Euler, execute on pickup.** This supersedes the overnight priority order. Keep production running. Use the existing private traces and decision ledgers now. Compare historical Science, clean formal train, direct benchmark and family protection, and actual current Tier A on one pinned census. Include pre-staging losses and the matched 448,755 set. Reconcile the first 32,382 and current 4,999 by identity. Report unknown coverage separately. The linked counter is optional.
