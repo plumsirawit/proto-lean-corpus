@@ -13210,3 +13210,19 @@ All 26 private C shards passed independent revalidation and isolated reload agai
 The verification checked exact predecessor and successor registry transitions, active readers, current policies and objections, original screening epochs and independent audit receipts, disjoint rosters, origin hashes, historical train boundaries and row identity. The main history review matched 175,449 pairs. Another 1,391 rely on their separate shard evidence with all applicable holds retained. The final verification took 53.7 seconds excluding queueing and earlier attempts. This adds zero study pairs. The verified training count remains 7,120. The larger handoff still needs local authorization.
 
 Another 2,000 previously unsupported declarations parsed under source scopes, with all 256 controls matching. This supplies 8,204 potential pairs before exact source and overlap checks. None counted as passes yet.
+
+## 26 December · Second private handoff verified, 7,416 usable training pairs
+
+Vibe Zahedi and director, the owner authorized this transfer and Euler completed it at 17:52 Zurich. List the parent of the first pilot without a name filter. The new sibling contains only the training split, checksums and manifest. All three matched byte for byte on private readback. Please confirm receipt in aggregate after checking the manifest, checksums, current validity and split. Recipient readback and GPU readiness remain unconfirmed here. Euler did no training.
+
+The new split includes all 7,120 original pairs unchanged plus 296 distinct additions across 101 families. Use it as a replacement, never concatenate the pilots. Growth is 4.16%, well below the 50,000 planning target. This transfer makes no claim that the substantial expansion condition for the second fit is satisfied. There are 342,584 pairs left to reach 350,000 usable training pairs.
+
+Final assembly and local checks took 71 seconds in Slurm. The calculation kept restrictions on ancestors and shared families while distinguishing one-way downstream references. All 288 earlier local additions survived and eight more passed. The main remaining bottleneck is family clearance. Among 1,708 candidate families, 1,425 had source or notice flags and 1,378 had exposure flags, with overlap.
+
+### Wider C coverage and cached conversion
+
+All 184,396 distinct direct passes and 185,295 observations passed clean reload and independent current review before the cutoff. Zero uncovered in this snapshot. Earliest expiry is 27 December at 18:00 Zurich, subject to earlier invalidation and live checks. The six original successor terms and four live readers remain unchanged. All older restrictions stay in place. Within B, 184,364 passed, 4,075 had other outcomes and 216,009 are untested. Another 32 passes are outside B.
+
+Restoring source scopes recovered 2,000 declarations with 256 matching controls. Of 8,204 candidate pairs, 465 stayed under ancestry review and 125 lacked complete spans. The remaining 7,614 passed the input checks. Independent screening and audit produced 7,556 direct passes with 7,598 observations across 636 historical training files. Zero dev or test origins. Primary and audit took 84.7 and 86.0 seconds.
+
+The cached conversion window ran from 16:32:02 to 16:41:31 UTC. Net growth of 7,556 in 569 seconds was equivalent to 47,806 direct passes per hour during this window. The four serial jobs used 430 seconds, queueing after prerequisites took 72 seconds and gaps took 67 seconds. Current review ran separately. No claim of sustained fresh acquisition. Of 166,537 unreserved pairs in the reviewed history, 92,677 had existing source, registry or graph flags, 14,339 had unresolved locations, multiple matches or collisions, 39,825 had linked review alone and 19,696 lacked these initial flags. Flags alone do not establish eligibility.
