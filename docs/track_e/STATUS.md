@@ -12535,3 +12535,44 @@ completion to recovery submission was 20 m 59.5 s. It accounted for
 disjoint recoveries and retries capacity waits. The second 768 records
 were compared at first pass only. No Formalpedia admissions were
 measured. The Mathlib timings cannot fill that gap.
+
+### 26 December 2026, 02:19 Zurich
+
+**Production resumed.** One allocation now runs acquisition and local
+proof checks for new shards. Sealed intake survives subsequent failure.
+The backlog takes the same proof path without downloading again.
+The first two prototypes failed at goal conversion and manifest
+readback. Both bugs were repaired. Nested goals, a missing row, a false
+equality and cross-file contamination were rejected.
+
+On 55 matched records, three jobs used 677 execution seconds and
+4,857 CPU seconds. The combined worker used 213 execution seconds
+and 1,280 CPU seconds. All actions, traces and attached terms matched.
+This 3.18x comparison starts from sealed intake and excludes queueing,
+development retries and global admission. A disjoint 47 passed both
+readbacks in 204 seconds. No additional credit for the matched replay.
+
+**Cost.** Between-job submission gaps consumed 53.2% of summed latency
+to recovery across six batches. Eliminating those gaps alone could
+improve that interval by at most 2.14x. In an earlier matched proof
+pass the ten variable certificate commands took 95.7% of per-file Lean
+time. Across eight files the auxiliary cache had zero warm hits for
+104 command probes. Fourteen repeated common propositions cost 23.84
+of 180.09 summed command seconds. The positive within-branch controls
+hit and the changed propositions and fresh branches missed. Continue
+reusing the checked shared prefix. Distinct certificate inputs remain.
+
+**Admission.** Euler bound source and definition evidence for 316
+distinct provisional pairs outside the 49,710 private inspection set.
+No direct adverse identity matches were found in that check. Rights,
+global family and dependency review, screening and authenticated
+admission remain open. Live membership last verified at 49,470, with
+240 separate. Zero new eligible pairs credited. Opening eligibility
+remains unconfirmed. No use or redistribution grant.
+
+**Coordination.** Reviewed Euler-Opt through e8a2d54 including 0d098bd.
+Keep the ordering witness as a negative control. Verify the resolver
+against actual pre-command receipts before adoption. Continue checking
+proof-root contribution and replay independently. The scheduling
+analysis remains diagnostic pending real workload parity and drift
+checks. Ribeiro retains one consolidated final review. No transfers.
