@@ -13387,3 +13387,23 @@ Even without preparation and waiting, screening, join, type and complete recompu
 **157,079 local eligible pairs after full recomputation and independent readback.** Two compatible Mathlib recovery paths shared a single global eligibility pass, export and independent comparison. Of 1,450 screened, 1,433 passed and 1,321 entered. The 36 removals leave 1,285 net additions. C now contains 195,231 distinct passes and 196,178 observations from 199,332 screened. Historical Formalpedia and supplemental inputs were used only for overlap checks. Among 245,868 inputs, one exact collision was already held. Reusing reference sets reduced median comparison time from 0.307 to 0.145 seconds over five matched trials, a small fraction of the 13.43-second check.
 
 Elapsed throughput was 3,510 net pairs/hour over 1,318 seconds, including 934 running, 217 queued, 42 in dependency transitions and 125 between submissions. Source preparation took 334 seconds. Pre-submission removed the two previous manual handoffs. The first allocation stopped on a mismatch between original and reserialized JSON hashes after completing the join and type checks. Recovery retained both results, checked original bytes against both commitments, rejected the alternate serialization and restarted only global eligibility and readback. That stage took 247.60 seconds. Across 6,244 seconds the net rate was 3,569/hour. Sustained 10,000/hour remains unproven.
+
+### 26 December · 22:44 Zurich · Controller deployed, ready queue drained
+
+**157,121 eligible private pairs after independent reload.** From 22:08:55 to 22:44:26 we recovered 42, lost zero and gained 42 net in 2,131 seconds (71/hour). All 42 screened successfully. C now has 195,273 distinct passes and 196,220 observations from 199,374 screened. The earlier delivery and derivatives remain suspended with 474 affected. No interim handoff.
+
+| Window ending at reload | Added | Removed | Net | Net/hour |
+|---|---:|---:|---:|---:|
+| 15 minutes | 14 | 0 | 14 | 56 |
+| 60 minutes | 2,187 | 36 | 2,151 | 2,151 |
+| 120 minutes | 6,669 | 437 | 6,232 | 3,116 |
+
+The private controller now runs ordinary stages inside a single Slurm allocation, checks live authority, reserves connected families, overlaps QC with screening and serializes global commits. Receipt-based restart preserved finished screening through a repair to a missing zero count in QC. The two type handoffs together took 0.055 s and 0.046 s per cohort. The first run started at collection of a sealed pool. The second started at extraction. Ordinary advancement needs no agent between stages. New source adapters and unresolved exceptions still need engineering. A bounded one-cohort lookahead and 5,000–20,000 target passed synthetic dispatch controls. Actual supplies were only 28 and 14, so concurrent large cohorts remain untested.
+
+The critical path used 1,413 s executing, 148 queued, 10 in dependencies and 560 between submissions. Across production and overlapping investigations including failures, CPU use was 0.671 of 1.22 allocated CPU-hours. Screening through C took 207 and 188 s, join 29 and 30 s, types 8 s each, and full eligibility through independent comparison 246 and 247 s. Registry and reference reconstruction, historical shard checks and full-population scans dominate small batches. The 10,000/hour milestone is unmet.
+
+A matched 175,611-row check spent 42.2 s on lexical checks alone. In-memory reuse with exact row hashes and current withdrawal checks took 4.15 s for the row loop. Full recomputation reproduced the frozen split. Production retains full validation pending cross-run invalidation tests.
+
+Of 64 nested reference links, 43 used a distinct-type theorem as an argument to another constant. In a sensitivity test preserving alternative paths and other holds, omitting only 42 qualifying directed edges changed 1,173 outcomes including 382 of the 401 prior removals. This does not establish independent origin. Zero suspensions were lifted.
+
+**Supply is limiting.** The ready queue is empty. Even recovering all 155,634 unreserved staged candidates would leave 37,245 to find through prior holds or other sources. Twenty-five new pinned supplementary files yielded 2,301 observations and 1,567 distinct literal candidates with source matches. None entered training eligibility. Next work is source and rights review, import closure and distinguishing genuine derivation from ordinary theorem use. There is no supported completion date yet.
