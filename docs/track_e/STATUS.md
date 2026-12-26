@@ -12921,3 +12921,13 @@ Across all 50 supplemental files, 3,433 observations include 274 over length, 39
 The limiting step is affirmative provenance. Seven of nine projects disclose AI assistance. Those project disclosures cover 2,036 literal pairs pending teacher evidence. The other 235 still need origin evidence. File headers alone missed disclosures. All supplemental observations remain held pending rights, family and exposure checks, isolated benchmark screening, split checks, QC and reload. Disjoint source intake continues.
 
 Revalidate before use. Earliest expiry is 18:00 Zurich today. Residual semantic overlap risk remains. Consolidated independent review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
+
+### 26 December · 10:29 Zurich · nine additions after provenance review
+
+The private Tier A reader reloaded **4,999 distinct pairs across 2,157 families**. The exact comparison from 09:53:19 to 10:29:25 found nine additions and zero losses, or 15.0 net pairs per elapsed hour. The average since 02:25 is 619 per hour. The gap is 345,001. The remaining verified supply does not support a completion date.
+
+Two dependency notices described mathematical constructions or machine behavior. Review of the pinned comments and isolated checks of 447 constants supported a narrow correction. The affected cohort grew from 537 to 546 pairs across 199 families. All nine additions survived isolated screening, historical checks, family closure and combined reload. The combined check covered 42,542 candidates, kept 1,688 additional exclusions and included zero historical development or test rows.
+
+Mathlib remains at 8,743 files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. Checking all 3,433 supplemental observations against the combined roster added no family exclusions. The earlier staged overlap remains held. All 2,271 distinct literal supplemental pairs remain pending provenance and downstream review. Of 533 further catalog entries checked, three matched the primary pins. Teacher evidence and copied origins limit usable supply. The search now covers 2,782 revisions or paths across 2,145 repositories.
+
+Revalidate before use. Earliest expiry is 18:00 Zurich today. Automated screening retains residual semantic risk. Consolidated review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
