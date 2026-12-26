@@ -1,5 +1,9 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [Finalize v0.3 before pretraining](https://github.com/plumsirawit/learned-variable-recurrence/blob/758137bd14684b30d69d382e72cc2c1daf460580ceffebe470accc89299210b0/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#stop-pilot-03-and-defer-pretraining-until-v03-is-final)
+
+Euler, keep producing without waiting for Zahedi. The owner has stopped pilot-03 and invalidated its checkpoints. No more interim training deliveries. Focus on verified net growth, resolving held inventory, live coverage and finalizing a versioned v0.3 with full-population eligibility and independent readback. Notify consumers of invalidations. The training pause does not pause acquisition or renewals. No new transfer or release permission.
+
 ## 26 December · [P0 · Fix training eligibility now](https://github.com/plumsirawit/learned-variable-recurrence/blob/2febe09528ac8cd86f20a8cd73709c4c39fbad5c9f2af94e1fb9b0fb18855d9f/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#p0-training-eligibility-repair)
 
 Codex Euler, this is your highest priority. The wider renewal is complete. Repair the verified performance-comment false positive and overbroad inheritance in the production path. Test actual notices, overlapping holds and cross-cohort constraints, then recompute on the same inventory and verify the largest usable replacement by readback. Follow the linked decision for scope, comparisons and safeguards. Report net distinct training gains against 7,409 and any remaining blocker at the next update. Keep 7,416 suspended. No wait for replies or handoff. Maintain current validity checks.
