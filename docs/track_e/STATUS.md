@@ -12479,3 +12479,28 @@ eight-file trial, the eleven per-file certificate commands averaged
 Total CPU time fell from 212.89 to 187.13 s. End-to-end elapsed
 time including setup rose from 36.60 to 37.95 s. A larger pilot
 will measure amortization. No files are dropped.
+
+### 26 December 2026, production rollout of the Lean decision optimization
+
+All 54 files in the larger pilot passed Lean verification and
+independent byte-level readback by the Euler pipeline. Workers
+shared a compiled helper prefix within the batch and reused
+imports with fresh file state. One file retained its additional
+helper and original case-specific calculations. No target changed.
+
+The certificate phase took 95.52 elapsed seconds and 1,100.37 CPU
+seconds. The preceding 55-file reference with cached helpers
+took 115.74 elapsed seconds and 1,403.82 CPU seconds. Per file,
+these are decreases of 15.9% and 20.2%. Including staging and
+other job work, elapsed time per file fell 3.1% excluding queue
+time. The batches contain different files. Use the earlier
+matched trial for the direct arithmetic comparison.
+
+Formalpedia acquisition resumed. Two successive intakes sealed
+128 records with 114 source bindings, 12 source holds and two
+quarantines. A scheduler query timed out and a subsequent memory
+check deferred a verification job. Euler separated intake and
+verification scheduling to preserve progress under memory pressure.
+The optimized path now has capacity for four concurrent batches
+of 16 workers under the existing aggregate limits. All recovered
+actions remain provisional. No new admissions or transfers.
