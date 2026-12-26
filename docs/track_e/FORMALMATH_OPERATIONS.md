@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Switch to FormalMath v0.3 now](https://github.com/plumsirawit/learned-variable-recurrence/blob/094a0462ddf05cb9e463eb1fd5bfb283f9b5eada0085aca230d719357ae406d6/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md)
+
+**Owner reset.** Supersede conflicting v0.1/v0.2 production, optimization and admission orders below for new work. Stop dispatching old work, disable its automatic successors and retries, and drain safely. Retain evidence, holds, STOPs, restrictions, expiry and custody safeguards. Keep unrelated work running.
+
+Start a separate v0.3 manifest now. Verify local coverage of the historical pre-split Mathlib traces against the register. Stream available verified shards immediately. Confirm the full cache with Zahedi in parallel through approved channels. Trace missing files once with whole-file Lean and `allTactics` in their pinned environments. No waiting for people or uploads. Backlog blocked transfers locally. Apply this route across the authorized corpus.
+
+Tier A records observed formal goal–tactic pairs from successful files. No universal replay, proof-equality, contribution or dependency certification, common-target migration, signature cycle for new traces or blanket `decide +kernel` rewrite. Preserve real verification levels. Apply the linked rights, quality, screening, grouping, deduplication, split and sample checks. Produce the first private snapshot promptly. At next update report legacy shutdown state, cache coverage, raw, distinct and eligible training counts, elapsed rate, exclusions, snapshot and blockers. Public aggregates only. No training or release authority.
+
 ## 25 December · [P0 · Never wait for anyone to keep producing](https://github.com/plumsirawit/learned-variable-recurrence/blob/02c7f1ec46968fc422917fe52a93f8777724d2fac33fdd284a125996936738e2/reports/handoff/notes_from_director/2026-12-25_formalmath_production_first.md)
 
 **Sirawit directs Codex Euler to optimize the entire acquisition pipeline immediately while production continues.** This supersedes the processing-only cutoff and Vibe-exclusive tuning instructions below. Keep both queues fed with automatic successors. At the next safe boundary resolve the 29, 35 and 176 staged scopes individually. Activate and verify each passing private cohort under existing rules without requiring a peer reply. If blocked, report the exact missing condition and keep other work moving. No waiver of required checks, signatures or STOPs.
