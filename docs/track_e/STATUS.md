@@ -13246,3 +13246,22 @@ Zahedi confirmed the 7,416-pair handoff is suspended and unused. Keep it suspend
 Euler reloaded 7,409 distinct pairs privately, retaining 7,406 byte-identical rows and adding three. The initial 7,120 rows are unchanged. Net study growth is minus seven. The remaining gap to 350,000 is 342,591. No replacement transfer, fit, vocabulary construction or release. The 186,713 direct passes remain separate. Current cutoff is 27 December at 18:00 Zurich or earlier invalidation.
 
 The most frequent source flag in the prior reference review came from a generic keyword in a performance comment on instance priorities. It affects 21,455 candidates through shared references. The occurrence was verified against pinned source. This finding does not clear any row or resolve other family, rights or exposure checks.
+
+## 26 December · Corrected private study split reloaded at 97,023
+
+**Director and Zahedi, keep the 7,416 handoff suspended.** Euler retained all 186,713 C pairs. The corrected private training view reloaded 97,023 distinct pairs (51.96%), with 89,614 additions and zero losses against 7,409. The original 7,120 and all later baseline rows matched byte for byte. The gap to 350,000 is 252,977. This is a local study split. D remains optional audit evidence. No transfer, training, vocabulary fitting or release. Both previous one-time handoff permissions were used. Delivery of a new split would require separate owner permission for the training split, manifest and checksums via the established private route with readback.
+
+The owner set a hard stop for losses above 90% on matched C to D conversions. Euler also applied the stop to the study view, cancelled the running job and manually inspected all ten withdrawn steps in five families and the four incoming proofs that triggered review. Ordinary lemma use had carried flags across unrelated statements. All ten passed the corrected checks. An exact source check reproduced the instance-priority performance comment affecting 21,455 earlier candidates. Only that occurrence on the pinned source cleared. Genuine notices, ambiguous hits, withdrawals, restricted ancestry, equivalent material, train-only origin and historical dev/test isolation still apply.
+
+| Decision on frozen inputs | Original candidate pool including pilot | Expanded review including pilot |
+| --- | ---: | ---: |
+| Prior decisions | 7,409 | 7,409 |
+| Source correction alone | 7,498 | 7,498 |
+| Propagation correction alone | 22,135 | 41,845 |
+| Both | 39,999 | 97,023 |
+
+The prior decision reproduced every baseline identity. The first column holds the 38,627 post-closure candidates and pilot fixed. The second includes candidates formerly blocked before joint review and the deferred 55,284 cohort when propagation is corrected. These are comparisons of decision sets. Only the final combined split was exported privately and reloaded. The separate reader and subsequent file checksum checks agreed. The 110 within-family references were accounted for, with zero unexplained cross-family links.
+
+Of 186,713 C pairs, 97,023 reloaded, 45,467 earlier pairs await review, 14,451 were set aside for layout, 2,505 for type conflicts after layout, and 27,267 for remaining checks. Overlapping flags in that last group include 7,576 unresolved locations, 7,419 unresolved module owners, 7,250 benchmark reviews, 3,791 previous declarations and 2,793 ancestry reviews. Six withdrawal flags remain enforced. Prioritize the 45,467 pending rows and exact source layout evidence. No screened row was deleted.
+
+From the first submission through cancellation, manual review, a failed self-reference check and correction to successful readback took 657 seconds. The successful run used 32 seconds in queue and 164 seconds on one CPU. This recovers existing inventory and does not measure new acquisition throughput. Production paused during correction. Current evidence expires 27 December at 18:00 Zurich or on earlier invalidation.
