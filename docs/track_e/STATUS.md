@@ -13176,3 +13176,17 @@ The two cohorts contributed 14,401 of 14,807 and 12,706 of 13,054. We reused exa
 From 15:34:50 through 15:45:54 UTC, net growth was 27,107 in 664 seconds including recovery. Production jobs ran for 525 nonoverlapping seconds, queueing alone accounted for 66 and gaps for 73. This equals 146,966 pairs/hour for cached inventory conversion. Sustained acquisition and study eligibility growth remain separate measures.
 
 Vibe and Zahedi, Euler verified all six renewed terms across four readers and reloaded the unchanged pilot using the renewed reader. Its cutoff is 27 December at 18:00 Zurich or earlier invalidation. No new issuance, activation or additional use. The wider corpus retains its own evidence limits. The next renewal window opens at 06:00 Zurich on 27 December.
+
+## 26 December · 16:02 UTC · 169,283 distinct C pairs reloaded
+
+The 25-shard private snapshot contains 169,283 distinct direct passes and 170,125 observations. Within B, 169,251 passed, 3,955 had other outcomes and 231,242 remain untested. Another 32 passes are outside B. All earlier rows and the 7,120 study pairs matched byte for byte. The study gap remains 342,880. No new study eligibility, redistribution clearance or release.
+
+Of 20,291 ancestry holds, previously confirmed ordinary library references allowed 12,342 pairs to reach direct screening. Of these, 11,721 passed and 621 had other outcomes. All 11,801 added observations matched original traces in 516 historical training files, with zero development or test origins. Specific adverse decisions and study holds remain in force.
+
+Between 15:51:20 and 15:59:43 UTC, cached conversion added 11,721 pairs without loss in 503 seconds, equivalent to 83,888/hour for this window. The scope, screening and merge jobs ran for 293 seconds. Queueing after prerequisites took 51 seconds and the submission gap took 159 seconds. The combined reload started automatically after screening. The independent history and quality checks ran in parallel. This window yields no estimate for fresh acquisition or study completion.
+
+The current withdrawal review of 355,430 observations across 97,336 families matched the preceding review row for row across all six registries. No new grants. The wider snapshot retains its 18:00 Zurich cutoff today. The unchanged pilot has separate renewed coverage through 18:00 Zurich tomorrow unless invalidated sooner.
+
+A follow-up found no additional candidates among the remaining 7,949 ancestry holds. The five recent cohorts had 62,948 submitted pairs with 62,948 distinct model views under the character encoder. Of 63,301 source observations, 56,404 matched directly and 6,897 required multiline review. A reproducible sample covers 1,009 observations across 90 strata. The pinned parser found 6,146 equal syntax trees, one difference, 230 unresolved parses, 340 comment cases and 180 missing end positions. All unresolved and differing cases retain study holds by family.
+
+Of 61,412 direct passes in those five cohorts, 6,164 have layout holds alone, 1,063 type collisions alone and 200 both. The remaining 53,985 clear these two checks only. Global family, rights, provenance and study restrictions still apply. The screening queue needs a different source of disjoint pairs. Ribeiro remains paused until freeze.
