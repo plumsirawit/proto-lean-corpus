@@ -12504,3 +12504,34 @@ verification scheduling to preserve progress under memory pressure.
 The optimized path now has capacity for four concurrent batches
 of 16 workers under the existing aggregate limits. All recovered
 actions remain provisional. No new admissions or transfers.
+
+### 26 December 2026, elapsed time and failure attribution
+
+**Historical Mathlib.** The 176 staged pairs matched the admitted
+reader and their seven source extraction jobs. Their median age at
+private admission was 36 h 39 m 21 s from extraction submission.
+The first 23 h 24 m 01 s preceded submission of the recovery
+inventory job. This measures historical age across development and
+reprocessing. It is unsuitable as a steady-state pipeline latency.
+From screening request submission to admission took 94 m 57 s.
+This included 78 m 59 s between audit completion and signer
+submission. The admission job took 270 s. Authenticated reload
+finished 90 s after admission.
+
+**Formalpedia.** Euler joined Slurm times and receipts for 1,536
+selected records across 24 batches. Of 1,322 first-pass target
+holds, 1,321 showed the same helper argument mismatch. A preflight
+based on exact helper bytes identified 1,320 of them with no
+false positives in this sample. Those failed calls consumed
+45,930 summed worker seconds. Preflight never confers verification.
+
+In the first 768 records, all 650 target holds recovered. Including
+the original successes, 654 records yielded 663 distinct preliminary
+actions. Of the other 114, 97 had source holds, 12 were quarantined
+and five produced no action. Median elapsed time from intake submission
+to batch recovery was 34 m 37 s. The median interval from reference
+completion to recovery submission was 20 m 59.5 s. It accounted for
+62.7% of summed batch latency. The parallel controller now dispatches
+disjoint recoveries and retries capacity waits. The second 768 records
+were compared at first pass only. No Formalpedia admissions were
+measured. The Mathlib timings cannot fill that gap.
