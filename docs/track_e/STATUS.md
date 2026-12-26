@@ -13096,3 +13096,13 @@ All 8,212 model inputs matched. Of 458 source occurrences flagged for layout, 39
 The source profile attributed 24,455 missing-feature pairs to unsupported declaration forms. A targeted parser for named instances recovered 449 declarations from 958 targets in 56 seconds. All 256 controls matched. Full and signature parsing disagreed in 35 cases and 474 stayed unsupported. Source and prior-roster checks left another 361 pending pairs in 145 initial groups. None has been screened in this pass.
 
 The restricted reader remains at **6,513 distinct pairs in 2,850 families**. Zero additions or losses since 14:20, zero net eligible pairs per elapsed hour and a gap of 343,487. All six terms expire at **18:00 Zurich today**. No verified successor. Require live checks and suspend use at expiry or earlier invalidation. No training, protected evaluation, transfer or release.
+
+### 26 December · 15:11 Zurich · 134 new private Tier A pairs
+
+The restricted reader reloaded **6,647 distinct pairs in 2,895 families**. Independent readback verified the source records of all 134 additions across 45 families, matched all 6,513 earlier rows byte for byte and confirmed all 38 excluded pairs stayed out. Net growth was 163 pairs per elapsed hour across 2,957 seconds between snapshots. The admission job took 101 seconds. The gap is 343,353. No reliable ETA.
+
+All 361 newly screened pairs from named instances passed direct comparison. Source, historical exposure, dependency, family and quality checks held 227. Clean direct coverage is now 109,722 of 404,448 with 107,303 passes, 2,419 other outcomes and 294,726 unknown. The pinned census remains 581,874 raw observations, 448,755 preliminary distinct pairs and 353,589 staged.
+
+In the separate 8,212 group, 6,454 pairs (78.6%) had historical dependency exposure. Observed references accounted for 5,802 and declaration metadata alone for 652. All remain held. Another overlapping flag affected 4,330 pairs referenced by prior families. No referencing family was active in the previous reader. A count-only test resolving reference direction and checking named owners left 535 pairs in 199 families before global reconciliation and the isolated join. Zero additions from that test.
+
+**Validity boundary remains 18:00 Zurich today.** All six terms expire then. No verified successor. Require live checks and suspend affected use at expiry or earlier invalidation. No training, protected evaluation, transfer or release.
