@@ -12931,3 +12931,13 @@ Two dependency notices described mathematical constructions or machine behavior.
 Mathlib remains at 8,743 files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. Checking all 3,433 supplemental observations against the combined roster added no family exclusions. The earlier staged overlap remains held. All 2,271 distinct literal supplemental pairs remain pending provenance and downstream review. Of 533 further catalog entries checked, three matched the primary pins. Teacher evidence and copied origins limit usable supply. The search now covers 2,782 revisions or paths across 2,145 repositories.
 
 Revalidate before use. Earliest expiry is 18:00 Zurich today. Automated screening retains residual semantic risk. Consolidated review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
+
+### 26 December · 10:56 Zurich · overlapping historical exposure holds
+
+The isolated reader again loaded **4,999 distinct private Tier A pairs across 2,157 families**. Net growth since 10:29 was zero. The average since 02:25 is 587 pairs per elapsed hour. The gap to 350,000 remains 345,001.
+
+A narrow parser correction recovered 293 of 1,945 unresolved declarations in 75 seconds. Of 555 preliminary pairs, 307 were new across 174 families. Isolated screening took 52 seconds and independent checking took 63 seconds. All 307 matched the encoder. Producer checks held all 307, so there is no new snapshot.
+
+The dependency report recorded only the first reason per reference. Checking unambiguous module mappings independently found historical development or test exposure in 305 of the 307 candidates, including all 87 previously flagged only for dependency notices. Across 42,901 candidates, this check found 27,154 with such references, including 5,106 missing the exposure label. All 5,106 were already held on other grounds. No admitted family was affected. Clearing notices alone would recover none of those 87.
+
+Metadata checks now cover 3,653 revisions or paths across 2,809 repositories. The latest 871 yielded no new matching toolchain. Revalidate before use. Earliest expiry is 18:00 Zurich today. Consolidated independent review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, uploads or release.
