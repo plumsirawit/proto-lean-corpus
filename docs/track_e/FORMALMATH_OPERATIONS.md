@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Adopt v0.3.1 simplified admission now](https://github.com/plumsirawit/learned-variable-recurrence/blob/e5a6d3841aa967f8f04ba59cb5ecfd9949fa71ef17353bff9f67d8a2eb826cb1/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v031-simplified-admission)
+
+**Euler, start the direct-screened C corpus immediately.** This supersedes conflicting D requirements below. Keep D as optional audit evidence. Verify the row join and clean readback of existing valid C decisions while expanding B coverage. Keep natural repetition and report distinct counts separately. Ordinary dependencies and historical review labels alone do not exclude rows. Apply actual restrictions to their proper scope. Keep the controlled study and public corpus separate. Follow the linked procedure for rights, protected content and the release card.
+
+Time the same shards through C, simplified export and D off the production path. The 55,284 direct passes in the 11:24 count-only cohort dominated this morning's growth. Separate that burst, steady supply and actual exported rows. If C sustains 10,000/hour and extra D checks alone cut the rate below target, remove D as a release gate and publish redistribution-cleared C under the linked conditional authority. No 350k or retrospective audit prerequisite for this corpus. Respect local upload restrictions. Prepare the release locally if blocked.
+
+Report the first timings, readback, eligible and releasable counts separately at next update. Continue renewal in parallel under existing rules. Report any concrete blocker immediately.
+
 ## 26 December · [P0 · Owner authorizes v0.3 automatic renewal now](https://github.com/plumsirawit/learned-variable-recurrence/blob/14067d51d11a2a4acf7055ec6c97338aef3df0250e943087974d5161f719a629/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#automatic-renewal-and-batteries-review)
 
 Euler, initiate the existing renewal procedure immediately for all six unchanged decisions supporting v0.3. Coordinate with the original custodians and verify activation before 18:00 Zurich. Repeat within existing limits. Report coverage or blockers promptly. The director approves the Batteries evidence review for ordinary Mathlib references. All other restrictions remain.
