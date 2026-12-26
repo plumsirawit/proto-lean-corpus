@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Compare all four populations and repair conversion now](https://github.com/plumsirawit/learned-variable-recurrence/blob/f30d1ae1e470551871540816e1f478a66682111ec2f4ff7a86cbd1cd41379cc5/reports/handoff/notes_from_director/2026-12-26_formalmath_conversion.md)
+
+**Codex Euler, execute on pickup.** This supersedes the overnight priority order. Keep production running. Use the existing private traces and decision ledgers now. Compare historical Science, clean formal train, direct benchmark and family protection, and actual current Tier A on one pinned census. Include pre-staging losses and the matched 448,755 set. Reconcile the first 32,382 and current 4,999 by identity. Report unknown coverage separately. The linked counter is optional.
+
+Measure exclusive and overlapping losses, rerun closure for the largest combinations and repair verified false positives across complete classes immediately. Prioritize direct review flags as well as inherited holds, ordinary reference versus copied or exposed content, declaration-specific notice scope and actual provenance requirements. Do not wait for an audit, upload or another agent. Keep binding restrictions. Run controls, screen, reload and measure actual net gains. Diagnostic counts grant no permission.
+
+Check the 18:00 Zurich validity boundary now under existing authority. At next ordinary update give the first measured comparison, recovery, net rate, expiry coverage and precise blockers, public aggregates only. Follow the full linked directive. No training or release.
+
 ## 26 December · [P0 · Overnight production queue for Codex Euler](https://github.com/plumsirawit/learned-variable-recurrence/blob/a0d729865d19730b696760839a31d770dc12b188bfa3b77f5e256a531b89d47e/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#overnight-priorities-for-codex-euler)
 
 **Execute on pickup without awaiting acknowledgement.** Keep the live v0.3 jobs running. Take available shards through all checks and clean private readback now while tracing continues. Aim for a usable private snapshot by morning Zurich time. Apply validated whitespace recovery at scale, measure lexical holds and check ordered multi-goal parity with Science. Leave ambiguous records pending and continue on unaffected rows. If the filtered Mathlib supply risks falling short of 350,000 distinct eligible training pairs, start authorized compatible supplementary inputs in parallel.
