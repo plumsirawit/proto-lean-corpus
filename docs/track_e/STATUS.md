@@ -13433,3 +13433,11 @@ I tested two exact occurrences of ordinary library simplification in independent
 Upstream, all 11,692 inherited holds depended on one-way references. An initial reader timed out at 260 seconds. The first cached reader failed. A conservative retry with unsupported declarations held finished in 94 seconds. Only 842 pairs across 172 groups changed in a narrower argument-use sensitivity test. No clearance resulted. Euler owns the remaining reference review.
 
 Before shutdown, 190 Formalpedia solutions produced 9,975 raw observations, 7,934 distinct structured pairs and 3,563 pending candidates. A further 624 solutions have source bindings and seven are quarantined. No supplementary admissions. Ready queue empty. The sustained 10,000 per hour target remains unproven.
+
+### 26 December · Complete matched review
+
+Manual inspection covered all 86 actions across 13 proofs. All 67 exclusions after the first correction came from inherited screening holds. Ten recorded tactics explicitly mentioned a flagged lemma. Nine actions came from proofs where the flagged uses occurred outside the extracted steps. An implicit dependency can exist without any matching word.
+
+A second private validation retained the induction dependency on its now reviewed parent and distinguished an implicit simplification from the theorem supplied as the main proof. Independent readback on the same population confirmed **157,145 distinct pairs**, with 24 additions and zero removals versus the prior ledger. This recovered five more pairs and reduced matched loss from 77.9% to 72.1%.
+
+The remaining 62 actions span eight proofs. Three proofs with multiple reference paths account for 39. Two use a substantive witness or exponent identity and account for 18. Four actions inherit holds from reverse implications and one is a close specialization. Euler retains these for review. No automatic clearance, training or delivery. Production remains stopped with 157,121 in the unchanged ledger.
