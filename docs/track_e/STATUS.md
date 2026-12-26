@@ -12813,3 +12813,13 @@ Rechecking previously reviewed dependency references against the same compiled s
 The pinned signature parser matched all 230 assignment controls and all 282 structure controls. It recovered 300 and 384 additional declaration signatures respectively. Source and overlap checks left 578 distinct candidates pending further checks. No eligibility credit for these. No files were retraced.
 
 Supplemental metadata now covers 987 distinct project revisions or subpaths across 762 repositories. Two additional projects matched the primary Lean and Mathlib versions plus eight shared pins. They need one and two additional packages respectively. Both have additional license files. One also has a flagged path. Both remain held. Formalpedia remains separate. Legacy dispatch stays stopped. No training or release.
+
+### 26 December · 07:35:27 Zurich · Fifth cohort reloaded
+
+The private Tier A split now has **4,846 distinct eligible pairs in 2,080 families**. Seven additions in three families passed the isolated intersection, closure, quality checks and reader. The previous 4,839 rows survived byte for byte. Checking 201 uniquely bound definitions against the earlier exclusions cleared none of the 1,688 held pairs. No historical development or test origins entered the split. Live revalidation is required before use. The receipts expire by 18:00 Zurich today. Screening is automated and residual semantic risk remains. Independent review is due at freeze.
+
+All 578 candidates across 109 families passed the isolated screening stage. Producer review retained seven. Overlapping holds included 468 pairs for dependency notices, 383 for prior references, 251 for historical dependency exposure, 184 for layout and 175 for unresolved names. Producer review took 53.7 seconds and combined validation took 15.3 seconds. From 07:13:31 to 07:35:27 the net rate was 19 eligible pairs per elapsed hour including queues. Since 02:25 the average is 937 per hour.
+
+The pinned Mathlib census remains 8,743 files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. The 348,743 staged pairs outside this split include exclusions. The gap to 350,000 is 345,154. No reliable ETA. Formalpedia remains separate with 27,634 pending.
+
+Supplemental discovery now covers 1,170 project revisions or subpaths across 891 repositories. Two more projects matched all eight dependency pins and listed four and 68 Lean files. Their root license text matched Mathlib through the end of the terms and conditions. Both remain held for source, overlap and rights review. No new traces, training, protected evaluation or release. Retired dispatch remains stopped.
