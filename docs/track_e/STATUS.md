@@ -13475,3 +13475,22 @@ Startup exposed a reserved Lean identifier, warnings ahead of JSON and an outdat
 The inventory covers 9,361 Lean files at the Mathlib pin, 1,425 Formalpedia index shards across three environments, 182 historical producer cohorts and 4,677 Palomar entries. Stacks has 64,216 Lean paths and Tau Ceti 47,647. The CFSG subtree walk found 229,750 Lean paths. These are inventory units. Most sources still await extraction and file-level reconciliation.
 
 Prior screened C remains 195,359 and the previous study view remains 157,207. Net new eligible growth is zero against the downstream target of 10,000 per elapsed hour. Raw training eligibility and redistribution clearance remain undetermined. Suspensions and the training pause remain in force. No interim handoff or release.
+
+## 27 December 2026 · 00:52 Zurich · independent raw readback
+
+The second checkpoint reconciled **593,177 events emitted and 593,177 reloaded**. An independent reader compared the ordered goals, file positions and exact source slices with the extractor output and the pinned sources. The 201,241 complete original-source occurrences represent **156,441 distinct pairs**. The raw stream retains all 44,800 repeat occurrences, 135 occurrences with empty goal lists and 391,936 synthetic or unclassified nodes. Empty goals and repeats can overlap.
+
+| Source | Files checked | Completed without errors | Partial | Events | Complete original-source occurrences |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mathlib | 962 | 953 | 9 | 496,246 | 167,146 |
+| Formalpedia | 514 | 514 | 0 | 96,931 | 34,095 |
+
+All 12,620 events from the nine partial files survived. Across both sources, 118 files emitted no events. The increase since the first independent checkpoint was 140,524 distinct raw pairs. This checkpoint covers re-extraction in the original toolchains. No unchanged cached traces or fresh upstream admissions contributed. A subsequent source fetch bound 596 more Formalpedia solutions. Four remain quarantined.
+
+One slow file held up the next group of 64 even after 63 others finished. New Mathlib and Formalpedia allocations now use a continuous work queue with ordered commits. A controlled delay at position one allowed position 65 to run while preserving output order. Production speedup is unmeasured.
+
+The REPL had used default elaboration options. After fixing a typed option setter in the trial driver, applying the pinned Mathlib project settings resolved four of the nine partial files. Readback matched 12,985 events in that trial against 12,620 in the earlier attempts. Those retry events are held separately and contribute zero additional rows to the reported counts. The five remaining errors involve declaration resolution. A follow-up checks the upstream module names.
+
+Science's provenance request is acknowledged. File-level provenance is retained. Before a future training freeze, the training and vocabulary views must each demonstrate zero contributions from the historical development and locked-test files. These downstream checks remain outstanding.
+
+Prior C remains 195,359 and the previous study view remains 157,207. Net eligible growth was zero. The downstream target of 10,000 net eligible pairs per elapsed hour is unmet. Training eligibility and redistribution clearance of the raw corpus remain undetermined. All suspensions stand. No training, delivery or release.
