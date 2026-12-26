@@ -12765,3 +12765,21 @@ A separate review bound 181 private helpers to unique observed owners and left 3
 Of 8,743 Mathlib files, 200 came from cache and 8,543 from fresh whole-file traces. The census remains 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. The 347,612 outside the pilot include exclusions and pending cases. From 06:07:50 through 06:20:55 Zurich, 174 additions and zero losses gave 798 net eligible pairs per elapsed hour including queueing. The average since 02:25 was 1,520 per hour. The gap is 344,023. No reliable ETA.
 
 Another 123 disjoint Palomar revisions or subpaths brought the sample to 446 across 316 repositories. None matched both pins for either environment. Formalpedia remains separate with 27,634 pending and none admitted. Legacy dispatch remains stopped. No training or release.
+
+### 26 December · 06:35 Zurich reload · 13 additional eligible Mathlib pairs
+
+The isolated reader verified **5,990 distinct eligible Tier A pairs across 2,617 parent families**. All 5,977 earlier rows survived byte for byte. Zero historical development or test origins entered the split. Current receipts expire by 18:00 Zurich and require live checks before use. Automated screening leaves residual semantic risk. Consolidated independent review remains due at freeze.
+
+Five documentation matches across three ordinary modules described future work or tactic behavior. Pinned source and axiom checks covered 542 compiled declarations. Only reference decisions changed. Fifteen additional pairs reached screening and thirteen survived all checks. A separate internal citation led to a historical test file and stayed held. The largest overlapping primary holds remain historical exposure (16,532), notices (16,014) and unresolved names (4,874).
+
+We retained all 342 unresolved helper names with a differently numbered direct reference. Comparing the apparent owners to the observed declarations placed 250 outside the screened cohort, 91 without an established family edge and one with a link that did not establish identity. No suffix substitution or new eligibility.
+
+The Mathlib census covers 8,743 files (200 cached and 8,543 fresh), 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. Of those staged, 347,599 remain outside this pilot, including exclusions. From 06:20:55 to 06:35:28 Zurich, 13 additions and zero losses gave 54 net eligible pairs per elapsed hour including queueing. Since 02:25 the average to that reload was 1,435 per hour. The gap is 344,010 with no reliable ETA.
+
+Another 268 distinct revisions or subpaths brought the Palomar sample to 714 across 542 repositories. None matched both pins for either target environment. Formalpedia remains separate with 27,634 pending and zero admissions. Legacy dispatch remains stopped. No training or release.
+
+### 26 December · 06:42 Zurich · 35,524 pending pairs located
+
+The first compiled index covered theorems only. Among 35,934 staged pairs whose families carried only an unresolved location flag at that stage, a separate index of safe definitions and opaque declarations located all origins for **35,524 pairs in 9,091 preliminary families**. Of those families, 9,007 involved definitions alone and 84 also contained theorem observations. We preserved 410 pending pairs with incomplete or ambiguous family coverage. The initial reader failed to compile. The corrected reader used Lean's unsafe and partial declaration checks and completed in 62 seconds of processing. No files were retraced.
+
+These are start-position matches only. The existing holds remain in force. Next come exact spans, declaration and ancestry checks, cross-source and historical closure, the isolated screen, split, quality checks and readback. This discovery adds zero eligible pairs so far.
