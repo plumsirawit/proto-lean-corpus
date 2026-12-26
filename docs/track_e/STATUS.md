@@ -12867,3 +12867,15 @@ Mathlib coverage remains 200 cached and 8,543 newly traced files, 581,874 raw ob
 Supplemental discovery covers 1,732 revisions or paths across 1,350 repositories. Two further standalone files completed pinned whole-file extraction in 68.1 seconds with setup. They produced 101 observations and 72 preliminary pairs. The five supplemental files together have 180 distinct preliminary pairs with zero exact, normalized goal or visible goal overlaps against the pilot. These remain held for all outstanding checks. No supplemental admissions.
 
 Live revalidation remains required with earliest expiry at 18:00 Zurich today. Automated screening retains residual semantic risk. Independent review remains due at freeze. Legacy dispatch remains stopped. No training, protected evaluation, data uploads or release.
+
+### 26 December · 09:07 Zurich · Ninth cohort held and current split rechecked
+
+The private reader remains at **4,936 eligible Tier A pairs across 2,122 families**. Rechecking all eight admitted cohorts against the new declaration signatures and all four supplemental trace sets reproduced the existing bytes and reader receipt. There were zero additions and zero losses from 08:45:38 through 09:07 Zurich, including the screening and queue delays. The average since 02:25 is 737 net eligible pairs per hour. The gap is 345,064 and the current conversion rate does not support an ETA.
+
+All 33 families in the ninth cohort passed the isolated screening audit. None of the 52 pairs cleared all producer checks. Overlapping holds affected 44 pairs for dependency notices, 32 for prior references, 22 for historical dependency exposure, 12 for unresolved names, four for layout and three for related declarations. No empty admission was issued. All earlier exclusions and historical split boundaries remain intact.
+
+The next pass recovered 1,128 pinned signatures covering 2,595 preliminary pairs. The parser matched the same 248 controls and retained eight conflicts. After source, ancestry and overlap checks, 1,071 disjoint pairs in 531 families reached withdrawal review. They remain outside the eligible count. Mathlib coverage is unchanged at 8,743 files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged, with 348,653 outside the pilot including exclusions.
+
+Three more standalone files produced 246 observations and 182 provisional pairs in 69.4 seconds including setup. All eight supplemental files together yield 362 provisional distinct pairs and zero exact, normalized goal or visible goal overlaps with the pilot. Additional provenance, rights, family, historical exposure and isolated screening checks remain. Discovery covers 1,822 revisions or paths across 1,420 repositories.
+
+Current receipts require revalidation before use and expire by 18:00 Zurich today. Screening is automated and retains residual semantic risk. Consolidated review is due at freeze. Retired dispatch remains stopped. No training, protected evaluation, data uploads or release.
