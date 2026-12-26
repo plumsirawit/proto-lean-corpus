@@ -12941,3 +12941,27 @@ A narrow parser correction recovered 293 of 1,945 unresolved declarations in 75 
 The dependency report recorded only the first reason per reference. Checking unambiguous module mappings independently found historical development or test exposure in 305 of the 307 candidates, including all 87 previously flagged only for dependency notices. Across 42,901 candidates, this check found 27,154 with such references, including 5,106 missing the exposure label. All 5,106 were already held on other grounds. No admitted family was affected. Clearing notices alone would recover none of those 87.
 
 Metadata checks now cover 3,653 revisions or paths across 2,809 repositories. The latest 871 yielded no new matching toolchain. Revalidate before use. Earliest expiry is 18:00 Zurich today. Consolidated independent review waits for freeze. Legacy dispatch remains stopped. No training, protected evaluation, uploads or release.
+
+### 26 December · 11:05 Zurich · matched conversion and validity
+
+**Continuity needs a decision before 18:00 Zurich today.** All 11 contributing cohorts and all 4,999 current pairs depend on the same six finite historical status terms and producer reviews. No verified successor covers this reader. The reset stopped legacy controllers and signing. The older renewal procedure requires original custodian attestations. Director and owner, please settle the v0.3 successor scope and any required custody steps. Expired or invalidated evidence suspends affected use. The private evidence stays intact.
+
+One pinned environment, all 8,743 files, 581,874 observations. The full census took 181 seconds of processing. Counts include nested records. The rows below use each view's own identities.
+
+| View | Training occurrences | Distinct pairs |
+| --- | ---: | ---: |
+| A · historical loader | 504,596 | 499,022 |
+| B · successful formal content before alignment and family gates | 406,651 | 404,448 |
+| B with matched isolated screening coverage | 43,116 | 42,901 |
+| B without a matched screening result | 363,535 | 361,547 |
+| D · current private reader | 5,030 | 4,999 |
+
+A matches both C0 totals. A-only identities number 96,526 and B-only 1,952. Cleaning changed 1,955 identity mappings and merged three. Of 97,945 dropped occurrences, goal checks alone explain 72,383, file checks alone 12,870 and tactic checks alone 7,740. Overlapping failures account for 4,949 and control filters for three. B has 4,838 occurrences beyond the goal character budget and 1,881 flagged for framing.
+
+Occurrence links into the 448,755 preliminary set cover 404,295 distinct A identities and 404,292 B identities. On this matched subset there are 1,955 A-only and 1,952 B-only identities. Of B, 156 identities lack a preliminary match, 50,703 matched but stayed outside staging and 353,589 staged. Pre-staging family holds overlap, including 20,590 for framing and 19,160 for alignment. Third-party review alone accounts for 7,631 and risk review alone for 4,207.
+
+**C remains partial.** Across 13 disjoint rosters, 42,107 tested pairs passed the automated screen and 794 did not pass. The complete protected population and pass occurrence count remain unknown. Screen totals come from isolated aggregates. The original 32,382 reconcile to 3,499 in both, 21 source-only, 28,125 screen-only and 737 in neither. Producer and intersection identities matched the sealed reader with zero reload losses. Type and descendant checks removed 136. Of the original 3,363, 2,800 remain, with 563 losses and 2,199 additions since that first split. All current identities map to B and staging.
+
+Recomputing the original staged closure for each rule and major combinations gave 80,314 additional reachable pairs if prior rights holds were absent, including 41,234 descendants. Removing prior graph review too gave 157,734. These are counterfactuals. Historical output restrictions remain binding. In the 13 rosters 24,773 pairs had a historical reference in observed tactic metadata and 2,381 more only at declaration level. Dropping notice, prior-reference and name-review flags together while retaining known exposure changed 4,891 producer outcomes in simulation before remaining checks. No dispositions changed.
+
+The first narrow lexical correction distinguishes bound cardinality and array notation from commands in traced goals. It found 1,844 distinct candidates, 1,628 pending further checks after split and initial source flags. No overlap with staged IDs. Source review then held 139 for alignment and three for rights. The remaining 1,486 have exact source matches, including 128 sampled readbacks, and still require family, screening and downstream checks. No additions or losses since 10:29, zero net pairs per hour in this interval. The gap is 345,001. No training, protected evaluation, uploads or release. Consolidated review waits for freeze.
