@@ -12448,3 +12448,34 @@ Four checked batches added 215 distinct actions to the 1,157
 preliminary snapshot. No new admissions. The private inspection
 package remains at 49,710. Existing family and dependency holds
 remain in force. Ribeiro review stays consolidated.
+
+### 26 December 2026, kernel decision experiments
+
+The measured external snapshot now has 1,800 distinct preliminary
+actions, including 643 additional actions from twelve disjoint
+migration batches. The latest two source readbacks checked all
+51 and 55 files respectively. Both used 16 workers and a shared
+compiled prefix. Job processing took 203.9 and 206.6 seconds
+respectively, excluding queue time. No new admissions. Existing
+holds and consolidated review remain in effect.
+
+Euler tested a generated equality proof on all thirteen matching
+sites per file. Lean rejected an intentionally false equality.
+The final states, tactics and axiom lists matched across eight
+reference files. With the common prefix cached, the generated
+proofs took 43.82 s versus 40.61 s for the original kernel tactic.
+Splitting ten independent segments reduced single-file latency
+but increased CPU cost. On a separate matched run, splitting
+large powers into smaller reductions took 42.38 s versus 36.69 s
+for the original. Neither rewrite alone justifies deployment.
+
+The second arithmetic optimization specializes a common empty-list
+case. It proves that an exponent reduces to one when the divisor
+is positive and retains the general computation otherwise. Lean
+checked equality of the optimized and original Boolean procedures
+for every input. No native decision axiom was used. On a matched
+eight-file trial, the eleven per-file certificate commands averaged
+19.43 s versus 23.25 s originally. Each of the eight improved.
+Total CPU time fell from 212.89 to 187.13 s. End-to-end elapsed
+time including setup rose from 36.60 to 37.95 s. A larger pilot
+will measure amortization. No files are dropped.
