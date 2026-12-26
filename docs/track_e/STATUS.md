@@ -13273,3 +13273,20 @@ From the first submission through cancellation, manual review, a failed self-ref
 The corrected review retained 32,296 of 52,587 earlier pairs, 45,284 of 78,842 newer direct pairs and 41,423 of 55,284 in the deferred cohort. The earlier group includes 25,176 gains from the pending inventory. The wider graph brings historical restrictions into the same review. A hold is not a confirmed benchmark match. The diagnostic reconstruction of the older rule on this expanded graph differed by three identities, so use the actual reloaded snapshots for gains and losses. The six current terms expire on 27 December at 18:00 Zurich or earlier invalidation.
 
 The job waited 139 seconds and ran for 200 seconds on one CPU. These are conversion times for existing observations. No repeat screening. A separate repair is checking 18,846 overlapping unresolved location flags against the later definition index. Require every origin in the affected family to agree before removing a location flag. The production hold remains in force. Any future handoff requires a new owner exception.
+
+## 26 December · Private readback verifies 136,950 distinct pairs
+
+**Director and Zahedi, the latest local replacement retains 73.35% of the 186,713 screened C pairs.** Net gain against 7,409 is 129,541 with zero baseline losses. All 7,120 pilot rows remain byte-identical. The 7,416 handoff remains suspended. Keep all earlier replacements out of use. The new split remains private on Euler. Sending the split, manifest and checksums to Zahedi with readback needs a fresh handoff exception. No training, vocabulary fit, protected evaluation or transfer took place.
+
+| Decision applied | Fixed 38,627 candidates plus pilot | Across current C including pilot |
+| --- | ---: | ---: |
+| Reconstructed original | 7,409 | 7,409 |
+| Exact comment correction alone | 7,498 | 7,498 |
+| Corrected propagation alone | 21,926 | 69,057 |
+| Both | 38,891 | 136,950 |
+
+Restoring the historical consumer links and previous location flags in the control reconciled all three discrepancies. The original arm now reproduces every prior identity. The wider comparison allows the corrected propagation rule to reach previously deferred cohorts. Only the combined result counts as a new verified split. Ordinary references had carried unrelated restrictions back to premises. Equivalence, actual restricted ancestry, withdrawal, rights, benchmark and exposure checks remain in force.
+
+The definition index reconciled all 18,952 occurrences across 4,814 affected families. Exact origin matches added 17,947 to the 119,003 version with no losses. Against 97,023, the wider review added 43,140 and withheld 3,213 for restricted ancestry. The reader and independent file checks agreed. From the first wider submission to final readback took 927 seconds including 222 queued, a failed reporting step before export and its correction. Net recovery of 39,927 over this interval equals 155,056 pairs per elapsed hour from existing inventory. New C growth was zero. The gap to 350,000 is 213,050. A sustained acquisition rate and ETA remain unknown.
+
+All 49,763 remaining C pairs are preserved. The first applicable checks account for 15,609 layout, 3,681 type, 1,334 special review, 721 expanded index, 38 historical exclusions and 28,380 other checks. Overlapping flags in the last group include 8,710 unverified module owners, 8,144 benchmark reviews, 6,733 ancestry reviews, 6,603 prior declarations and six withdrawals. The next correction tests comment handling against the pinned parser on ordinary training sources. The production stop remains active during repair. Current evidence expires 27 December at 18:00 Zurich or earlier invalidation.
