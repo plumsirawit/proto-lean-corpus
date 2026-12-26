@@ -12731,3 +12731,15 @@ We checked the pinned historical tracer and the fresh whole-file scripts. The di
 From 05:38:15 to 05:45:02 Zurich, 133 additions and zero losses gave 1,176 net pairs per elapsed hour including queueing. The average from 02:25 to that reload was 1,693 per hour. Of 8,743 files, 200 came from cache and 8,543 from fresh traces. The census remains 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged, with 347,945 staged pairs outside the pilot. The gap to 350,000 is 344,356.
 
 A further 111 disjoint Palomar project revisions or subpaths brought the build metadata sample to 134 across 95 repositories. None used either target Lean version. Registry-wide supply remains unknown. Formalpedia remains separate with 27,634 pending and zero admissions. No reliable ETA. All five jobs completed. Legacy dispatch remains stopped. No training or release.
+
+### 26 December · 05:57 Zurich · 72 more eligible Mathlib pairs
+
+The combined private reader verified **5,716 distinct eligible Tier A pairs from 2,543 parent families**. Every earlier row survived byte for byte. Historical dev and test origins remain zero. Revalidate before use. Validity expires by 18:00 Zurich today. Full freeze and consolidated review remain pending.
+
+In seven ordinary training modules we checked documentation examples, mathematical derivations and three internal proof citations. Four placeholder tokens appeared inside documentation examples. The compiled axiom check covered 2,163 constants without a violation. The decisions cover specific references only. Original source holds remain. In the largest cohort 6,029 pairs reached the existing isolated screen intersection, 5,974 passed it and 5,666 survived the type and family checks. The other two cohorts contributed 50. Overlapping reference holds affect 16,532 pairs for historical exposure, 16,047 for notices and 5,569 for unresolved names.
+
+The first inventory run stopped on a missing graph input variable. The corrected run verified the pinned graph and counted 505 otherwise unheld pairs requiring package evidence before propagation. Of 14 pinned Batteries modules, ten passed preliminary notice checks, three require origin review and one triggered the active-command check. The package gaps for 476 pairs point only to those ten preliminary candidates. All 505 stay pending under the existing compiler-support scope. The package inventory completed after removing an unnecessary Arrow import and checking syntax-tree identity of the original notice rules.
+
+From 05:45:02 to 05:56:56 Zurich, 72 additions and zero losses gave 363 net pairs per elapsed hour. Since 02:25 the average to that reload was 1,618 per hour. Mathlib remains at 200 cached and 8,543 fresh files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. Of these, 347,873 remain outside the pilot. The gap to 350,000 is 344,284.
+
+The next 50 distinct Palomar project pins brought the sample to 184 across 128 repositories. None used either target Lean version. Formalpedia stays separate with 27,634 pending and no admissions. No reliable ETA. Legacy dispatch remains stopped. No training or release.
