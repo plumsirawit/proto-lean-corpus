@@ -13023,3 +13023,13 @@ The original 13 cohorts had 1,579 pairs directly affected by missing observed na
 Six families still needed notice evidence and two were held by quality controls. Global closure removed two more. Reusing sealed comparisons in eight isolated joins retained 25 of 26 families. The job took 94 seconds of Slurm time and 78 CPU seconds. A separate byte comparison confirmed all 5,018 previous rows unchanged, the 119 additions matched their provenance records, and all 38 recent exclusions stayed out.
 
 The pinned census remains 581,874 observations across 8,743 files. Direct coverage of the 404,448 clean pairs remains 101,149 tested and 303,299 unknown. No new draw. All applicable status terms still require live revalidation and expire by 18:00 Zurich today. No verified successor. Suspend affected use on expiry or earlier invalidation. No training, protected evaluation, transfers or release.
+
+### 26 December · 13:00 Zurich · 94 more private Tier A pairs
+
+The isolated reader reloaded 5,231 distinct pairs in 2,245 families. An independent comparison verified all 5,137 prior rows byte for byte, provenance for all 94 additions and continued exclusion of all 38 previously removed pairs. With zero losses over 677 seconds between builds, net growth was 500 pairs per elapsed hour. The gap to 350,000 is 344,769. This interval does not support a completion estimate.
+
+A 27-second whole-file check resolved 63 of 129 missing references using unique source spans, observed uses and declaration order. It added 78 dependency links for exclusion propagation. Uncertain or out-of-scope observations left 42 references unresolved, external or held families accounted for 23 and one lacked usable range evidence.
+
+These checks identified 148 candidates in 81 families. Six more families matched existing notice decisions. Quality checks held three families and global checks held 24. Five isolated joins against sealed comparisons retained 59 of 60 families. Reapplying family closure held four more, leaving 55 additions. The admission and readback job took 91 elapsed seconds and 76 CPU seconds. The next unresolved group includes 169 naming collisions. No name substitution or new screening draw.
+
+The census remains 581,874 raw observations across 8,743 pinned files. Of 404,448 clean pairs, 101,149 have direct screening coverage and 303,299 remain unknown. Live revalidation is required. Six terms expire at 18:00 Zurich today without a verified successor. Suspend affected use then or on earlier invalidation. No training, transfers or release.
