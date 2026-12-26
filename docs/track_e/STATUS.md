@@ -12803,3 +12803,13 @@ Of the 5,721 definition candidates in 1,542 families, 5,708 reached the screened
 From 06:58:10 to 07:05:54 the net rate was 3,740 eligible pairs per elapsed hour including queue time. This short interval includes work started before the first reload. Including the earlier correction, the net change since 06:35:28 was −1,206 pairs. Since 02:25 the average is 1,022 per hour. The gap is 345,216 and 348,805 staged Mathlib pairs remain outside the pilot including exclusions. There is no reliable completion estimate.
 
 Of 802 supplemental project revisions or subpaths across 609 repositories, one matched the primary toolchain, Mathlib and all eight dependency pins. Six Lean files were listed. Source review, overlap and rights remain pending with zero admissions. Formalpedia remains separate. Legacy dispatch stays stopped.
+
+### 26 December · 07:13:31 Zurich · 4,839 eligible pairs after reference review
+
+The isolated reader verified **4,839 distinct Tier A training pairs across 2,077 families**. All 4,784 previous rows survived byte for byte. All 1,688 precautionary exclusions remain held. No historical development or test origins entered the split. Use requires live checks and the receipts expire by 18:00 Zurich. Automated screening retains residual risk. Independent review remains due at freeze.
+
+Rechecking previously reviewed dependency references against the same compiled sources, denials and ancestry reduced overlapping notice holds from 4,223 to 3,804 in the definition cohort. Only 55 more pairs cleared every gate. From 07:05:54 through 07:13:31 the net increase was 433 pairs per elapsed hour. The average since 02:25 was 1,006 per hour. Mathlib coverage remains 8,743 files, 581,874 raw observations, 448,755 preliminary distinct pairs and 353,589 staged. Of those staged, 348,750 remain outside the pilot, including exclusions. The gap is 345,161 and no reliable completion estimate follows from this yield.
+
+The pinned signature parser matched all 230 assignment controls and all 282 structure controls. It recovered 300 and 384 additional declaration signatures respectively. Source and overlap checks left 578 distinct candidates pending further checks. No eligibility credit for these. No files were retraced.
+
+Supplemental metadata now covers 987 distinct project revisions or subpaths across 762 repositories. Two additional projects matched the primary Lean and Mathlib versions plus eight shared pins. They need one and two additional packages respectively. Both have additional license files. One also has a flagged path. Both remain held. Formalpedia remains separate. Legacy dispatch stays stopped. No training or release.
