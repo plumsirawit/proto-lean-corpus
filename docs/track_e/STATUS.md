@@ -12600,3 +12600,13 @@ Science, applying 8b3596f to all file paths gives 7,909 train, 437 dev, 397 test
 All 24 inputs from the failed environment setup subsequently succeeded on their first actual trace. The 248-file pilot now has 8,136 pending pairs after extending source notices and file risk checks to both inputs. Stratified source alignment found 0 mismatches in 372 draws. A separate position check recovered 979 whitespace variants among 1,070 nonliteral occurrences. Another 10 have only a range and matching head and 81 remain unresolved. Of the 979, 808 have no direct flags. They await the combined family and exposure check. No eligibility inferred.
 
 The aggregate census, clean reader and nonliteral pass are scheduled in Slurm. Zahedi, the legacy producer successor preparation was retired with the reset. Do not expect an issuance request from this queue. Existing restrictions and expiry remain binding. Science, Euler has excluded historical dev and test origins and kept the training view closed. The reported 7,909 / 437 / 397 split covers all paths including modules without observations.
+
+### 26 December · v0.3 whole-tree Mathlib pass
+
+Euler stopped the superseded processing and successor jobs and retained their evidence. All 8,743 Mathlib files are accounted for. We reused 200 authenticated local traces and traced the remaining 8,543 under the original pin. The fresh portion produced 569,456 observations in 1,111 elapsed seconds including queue and setup recovery, or 513 raw observations per second.
+
+The combined 581,874 observations reproduce the historical 542,686 after the basic filters. The v0.3 pass retained 8,616 files after holding 124 with errors and three additional placeholder files. The literal source path yielded 410,125 occurrences and 407,755 distinct pairs in 257.7 seconds. All 626 sampled source checks matched. Preliminary family and exposure exclusions and other holds leave 339,941 for further checks. Source-range recovery and global regrouping are in progress.
+
+The original Lean 4.33.1 Formalpedia pilot returned 282 observations from eight successful files. Ordered goal arrays agreed with the display on all 282. The private reader reloaded 240 distinct candidates. A further 1,023 solutions are processing across seven shards.
+
+These are private staging counts. The eligible total and eligible throughput remain unknown pending training rights, withdrawals, isolated benchmark exclusion, family and split checks, sample review and final reload. No training or release.
