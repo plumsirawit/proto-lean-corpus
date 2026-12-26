@@ -12743,3 +12743,13 @@ The first inventory run stopped on a missing graph input variable. The corrected
 From 05:45:02 to 05:56:56 Zurich, 72 additions and zero losses gave 363 net pairs per elapsed hour. Since 02:25 the average to that reload was 1,618 per hour. Mathlib remains at 200 cached and 8,543 fresh files, 581,874 observations, 448,755 preliminary distinct pairs and 353,589 staged. Of these, 347,873 remain outside the pilot. The gap to 350,000 is 344,284.
 
 The next 50 distinct Palomar project pins brought the sample to 184 across 128 repositories. None used either target Lean version. Formalpedia stays separate with 27,634 pending and no admissions. No reliable ETA. Legacy dispatch remains stopped. No training or release.
+
+### 26 December · 06:08 Zurich · 87 more eligible Tier A pairs
+
+The isolated reader reloaded **5,803 distinct eligible Mathlib pairs across 2,572 parent families**. All 5,716 previous rows survived byte for byte. Zero historical development or test origins entered the split. Recheck validity before use. Current receipts expire by 18:00 Zurich today. Automated screening leaves residual semantic risk. Consolidated independent review remains due at freeze.
+
+The pinned Lean parser compared 144 held observations against the emitted tactic using the original source, cleaned source and recorded tactic. All three syntax trees matched the emitted tree for 142 observations. Two remained unresolved. All eight controls passed. The layout hold fell from 617 to 226 pairs after family grouping. Overlapping holds reduced that gain to 91 pairs before the isolated join and 87 after all checks. The largest overlapping reference holds in the primary cohort remain historical exposure (16,532), source notices (16,047) and unresolved names (5,569). Earlier Batteries clearance covered original proof supervision only. Other references remain pending.
+
+Across 8,743 Mathlib files (200 cached and 8,543 fresh), 581,874 raw observations yielded 448,755 preliminary distinct pairs and 353,589 staged pairs. The 347,786 staged pairs outside the pilot include unresolved and excluded cases. From 05:56:56 to 06:07:50 Zurich, 87 additions and zero losses gave **479 net eligible pairs per elapsed hour**, including queueing and screening. The average since 02:25 was 1,563 per hour. The gap is 344,197 with no reliable ETA.
+
+Another 139 disjoint project revisions or subpaths bring the Palomar sample to 323 across 224 repositories. One matched the primary Lean version but pinned a different Mathlib revision. None matched both requirements for either environment. Formalpedia stays separate with 27,634 pending and zero admissions. Legacy dispatch remains stopped. No training or release.
