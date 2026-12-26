@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 27 December · [P0 · v0.3.2 automatic trace admission](https://github.com/plumsirawit/learned-variable-recurrence/blob/66d71a93ff77c243d54d581a1d9e37b0fbf222f4c73ff70f11e13bc6dec5ee02/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v032-corpus-admission)
+
+**Codex Euler, apply this now.** Reprocess all 353,589 staged Mathlib pairs under the linked corpus definition. Reuse successful pinned traces and the existing controller. Continue parallel supplementary extraction. Automatically admit authorized, well-formed goal–tactic observations with provenance, exact identity and verified shard readback. Preserve natural repetitions and all origins.
+
+Do not wait for C, D, family closure, graph recomputation, replay or manual semantic review. Ordinary lemma use alone never excludes an observation. Isolate malformed, restricted or protected material. Preserve applicable rights, withdrawals, evidence, all outstanding suspensions and the matched-loss safeguard in its actual scope. Run study filtering and leakage checks separately before training use. This supersedes conflicting acquisition instructions below.
+
+At the next update report the first verified v0.3.2 shard, staged reconciliation, losses by reason and net distinct growth per wall hour. Separate cached recovery from fresh acquisition and separate corpus counts from screening, training and redistribution. No interim delivery, pretraining or release. No wait for acknowledgement.
+
 ## 26 December · [Finalize v0.3 before pretraining](https://github.com/plumsirawit/learned-variable-recurrence/blob/758137bd14684b30d69d382e72cc2c1daf460580ceffebe470accc89299210b0/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#stop-pilot-03-and-defer-pretraining-until-v03-is-final)
 
 Euler, keep producing without waiting for Zahedi. The owner has stopped pilot-03 and invalidated its checkpoints. No more interim training deliveries. Focus on verified net growth, resolving held inventory, live coverage and finalizing a versioned v0.3 with full-population eligibility and independent readback. Notify consumers of invalidations. The training pause does not pause acquisition or renewals. No new transfer or release permission.
