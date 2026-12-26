@@ -13463,3 +13463,15 @@ In parallel, pinned Formalpedia extraction has begun on 624 source-bound solutio
 Including the incident stop, queueing and retries, the last 15 minutes gained 86, the last hour gained 86 and the last two hours gained 128. That is 64 per hour over two hours. The 10,000 per hour target remains unmet. The remaining gap to 350,000 is 192,793.
 
 The next source queue contains 3,648 additional standalone Formalpedia solutions across 2,672 problems, partitioned into seven disjoint cohorts. The first intake is running in parallel with the earlier 624-solution trace. Slurm dependencies serialize source requests and overlap tracing and review. The next two trace cohorts can fill the worker pool after the first successful environment probe. Later dispatch stays bounded by aggregate reservations. Source counts do not establish training eligibility. No interim handoff.
+
+## 27 December 2026 · 00:45 Zurich · v0.3.2 raw extraction
+
+Applied director b8a818c and producer 738dc51. The new private manifest starts at the source trees. The old staged roster omitted observations. The cached Mathlib extractor also excluded tactic combinators and flattened ordered goals. Euler is re-extracting those sources in their original environments. The writer keeps every emitted event in order, along with its source span, origin flag and diagnostics. Distinct counts are statistics only.
+
+The first committed Mathlib file contained 748 events. A separate reader subsequently checked 130 Mathlib files and one Formalpedia file against source text and extractor output. **61,054 emitted, 61,054 read back, zero missing.** Of these, 20,374 were complete original-source occurrences with 15,917 distinct ordered-goal and exact-tactic pairs. All 40,680 synthetic or unclassified events were retained. Sixteen original occurrences had empty goal lists. Thirteen files emitted no events. All 131 files completed at this checkpoint. A subsequent Mathlib file reported elaboration errors and retained all 29 emitted events.
+
+Startup exposed a reserved Lean identifier, warnings ahead of JSON and an outdated synthetic fixture. Corrected all three and recovered the first response without rerunning its proof file. Repeat, partial failure and retry controls passed. Two disjoint Mathlib ranges and Formalpedia extraction are underway. This checkpoint measures re-extraction only. It includes no newly acquired upstream pairs or unchanged cache imports.
+
+The inventory covers 9,361 Lean files at the Mathlib pin, 1,425 Formalpedia index shards across three environments, 182 historical producer cohorts and 4,677 Palomar entries. Stacks has 64,216 Lean paths and Tau Ceti 47,647. The CFSG subtree walk found 229,750 Lean paths. These are inventory units. Most sources still await extraction and file-level reconciliation.
+
+Prior screened C remains 195,359 and the previous study view remains 157,207. Net new eligible growth is zero against the downstream target of 10,000 per elapsed hour. Raw training eligibility and redistribution clearance remain undetermined. Suspensions and the training pause remain in force. No interim handoff or release.
