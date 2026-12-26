@@ -13033,3 +13033,16 @@ A 27-second whole-file check resolved 63 of 129 missing references using unique 
 These checks identified 148 candidates in 81 families. Six more families matched existing notice decisions. Quality checks held three families and global checks held 24. Five isolated joins against sealed comparisons retained 59 of 60 families. Reapplying family closure held four more, leaving 55 additions. The admission and readback job took 91 elapsed seconds and 76 CPU seconds. The next unresolved group includes 169 naming collisions. No name substitution or new screening draw.
 
 The census remains 581,874 raw observations across 8,743 pinned files. Of 404,448 clean pairs, 101,149 have direct screening coverage and 303,299 remain unknown. Live revalidation is required. Six terms expire at 18:00 Zurich today without a verified successor. Suspend affected use then or on earlier invalidation. No training, transfers or release.
+
+### 26 December · 13:22 Zurich · 244 additions after source and family checks
+
+The isolated reader reloaded **5,475 distinct private Tier A pairs across 2,341 families**. Independent byte comparisons verified all 5,231 earlier rows, the provenance of both additions and continued exclusion of all 38 previously removed pairs. The two builds added 238 and six pairs with zero losses in 1,255 elapsed seconds, about 700 net pairs per wall hour. The gap to 350,000 is 344,525. This rate does not establish a completion date.
+
+Of 169 apparent name collisions, 126 had an unqualified spelling in the compiled index and 43 a module-qualified spelling. Checking both spellings against the same module and including safe definition ranges alongside theorem ranges established 134 local origins. Eighteen had uncertain or out-of-scope uses, 14 lacked a unique observed owner and three had prior restrictions. Only two of the 134 had a direct compiled reference. The evidence establishes source attribution for whole-file observations, with no claim of proof equivalence. All original names remain intact.
+
+Those checks brought 234 candidate pairs in 111 families into review. Recomputing dependent holds added 23 exclusion links and allowed linked families to be checked together. Of 142 families reaching global checks, 97 survived. Four isolated joins using existing comparisons retained 95, including 22 linked families. A separate check of 138 unqualified references recovered one more family of six pairs. The two successful admission jobs took 95 and 81 seconds on Slurm.
+
+A separate count verified that all 359 pairs from two fully held original rosters remain outside the reader. Among 350 unresolved names, 20 have a unique same-file owner in the retained cohorts but lack dependency links. These could affect 131 pairs across 28 families before checks. No credit for this projection.
+
+
+The census remains 581,874 observations in 8,743 files. Direct screening covers 101,149 of 404,448 clean pairs with 303,299 unknown. No new draw. All six terms still require live checks and expire at 18:00 Zurich today. No verified successor. Suspend affected use at expiry or earlier invalidation. No training, transfers or release.
