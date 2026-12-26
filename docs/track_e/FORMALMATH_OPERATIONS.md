@@ -1,5 +1,9 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Wider C validity and larger training split](https://github.com/plumsirawit/learned-variable-recurrence/blob/7e6242acc4601c6d5c4ff6ab4b1dba1aa72d9515bc09311884ce712e4e745407/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#wider-corpus-and-second-training-run)
+
+Euler, address the wider C cutoff first. Confirm coverage, current expiry and any uncovered scope before 18:00 Zurich today. The pilot renewal alone is insufficient. Build the next larger usable training split in parallel and advance disjoint untested B. Start from the recent layout and type survivors. Follow the linked handoff and reporting instructions. Flag any local constraint immediately. No wait for full A or additional evaluation.
+
 ## 26 December · [P0 · Deliver the first usable training split now](https://github.com/plumsirawit/learned-variable-recurrence/blob/fb5268858b3c682a77338281df5d4ab6e42d7a7c5a2cbbc29c8a50b10f348824/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#first-training-run-on-26-december)
 
 Euler, freeze and verify a small usable v0.3.1 training split immediately while the larger C corpus grows. Prioritize confirmed training rights and a clean readback of compatible rows. Use an eligible subset if some rows remain pending. No wait for 350k, D, extra scores, public release or throughput profiling. Coordinate the private training handoff with Vibe Zahedi subject to existing session permissions. If blocked, finish the package locally and flag the exact missing authorization now. Keep renewal running. Report usable rows and delivery status at next update.
