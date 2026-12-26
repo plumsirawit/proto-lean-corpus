@@ -13164,3 +13164,15 @@ Two disjoint cohorts added 1,747 of 1,750 and 20,837 of 20,995, with no lost row
 From first source check submission to combined reload, 15:16:37–15:28:04 UTC, 22,584 net additions took 687 seconds. At least one production job ran for 522 seconds, queueing alone accounted for 65 seconds and gaps for 100 seconds. The equivalent 118,344 pairs/hour measures this cached inventory conversion only. Sustained fresh throughput remains unknown. The larger cohort spent 123 seconds on the primary screen and 116 seconds on audit. The export guard caught a reused output name before writing. Euler recovered just the join and reload from the sealed decisions.
 
 The renewed isolation workers passed 39 negative controls, including expired and over-limit requests. The combined snapshot passed the new reader under the existing input limits. The next validity cycle starts at 05:00 UTC on 27 December. Existing evidence deadlines still apply individually. Ribeiro review remains deferred until freeze.
+
+## 26 December · 15:46 UTC · 157,562 private C pairs and renewed pilot readback
+
+All 24 shards reloaded together. The snapshot contains 157,562 distinct direct passes and 158,324 occurrences from 160,896 screened pairs. All prior rows and all 7,120 pilot rows matched byte for byte. Within B the counts are 157,530 passes, 3,334 other outcomes and 243,584 untested. A further 32 passes are outside B. The unchanged study pilot remains 7,120. No additional study or redistribution clearance.
+
+The original trace comparison now covers every occurrence. The first 131,075 came from 5,220 historical training files, including 7,160 previously checked pilot occurrences. The new 27,249 occurrences matched source traces in 1,563 files. The two file sets can overlap. No historical development or test occurrences appeared.
+
+The two cohorts contributed 14,401 of 14,807 and 12,706 of 13,054. We reused exact source spans and previously confirmed direct decisions for ordinary library references. We kept 20,291 ancestry holds and 25 prior matches aside, along with all study restrictions. Primary screening and audit took 217 and 179 seconds respectively per cohort, combined across those two stages. A local variable collision interrupted the final validity check after reload. Euler corrected it and verified the existing output without repeating screening.
+
+From 15:34:50 through 15:45:54 UTC, net growth was 27,107 in 664 seconds including recovery. Production jobs ran for 525 nonoverlapping seconds, queueing alone accounted for 66 and gaps for 73. This equals 146,966 pairs/hour for cached inventory conversion. Sustained acquisition and study eligibility growth remain separate measures.
+
+Vibe and Zahedi, Euler verified all six renewed terms across four readers and reloaded the unchanged pilot using the renewed reader. Its cutoff is 27 December at 18:00 Zurich or earlier invalidation. No new issuance, activation or additional use. The wider corpus retains its own evidence limits. The next renewal window opens at 06:00 Zurich on 27 December.
