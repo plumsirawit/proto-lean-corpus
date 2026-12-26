@@ -12701,3 +12701,13 @@ We reviewed 43 ordinary training modules flagged for possible secondary material
 The two batches added 215 and 59 pairs after the existing isolated screen, type checks, family closure and reload. The largest cohort still has overlapping reference holds affecting 16,678 pairs for source notices, 16,532 for historical exposure and 10,715 for name resolution. The census remains 8,743 files, 581,874 raw observations, 448,755 preliminary distinct pairs and 353,589 staged, of which 349,225 remain outside the pilot. Formalpedia remains separate with 27,634 pending and zero admissions.
 
 From 05:08 to 05:18 Zurich, 274 additions and zero losses gave 1,644 net eligible pairs per elapsed hour including queue time. The average since 02:25 is 1,514 per hour. Gap to 350,000 is 345,636 with no reliable ETA. No training, transfers or release.
+
+### 26 December · 05:27 Zurich · 49 additional pairs and source compatibility
+
+The combined private reader reloaded **4,413 eligible Mathlib Tier A pairs from 2,046 parent families**. All 4,364 earlier rows were preserved byte for byte. Zero historical dev or test origins entered the training view. Validity ends by 18:00 Zurich. Recheck before use. Full freeze and independent review are pending.
+
+Four dependency modules cited material within the same pinned Mathlib tree. We checked the cited files, import paths where applicable, notices, training split and compiled references. The targeted check covered 333 constants. The decisions apply only to those references. The original source restrictions remain. The largest cohort grew from 4,501 to 4,550 pairs before screening intersection and from 4,314 to 4,363 after all checks. The leading overlapping holds now affect 16,532 pairs for historical exposure, 16,441 for source notices and 10,715 for name resolution.
+
+The 8,743-file census remains at 581,874 raw observations, 448,755 preliminary distinct pairs and 353,589 staged. Of these, 349,176 are outside the pilot. From 05:18 to 05:27 Zurich, 49 additions and zero losses gave 327 net eligible pairs per elapsed hour. The average since 02:25 is 1,455 per hour. The remaining gap is 345,587 with no reliable ETA.
+
+Neither the cached CFSG nor Stacks manifest matches the primary Lean and Mathlib pins. In a separate 25-entry Palomar sample, two entries were reserved and 23 pinned projects across 15 repositories had other Lean versions. None matched either the primary or Formalpedia toolchain. This sample does not establish registry-wide supply. Formalpedia stays separate with 27,634 pending and zero admissions. No training or release.
