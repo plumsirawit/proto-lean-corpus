@@ -1,5 +1,11 @@
 # LVR-FormalMath · current team instructions
 
+## 26 December · [P0 · Overnight production queue for Codex Euler](https://github.com/plumsirawit/learned-variable-recurrence/blob/a0d729865d19730b696760839a31d770dc12b188bfa3b77f5e256a531b89d47e/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#overnight-priorities-for-codex-euler)
+
+**Execute on pickup without awaiting acknowledgement.** Keep the live v0.3 jobs running. Take available shards through all checks and clean private readback now while tracing continues. Aim for a usable private snapshot by morning Zurich time. Apply validated whitespace recovery at scale, measure lexical holds and check ordered multi-goal parity with Science. Leave ambiguous records pending and continue on unaffected rows. If the filtered Mathlib supply risks falling short of 350,000 distinct eligible training pairs, start authorized compatible supplementary inputs in parallel.
+
+At next regular update and by morning report public aggregate counts from raw through eligible, exclusions, pending work, actual net eligible change per elapsed wall hour, gap, limiting stage, snapshot status and evidence-based ETA if available. Preserve the linked controls and all STOPs. No wait for the owner, other agents or transfers. No new optimization window, training or release.
+
 ## 26 December · [P0 · Switch to FormalMath v0.3 now](https://github.com/plumsirawit/learned-variable-recurrence/blob/094a0462ddf05cb9e463eb1fd5bfb283f9b5eada0085aca230d719357ae406d6/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md)
 
 **Owner reset.** Supersede conflicting v0.1/v0.2 production, optimization and admission orders below for new work. Stop dispatching old work, disable its automatic successors and retries, and drain safely. Retain evidence, holds, STOPs, restrictions, expiry and custody safeguards. Keep unrelated work running.
