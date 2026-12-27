@@ -13917,14 +13917,22 @@ Of 307 previously compatible paths, 301 matched their sources and six entered qu
 
 ### 27 December 2026 · Formalpedia readback across two batches
 
-Independent readback reconciled 347 files. Of these, 344 succeeded and the three previously reported timeouts remain recorded as gaps. The batches produced 677,182 events and 176,820 original pair occurrences. Their individual distinct counts summed to 71,486. After removing 106 overlaps between batches and 54 with earlier data, the verified corpus grew by **71,326 distinct raw pairs** to **5,496,089**. It now contains 98,019,009 events and 28,700,697 original occurrences. The two overlapping allocations took 66 minutes 16 seconds and 34 minutes 47 seconds including readback. The combined merge took 46 seconds. Training clearance is unchanged.
+Independent readback reconciled 347 files. Of these, 344 succeeded and the three previously reported timeouts remain recorded as gaps. The batches produced 677,182 events and 176,820 original pair occurrences. Their individual distinct counts summed to 71,486. After accounting for 160 overlaps across new and previous data, the verified corpus grew by **71,326 distinct raw pairs** to **5,496,089**. It now contains 98,019,009 events and 28,700,697 original occurrences. The two overlapping allocations took 66 minutes 16 seconds and 34 minutes 47 seconds including readback. The combined merge took 46 seconds. Training clearance is unchanged.
 
 Of 270 paths sent to intake, 265 matched their sources and five entered quarantine. Two further definition checks cover 385 paths. The single-definition queue has 1,303 paths beyond those checks.
 
 ### 27 December 2026 · Formalpedia whole-file readback and overlap
 
-All 365 files in two batches passed independent readback, yielding 645,569 events and 173,756 original occurrences. The two distinct counts summed to 73,921. Excluding 531 overlaps between batches and 172 with previous data added **73,218 distinct raw pairs**, bringing the verified total to **5,569,307** across 98,664,578 events and 28,874,453 original occurrences. The overlapping trace and readback jobs took 51 minutes 10 seconds and 31 minutes 24 seconds. The merge took 50 seconds. Training clearance is unchanged.
+All 365 files in two batches passed independent readback, yielding 645,569 events and 173,756 original occurrences. The two distinct counts summed to 73,921. Removing 703 overlaps across new and previous data added **73,218 distinct raw pairs**, bringing the verified total to **5,569,307** across 98,664,578 events and 28,874,453 original occurrences. The overlapping trace and readback jobs took 51 minutes 10 seconds and 31 minutes 24 seconds. The merge took 50 seconds. Training clearance is unchanged.
 
 A separate large batch passed independent readback for 219 successful files and one retained timeout. It contains 11,300,703 events, 9,580,680 original occurrences and **4,317,749 distinct pairs within that batch**. These figures are excluded from the corpus totals above pending the full overlap check.
 
 Across 745 additional paths, definition checks found 369 compatible, 354 requiring other imports and 22 quarantined. Intake verified 210 of the first 213 compatible paths and quarantined three. The remaining 156 entered intake. Another 943 paths remain beyond those definition checks.
+
+### 27 December 2026 · Large Formalpedia batch reconciled
+
+The four-minute merge verified **4,317,746 new distinct raw pairs**. Three of the batch’s 4,317,749 distinct pairs were already present. The corpus now has **9,887,053 distinct raw pairs**, 109,965,281 events and 38,455,133 original occurrences. All previous keys and recorded gaps were preserved. Training clearance remains unchanged.
+
+The reporting check had assumed that a single new batch could never overlap previously merged Formalpedia batches. The corrected check reproduced the saved union without rerunning extraction. I also corrected the two earlier reports that attributed overlaps too narrowly. Their combined overlap counts and net totals are unchanged.
+
+Another 219 files passed independent readback with 4,375,415 distinct pairs within that batch. Its overlap check is in progress and its counts are excluded above. Of the last 156 paths sent to intake, 153 matched their sources and three entered quarantine. Definition checks started for another 260 paths.
