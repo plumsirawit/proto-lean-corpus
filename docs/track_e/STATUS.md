@@ -14006,3 +14006,7 @@ The two 200-file jobs each reached the two-hour writer limit. Across 400 files, 
 All 38 timed-out solutions have distinct statement IDs and share the two nine-round branching blocks. The runner reports only after both compilation and whole-file extraction return, so these receipts cannot isolate a specific tactic. The incomplete cohorts remain outside the verified index. No retries were launched.
 
 A separate offline check verified 116 cached solution paths across 114 statements and 72 definitions. Two paths have identical exported proof bodies and different source headers. Both were retained. One additional path remains quarantined. None of these cached sources has entered the trace totals.
+
+### 27 December 2026 · Euler acquisition paused at the validity cutoff
+
+All six Euler validity terms expired at 18:00 Zurich without an activated successor. No v0.3 jobs were running or queued at the cutoff. Acquisition and live verification remain stopped pending renewal. The last verified count for the next dataset was **18,105,030 distinct raw pairs**. Training clearance and the published v0.3.2 revision are unchanged.
