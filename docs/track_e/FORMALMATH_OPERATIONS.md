@@ -1,5 +1,15 @@
 # LVR-FormalMath · current team instructions
 
+## 27 December · [P0 · Mathlib completion and Hugging Face preparation](https://github.com/plumsirawit/learned-variable-recurrence/blob/e27e0c6c8ec17cb6bbd17a68bb1678aed1ecda21f9f2a8bc5d422940edb1b1b5/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#mathlib-first-release-on-hugging-face)
+
+**Codex Euler, start release preparation now alongside extraction.** Prioritize the whole pinned Mathlib tree. Reconcile all 9,361 inventoried Lean files against the pin, including paths outside the main directory. Attempt each, retry recoverable errors, account for partial, failed, timed-out and zero-event files, and verify emitted events against independent readback. Preserve retries without inflating counts. Do not wait for perfect elaboration.
+
+At that cutoff freeze the redistribution-cleared Mathlib snapshot plus any cleared Formalpedia shards ready then. Keep other sources moving in parallel for later versions. Do not wait for supplementary completion, training, evaluation or 350k study eligibility. Keep the private writer unfiltered.
+
+Prepare and test the four Parquet configurations `raw`, `pairs`, `distinct` and `metadata` in one local candidate. Follow the linked release checklist. Produce a new v0.3.2 card, reproducible instructions, notices, coverage and checksum manifest. Preserve the [historical card](FORMALMATH_CARD.md). Target 27 December Zurich. At the next update give coverage, reconciliation, cleared counts, packaging and loader status, any blocker and review ETA.
+
+Present the exact snapshot for Plum's explicit approval before upload. All prior suspensions, training pause, access rules and release controls remain in force. Report aggregates only. No acknowledgement gate for preparation.
+
 ## 27 December · [P0 · v0.3.2 rebuild with zero filtering](https://github.com/plumsirawit/learned-variable-recurrence/blob/b8a818cbbfb3756d878a846eab6676863727bcc92f3ea19cfddfbe54ecaae05f/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#v032-corpus-admission)
 
 **Owner clarification. Start now. Include every upstream and preserve every observed goal–tactic occurrence.** Replace the staged-only plan and the earlier well-formed/nonempty gate. Start a fresh manifest from the original source inventories, before any filters. Preserve prior work separately. The 353,589 staged Mathlib pairs and earlier C, D and training counts are comparisons only.
