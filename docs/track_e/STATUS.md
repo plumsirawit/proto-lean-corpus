@@ -13664,3 +13664,17 @@ Across 3,638 such links, 15 contained the referenced proof body after whitespace
 The ordered provenance index reloaded 311,859 original occurrences in 4,039 historical training files and 23,510 families. Of the 249,712 full pairs, 12,139 contain multiple goals. The 1,200-character view leaves 249,503 distinct visible input–action combinations. The subset includes 1,602 previously checked samples spanning 180 strata.
 
 Separately, the next 1,100 Formalpedia files yielded 5,709,319 events and 1,607,398 original pair occurrences including repeats. Both independent readers verified every event. The last reconciled cumulative total remains 815,897 distinct raw pairs pending the next union. Formalpedia stays outside the study.
+
+### 27 December 2026 · Mathlib source overlap and private readback
+
+**244,907 full pairs remain in the private working subset, down 4,805. All remain held for review.** No new training admissions. Eligibility and the full-study threshold remain unverified.
+
+- The check reproduced all 27,306 known matches to earlier held outputs, including source offsets. None of the other 444,310 screened candidates matched those earlier records by exact goal list or visible goal context. Different goal states can still point to the same tactic in the source.
+- Euler set aside 5,920 working pairs as a precaution. In mutually exclusive groups, 1,016 shared an exact tactic span, 2,067 involved nested spans, 615 shared a declaration or family and 2,222 were downstream. These overlaps alone do not establish copying.
+- Checking 50 cross-file references to theorem arguments restored 1,115 working pairs where the earlier review concerned graph membership alone. Source ownership, training split, notices, declaration differences and body comparisons were checked. All earlier output restrictions, suspensions and independent holds still apply.
+
+A second traversal reproduced the family closure. The ordered provenance index reloaded 305,772 occurrences from 4,017 historical training files across 22,889 families. The subset has 11,869 multi-goal pairs and 244,698 distinct visible input–action combinations. It includes 1,580 previously checked samples across 180 strata.
+
+**What kept the other pairs from screening?** The first inventory check expected signatures even for families held before collection. The corrected check accounted for all 779,953 candidates exactly once. Of these, 444,310 reached screening, 181,057 had earlier review flags, 398 were linked to families under review and 154,188 lacked complete declaration coverage. Within that last group, existing declaration reviews account for 66,135 pairs, unsupported declaration kinds for 40,681 and unresolved Lean scopes for 35,449. Euler will prioritize these gaps by the number of affected pairs. Any recovered material still needs all applicable checks.
+
+Formalpedia remains separate. At an interim checkpoint the six active trace jobs had reloaded 6,910,001 events across 1,286 files, including 2,002,209 original pair occurrences with repeats. Independent reconciliation is pending. The last verified cumulative total remains 815,897 distinct raw pairs. Two further intakes were submitted with automatic dependencies.
