@@ -13784,3 +13784,9 @@ Separate Formalpedia inventory reached 3,774,614 distinct raw pairs from 17,168,
 Two more batches passed independent readback on all 1,100 files. All 5,772,704 emitted events reconciled, including 1,640,692 original pair occurrences with repetitions. The interval from first intake submission through both completed readbacks was 6,278 seconds including queues and gaps. The cumulative distinct count remains 3,774,614 through the last merged batch pending the next union. No training eligibility is inferred.
 
 One later intake stopped at its byte limit. Rechecking 543 saved records and fetching only the last seven sealed the full 550. A separate set of 2,088 disjoint paths using five pinned definitions passed the allocation checks. The first 220 are in intake with an isolated trace and independent reader queued behind them. Two download slots remain the limit. The published Mathlib revision and all private holds are unchanged.
+
+### 27 December 2026 · Formalpedia readback exceeds 20,000 files
+
+Independent readback now covers 20,377 files, 65,719,379 events and 19,627,315 original pair occurrences including repetitions. The latest 550 files contributed 2,881,760 events and 817,819 original occurrences. The next local trace started 29 seconds after the preceding allocation finished. Cumulative deduplication still covers 18,727 files and 3,774,614 distinct raw pairs. No new training clearance.
+
+Of 220 paths in the first batch using a shared definition, 211 matched the pinned source and nine remain quarantined. Isolated tracing started 12 seconds after intake completed. A separate download started only after the intake released its slot. Both download slots are occupied.
