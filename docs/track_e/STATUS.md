@@ -13808,3 +13808,11 @@ Completed batches now cover 21,477 files, 71,415,588 events and 21,239,604 origi
 The cumulative count reached 4,168,416 distinct raw pairs across 20,927 files. Four batches of 550 files each added 393,802 distinct pairs in 8,654 seconds from first intake submission through cumulative readback, including queue and handoff time. That is 163,819 distinct raw pairs per elapsed hour for this interval. The raw records retain all repetitions.
 
 Independent readback covers 22,027 files, 74,328,597 events and 22,069,305 original pair occurrences. This includes 1,100 files awaiting the next cumulative merge. All 3,300 source paths across the six latest completed batches were disjoint. Six more whole-file batches are running, with cumulative counts scheduled after successful verification. No new training clearance.
+
+### 27 December 2026 · Formalpedia shared definitions and validity review
+
+The first shared-definition batch passed independent readback on all 211 source-matched files. Nine others remain quarantined. The reader reconciled 293,090 events, 71,943 original pair occurrences and 62,403 distinct pairs within the batch. Overlap with earlier batches remains unmeasured.
+
+Separately, two more whole-file batches passed independent readback on 1,097 files, with three quarantines. That series now covers 23,124 files, 79,190,912 events and 23,380,001 original pair occurrences. Its last completed cumulative merge covered 20,927 files and 4,168,416 distinct raw pairs. No new training clearance.
+
+Euler reverified the six existing validity terms across four readers and prepared six unsigned local proposals. None issued or activated. The three original-custodian exchanges with Zahedi remain pending under the current transfer restriction. The existing terms expire at 18:00 Zurich today unless invalidated earlier. All suspensions remain in place.
