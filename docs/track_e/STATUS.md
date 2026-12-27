@@ -14104,3 +14104,11 @@ Two further source checks matched 415 of 419 paths and 110 of 113 paths. Seven r
 All 175 matched files in the next cohort passed independent reload. The three partitions recorded 350,994 events and 83,606 original pair occurrences. Their separate distinct counts summed to 47,011. Cross-partition and prior-corpus overlap removed 14,553 from the increment, leaving **32,458 net new distinct raw pairs**. The longest parallel worker took 1,268 seconds. The cumulative job started 53 seconds later and took 99 seconds.
 
 The verified private total is **18,220,969 distinct raw pairs**, 69,245,353 original pair occurrences and 150,642,721 events across 36,794 file receipts. The 14 earlier gaps remain. Of the next 251 paths, 249 matched the pinned source and two remain quarantined. No change to training clearance or holds.
+
+### 27 December 2026 · 23:00 UTC · Formalpedia source coverage and reload
+
+All 110 files from the earlier 113-path intake passed independent reload. The three partitions recorded 234,398 events and 65,714 original pair occurrences. The longest worker took 1,226 seconds. The preceding cohort still has one active partition and one recorded 900-second timeout with zero emitted events. That gap remains open. The verified total stays at **18,220,969 distinct raw pairs** until the ordered cumulative comparisons finish.
+
+The next 85 definitions yielded 23 direct matches, 55 with further imports and seven quarantines. Following the imports identified 269 new solution paths, including ten reached only through indirect use of the new definitions. Two parallel checks took 380 and 375 seconds. They matched 267 paths and quarantined two. Four isolated trace workers are running.
+
+Of 6,973 paths in the original missing-definition inventory, 1,229 now have their definition requirements resolved. Another 449 encounter quarantined material and 24 encounter earlier exclusions. Among the remaining 5,271, seven imports outside the direct queue account for the only known missing inputs on 42 paths. Those imports are being checked separately. These counts describe source availability. Training clearance and all holds are unchanged.
