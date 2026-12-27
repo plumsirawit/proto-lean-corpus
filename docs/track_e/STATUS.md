@@ -13880,3 +13880,9 @@ Of 394 further source paths, 393 passed intake checks and one remained quarantin
 All 220 files in the latest batch passed independent readback, adding 191,506 events and 51,339 original pair occurrences. Of 29,260 distinct pairs within this batch, 156 overlapped earlier batches. The verified union grew by **29,104** to **5,190,831 distinct raw pairs**, with 94,687,105 events and 27,852,310 original occurrences. The cumulative merge took 32 seconds. Training clearance is unchanged.
 
 Of 411 additional source paths, 410 passed intake and one remains quarantined. Of 600 further paths checked against their required definitions, 309 have compatible definitions, 266 need import resolution and 25 remain quarantined. Checks have started on another 540 paths. Nine whole-file trace jobs are active. Available memory limits additional concurrency.
+
+### 27 December 2026 · Formalpedia whole-file traces and remaining supply
+
+Independent readback verified all 217 files in the latest batch, covering 344,727 events and 90,525 original pair occurrences. Of 42,453 distinct pairs in the batch, 61 overlapped prior work. The verified union grew by **42,392** to **5,233,223 distinct raw pairs**, with 95,031,832 events and 27,942,835 original occurrences. Tracing and readback took 40 minutes 3 seconds in one allocation. The cumulative merge took another 31 seconds of execution. Training clearance is unchanged.
+
+Across the two definition checks covering 1,140 paths, 639 have compatible definitions, 458 need additional import resolution and 43 remain quarantined. Of the first 309 compatible paths, 305 passed source intake and four were quarantined. Intake is active on the other 330. A further 4,516 paths remain in this single-definition queue beyond those checks. Of these, 914 passed offline metadata checks only.
