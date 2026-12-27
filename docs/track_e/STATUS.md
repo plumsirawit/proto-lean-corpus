@@ -13732,3 +13732,9 @@ A separate review of 6,948 pairs found 171 with only qualifying nested reference
 The reader can now handle a limited class of local and scoped notation declarations when the notation is absent from the target. All 256 controls matched. All 54 recovered declarations aligned with source, yielding 903 candidates. Family reconciliation kept all 467,900 prior candidates and added 54 disjoint families. The resulting 468,803 candidates still require the sixth isolated audit and combined checks before any change to the held comparison.
 
 **Formalpedia** independently verified another 1,100 files, 7,122,496 events and 2,305,874 original pair occurrences including repeats. Cumulative deduplication for these files is pending. Six disjoint workers are tracing at the original pin. Two further intakes sealed 1,096 source-bound records and quarantined four. This inventory stays separate from the frozen Mathlib study.
+
+### 27 December 2026 · Sixth Mathlib audit and Formalpedia readback
+
+The sixth isolated check covered all 54 new families. Combined source checks aligned 569,341 occurrences for 468,803 candidates. All 3,575 samples matched across 206 strata. The sixth rights check remains blocked at submission. The last independently reloaded comparison remains at 253,551 held pairs with zero new training admissions.
+
+Three more Formalpedia batches independently reconciled 4,199,628 events in 1,645 files, including 1,306,262 original pair occurrences with repeats. Five records remain quarantined. Cumulative deduplication is pending. The next two intakes cover 1,100 paths, with another 7,940 indexed paths beyond them. This raw inventory remains separate from the frozen Mathlib revision.
