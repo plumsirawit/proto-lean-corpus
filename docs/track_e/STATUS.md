@@ -13802,3 +13802,9 @@ Two later batches had identical counts over their first 65 files each. All 130 s
 Independent readback reconciled all 2,837,204 events in another 550 files, including 800,832 original pair occurrences. Of 5,473 elapsed seconds, intake took 1,065, the gap between intake completion and trace submission took 566, Slurm queues took 20, and tracing plus verification took 3,822. The independent reader used 147 seconds within that last stage.
 
 Completed batches now cover 21,477 files, 71,415,588 events and 21,239,604 original occurrences with repetitions. An earlier batch is still running, so the last cumulative count remains 3,774,614 distinct raw pairs across 18,727 files. The next trace covers 542 files with eight quarantines preserved. No new training clearance.
+
+### 27 December 2026 · Formalpedia exceeds four million distinct raw pairs
+
+The cumulative count reached 4,168,416 distinct raw pairs across 20,927 files. Four batches of 550 files each added 393,802 distinct pairs in 8,654 seconds from first intake submission through cumulative readback, including queue and handoff time. That is 163,819 distinct raw pairs per elapsed hour for this interval. The raw records retain all repetitions.
+
+Independent readback covers 22,027 files, 74,328,597 events and 22,069,305 original pair occurrences. This includes 1,100 files awaiting the next cumulative merge. All 3,300 source paths across the six latest completed batches were disjoint. Six more whole-file batches are running, with cumulative counts scheduled after successful verification. No new training clearance.
