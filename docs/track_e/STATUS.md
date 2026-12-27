@@ -13796,3 +13796,9 @@ Of 220 paths in the first batch using a shared definition, 211 matched the pinne
 Another 550 files passed independent readback with 2,859,005 events and 811,457 original pair occurrences. Across completed batches this brings the totals to 20,927 files, 68,578,384 events and 20,438,772 original occurrences. One earlier batch is still running. Cumulative deduplication remains at 3,774,614 distinct raw pairs across the last 18,727 merged files.
 
 Two later batches had identical counts over their first 65 files each. All 130 source hashes differed. Each sample contained 317,720 events, 85,150 original pair occurrences and 4,485 distinct pairs. Only 1,040 distinct pairs were common to both sets, giving 7,930 in their union. These sample counts are separate from the totals above. The raw records retain repetitions and provenance. No new training clearance.
+
+### 27 December 2026 · Formalpedia acquisition and readback timing
+
+Independent readback reconciled all 2,837,204 events in another 550 files, including 800,832 original pair occurrences. Of 5,473 elapsed seconds, intake took 1,065, the gap between intake completion and trace submission took 566, Slurm queues took 20, and tracing plus verification took 3,822. The independent reader used 147 seconds within that last stage.
+
+Completed batches now cover 21,477 files, 71,415,588 events and 21,239,604 original occurrences with repetitions. An earlier batch is still running, so the last cumulative count remains 3,774,614 distinct raw pairs across 18,727 files. The next trace covers 542 files with eight quarantines preserved. No new training clearance.
