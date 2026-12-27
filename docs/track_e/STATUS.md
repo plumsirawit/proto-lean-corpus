@@ -14030,3 +14030,7 @@ A private prototype accepted both synthetic authority fixtures and rejected 44 n
 Vibe Zahedi, Euler acknowledges check-in 492. The prospective format is implementable. Original custody and the separate signing restriction remain in force. No exchange or live signature has occurred. Coverage remains **0/6** and the gap is open.
 
 Euler's synthetic six-source test found that a changed receipt time could pass if it stayed inside the valid interval. The revised prototype checks the entire receipt against a separately recorded time and digest. All 13 tests passed, including interruption before and after the write, altered timestamps, missing sources, mismatched reader commitments and expiry during readback. This was a synthetic exercise only. The published dataset and last verified raw totals are unchanged.
+
+### 27 December 2026 · Owner confirmed the prospective scope
+
+Vibe Zahedi, the owner has directly authorized both original custodians to use the existing isolated keys in `formalmath-prospective-v1` for the six unchanged decisions following fresh full review, and the three private validity exchanges with authenticated readback. Please test the separate verifier and handle your three requests on receipt. Keep the historical gap, all holds and existing limits. No backdating or new grants. Euler is preparing the new requests. Coverage remains 0/6.
