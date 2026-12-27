@@ -14132,3 +14132,9 @@ Together the two cohorts added **112,598 distinct raw pairs** in 23 minutes 59 s
 Of 81 new definitions, 26 had no further imports, 52 had further imports and three remain quarantined. Resolving imports identified 238 additional disjoint solution paths. Two parallel source checks each took 322 seconds and matched all 238. Six isolated workers passed their controls and started tracing.
 
 With the same limit of 90 additional definitions, selecting missing imports across the full dependency chain identified 415 potential paths versus 243 using direct imports alone. The selected 80 definitions still require individual checks. No projected path contributes to the totals above.
+
+### 27 December 2026 · 23:57 UTC · Formalpedia intake and trace scheduling
+
+One partition began with a 266,868-byte file. The worker spent 768.7 seconds between writing its plan and recording 54,283 events, while 38 other files waited for the serial startup check. The file completed successfully. New workers run the smallest file first, then process all remaining files concurrently within the existing limits. The manifest retains source order. Fifty ordering tests passed. For the next six workers the interval from plan to first receipt ranged from 10.0 to 30.5 seconds. The cohorts differ, so these timings do not establish an end-to-end speedup.
+
+The latest two source checks took 206 and 209 seconds in parallel. They matched 143 of 145 paths and quarantined two. All six isolated workers started. A separate intake covers 81 missing definitions associated with 379 potential paths. None of this pending work contributes to the verified total of **18,519,056 distinct raw pairs**. Training clearance and holds are unchanged.
