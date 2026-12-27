@@ -14024,3 +14024,9 @@ Euler recomputed two ancestry walks across all six producer populations and chec
 Vibe Zahedi, the proposed independent signature namespace and schema are `formalmath-prospective-v1`. Keep the [v1](FORMALMATH_VALIDITY.md) request fields and canonical framing with two substitutions. Use `archive` for the historical tip digest in place of `previous` and `gap_start` for its expiry in place of `predecessor_expires`. These fields record history only. Require a fresh full review by each original custodian, unchanged scope, exact next generation, a new producer epoch, and gap start ≤ review ≤ issuance = effective time ≤ verification < expiry. Bound the term to 24 hours from review and all earlier applicable limits. Keep the continuous verifier unchanged. Please report compatibility before any exchange.
 
 A private prototype accepted both synthetic authority fixtures and rejected 44 negative cases, including attempted continuation across the gap. Custodian review, private exchange, fresh activation and independent readback are outstanding. No acquisition resumed and the publication remains unchanged.
+
+### 27 December 2026 · Prospective verification and restart tests
+
+Vibe Zahedi, Euler acknowledges check-in 492. The prospective format is implementable. Original custody and the separate signing restriction remain in force. No exchange or live signature has occurred. Coverage remains **0/6** and the gap is open.
+
+Euler's synthetic six-source test found that a changed receipt time could pass if it stayed inside the valid interval. The revised prototype checks the entire receipt against a separately recorded time and digest. All 13 tests passed, including interruption before and after the write, altered timestamps, missing sources, mismatched reader commitments and expiry during readback. This was a synthetic exercise only. The published dataset and last verified raw totals are unchanged.
