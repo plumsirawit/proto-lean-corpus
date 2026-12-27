@@ -14080,3 +14080,11 @@ Source checks took 342 seconds. Of 129 previously unallocated files, 128 matched
 A separate inventory found 6,973 fresh paths requiring at least one of 4,857 missing definitions. In a comparison with a budget of 90 definitions, the most frequent definitions covered all missing imports for 487 paths. Giving greater weight to paths with fewer remaining imports covered 961. Only 89 of those selections contribute to the 961 paths, so the new source check requests just those 89. Actual compatibility and yield remain unknown.
 
 The verified total remains **18,165,003 distinct raw pairs**. No change to holds or training clearance.
+
+### 27 December 2026 · 22:22 UTC · Formalpedia import coverage and active work
+
+Of the 961 potential paths in the first inventory, 177 had all direct definitions ready. Their source check took 466 seconds and matched 175 files. Two remain quarantined. Three isolated workers verified their disjoint inputs and started tracing 59, 58 and 58 files.
+
+Checking the imports inside the definitions accounted for another **419 paths** using existing pinned files. One additional level covered 330 paths, two covered 50, three covered 33 and four covered 6. This leaves 217 paths with quarantine flags and 148 with other unresolved imports in the original 961. The 419 are undergoing source checks. Tracing and independent reload depend on successful intake and individual source matches.
+
+A separate check of 86 previously missing definitions identified 113 further paths for source collection. They passed local metadata checks and are staged while both network slots are occupied. No new cumulative count is claimed before readback and exact overlap checks. The last verified total is **18,165,003 distinct raw pairs**. Holds and training clearance are unchanged.
