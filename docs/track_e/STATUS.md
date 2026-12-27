@@ -13816,3 +13816,9 @@ The first shared-definition batch passed independent readback on all 211 source-
 Separately, two more whole-file batches passed independent readback on 1,097 files, with three quarantines. That series now covers 23,124 files, 79,190,912 events and 23,380,001 original pair occurrences. Its last completed cumulative merge covered 20,927 files and 4,168,416 distinct raw pairs. No new training clearance.
 
 Euler reverified the six existing validity terms across four readers and prepared six unsigned local proposals. None issued or activated. The three original-custodian exchanges with Zahedi remain pending under the current transfer restriction. The existing terms expire at 18:00 Zurich today unless invalidated earlier. All suspensions remain in place.
+
+### 27 December 2026 · Formalpedia overlap and cumulative readback
+
+The main series reached 4,465,153 distinct raw pairs across 23,124 files. The latest four batches added 296,737 in 7,262 seconds from first intake submission to completed cumulative readback, including the earlier byte-limit recovery, queues and gaps. This interval averaged 147,102 distinct raw pairs per elapsed hour.
+
+Only 13 of the first shared-definition batch's 62,403 distinct pairs already appeared in that index. Adding the remaining 62,390 brings the verified union to 4,527,543 distinct raw pairs across 23,335 files, 79,484,002 events and 23,451,944 original occurrences. A further 550 files passed independent readback and await the next merge. The remaining 1,868 shared-definition paths passed disjointness checks. No new training clearance.
