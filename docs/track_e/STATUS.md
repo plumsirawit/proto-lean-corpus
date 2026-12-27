@@ -13990,3 +13990,11 @@ Two ongoing cohorts have 400 distinct exported solution bodies. Of these, 381 sh
 All 189 files passed readback. Their 332,994 events contained 112,095 original occurrences and 10,114 distinct pairs. Nine pairs already appeared in the corpus. The comparison preserved every prior key and brought the verified total to **18,043,561 distinct raw pairs**, 149,254,104 events and 68,850,089 original occurrences across 36,186 file receipts. Comparison took 256 seconds and independent verification took 142 seconds, with 20 seconds of queueing and handoff. The 14 recorded gaps remain. Training clearance is unchanged.
 
 In two ongoing cohorts, the first four files in each reached the 900-second limit with no output. All eight contain two blocks that branch for up to nine rounds and invoke `decide +kernel` on subgoals. The same pattern occurs in 366 of the other 392 solutions. Early exits can limit branching. The logs measure whole files, so the time spent on individual tactics is unknown. These eight timeouts remain outside the verified totals. Existing workers continue without retries.
+
+### 27 December 2026 · Formalpedia adds 61,469 distinct raw pairs
+
+All 189 files passed readback. Their 540,014 events contained 172,587 original occurrences and 62,358 distinct pairs. After accounting for 889 overlaps, the verified total reached **18,105,030 distinct raw pairs**, 149,794,118 events and 69,022,676 original occurrences across 36,375 file receipts. The 14 previously recorded gaps remain. Training clearance is unchanged.
+
+Slurm started the comparison 21 seconds after trace completion and the independent reader four seconds after the comparison. The comparison took 176 seconds and verification took 137 seconds. Every prior key survived.
+
+Separately, the first seven files in each of two active cohorts timed out after 900 seconds with no output. All 14 use the same definition as 876 earlier successful files, but none matches an earlier successful statement in that group. The two repeated nine-round branching blocks occur in all 14 and none of the 876. Three earlier files also timed out without that two-block pattern. These observations cannot isolate tactic runtime. The new timeouts are excluded from the totals above.
