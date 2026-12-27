@@ -13842,3 +13842,11 @@ Four main batches and one shared-definition batch added 2,201 verified files, 1,
 The 33-file shared-definition batch finished before three larger batches. Its 8,418 distinct raw pairs included 50 already counted. The verified union grew by 8,368 to 4,535,911 distinct raw pairs across 23,368 files. The remaining readbacks await cumulative merges. No new training clearance.
 
 The final main inventory trace has started. All three remaining main merges have Slurm dependencies. Two larger shared-definition batches are running with seven workers configured per batch. Their first files run serially before the other workers start, so the throughput effect is still unknown.
+
+### 27 December 2026 · Formalpedia main inventory merged
+
+Three further whole-file batches passed independent readback on 1,340 files, 4,490,216 tactic events and 1,422,506 original pair occurrences. The main inventory and two completed shared-definition batches now cover 29,057 files, 93,067,650 events and 27,426,604 original occurrences. The exact union rose by 389,901 to **4,925,812 distinct raw pairs** as the merge caught up with earlier readbacks. Training clearance is unchanged.
+
+Two separate shared-definition jobs each stopped on a 900-second timeout with no output. Recovery preserved 273 successful receipts and both diagnostics. It resumed only the 138 untouched files. Both jobs are progressing. Their results remain outside the union pending independent readback.
+
+Of 1,519 additional solution paths, 890 have compatible definitions, 581 require further import resolution and 48 remain quarantined. Intake is running on two disjoint groups of 220. Two more groups of 220 and 230 are prepared.
