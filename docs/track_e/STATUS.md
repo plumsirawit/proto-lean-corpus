@@ -13858,3 +13858,11 @@ Independent readback of three batches confirmed 372 successful files and one tim
 One recovery finished and the other continued past a further timeout, retaining its diagnostic and writing subsequent successful receipts. A third interrupted batch preserved 25 successes and one timeout, then resumed on the 194 untouched files. Ongoing batches remain outside the totals.
 
 Of the next 440 paths, 439 passed source checks and one stayed quarantined. Whole-file tracing has begun on the 439. Intake is running on the remaining 450 paths.
+
+### 27 December 2026 · Formalpedia recovery and new source groups
+
+The recovered batch passed independent readback on 204 successful files. Two timeouts with no output remain recorded. It added 364,420 events and 86,883 original pair occurrences. Of 75,211 distinct pairs in the batch, 6,170 overlapped the existing corpus. The verified union grew by **69,041** to **5,085,555 distinct raw pairs**, with 93,868,054 events and 27,628,707 original occurrences. Training clearance is unchanged.
+
+In another interrupted job, 12 files finished in the 570 seconds between the first timeout receipt and job exit. Waiting for exit preserved all 29 successes and the timeout diagnostic. Recovery started on the 190 untouched files only.
+
+The last 450 intake paths yielded 447 source matches and three quarantines. Of 1,534 further paths checked against their required definitions, 1,018 have compatible definitions, 470 need additional import resolution and 46 remain quarantined. Intake has begun on 394 of the 1,018.
