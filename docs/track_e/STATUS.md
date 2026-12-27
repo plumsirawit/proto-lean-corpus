@@ -13978,3 +13978,9 @@ The recovery preserved 181 completed files and traced the 39 missing files once.
 Across 35,695 file receipts the verified totals are **17,989,482 distinct raw pairs**, 148,629,676 events and 68,663,588 original occurrences. The merge took 373 seconds. Slurm started independent verification on success and it took 130 seconds. Every prior key survived, and the 14 existing gaps remain. Training clearance is unchanged.
 
 A separate 188-file cohort passed readback with 11,134 distinct pairs before reconciliation. All 400 cached paths sharing six verified definitions matched their source pins and entered tracing. Both groups remain outside the totals above.
+
+### 27 December 2026 · Formalpedia comparison brings the corpus above 18 million raw pairs
+
+Two cohorts covering 302 files added **43,974 distinct raw pairs** after 413 overlaps. The comparison took 216 seconds and independent readback took 111 seconds. It preserved every previous key. Verified totals are **18,033,456 distinct raw pairs**, 148,921,110 events and 68,737,994 original occurrences across 35,997 file receipts. The verified index retains 14 gaps. Training clearance is unchanged.
+
+Two ongoing cohorts have 400 distinct exported solution bodies. Of these, 381 share a definition and contain 9,027 textual matches for `decide +kernel`. The first file in each cohort hit the 900-second limit with no output. The source count does not establish tactic runtime. These two gaps and all other in-flight results remain outside the verified totals. Existing workers continue under their original limits.
