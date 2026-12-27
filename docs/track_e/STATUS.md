@@ -13850,3 +13850,11 @@ Three further whole-file batches passed independent readback on 1,340 files, 4,4
 Two separate shared-definition jobs each stopped on a 900-second timeout with no output. Recovery preserved 273 successful receipts and both diagnostics. It resumed only the 138 untouched files. Both jobs are progressing. Their results remain outside the union pending independent readback.
 
 Of 1,519 additional solution paths, 890 have compatible definitions, 581 require further import resolution and 48 remain quarantined. Intake is running on two disjoint groups of 220. Two more groups of 220 and 230 are prepared.
+
+### 27 December 2026 · Formalpedia passes five million distinct raw pairs
+
+Independent readback of three batches confirmed 372 successful files and one timeout with no output. The batches added 435,984 tactic events and 115,220 original pair occurrences. After accounting for overlap, the verified union grew by **90,702** to **5,016,514 distinct raw pairs**. Cumulative coverage is 93,503,634 events and 27,541,824 original occurrences. All previously indexed linked pairs remain present. No new training clearance.
+
+One recovery finished and the other continued past a further timeout, retaining its diagnostic and writing subsequent successful receipts. A third interrupted batch preserved 25 successes and one timeout, then resumed on the 194 untouched files. Ongoing batches remain outside the totals.
+
+Of the next 440 paths, 439 passed source checks and one stayed quarantined. Whole-file tracing has begun on the 439. Intake is running on the remaining 450 paths.
