@@ -14112,3 +14112,11 @@ All 110 files from the earlier 113-path intake passed independent reload. The th
 The next 85 definitions yielded 23 direct matches, 55 with further imports and seven quarantines. Following the imports identified 269 new solution paths, including ten reached only through indirect use of the new definitions. Two parallel checks took 380 and 375 seconds. They matched 267 paths and quarantined two. Four isolated trace workers are running.
 
 Of 6,973 paths in the original missing-definition inventory, 1,229 now have their definition requirements resolved. Another 449 encounter quarantined material and 24 encounter earlier exclusions. Among the remaining 5,271, seven imports outside the direct queue account for the only known missing inputs on 42 paths. Those imports are being checked separately. These counts describe source availability. Training clearance and all holds are unchanged.
+
+### 27 December 2026 · 23:19 UTC · Formalpedia cumulative readback
+
+Three independent cumulative checks confirmed **185,489 net new distinct raw pairs**. The 415, 110 and 249 file cohorts added 87,974, 37,688 and 59,827 respectively after overlap checks. The checks took 149, 82 and 100 seconds. The cumulative count advanced from 18,220,969 to **18,406,458** in 32 minutes 56 seconds between confirmed totals. This interval includes work started earlier.
+
+The private archive now holds 152,605,105 events and 69,767,670 original pair occurrences across 37,568 file receipts. One file reached the 900-second limit with no emitted events, bringing the gap count to 15. No retry. Raw counts preserve diagnostics and do not establish training eligibility. All holds remain in force.
+
+Two parallel source checks took 349 and 342 seconds. They matched 243 of 246 additional paths to the pinned revision. Three remain quarantined. Six dependent workers cover these matches. The next intake targets 81 missing definitions. Pending work contributes nothing to the totals above.
