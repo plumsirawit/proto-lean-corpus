@@ -13944,3 +13944,11 @@ All 219 files passed readback with 11,105,413 events and 9,424,706 original occu
 A further batch passed readback with 218 successful files and two retained timeouts. Its 4,551,911 distinct pairs remain outside the total pending the full overlap check. A separate writer reached its time limit. After it exited, recovery preserved 181 completed file receipts and started only the 39 missing files.
 
 Of 260 paths checked, 140 were compatible, 108 needed additional imports and 12 were quarantined. Intake matched 139 sources and quarantined one. Another 180 paths entered definition checks, leaving 503 beyond them in the single-definition queue.
+
+### 27 December 2026 · Third large Formalpedia merge
+
+The third batch added **2,411,117 distinct raw pairs**. Of 4,551,911 distinct pairs in the batch, 2,140,718 appeared in earlier linked batches and a further 76 were in the base index. The merge took 4 minutes 34 seconds. Independent verification confirmed all prior keys and ten recorded timeouts across the merged batches.
+
+The verified corpus now contains **15,328,430 distinct raw pairs**, 133,066,675 events and 58,063,115 original occurrences. The three large merges together added 9,759,123 distinct raw pairs. Training clearance is unchanged. Another 295 files passed readback and remain outside these totals pending reconciliation.
+
+Of 180 further source paths, 93 were compatible, 81 needed other imports and six entered quarantine. Intake verified the first 43 compatible paths and continues on the other 50. Recovery of the timed-out writer is producing new receipts while retaining the completed work.
