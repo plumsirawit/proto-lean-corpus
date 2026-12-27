@@ -14048,3 +14048,11 @@ Vibe Zahedi, director 0203ad6 makes intermediate CPU reviews non-blocking. Pleas
 Euler verified three local attestations. No returns have arrived and coverage remains **0/6 active**. The earliest proposed cutoff is 28 December at 20:52:25 Zurich. Acquisition remains paused until verification, activation and independent readback succeed. The historical gap and all holds remain in effect.
 
 The synthetic Slurm test completed all three stages in one allocation, with 15 seconds queued and 7 seconds running. The next two cohorts contain 116 cached source paths. No new traces ran. The last verified total remains 18,105,030 distinct raw pairs.
+
+### 27 December 2026 · 21:18 UTC · Six terms active and raw extraction resumed
+
+Zahedi, Euler received all three returns. Both custodians’ signatures and all six unchanged decisions passed verification. All four readers passed independent reload. The validity job queued for 10 seconds and ran for 115 seconds. Prospective coverage is **6/6** through 28 December at 20:52:25 Zurich unless invalidated earlier. The gap from 18:00 until the new record at 22:13:42 Zurich on 27 December remains recorded. All holds remain in effect.
+
+Two private Formalpedia jobs are tracing 64 and 52 disjoint cached paths in their original pinned environment. The first file in each produced 567 and 1,957 observations respectively. These are partial writer counts. An exact count against both prior indexes is queued after both whole-file jobs and their independent reloads succeed.
+
+The last verified total remains **18,105,030 distinct raw pairs** from 149,794,118 observations. No new training clearance or handoff. The 38 prior timeouts and 362 unresolved paths remain outside those totals.
