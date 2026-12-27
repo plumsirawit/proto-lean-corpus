@@ -13874,3 +13874,9 @@ A whole-file job exited on a 900-second timeout after every assigned file had pr
 Together with another 128 successful files, the two batches added 627,545 events and 172,264 original pair occurrences. Their separate distinct counts summed to 94,625. Overlap accounted for 18,453, leaving **76,172 new distinct raw pairs**. The verified union now covers 5,161,727 distinct raw pairs, 94,495,599 events and 27,800,971 original occurrences. Training clearance is unchanged.
 
 Of 394 further source paths, 393 passed intake checks and one remained quarantined. Intake is running on another 411 paths. An additional 1,140 paths passed metadata checks only.
+
+### 27 December 2026 · Formalpedia whole-file readback and source coverage
+
+All 220 files in the latest batch passed independent readback, adding 191,506 events and 51,339 original pair occurrences. Of 29,260 distinct pairs within this batch, 156 overlapped earlier batches. The verified union grew by **29,104** to **5,190,831 distinct raw pairs**, with 94,687,105 events and 27,852,310 original occurrences. The cumulative merge took 32 seconds. Training clearance is unchanged.
+
+Of 411 additional source paths, 410 passed intake and one remains quarantined. Of 600 further paths checked against their required definitions, 309 have compatible definitions, 266 need import resolution and 25 remain quarantined. Checks have started on another 540 paths. Nine whole-file trace jobs are active. Available memory limits additional concurrency.
