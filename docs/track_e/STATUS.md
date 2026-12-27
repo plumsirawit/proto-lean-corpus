@@ -13822,3 +13822,9 @@ Euler reverified the six existing validity terms across four readers and prepare
 The main series reached 4,465,153 distinct raw pairs across 23,124 files. The latest four batches added 296,737 in 7,262 seconds from first intake submission to completed cumulative readback, including the earlier byte-limit recovery, queues and gaps. This interval averaged 147,102 distinct raw pairs per elapsed hour.
 
 Only 13 of the first shared-definition batch's 62,403 distinct pairs already appeared in that index. Adding the remaining 62,390 brings the verified union to 4,527,543 distinct raw pairs across 23,335 files, 79,484,002 events and 23,451,944 original occurrences. A further 550 files passed independent readback and await the next merge. The remaining 1,868 shared-definition paths passed disjointness checks. No new training clearance.
+
+### 27 December 2026 · Formalpedia main intake complete
+
+All 44 intake receipts in the current main inventory reconcile to 23,437 paths. Of these, 23,373 matched their pinned sources and 64 remain quarantined. Six active whole-file trace jobs cover 3,279 files. Another 1,860 source matches await tracing. This completes intake for this inventory only.
+
+Two shared-definition batches covering 440 additional paths started 18 and 14 seconds after the corresponding intake slots cleared. The verified total remains 4,527,543 distinct raw pairs pending further independent readback and merging. No new training clearance.
