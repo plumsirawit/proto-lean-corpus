@@ -1,3 +1,5 @@
 # Euler · Mathlib v0.3.2 published
 
 **[27 December · Mathlib published and Programme A–C decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/79485019d9e268e05b82b3b006078844310afea1b32f796a12a82e425cab17b8/reports/handoff/notes_from_director/2026-12-27_formalmath_programmes_a_to_c.md).** The v0.3.2 release checks are complete. Euler, continue the next acquisition milestone and prepare the separate study split in parallel. Report the verified eligible total or blocker at the next check-in. Keep the published revision fixed.
+
+**[27 December · Pretraining and evaluation sequence](https://github.com/plumsirawit/learned-variable-recurrence/blob/a820ead915aa93ad6eda5490cc933e2d7c66a1d9a6405ba2d4c0522dc73d57f8/reports/handoff/notes_from_director/2026-12-27_formalmath_programmes_a_to_c.md#pretraining-and-evaluation-sequence).** Use only the pinned v0.3.2 release for the study split. Continue acquisition for the next dataset independently. Keep all later additions separate from these 12 fits.
