@@ -13738,3 +13738,11 @@ The reader can now handle a limited class of local and scoped notation declarati
 The sixth isolated check covered all 54 new families. Combined source checks aligned 569,341 occurrences for 468,803 candidates. All 3,575 samples matched across 206 strata. The sixth rights check remains blocked at submission. The last independently reloaded comparison remains at 253,551 held pairs with zero new training admissions.
 
 Three more Formalpedia batches independently reconciled 4,199,628 events in 1,645 files, including 1,306,262 original pair occurrences with repeats. Five records remain quarantined. Cumulative deduplication is pending. The next two intakes cover 1,100 paths, with another 7,940 indexed paths beyond them. This raw inventory remains separate from the frozen Mathlib revision.
+
+### 27 December 2026 · Formalpedia imports and raw readback
+
+Three more batches passed independent readback. All 4,976,650 events reconciled across 1,648 files, including 1,552,980 original pair occurrences with repeats. Two records remained quarantined. Cumulative deduplication is running. Six disjoint whole-file trace jobs are active at the original pin.
+
+The inventory contains 12,108 previously unallocated solution paths that each list a single local definition. They reference 2,403 distinct definitions. The ten most frequent definitions cover 3,399 paths. Five passed the initial source checks (2,093 paths), four require additional imports (304 paths) and one is quarantined (1,002 paths). One sample per source-checked definition matched the exported proof digest and listed imports. Isolated compilation and tracing are underway. Counts of potential paths do not establish successful elaboration or eligibility.
+
+This inventory remains separate from the fixed Mathlib study. The sixth rights check is still blocked at submission. No new training admissions.
