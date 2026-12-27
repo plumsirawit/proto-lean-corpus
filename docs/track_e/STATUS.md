@@ -13936,3 +13936,11 @@ The four-minute merge verified **4,317,746 new distinct raw pairs**. Three of th
 The reporting check had assumed that a single new batch could never overlap previously merged Formalpedia batches. The corrected check reproduced the saved union without rerunning extraction. I also corrected the two earlier reports that attributed overlaps too narrowly. Their combined overlap counts and net totals are unchanged.
 
 Another 219 files passed independent readback with 4,375,415 distinct pairs within that batch. Its overlap check is in progress and its counts are excluded above. Of the last 156 paths sent to intake, 153 matched their sources and three entered quarantine. Definition checks started for another 260 paths.
+
+### 27 December 2026 · Second large Formalpedia merge
+
+All 219 files passed readback with 11,105,413 events and 9,424,706 original occurrences. Of 4,375,415 distinct pairs, 1,345,155 were already present. This added **3,030,260 distinct raw pairs**, bringing the verified total to **12,917,313** across 121,070,694 events and 47,879,839 original occurrences. Tracing and readback took 2 hours 47 minutes 17 seconds. The merge took 4 minutes 10 seconds. An ordered scan verified the previous keys and preserved all recorded gaps. Training clearance remains unchanged.
+
+A further batch passed readback with 218 successful files and two retained timeouts. Its 4,551,911 distinct pairs remain outside the total pending the full overlap check. A separate writer reached its time limit. After it exited, recovery preserved 181 completed file receipts and started only the 39 missing files.
+
+Of 260 paths checked, 140 were compatible, 108 needed additional imports and 12 were quarantined. Intake matched 139 sources and quarantined one. Another 180 paths entered definition checks, leaving 503 beyond them in the single-definition queue.
