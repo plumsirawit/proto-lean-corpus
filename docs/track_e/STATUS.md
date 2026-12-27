@@ -13720,3 +13720,15 @@ The first role check failed because a local variable hid the manifest reader. Th
 All 1,281 earlier pairs set aside are reachable from newly held fifth-cohort families. Shortest paths span one edge for 1,062 pairs, two for 198 and three for 21. None is reachable from a direct withdrawal or restriction. Historical overlap also reaches 27 of these pairs. All 204 pairs in the withdrawal closure remain held. The next check is whether the new links show derivation or ordinary lemma use. Reachability alone cannot settle this.
 
 **Formalpedia reached 2,170,394 distinct raw pairs in 12,136 files.** Independent readback reconciled 38,909,512 events and 11,446,124 original pair occurrences including repeats. The last 2,200 files added 986,219 distinct raw pairs in 1 hour 58 minutes 59 seconds from first intake submission through cumulative readback, about 497,300 per elapsed hour. Six disjoint trace workers remain active. This inventory stays separate from the frozen Mathlib study.
+
+### 27 December 2026 · Nested references and local notation
+
+The private Mathlib comparison reloaded **253,551 distinct held pairs**, up 14 with zero removals in 15 minutes 21 seconds between independent readbacks. New training admissions remain zero. The published revision is unchanged. The comparison covers 316,565 original occurrences, 24,070 families and 4,119 files. Independent readback checked 1,512 samples across 180 strata.
+
+Of 108 incoming links to the 90 families set aside previously, 81 contained only nested theorem references. These were the only incoming links at issue for 937 of the 1,281 pairs. Of those 937, 912 also had independent holds. None had only parents eligible for the existing narrow review, so all 1,281 remain set aside. Reference reachability alone does not prove derivation.
+
+A separate review of 6,948 pairs found 171 with only qualifying nested references. Rights and file separation narrowed this to 64 pairs across eight links. Seven links lacked enough text for the comparison. The remaining link passed the overlap checks and accounted for the 14 additions.
+
+The reader can now handle a limited class of local and scoped notation declarations when the notation is absent from the target. All 256 controls matched. All 54 recovered declarations aligned with source, yielding 903 candidates. Family reconciliation kept all 467,900 prior candidates and added 54 disjoint families. The resulting 468,803 candidates still require the sixth isolated audit and combined checks before any change to the held comparison.
+
+**Formalpedia** independently verified another 1,100 files, 7,122,496 events and 2,305,874 original pair occurrences including repeats. Cumulative deduplication for these files is pending. Six disjoint workers are tracing at the original pin. Two further intakes sealed 1,096 source-bound records and quarantined four. This inventory stays separate from the frozen Mathlib study.
