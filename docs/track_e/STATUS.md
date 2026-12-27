@@ -13964,3 +13964,9 @@ A further 119 files passed readback and remain outside these totals pending reco
 Across 490 files, the two merges added **147,424 distinct raw pairs**. The first added 61,523 after 86 overlaps. The second added 85,901 after 2,171 overlaps. The total is **15,625,716 distinct raw pairs**, 134,925,773 events and 58,551,716 original occurrences. Independent Slurm checks took 53 and 68 seconds and preserved all prior keys and ten timeouts. Training clearance is unchanged.
 
 The separate inventory of 500 cached index shards verified 41,787 previously unassigned solution paths with one listed definition. Of these, 39,339 reference one quarantined definition. The existing receipt does not distinguish the reason for that hold. It remains in force. Another 400 paths reference six previously matched definitions, and 2,048 need checks on 749 more definitions. These are source counts only and contribute no pairs to the totals above.
+
+### 27 December 2026 · Formalpedia additions bring the corpus past 16 million distinct raw pairs
+
+Two independently verified merges added **429,138 distinct raw pairs** across 1,523 file receipts. The first added 130,700 after 5,212 overlaps. The second added 298,438 after 15,624 overlaps. All prior keys survived. The corpus now contains **16,054,854 distinct raw pairs**, 137,448,490 events and 59,214,328 original occurrences. Four additional timeouts bring the recorded gaps to 14. Training clearance is unchanged.
+
+The first 180 new definition checks covered 1,354 cached paths. Of these, 682 matched, 557 need additional imports and 115 remain quarantined. Six previously verified definitions cover a separate 400 paths. Two new whole-file traces cover 302 matched files. Their results and another 42 files awaiting reconciliation are excluded from these totals.
