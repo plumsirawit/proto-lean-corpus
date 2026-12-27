@@ -13914,3 +13914,9 @@ Two further files in an ongoing trace batch reached the 900-second limit with no
 Independent readback passed for all 214 files in the next batch, with 391,068 events and 108,218 original pair occurrences. Of 40,319 distinct pairs, 68 already appeared in the corpus. The verified total grew by **40,251** to **5,424,763 distinct raw pairs** across 97,341,827 events and 28,523,877 original occurrences. Tracing and readback took 46 minutes 55 seconds in one allocation. The merge took 32 seconds. Training clearance is unchanged.
 
 Of 307 previously compatible paths, 301 matched their sources and six entered quarantine. Definition checks on 540 more paths found 270 compatible, 249 requiring other imports and 21 quarantined. Both compatible groups are in intake. The single-definition queue has 1,688 paths beyond these checks.
+
+### 27 December 2026 · Formalpedia readback across two batches
+
+Independent readback reconciled 347 files. Of these, 344 succeeded and the three previously reported timeouts remain recorded as gaps. The batches produced 677,182 events and 176,820 original pair occurrences. Their individual distinct counts summed to 71,486. After removing 106 overlaps between batches and 54 with earlier data, the verified corpus grew by **71,326 distinct raw pairs** to **5,496,089**. It now contains 98,019,009 events and 28,700,697 original occurrences. The two overlapping allocations took 66 minutes 16 seconds and 34 minutes 47 seconds including readback. The combined merge took 46 seconds. Training clearance is unchanged.
+
+Of 270 paths sent to intake, 265 matched their sources and five entered quarantine. Two further definition checks cover 385 paths. The single-definition queue has 1,303 paths beyond those checks.
