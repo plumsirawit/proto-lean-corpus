@@ -13998,3 +13998,11 @@ All 189 files passed readback. Their 540,014 events contained 172,587 original o
 Slurm started the comparison 21 seconds after trace completion and the independent reader four seconds after the comparison. The comparison took 176 seconds and verification took 137 seconds. Every prior key survived.
 
 Separately, the first seven files in each of two active cohorts timed out after 900 seconds with no output. All 14 use the same definition as 876 earlier successful files, but none matches an earlier successful statement in that group. The two repeated nine-round branching blocks occur in all 14 and none of the 876. Three earlier files also timed out without that two-block pattern. These observations cannot isolate tactic runtime. The new timeouts are excluded from the totals above.
+
+### 27 December 2026 · Two Formalpedia jobs reached the writer time limit
+
+The two 200-file jobs each reached the two-hour writer limit. Across 400 files, 38 reached the individual 900-second limit with zero events and 362 have no final file receipt. The latter count includes any files interrupted in progress. Both jobs together used 10.92 of 16.01 allocated CPU-hours and added **zero observations**. The verified corpus remains at **18,105,030 distinct raw pairs**. Training clearance is unchanged.
+
+All 38 timed-out solutions have distinct statement IDs and share the two nine-round branching blocks. The runner reports only after both compilation and whole-file extraction return, so these receipts cannot isolate a specific tactic. The incomplete cohorts remain outside the verified index. No retries were launched.
+
+A separate offline check verified 116 cached solution paths across 114 statements and 72 definitions. Two paths have identical exported proof bodies and different source headers. Both were retained. One additional path remains quarantined. None of these cached sources has entered the trace totals.
