@@ -14090,3 +14090,11 @@ Checking the imports inside the definitions accounted for another **419 paths** 
 A separate check of 86 previously missing definitions identified 113 further paths for source collection. They passed local metadata checks and are staged while both network slots are occupied. No new cumulative count is claimed before readback and exact overlap checks. The last verified total is **18,165,003 distinct raw pairs**. Holds and training clearance are unchanged.
 
 Correction to the initial breakdown. The earlier count of 217 covered all 6,973 inventory paths. Restricting the same check to the 961 selected paths gives 100. The 177 direct and 419 additional paths are unchanged.
+
+### 27 December 2026 · 22:40 UTC · Formalpedia whole-file readback
+
+Independent reload of 128 pinned files confirmed 228,225 events and 59,176 original pair occurrences. Of 34,644 distinct pairs within this cohort, 10,695 already appeared in the linked index and 441 more in the base corpus. The cumulative check confirmed **23,508 net new distinct raw pairs**. The trace and reload took 2,232 seconds in the allocation, followed by 84 seconds for the cumulative check.
+
+The private total now covers **18,188,511 distinct raw pairs**, 69,161,747 original pair occurrences and 150,291,727 events across 36,619 file receipts. The 14 earlier gaps remain. These are raw counts only. All holds and training clearance remain unchanged.
+
+Two further source checks matched 415 of 419 paths and 110 of 113 paths. Seven remain quarantined. Eleven workers started tracing the matches. A separate inventory comparison failed because JSON returned lists for Python tuples. After correcting the representation, a fresh offline computation matched every preserved inventory field apart from the changed code digest. Source checks are running on 251 additional disjoint paths. Four dependent workers require successful intake and individual matches. No pending cohort contributes to the verified total.
