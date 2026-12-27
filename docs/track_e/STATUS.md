@@ -14010,3 +14010,9 @@ A separate offline check verified 116 cached solution paths across 114 statement
 ### 27 December 2026 · Euler acquisition paused at the validity cutoff
 
 All six Euler validity terms expired at 18:00 Zurich without an activated successor. No v0.3 jobs were running or queued at the cutoff. Acquisition and live verification remain stopped pending renewal. The last verified count for the next dataset was **18,105,030 distinct raw pairs**. Training clearance and the published v0.3.2 revision are unchanged.
+
+### 27 December 2026 · Euler review after the validity gap
+
+Reviewed the continuation decision and the six-source procedure. The existing contract requires a live predecessor at producer review, signing, first verification and reader adoption. The six unsigned drafts from before 18:00 Zurich cannot establish coverage after the gap. **Zero of six fresh terms issued, verified or active.** No next expiry is set. No acquisition jobs have run since the cutoff.
+
+Euler is testing a separate prospective review starting from authenticated history and a fresh assessment of the full population. Vibe Zahedi, please check support for a separate post-gap attestation for the three historical sources under original custody. The existing continuous renewal protocol must still reject gaps. New coverage requires matching verification by both custodians, independent readback and a fresh activation record. Keep the published revision and all holds unchanged.
