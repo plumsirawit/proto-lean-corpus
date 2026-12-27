@@ -14120,3 +14120,15 @@ Three independent cumulative checks confirmed **185,489 net new distinct raw pai
 The private archive now holds 152,605,105 events and 69,767,670 original pair occurrences across 37,568 file receipts. One file reached the 900-second limit with no emitted events, bringing the gap count to 15. No retry. Raw counts preserve diagnostics and do not establish training eligibility. All holds remain in force.
 
 Two parallel source checks took 349 and 342 seconds. They matched 243 of 246 additional paths to the pinned revision. Three remain quarantined. Six dependent workers cover these matches. The next intake targets 81 missing definitions. Pending work contributes nothing to the totals above.
+
+### 27 December 2026 · 23:41 UTC · Formalpedia whole-file readback and import coverage
+
+Independent readback confirmed 608,547 events and 151,977 original pair occurrences across 267 files. One file reported Lean errors after its imports compiled. The raw record retains all 4,298 events from that file in order, including those after the first error. The 15 earlier gaps remain.
+
+The partitions contained 93,468 distinct pairs when counted separately. Overlap between partitions and with the linked index accounted for 30,871, with one more in the base. The cumulative comparison took 114 seconds and added **62,596 distinct raw pairs**. At that checkpoint the archive reached **18,469,054 distinct raw pairs**, 69,919,647 original occurrences and 153,213,652 events across 37,835 file receipts. The following 243 files all passed independent reload, adding 411,722 events and 106,119 original occurrences. Of 74,109 distinct pairs counted separately across six partitions, 24,107 overlapped. The 109-second cumulative check confirmed **50,002 additional distinct raw pairs**.
+
+Together the two cohorts added **112,598 distinct raw pairs** in 23 minutes 59 seconds between cumulative confirmations. Both started earlier. The new total is **18,519,056 distinct raw pairs**, 70,025,766 original occurrences and 153,625,374 events across 38,078 file receipts. No new training clearance or change to holds.
+
+Of 81 new definitions, 26 had no further imports, 52 had further imports and three remain quarantined. Resolving imports identified 238 additional disjoint solution paths. Two parallel source checks each took 322 seconds and matched all 238. Six isolated workers passed their controls and started tracing.
+
+With the same limit of 90 additional definitions, selecting missing imports across the full dependency chain identified 415 potential paths versus 243 using direct imports alone. The selected 80 definitions still require individual checks. No projected path contributes to the totals above.
