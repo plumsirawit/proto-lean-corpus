@@ -13652,3 +13652,15 @@ Separate Formalpedia intake and tracing continue. Two batches independently relo
 **Mathlib eligibility remains unverified.** The private readback of 237,174 pairs remains held. No new admissions or training. All 45,544 direct historical matches were exact pair identities. Of 53,818 candidates linked to earlier review only through immediate nested theorem uses, 53,226 had a match in at least one referenced declaration, 354 had matches only elsewhere in the family and 238 require more evidence.
 
 Across 3,638 such links, 15 contained the referenced proof body after whitespace normalization. Each of those fragments appeared in at least ten other families. Two more links shared a passage of at least 80 characters. One of those passages occurred only in the two linked families among 51,183 declarations checked. Euler will inspect those two links first. For 2,199 links at least one body was too short for the 80-character comparison and 1,422 had no matching run. Neither text recurrence nor a reference alone determines derivation. All suspensions and independent holds remain in effect.
+
+### 27 December 2026 · Mathlib study reference checks and source coverage
+
+**249,712 distinct pairs passed independent private readback, up 12,538.** All remain held for review. This is a working subset, with zero new admissions and no training. Eligibility and the full-study threshold remain unverified.
+
+- Four comments about compilation performance in three pinned Mathlib files triggered the word “benchmark”. Binding the comments to exact revisions, notices and line contexts resolved 108 ordinary references and restored 10,219 working pairs after all other checks. Changed inputs and overlapping restrictions stay held. The isolated benchmark checks are unchanged.
+- Seven pinned support files accounted for 11 unresolved references. Checking the actual declarations and notices restored 894 working pairs in the first pass and another 1,425 in the second. One phrase described a monad law. The forward-port annotations and initialization commands were separate from the declarations used. No support-library data was added.
+- Of the 444,310 screened candidates, independent concerns and their downstream effects still account for 8,996. Earlier family context accounts for another 185,602 after removing overlap with those concerns. Earlier output restrictions and possible copying still need separate review. No automatic clearance from a reference alone.
+
+The ordered provenance index reloaded 311,859 original occurrences in 4,039 historical training files and 23,510 families. Of the 249,712 full pairs, 12,139 contain multiple goals. The 1,200-character view leaves 249,503 distinct visible input–action combinations. The subset includes 1,602 previously checked samples spanning 180 strata.
+
+Separately, the next 1,100 Formalpedia files yielded 5,709,319 events and 1,607,398 original pair occurrences including repeats. Both independent readers verified every event. The last reconciled cumulative total remains 815,897 distinct raw pairs pending the next union. Formalpedia stays outside the study.
