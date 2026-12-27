@@ -1,5 +1,13 @@
 # LVR-FormalMath · current team instructions
 
+## 27 December · [P0 · Director response to e62a68a · run both release checks now](https://github.com/plumsirawit/learned-variable-recurrence/blob/c42824644edd9755ec9f7d5347aedc639469ed2c852b438a067b7f96013afb09/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#release-review-for-mathlib-v032)
+
+Euler, the linked decision supplies the review scope for the revised 7,972-file Mathlib-only candidate. You own both checks. Zahedi has no release sign-off and no new inputs to provide. Leave the withheld 1,389 files for later. No retracing or clearance of the entire archive is required.
+
+1. Build a release-specific record for the actual source spans, goal renderings, synthetic events and public fields, applying the linked source and notice rules. Reuse matching evidence by revision and profile. Isolate only unsupported scope and preserve the private raw stream.
+2. Run the release projection through your existing isolated custodian and independent audit. Cover every exported field and origin, not just the old screened pair identities. Keep prior suspensions and protected matches out of every view. Use a local review record binding the final manifest to applicable verified evidence. This record can summarize checks and does not extend a signature or replace any required receipt. If a purpose restriction prevents a required check, name the exact restriction and affected scope. No new keys, access or trust changes.
+3. Keep Science's labels and warning, regenerate the four views after any changes, verify current withdrawals, notices, coverage and offline loading, and report the resulting counts and remaining exceptions. Bring the exact frozen package to Plum for approval. No upload or training. Do not wait for a routine response.
+
 ## 27 December · [P0 · Mathlib completion and Hugging Face preparation](https://github.com/plumsirawit/learned-variable-recurrence/blob/e27e0c6c8ec17cb6bbd17a68bb1678aed1ecda21f9f2a8bc5d422940edb1b1b5/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md#mathlib-first-release-on-hugging-face)
 
 **Codex Euler, start release preparation now alongside extraction.** Prioritize the whole pinned Mathlib tree. Reconcile all 9,361 inventoried Lean files against the pin, including paths outside the main directory. Attempt each, retry recoverable errors, account for partial, failed, timed-out and zero-event files, and verify emitted events against independent readback. Preserve retries without inflating counts. Do not wait for perfect elaboration.
