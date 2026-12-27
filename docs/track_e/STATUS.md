@@ -13952,3 +13952,9 @@ The third batch added **2,411,117 distinct raw pairs**. Of 4,551,911 distinct pa
 The verified corpus now contains **15,328,430 distinct raw pairs**, 133,066,675 events and 58,063,115 original occurrences. The three large merges together added 9,759,123 distinct raw pairs. Training clearance is unchanged. Another 295 files passed readback and remain outside these totals pending reconciliation.
 
 Of 180 further source paths, 93 were compatible, 81 needed other imports and six entered quarantine. Intake verified the first 43 compatible paths and continues on the other 50. Recovery of the timed-out writer is producing new receipts while retaining the completed work.
+
+### 27 December 2026 · Formalpedia reconciliation across 583 files
+
+Two merges added **149,862 distinct raw pairs**. The first 295 files contributed 78,879 after 1,827 overlaps. The next 288 contributed 70,983 after 800 overlaps. The verified corpus contains **15,478,292 distinct raw pairs**, 134,098,572 events and 58,337,447 original occurrences. The independent comparison preserved all previous keys and ten recorded timeouts. Training clearance remains unchanged.
+
+A further 119 files passed readback and remain outside these totals pending reconciliation. Of the latest 180 paths checked, 94 were compatible, 81 needed other imports and five entered quarantine. Another 323 paths remain beyond those checks in the single-definition queue.
