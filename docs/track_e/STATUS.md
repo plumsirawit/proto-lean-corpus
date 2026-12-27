@@ -13834,3 +13834,11 @@ Two shared-definition batches covering 440 additional paths started 18 and 14 se
 Three additional batches passed independent readback on 1,631 files and 5,079,531 events. In one batch, 192 of 539 files returned no tactic events. All 192 had successful exits and matched their pinned sources. Each contained an assignment and none contained a standalone `by` token, consistent with term proofs. The raw record retains every empty result.
 
 Including the first shared-definition batch, verified coverage now spans 25,516 files, 87,254,585 events and 25,581,735 original pair occurrences. The latest completed union remains 4,527,543 distinct raw pairs on 23,335 files. Further merges are pending. Another 1,519 paths in 90 definition groups passed metadata checks only. No new training clearance.
+
+### 27 December 2026 · Formalpedia readback and exact overlap
+
+Four main batches and one shared-definition batch added 2,201 verified files, 1,322,849 events and 422,363 original pair occurrences. The cumulative readback now covers 27,717 files, 88,577,434 events and 26,004,098 original occurrences. All 618 zero-event files in the four main batches had successful exits and empty REPL tactic lists. Each pinned source contained an assignment and none had a standalone `by` token.
+
+The 33-file shared-definition batch finished before three larger batches. Its 8,418 distinct raw pairs included 50 already counted. The verified union grew by 8,368 to 4,535,911 distinct raw pairs across 23,368 files. The remaining readbacks await cumulative merges. No new training clearance.
+
+The final main inventory trace has started. All three remaining main merges have Slurm dependencies. Two larger shared-definition batches are running with seven workers configured per batch. Their first files run serially before the other workers start, so the throughput effect is still unknown.
