@@ -14062,3 +14062,13 @@ The last verified total remains **18,105,030 distinct raw pairs** from 149,794,1
 All 52 files in the smaller batch passed independent reload. The reader reconciled 114,877 observations, including 32,562 original goal–tactic occurrences and **26,566 distinct pairs within this batch**. Slurm queued the job for 12 seconds and ran it for 955 seconds, including reload. CPU use was 0.616 core-hours out of 1.061 allocated.
 
 The 64-file batch is still running. The combined count and an independent check against both earlier indexes now run automatically on successful completion. Overlap remains unknown. The verified corpus total stays at 18,105,030 distinct raw pairs. No training clearance changed.
+
+### 27 December 2026 · 21:44 UTC · Both Formalpedia batches passed independent verification
+
+All 116 files reloaded successfully. The two readers reconciled 269,384 observations and 79,895 original goal–tactic occurrences. Their distinct counts summed to 59,995. Combining the batches with the earlier linked index removed 19 overlaps, and the base index accounted for 3 more. A separate ordered comparison confirmed **59,973 new distinct raw pairs** and retention of all prior keys.
+
+The verified total is **18,165,003 distinct raw pairs** from 150,063,502 observations across 36,491 file receipts. The 14 existing gaps are unchanged. The separate 38 timeouts and 362 unresolved paths remain excluded. No training clearance changed.
+
+From submission of the cached trace jobs through the final check, 1,591 seconds elapsed. The critical path comprised 12 seconds in queue, 1,421 seconds tracing and reloading, 68 seconds between dependent jobs, 67 seconds combining indexes and 23 seconds verifying. The four jobs used 1.69 CPU hours. The interval excludes prior source collection.
+
+A separate offline inventory found 24,388 paths listing multiple definitions. Of these, 129 have prior source receipts for all listed definitions. Source and import checks are still required. No holds were lifted.
