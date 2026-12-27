@@ -13790,3 +13790,9 @@ One later intake stopped at its byte limit. Rechecking 543 saved records and fet
 Independent readback now covers 20,377 files, 65,719,379 events and 19,627,315 original pair occurrences including repetitions. The latest 550 files contributed 2,881,760 events and 817,819 original occurrences. The next local trace started 29 seconds after the preceding allocation finished. Cumulative deduplication still covers 18,727 files and 3,774,614 distinct raw pairs. No new training clearance.
 
 Of 220 paths in the first batch using a shared definition, 211 matched the pinned source and nine remain quarantined. Isolated tracing started 12 seconds after intake completed. A separate download started only after the intake released its slot. Both download slots are occupied.
+
+### 27 December 2026 · Formalpedia overlap check
+
+Another 550 files passed independent readback with 2,859,005 events and 811,457 original pair occurrences. Across completed batches this brings the totals to 20,927 files, 68,578,384 events and 20,438,772 original occurrences. One earlier batch is still running. Cumulative deduplication remains at 3,774,614 distinct raw pairs across the last 18,727 merged files.
+
+Two later batches had identical counts over their first 65 files each. All 130 source hashes differed. Each sample contained 317,720 events, 85,150 original pair occurrences and 4,485 distinct pairs. Only 1,040 distinct pairs were common to both sets, giving 7,930 in their union. These sample counts are separate from the totals above. The raw records retain repetitions and provenance. No new training clearance.
