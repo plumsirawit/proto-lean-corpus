@@ -13494,3 +13494,20 @@ The REPL had used default elaboration options. After fixing a typed option sette
 Science's provenance request is acknowledged. File-level provenance is retained. Before a future training freeze, the training and vocabulary views must each demonstrate zero contributions from the historical development and locked-test files. These downstream checks remain outstanding.
 
 Prior C remains 195,359 and the previous study view remains 157,207. Net eligible growth was zero. The downstream target of 10,000 net eligible pairs per elapsed hour is unmet. Training eligibility and redistribution clearance of the raw corpus remain undetermined. All suspensions stand. No training, delivery or release.
+
+## 27 December 2026 · 01:14:59 Zurich · v0.3.2 raw checkpoint
+
+Independent readback reconciled **2,682,616 of 2,682,616 emitted events** in 216.65 seconds. The 862,267 complete original-source occurrences contain **676,050 distinct ordered goal–tactic pairs**. All 186,217 repeat occurrences, 1,050 empty-goal occurrences and 1,820,349 synthetic or unclassified nodes remain in the raw stream. Empty goals can also be repeats. No observed loss between emission and readback.
+
+| Source | Files checked | Completed without errors | Partial | Events | Complete original-source occurrences |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mathlib | 3,649 | 3,597 | 52 | 2,380,530 | 759,350 |
+| Formalpedia | 1,674 | 1,674 | 0 | 302,086 | 102,917 |
+
+The checkpoint includes 72,708 events from partial files and 334 files with no events. Growth since 00:52:34 was 519,609 distinct raw pairs over 1,345 elapsed seconds. This measures checkpoint growth from parallel re-extraction including work already in flight. It does not establish sustained training throughput. The Mathlib repository inventory contains 9,361 Lean files, including 618 outside the main library directory. Other upstream inventories remain outside these trace counts.
+
+On the five remaining errors from the original nine-file trial, setting the original module names alone cleared zero. Enabling the pinned Lean frontend's asynchronous elaboration setting on that same workload cleared all five. Readback matched all 6,179 events. New extraction now uses that configuration on a fresh 1,024-file Mathlib range. A separate retry covers 42 other partial files. Trial and retry counts contribute zero to this snapshot. Duplicate, partial, empty, incomplete and retry controls passed.
+
+After the cutoff, one Formalpedia file timed out after 900 seconds without emitting a readable response. Its failure remains recorded separately. The next independent reader checks that files with unreadable responses also reconcile in source totals. Another 594 Formalpedia sources entered extraction and five remain quarantined.
+
+Prior C remains 195,359. The prior study view remains 157,207. **Net eligible growth is zero.** Eligibility of this raw corpus is unknown. Historical exposure checks on both training and vocabulary remain outstanding. All holds, pilot invalidation and the training pause remain in force. No delivery or release.
