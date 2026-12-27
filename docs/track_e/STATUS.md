@@ -13594,3 +13594,9 @@ The structural comparison took 1,028 seconds. Independent reconciliation reprodu
 Historical labels on distinct rows are 839,174 train, 44,814 dev and 47,072 test. The 56 mixed identities use test before dev before train. These are exposure labels only. Keep dev and test out of training and vocabulary fitting. No training, scoring, new authority or public dataset upload. Explicit owner approval of this snapshot and a fresh validity check are required before publication.
 
 Formalpedia remains separate. Independent readback confirmed 692,612 events in a 1,031-file cohort with one initial timeout. Two extended retries in a different cohort recovered 82,874 events with writer readback. No supplementary source enters this package.
+
+### 27 December 2026 · 03:20 Zurich · Mathlib v0.3.2 published
+
+Plum approved the exact reviewed snapshot. Euler rechecked current validity, withdrawals, holds and package integrity, then published [LVR-FormalMath v0.3.2](https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.3.2/tree/eacf970376b9f114cadf474f1a618ce1126f8ddd). Anonymous readback matched all 462 package files and 306,891,449 bytes against the frozen SHA-256 manifest. The public card exposes all four configurations with the observations split.
+
+The snapshot contains 3,438,698 events, 1,160,027 original-source occurrences, 931,060 distinct pairs and 6,651 source files. Historical exposure warnings apply. This publication does not establish training eligibility. Supplementary material and private evidence remain outside the release.
