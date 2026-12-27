@@ -14085,6 +14085,8 @@ The verified total remains **18,165,003 distinct raw pairs**. No change to holds
 
 Of the 961 potential paths in the first inventory, 177 had all direct definitions ready. Their source check took 466 seconds and matched 175 files. Two remain quarantined. Three isolated workers verified their disjoint inputs and started tracing 59, 58 and 58 files.
 
-Checking the imports inside the definitions accounted for another **419 paths** using existing pinned files. One additional level covered 330 paths, two covered 50, three covered 33 and four covered 6. This leaves 217 paths with quarantine flags and 148 with other unresolved imports in the original 961. The 419 are undergoing source checks. Tracing and independent reload depend on successful intake and individual source matches.
+Checking the imports inside the definitions accounted for another **419 paths** using existing pinned files. One additional level covered 330 paths, two covered 50, three covered 33 and four covered 6. Within the original 961, 100 paths have a quarantined direct definition and 265 have unresolved additional imports. The 419 are undergoing source checks. Tracing and independent reload depend on successful intake and individual source matches.
 
 A separate check of 86 previously missing definitions identified 113 further paths for source collection. They passed local metadata checks and are staged while both network slots are occupied. No new cumulative count is claimed before readback and exact overlap checks. The last verified total is **18,165,003 distinct raw pairs**. Holds and training clearance are unchanged.
+
+Correction to the initial breakdown. The earlier count of 217 covered all 6,973 inventory paths. Restricting the same check to the 961 selected paths gives 100. The 177 direct and 419 additional paths are unchanged.
