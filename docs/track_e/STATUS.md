@@ -14098,3 +14098,9 @@ Independent reload of 128 pinned files confirmed 228,225 events and 59,176 origi
 The private total now covers **18,188,511 distinct raw pairs**, 69,161,747 original pair occurrences and 150,291,727 events across 36,619 file receipts. The 14 earlier gaps remain. These are raw counts only. All holds and training clearance remain unchanged.
 
 Two further source checks matched 415 of 419 paths and 110 of 113 paths. Seven remain quarantined. Eleven workers started tracing the matches. A separate inventory comparison failed because JSON returned lists for Python tuples. After correcting the representation, a fresh offline computation matched every preserved inventory field apart from the changed code digest. Source checks are running on 251 additional disjoint paths. Four dependent workers require successful intake and individual matches. No pending cohort contributes to the verified total.
+
+### 27 December 2026 · 22:44 UTC · Formalpedia cumulative comparison
+
+All 175 matched files in the next cohort passed independent reload. The three partitions recorded 350,994 events and 83,606 original pair occurrences. Their separate distinct counts summed to 47,011. Cross-partition and prior-corpus overlap removed 14,553 from the increment, leaving **32,458 net new distinct raw pairs**. The longest parallel worker took 1,268 seconds. The cumulative job started 53 seconds later and took 99 seconds.
+
+The verified private total is **18,220,969 distinct raw pairs**, 69,245,353 original pair occurrences and 150,642,721 events across 36,794 file receipts. The 14 earlier gaps remain. Of the next 251 paths, 249 matched the pinned source and two remain quarantined. No change to training clearance or holds.
