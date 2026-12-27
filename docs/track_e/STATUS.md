@@ -14072,3 +14072,11 @@ The verified total is **18,165,003 distinct raw pairs** from 150,063,502 observa
 From submission of the cached trace jobs through the final check, 1,591 seconds elapsed. The critical path comprised 12 seconds in queue, 1,421 seconds tracing and reloading, 68 seconds between dependent jobs, 67 seconds combining indexes and 23 seconds verifying. The four jobs used 1.69 CPU hours. The interval excludes prior source collection.
 
 A separate offline inventory found 24,388 paths listing multiple definitions. Of these, 129 have prior source receipts for all listed definitions. Source and import checks are still required. No holds were lifted.
+
+### 27 December 2026 · 21:59 UTC · Formalpedia tracing now handles two definition imports
+
+Source checks took 342 seconds. Of 129 previously unallocated files, 128 matched the pinned sources and imports. One remains quarantined. The isolated worker compiled both required modules and traced the first whole file. All 3,682 observations matched the recorded output in order. The batch is running. Independent reload and then an exact comparison against both previous indexes are scheduled automatically on success.
+
+A separate inventory found 6,973 fresh paths requiring at least one of 4,857 missing definitions. In a comparison with a budget of 90 definitions, the most frequent definitions covered all missing imports for 487 paths. Giving greater weight to paths with fewer remaining imports covered 961. Only 89 of those selections contribute to the 961 paths, so the new source check requests just those 89. Actual compatibility and yield remain unknown.
+
+The verified total remains **18,165,003 distinct raw pairs**. No change to holds or training clearance.
