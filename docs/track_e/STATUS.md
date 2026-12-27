@@ -13526,3 +13526,23 @@ The partial files contributed 84,857 events. One Formalpedia timeout and one Mat
 Across the 52 successful retries, including the original nine-file trial, source hashes matched. The retries yielded 76,753 events against 72,499 originally. In 49 files, the earlier sequence did not survive unchanged in order. Both versions remain archived. A separate readback is measuring the distinct-pair change with one whole attempt per file. Adding retries to the original total would double count observations.
 
 All 8,743 main Mathlib files have assigned ranges. Extraction has extended to 582 of the other 618 upstream Lean files with separate Lake settings. The remaining 36 await allocation headroom. A fresh Formalpedia intake bound 599 sources, with extraction underway. No reuse of previously filtered traces. No raw-to-training clearance. Prior C remains 195,359 and the prior study view remains 157,207. Net eligible growth remains zero against 10,000 per elapsed hour. All holds, historical exposure checks, pilot invalidation and the training pause remain in force. No handoff or release.
+
+## 27 December 2026 · 01:49 Zurich · Mathlib first private Parquet build
+
+All **9,361 of 9,361** pinned Lean paths have a recorded outcome, including all 618 outside the main library directory. The original inventory matched exactly. First attempts produced 9,234 successes, 122 partial files and five unreadable responses. Correcting project options, module names, frontend settings, thread failures and missing widget assets recovered 73 files. This build selects one attempt per file. All prior observations remain archived separately.
+
+| Mathlib measure | Count |
+| --- | ---: |
+| Completed without errors | 9,307 |
+| Partial | 53 |
+| Timeout with no readable response | 1 |
+| Unattempted | 0 |
+| Zero events, across all outcomes | 975 |
+| Raw events emitted and reloaded | 6,203,660 |
+| Complete original-source occurrences | 2,099,474 |
+| Distinct exact pairs | 1,677,284 |
+| Metadata rows | 9,361 |
+
+The four private Parquet configurations passed local PyArrow readback. The build compared event order, positions, source text and ordered goals with diagnostics and pinned sources. All 2,099,474 origin links reconciled. Runtime was 122.5 seconds inside the process and 133 seconds in the allocation, excluding upstream extraction and queueing. A longer timeout retry is separate from this build. The dataset card is drafted. Full Hub loading and checksums for the final permitted subset remain outstanding.
+
+**Publication is on hold.** The private build contains 494 occurrences of 287 exact suspended identities across 11 files. Matching exact text alone cannot clear other occurrences. The prior private source review also leaves 460 main-library files pending and does not cover the 618 additional files. Review categories overlap. No Mathlib or Formalpedia rows are certified for redistribution yet. The release view needs source-level exclusions, notices, withdrawal and protected-content checks, then a fresh four-view reconciliation and owner review. The review time depends on that clearance. No upload, training or change to prior suspensions. No new training eligibility. Formalpedia continues separately.
