@@ -13698,3 +13698,13 @@ The fourth isolated audit completed for 1,204 families. The combined screening p
 The conservative comparison retained 237,529 pairs. Applying the established distinction between ordinary reference attribution and direct restrictions recovered 11,266 for the held comparison. Of 412,052 initial reference flags by pair, 31,990 still require review at that stage. All 83 direct withdrawal matches and their full closure of 204 remain held. The initial incremental check failed after 74 seconds because the reader handled only definitions. Its dependent reload was cancelled. The corrected check used the theorem reader first, matched all earlier overlapping classifications and resolved all 1,302 targets in a 75-second job.
 
 Separately, Formalpedia readback verified another 550 whole files with 2,874,747 events and 812,980 original pair occurrences. The next two mixed intakes preserved 1,096 source-bound records and kept four quarantined. The submission guard now verifies the full mixed roster and allows the disjoint successors to advance. Cumulative distinct growth awaits the next combined readback.
+
+### 27 December 2026 · Source review and a fifth Mathlib cohort
+
+**The private comparison now contains 249,058 distinct held pairs, up 263 in 11 elapsed minutes.** This includes 45 of the 3,516 previously set aside and 218 additional pairs. Net growth was 1,435 held pairs per elapsed hour over this short interval. New training admissions remain zero. A separate source check reconciled 310,918 occurrences in 4,072 files across 23,507 families, with 1,564 samples across 180 strata.
+
+Reusing the existing decisions for precisely matched references resolved 502 of 513 fresh flags. Of the 3,471 pairs still set aside, 17 fall outside the revised roster. Within it, 3,393 have paths to earlier independent holds and none has a path to a direct withdrawal. Reachability alone cannot establish derivation. The holds remain in force, including all 204 pairs in the withdrawal closure.
+
+The parser for structured instance declarations reproduced 256 controls and recovered 840 signatures. Source alignment linked 836, adding 8,023 candidates in 834 families. Family reconciliation retained all 459,877 earlier candidates, bringing coverage to 467,900 before the fifth isolated audit and combined source checks. The frozen Mathlib revision is unchanged.
+
+Separately, three more Formalpedia batches passed independent readback across 1,650 files, 10,536,724 events and 3,380,916 original pair occurrences including repeats. Cumulative deduplication is in progress. Six disjoint trace workers are active. The next two sealed intakes contain 1,098 source-bound records and two quarantined records. These raw counts are separate from the Mathlib comparison.
