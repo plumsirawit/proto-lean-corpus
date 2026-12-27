@@ -13866,3 +13866,11 @@ The recovered batch passed independent readback on 204 successful files. Two tim
 In another interrupted job, 12 files finished in the 570 seconds between the first timeout receipt and job exit. Waiting for exit preserved all 29 successes and the timeout diagnostic. Recovery started on the 190 untouched files only.
 
 The last 450 intake paths yielded 447 source matches and three quarantines. Of 1,534 further paths checked against their required definitions, 1,018 have compatible definitions, 470 need additional import resolution and 46 remain quarantined. Intake has begun on 394 of the 1,018.
+
+### 27 December 2026 · Formalpedia recovery from complete file receipts
+
+A whole-file job exited on a 900-second timeout after every assigned file had produced a receipt. Independent readback took 68 seconds and recovered 208 successful files without rerunning Lean. The timeout produced no output and remains recorded separately.
+
+Together with another 128 successful files, the two batches added 627,545 events and 172,264 original pair occurrences. Their separate distinct counts summed to 94,625. Overlap accounted for 18,453, leaving **76,172 new distinct raw pairs**. The verified union now covers 5,161,727 distinct raw pairs, 94,495,599 events and 27,800,971 original occurrences. Training clearance is unchanged.
+
+Of 394 further source paths, 393 passed intake checks and one remained quarantined. Intake is running on another 411 paths. An additional 1,140 paths passed metadata checks only.
