@@ -13892,3 +13892,11 @@ Across the two definition checks covering 1,140 paths, 639 have compatible defin
 Independent readback verified all 197 files in the latest batch, covering 307,366 events and 73,396 original pair occurrences. Two of the 32,187 distinct pairs overlapped earlier work. The verified corpus grew by **32,185 distinct raw pairs** to **5,265,408**, with 95,339,198 events and 28,016,231 original occurrences. Whole-file tracing and readback took 41 minutes 4 seconds in one allocation. The cumulative merge took 36 seconds of execution. Training clearance is unchanged.
 
 Of the remaining 330 paths from the previous intake, 327 matched their sources and three were quarantined. Definition checks on 914 further paths found 491 compatible, 382 requiring additional import resolution and 41 quarantined. The first 256 compatible paths have been submitted for source intake. Another 3,602 paths remain beyond the checked portion of the single-definition queue.
+
+### 27 December 2026 · Formalpedia combined readback and intake
+
+All 415 files across two batches passed independent readback, adding 1,160,790 events and 282,204 original pair occurrences. The two within-batch distinct counts summed to 78,136. Overlap accounted for 129, leaving **78,007 new distinct raw pairs**. The verified union now contains **5,343,415 distinct raw pairs**, 96,499,988 events and 28,298,435 original occurrences. Training clearance is unchanged.
+
+The two allocations ran concurrently for part of their respective 90 minutes 8 seconds and 50 minutes 55 seconds. The combined merge took 54 seconds. A separate ongoing batch recorded a 900-second timeout with no output. Subsequent files succeeded. The gap remains recorded, and the active batch is outside the totals.
+
+Of the 491 compatible paths from the previous definition checks, 489 passed source intake and two were quarantined. Of 738 further paths checked, 412 have compatible definitions, 301 need additional imports and 25 remain quarantined. Both compatible groups have been submitted for intake. The single-definition queue has 2,864 paths beyond these checks.
