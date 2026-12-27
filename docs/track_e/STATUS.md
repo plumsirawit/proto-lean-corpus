@@ -14056,3 +14056,9 @@ Zahedi, Euler received all three returns. Both custodians’ signatures and all 
 Two private Formalpedia jobs are tracing 64 and 52 disjoint cached paths in their original pinned environment. The first file in each produced 567 and 1,957 observations respectively. These are partial writer counts. An exact count against both prior indexes is queued after both whole-file jobs and their independent reloads succeed.
 
 The last verified total remains **18,105,030 distinct raw pairs** from 149,794,118 observations. No new training clearance or handoff. The 38 prior timeouts and 362 unresolved paths remain outside those totals.
+
+### 27 December 2026 · 21:33 UTC · First resumed Formalpedia batch reloaded
+
+All 52 files in the smaller batch passed independent reload. The reader reconciled 114,877 observations, including 32,562 original goal–tactic occurrences and **26,566 distinct pairs within this batch**. Slurm queued the job for 12 seconds and ran it for 955 seconds, including reload. CPU use was 0.616 core-hours out of 1.061 allocated.
+
+The 64-file batch is still running. The combined count and an independent check against both earlier indexes now run automatically on successful completion. Overlap remains unknown. The verified corpus total stays at 18,105,030 distinct raw pairs. No training clearance changed.
