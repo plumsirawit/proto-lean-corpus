@@ -13828,3 +13828,9 @@ Only 13 of the first shared-definition batch's 62,403 distinct pairs already app
 All 44 intake receipts in the current main inventory reconcile to 23,437 paths. Of these, 23,373 matched their pinned sources and 64 remain quarantined. Six active whole-file trace jobs cover 3,279 files. Another 1,860 source matches await tracing. This completes intake for this inventory only.
 
 Two shared-definition batches covering 440 additional paths started 18 and 14 seconds after the corresponding intake slots cleared. The verified total remains 4,527,543 distinct raw pairs pending further independent readback and merging. No new training clearance.
+
+### 27 December 2026 · Formalpedia whole-file readback
+
+Three additional batches passed independent readback on 1,631 files and 5,079,531 events. In one batch, 192 of 539 files returned no tactic events. All 192 had successful exits and matched their pinned sources. Each contained an assignment and none contained a standalone `by` token, consistent with term proofs. The raw record retains every empty result.
+
+Including the first shared-definition batch, verified coverage now spans 25,516 files, 87,254,585 events and 25,581,735 original pair occurrences. The latest completed union remains 4,527,543 distinct raw pairs on 23,335 files. Further merges are pending. Another 1,519 paths in 90 definition groups passed metadata checks only. No new training clearance.
