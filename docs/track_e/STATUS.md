@@ -13970,3 +13970,11 @@ The separate inventory of 500 cached index shards verified 41,787 previously una
 Two independently verified merges added **429,138 distinct raw pairs** across 1,523 file receipts. The first added 130,700 after 5,212 overlaps. The second added 298,438 after 15,624 overlaps. All prior keys survived. The corpus now contains **16,054,854 distinct raw pairs**, 137,448,490 events and 59,214,328 original occurrences. Four additional timeouts bring the recorded gaps to 14. Training clearance is unchanged.
 
 The first 180 new definition checks covered 1,354 cached paths. Of these, 682 matched, 557 need additional imports and 115 remain quarantined. Six previously verified definitions cover a separate 400 paths. Two new whole-file traces cover 302 matched files. Their results and another 42 files awaiting reconciliation are excluded from these totals.
+
+### 27 December 2026 · Formalpedia recovery adds 1,934,628 distinct raw pairs
+
+The recovery preserved 181 completed files and traced the 39 missing files once. All 220 passed independent readback. Together with a separate 42-file cohort, they contributed 11,181,186 events and 9,449,260 original occurrences. The two cohorts counted 4,281,717 distinct pairs separately. Removing 2,347,089 overlaps from the count gives **1,934,628 new distinct raw pairs**. The original occurrences remain intact.
+
+Across 35,695 file receipts the verified totals are **17,989,482 distinct raw pairs**, 148,629,676 events and 68,663,588 original occurrences. The merge took 373 seconds. Slurm started independent verification on success and it took 130 seconds. Every prior key survived, and the 14 existing gaps remain. Training clearance is unchanged.
+
+A separate 188-file cohort passed readback with 11,134 distinct pairs before reconciliation. All 400 cached paths sharing six verified definitions matched their source pins and entered tracing. Both groups remain outside the totals above.
