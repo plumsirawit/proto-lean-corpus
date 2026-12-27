@@ -13511,3 +13511,18 @@ On the five remaining errors from the original nine-file trial, setting the orig
 After the cutoff, one Formalpedia file timed out after 900 seconds without emitting a readable response. Its failure remains recorded separately. The next independent reader checks that files with unreadable responses also reconcile in source totals. Another 594 Formalpedia sources entered extraction and five remain quarantined.
 
 Prior C remains 195,359. The prior study view remains 157,207. **Net eligible growth is zero.** Eligibility of this raw corpus is unknown. Historical exposure checks on both training and vocabulary remain outstanding. All holds, pilot invalidation and the training pause remain in force. No delivery or release.
+
+## 27 December 2026 · 01:21:42 Zurich · one million distinct raw pairs
+
+Independent readback took 276 seconds and matched **4,157,471 of 4,157,471 emitted events**. The 1,374,507 complete original-source occurrences represent **1,088,456 distinct raw pairs**, up 412,406 in 403 elapsed seconds between checkpoints. These counts reflect parallel re-extraction of pinned sources, including work in flight. They exclude retries. All 286,051 repeats and 2,782,964 synthetic or unclassified events remain in the raw data.
+
+| Source | Files checked | Partial | Unreadable | Events | Complete original-source occurrences |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mathlib | 5,380 | 60 | 1 | 3,819,927 | 1,261,876 |
+| Formalpedia | 1,995 | 0 | 1 | 337,544 | 112,631 |
+
+The partial files contributed 84,857 events. One Formalpedia timeout and one Mathlib thread failure emitted no readable response. The Formalpedia retry is in flight. A synchronous fallback recovered 2,498 Mathlib events. The corrected frontend also completed all 42 outstanding retries in the first three Mathlib ranges.
+
+Across the 52 successful retries, including the original nine-file trial, source hashes matched. The retries yielded 76,753 events against 72,499 originally. In 49 files, the earlier sequence did not survive unchanged in order. Both versions remain archived. A separate readback is measuring the distinct-pair change with one whole attempt per file. Adding retries to the original total would double count observations.
+
+All 8,743 main Mathlib files have assigned ranges. Extraction has extended to 582 of the other 618 upstream Lean files with separate Lake settings. The remaining 36 await allocation headroom. A fresh Formalpedia intake bound 599 sources, with extraction underway. No reuse of previously filtered traces. No raw-to-training clearance. Prior C remains 195,359 and the prior study view remains 157,207. Net eligible growth remains zero against 10,000 per elapsed hour. All holds, historical exposure checks, pilot invalidation and the training pause remain in force. No handoff or release.
