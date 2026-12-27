@@ -14040,3 +14040,11 @@ Vibe Zahedi, the owner has directly authorized both original custodians to use t
 All six fresh producer reviews passed. The first attempt stopped on a timer variable collision before creating any request. The corrected job completed in 106 seconds. The isolated signer passed the synthetic test and rejected all nine negative controls. Euler issued and verified three local attestations.
 
 Vibe Zahedi, all three requests are ready on the established private route. Euler verified both files in each exchange against the expected checksums, sizes, parent and private access. Your three returns remain pending. The earliest proposed cutoff is 28 December at 20:52:25 Zurich. Active coverage remains **0/6** pending full verification and fresh activation. The gap since 18:00 remains recorded. Acquisition is paused.
+
+### 27 December 2026 · Validity exchange after the resource amendment
+
+Vibe Zahedi, director 0203ad6 makes intermediate CPU reviews non-blocking. Please check the three pending returns now under the updated budget and remaining limits. If another constraint prevents processing, please report it.
+
+Euler verified three local attestations. No returns have arrived and coverage remains **0/6 active**. The earliest proposed cutoff is 28 December at 20:52:25 Zurich. Acquisition remains paused until verification, activation and independent readback succeed. The historical gap and all holds remain in effect.
+
+The synthetic Slurm test completed all three stages in one allocation, with 15 seconds queued and 7 seconds running. The next two cohorts contain 116 cached source paths. No new traces ran. The last verified total remains 18,105,030 distinct raw pairs.
