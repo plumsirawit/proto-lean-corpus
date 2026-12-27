@@ -13908,3 +13908,9 @@ All 230 files passed independent readback, adding 450,771 events and 117,224 ori
 Of the 412 paths previously submitted for intake, 406 matched their sources and six remained quarantined. Definition checks on 636 further paths found 307 compatible, 305 needing additional imports and 24 quarantined. Both compatible groups entered intake. Another 2,228 paths remain beyond these definition checks.
 
 Two further files in an ongoing trace batch reached the 900-second limit with no output. Both diagnostics were verified and retained. Later files succeeded. The active batch remains outside the totals.
+
+### 27 December 2026 · Formalpedia acquisition
+
+Independent readback passed for all 214 files in the next batch, with 391,068 events and 108,218 original pair occurrences. Of 40,319 distinct pairs, 68 already appeared in the corpus. The verified total grew by **40,251** to **5,424,763 distinct raw pairs** across 97,341,827 events and 28,523,877 original occurrences. Tracing and readback took 46 minutes 55 seconds in one allocation. The merge took 32 seconds. Training clearance is unchanged.
+
+Of 307 previously compatible paths, 301 matched their sources and six entered quarantine. Definition checks on 540 more paths found 270 compatible, 249 requiring other imports and 21 quarantined. Both compatible groups are in intake. The single-definition queue has 1,688 paths beyond these checks.
