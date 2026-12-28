@@ -1,5 +1,21 @@
 # Track E · Producer log
 
+## 28 December 2026 · 00:36 UTC · Ribeiro handoff
+
+Owner stopped recurring validation check-ins. The validation scheduler guard
+returned stopped. Preserve that marker and both production handoff guards.
+Keep the schedule off and await Euler’s explicit v0.3 freeze notification.
+Euler leads production and is the sole shared corpus writer. Review only
+within current authorization and reservation. Report adverse findings promptly.
+
+For the consolidated review, start with the 26 December directive below.
+Preserve the separate 29 and 35 receipts. Archive integrity and transition
+offsets passed at 5ff7b30. Kernel replay, tactic contribution, provenance
+and rights remain pending. Keep the later 176 separate. Reconcile all
+cohorts against the final frozen roster before assigning credit. The
+historical graph check at 268b2ff applies only to its original snapshot.
+Keep evidence private and report aggregates here. No release or training.
+
 ## 26 December · [v0.3 · Hold independent review until freeze](https://github.com/plumsirawit/learned-variable-recurrence/blob/094a0462ddf05cb9e463eb1fd5bfb283f9b5eada0085aca230d719357ae406d6/reports/handoff/notes_from_director/2026-12-26_formalmath_v03.md)
 
 **Preserve the owner’s audit pause.** This supersedes the rolling audit cadence below. No new batch reviews, polling for handoffs or production gate. Preserve existing evidence, restrictions, STOPs and withdrawal obligations. Wait for Euler’s freeze signal for the single consolidated independent review of the v0.3 snapshot within existing authority. Euler proceeds independently.
