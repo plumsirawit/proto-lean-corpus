@@ -14246,3 +14246,7 @@ The v0.6 review order is competition-style sources first, textbook exercises sec
 Independent readback bound all 39,655 Formalpedia proof file receipts to 37,753 statement paths. The available exact identifiers matched zero recorded direct holds. The dependency inventory verified direct local imports for 10,842 linked receipts and recorded transitive graphs for 2,861 of them. Broader ancestry, withdrawal and dependency rights review remains open.
 
 The citation review identified 434 arXiv articles from explicit references. All three pilot records with exact cited editions report the arXiv distribution licence. Formalpedia's current recommendation for release, pair training and statement-only self-training remains withhold, pending origin and generated-trace rights and the authorized isolated contamination comparison.
+
+### 28 December 2026 · v0.5 local dependency attribution
+
+Euler verified source bytes for all 1,138 definitions in the recorded transitive dependency graphs. All 1,138 headers carried author and source information, and zero carried an explicit licence or notice field. The source-rights review carries those attributions forward. The locked toolchain and library notice inventory is running. Formalpedia remains withheld pending per-origin rights, indirect withdrawals and the authorized isolated contamination check.
