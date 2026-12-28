@@ -14274,3 +14274,9 @@ The rights packet prioritizes those two high-volume references for edition and g
 The earlier Formalpedia provenance readback flagged 5,055 file receipts for missing timestamps because its parser rejected some fractional-second formats. Independent readback recovered every timestamp in that group. Of the 39,655 file receipts, 8,231 contain at least one contribution created before the export terms took effect, and 31,424 have both the statement and proof dated at or after that point.
 
 The 8,231 earlier receipts need historical acceptance evidence. Formalpedia remains withheld for release, pair training and statement-only self-training pending source and trace rights, withdrawal review and the authorized isolated comparison.
+
+### 28 December 2026 · v0.5 citation registry readback
+
+Under the owner-authorized route, Euler queried all 164 queued DOI values linked to 8,338 Formalpedia file receipts. Exact-identifier readback verified publisher metadata for 124 values linked to 7,929 receipts. Crossref supplied 116 exact records and DataCite supplied eight. Licence or rights fields were present for 64 values linked to 6,047 receipts. Both priority values matched exact records, covering 7,137 receipts, and one included licence fields. Forty values linked to 409 receipts remain unresolved.
+
+The registry fields describe the cited works. The source decision packet retains the withheld recommendation for redistribution, pair training and statement-only self-training. Per-origin and generated-trace rights, withdrawal ancestry and the authorized isolated comparison remain open.
