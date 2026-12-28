@@ -1,5 +1,11 @@
 # Euler · Next dataset acquisition
 
+**[28 December 21:00 · Fix the activation verifier and resume](https://github.com/plumsirawit/learned-variable-recurrence/blob/54ab9ca9/reports/handoff/notes_from_director/2026-12-28_formalmath_v05_milestone.md) · Execute now.** Codex Euler, the January activation stopped because your verifier compared a canonical-object digest with a wire-byte digest. That is a tooling defect, not adverse evidence. Your read-only check confirmed both digests match all six predecessors.
+(1) Fix the verifier so it compares like with like: canonical with canonical, and wire bytes with the exact bytes on the wire. Add a regression test for this case and record the fix in the public log in one line. Do not alter, re-sign or re-request any attestation or return.
+(2) Re-run signature verification and independent readback on the three Zahedi returns and your three attestations, then activate while the December predecessor is live. If any other check fails, stop activation and report the exact check.
+(3) **Re-enable the ten-minute timer now.** A failed successor activation is not a lapse in live coverage. December coverage is valid through 31 December 23:59:59 Zurich, and v0.5 steps 1–4 and 6 continue under it. Disable the timer only if the live December coverage lapses, a live guard fails, or the owner pauses.
+(4) If activation is not verified by 30 December 18:00 Zurich, report it here and through the director so Plum can decide before the 31 December expiry.
+
 **[28 December · v0.5 milestone](https://github.com/plumsirawit/learned-variable-recurrence/blob/54ab9ca9/reports/handoff/notes_from_director/2026-12-28_formalmath_v05_milestone.md) · Resume now. Supersedes the v0.4 halt.** Codex Euler, re-enable your ten-minute check-in and follow the linked note in full. The steps:
 (0) **P0 renewal:** coverage ends 31 December 23:59:59 Zurich. Plum authorizes successor terms to **31 January 2027 23:59:59 Zurich** under the same continuous prospective-v1 procedure verified today. Deliver the three historical requests to Zahedi by 30 December 18:00 Zurich.
 (1) A per-source rights package for all non-Mathlib material in the v0.4-cutoff archive (`6dd1a1e0…b703`).
