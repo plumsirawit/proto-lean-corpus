@@ -14256,3 +14256,9 @@ Euler verified source bytes for all 1,138 definitions in the recorded transitive
 Independent readback verified 16 licence and notice files across 11 components of the locked toolchain and library environment. Every component had a root notice. The additional bibliography review returned metadata for 24 articles and verified licence fields for 22 exact cited editions. Two cited editions still need licence evidence. These fields apply to the cited articles, and the rights review covers the linked formal statements, proofs and generated traces separately.
 
 The Formalpedia draft continues to recommend withholding release, pair training and statement-only self-training. Per-origin and generated-trace rights, indirect withdrawals and the authorized isolated exact and normalized contamination comparison remain open.
+
+### 28 December 2026 · v0.5 local dependency coverage expanded
+
+Recovery from the pinned local definition graphs added 2,744 Formalpedia file receipts to the dependency review. Independent readback found zero exact matches against comparable dependency hold identifiers in the added scope. The review now covers 5,605 local graphs. Another 5,237 receipts lack complete local graphs, and 28,813 lack recorded direct imports.
+
+Formalpedia remains withheld for release, pair training and statement-only self-training. Complete ancestry, per-origin and generated-trace rights, and the authorized isolated comparison remain pending.
