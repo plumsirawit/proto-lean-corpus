@@ -14166,3 +14166,9 @@ Independent readback confirmed **95,019 additional distinct raw pairs** from 298
 The private archive now contains **18,700,437 distinct raw pairs**, 70,450,829 original occurrences and 155,298,429 events across 38,757 file receipts, with 18 gaps. Source checks, tracing and cumulative verification used 13.33 allocated CPU-hours. The interval from the first source job starting to confirmed readback was 42 minutes 21 seconds. Overlapping work placed the two cumulative confirmations 16 minutes 47 seconds apart. Training clearance and holds are unchanged.
 
 Both new source checks passed in 213 and 207 seconds. All 142 paths matched the pinned revision. Eight isolated workers cover these paths. Another intake is checking 83 previously unseen definitions associated with 213 potential paths. Pending cohorts are excluded from the totals.
+
+### 28 December 2026 · Formalpedia cumulative readback
+
+Between the 00:46 UTC report and the 12:16 UTC independent confirmation, three Formalpedia cohorts added **148,551 additional distinct raw pairs**. All 495 files completed successfully. The workers recorded 1,190,704 events and 307,020 original occurrences. This interval included the owner's system-change pause.
+
+The archive contains **18,848,988 distinct raw pairs**, 70,757,849 original occurrences and 156,489,133 events across 39,252 file receipts. The 18 earlier gaps are preserved. Acquisition continues under the existing holds and validity checks. These counts confer no training clearance.
