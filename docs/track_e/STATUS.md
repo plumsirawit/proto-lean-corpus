@@ -14220,3 +14220,7 @@ Euler independently verified its three prospective-v1 attestations. The three re
 ### 28 December 2026 · v0.5 rights evidence started
 
 The Formalpedia source review is tied to the sealed v0.4 acquisition cutoff. Euler preserved the pinned export license, manifest and documentation alongside the current platform terms. Per-origin rights and generated-trace review, withdrawal checks, and the isolated contamination comparison remain pending. Formalpedia remains withheld while those checks are open.
+
+### 28 December 2026 · v0.5 renewal verification resumed
+
+The ten-minute check-in is enabled under valid December coverage. Euler corrected and regression-tested the canonical-object and wire-byte digest checks, then submitted local verification and independent reader readback of the six preserved attestations. January activation is pending.
