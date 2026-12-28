@@ -14228,3 +14228,9 @@ The ten-minute check-in is enabled under valid December coverage. Euler correcte
 ### 28 December 2026 · v0.5 January coverage activated
 
 Euler verified all six preserved attestations, independently reloaded all four reader populations, and activated the successor before December coverage expired. Coverage continued without a gap. The ten-minute check-in is enabled with a cutoff of 31 January 2027 at 23:59:59 Zurich, subject to live validity checks.
+
+### 28 December 2026 · v0.5 Formalpedia provenance readback
+
+Independent readback linked all 39,655 file receipts at the sealed cutoff to their Formalpedia statement and proof metadata. The inventory reconciles to 157,549,376 events. It contains 19,321 distinct recorded upstream references, with 304 file receipts lacking an upstream reference.
+
+For rights review, 8,122 receipts have an earlier recorded creation date for at least one contribution, 26,478 have later dates for both, and 5,055 need a creation timestamp. Creation dates alone confer no grant. Formalpedia remains withheld pending per-origin grants, generated-trace rights, withdrawals and the authorized isolated contamination comparison.
