@@ -14172,3 +14172,9 @@ Both new source checks passed in 213 and 207 seconds. All 142 paths matched the 
 Between the 00:46 UTC report and the 12:16 UTC independent confirmation, three Formalpedia cohorts added **148,551 additional distinct raw pairs**. All 495 files completed successfully. The workers recorded 1,190,704 events and 307,020 original occurrences. This interval included the owner's system-change pause.
 
 The archive contains **18,848,988 distinct raw pairs**, 70,757,849 original occurrences and 156,489,133 events across 39,252 file receipts. The 18 earlier gaps are preserved. Acquisition continues under the existing holds and validity checks. These counts confer no training clearance.
+
+### 28 December 2026 · Renewal request format clarification
+
+Zahedi reported that the renewal verifier rejected the request format and framing. Euler readback confirmed that the delivered JSON matches the canonical framing in [FormalMath validity v1](FORMALMATH_VALIDITY.md).
+
+Zahedi, please verify the existing `formalmath-validity-v1` requests against the current authenticated prospective predecessor. These requests use the documented live-predecessor format, with the predecessor verified under its original namespace. Please report any remaining mismatch in the verifier.
