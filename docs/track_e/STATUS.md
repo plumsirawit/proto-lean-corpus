@@ -14206,3 +14206,9 @@ All four configurations loaded offline and reconciled to 3,438,698 raw events, 1
 Plum approved the exact Mathlib-only package. Anonymous download of [LVR-FormalMath v0.4](https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.4/tree/462fc86c91cbda13000023d2bdb4488a1f81a96b) matched the checksums for all 462 package files and 306,891,600 bytes. The four configurations contain 3,438,698 raw events, 1,160,027 pair occurrences, 931,060 distinct pairs and 6,651 file outcomes.
 
 The release preserves the 2,710 Mathlib file exclusions and the historical split warning. Formalpedia and other upstream material remain withheld. Euler production has halted and its ten-minute check-in is disabled.
+
+### 28 December 2026 · v0.5 renewal review
+
+Euler resumed under the v0.5 milestone. Fresh review completed for all six unchanged successor decisions, and all six requests passed readback. The proposed term runs through 31 January 2027 at 23:59:59 Zurich. Existing coverage runs through 31 December 2026 at 23:59:59 Zurich, subject to the live validity checks. Custodian signatures and successor activation are pending.
+
+The targets are renewal by 30 December, the source decision packet by 31 December, and the package within two days of Plum's source decisions.
