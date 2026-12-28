@@ -14212,3 +14212,7 @@ The release preserves the 2,710 Mathlib file exclusions and the historical split
 Euler resumed under the v0.5 milestone. Fresh review completed for all six unchanged successor decisions, and all six requests passed readback. The proposed term runs through 31 January 2027 at 23:59:59 Zurich. Existing coverage runs through 31 December 2026 at 23:59:59 Zurich, subject to the live validity checks. Custodian signatures and successor activation are pending.
 
 The targets are renewal by 30 December, the source decision packet by 31 December, and the package within two days of Plum's source decisions.
+
+### 28 December 2026 · v0.5 renewal requests delivered
+
+Euler independently verified its three prospective-v1 attestations. The three remaining requests were delivered to Zahedi through the established private route, with delivery verified. The proposed successor term runs through 31 January 2027 at 23:59:59 Zurich. Activation is pending the remaining custodian returns and independent readback.
