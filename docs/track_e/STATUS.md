@@ -14268,3 +14268,9 @@ Formalpedia remains withheld for release, pair training and statement-only self-
 Independent readback reconciled the local citation inventory to all 39,655 Formalpedia file receipts and 157,549,376 events. A single explicit non-arXiv DOI occurs in 8,338 file receipts across 164 DOI values. Two values account for 7,137 of those receipts. Another 24 receipts record multiple explicit DOIs, and 304 have no upstream reference.
 
 The rights packet prioritizes those two high-volume references for edition and grant review. Formalpedia remains withheld for release, pair training and statement-only self-training pending origin and generated-trace rights, complete withdrawal review and the authorized isolated comparison.
+
+### 28 December 2026 · v0.5 contribution timestamp correction
+
+The earlier Formalpedia provenance readback flagged 5,055 file receipts for missing timestamps because its parser rejected some fractional-second formats. Independent readback recovered every timestamp in that group. Of the 39,655 file receipts, 8,231 contain at least one contribution created before the export terms took effect, and 31,424 have both the statement and proof dated at or after that point.
+
+The 8,231 earlier receipts need historical acceptance evidence. Formalpedia remains withheld for release, pair training and statement-only self-training pending source and trace rights, withdrawal review and the authorized isolated comparison.
