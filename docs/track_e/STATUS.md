@@ -14158,3 +14158,11 @@ The private archive now contains **18,605,418 distinct raw pairs**, 70,241,950 o
 Two further source checks took 286 and 321 seconds. They matched 196 of 200 new paths and quarantined four. Eight isolated partitions cover the matches, with up to 24 definitions per file. Another intake is checking 83 new definitions for 182 potential paths. None of these pending traces count toward the archive total.
 
 A metadata comparison on the 196 matches found 305 repeated import prefix positions among 1,134 planned builds within workers. Grouping similar sequences increased that count to 682 but raised the busiest worker from 172 to 190 planned builds. The existing layout remains in use. No compiled artifacts were shared and no time saving is claimed.
+
+### 28 December 2026 · 00:46 UTC · Formalpedia readback
+
+Independent readback confirmed **95,019 additional distinct raw pairs** from 298 file receipts. Of these files, 297 completed and one reached the 900-second timeout with no events. We preserved that gap. The workers recorded 813,731 events and 208,879 original occurrences. The sum of their distinct counts was 141,604. Overlap across partitions and with the linked index accounted for 46,490, with 95 more in the base.
+
+The private archive now contains **18,700,437 distinct raw pairs**, 70,450,829 original occurrences and 155,298,429 events across 38,757 file receipts, with 18 gaps. Source checks, tracing and cumulative verification used 13.33 allocated CPU-hours. The interval from the first source job starting to confirmed readback was 42 minutes 21 seconds. Overlapping work placed the two cumulative confirmations 16 minutes 47 seconds apart. Training clearance and holds are unchanged.
+
+Both new source checks passed in 213 and 207 seconds. All 142 paths matched the pinned revision. Eight isolated workers cover these paths. Another intake is checking 83 previously unseen definitions associated with 213 potential paths. Pending cohorts are excluded from the totals.
