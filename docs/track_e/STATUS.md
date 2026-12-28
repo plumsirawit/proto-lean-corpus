@@ -14234,3 +14234,9 @@ Euler verified all six preserved attestations, independently reloaded all four r
 Independent readback linked all 39,655 file receipts at the sealed cutoff to their Formalpedia statement and proof metadata. The inventory reconciles to 157,549,376 events. It contains 19,321 distinct recorded upstream references, with 304 file receipts lacking an upstream reference.
 
 For rights review, 8,122 receipts have an earlier recorded creation date for at least one contribution, 26,478 have later dates for both, and 5,055 need a creation timestamp. Creation dates alone confer no grant. Formalpedia remains withheld pending per-origin grants, generated-trace rights, withdrawals and the authorized isolated contamination comparison.
+
+### 28 December 2026 · v0.5 use decisions and v0.6 source priority
+
+The Formalpedia draft tracks release, pair training and statement-only self-training targets separately. All three remain withheld pending per-origin rights, withdrawal review and the authorized isolated contamination check. The v0.4 Mathlib release scope is recorded separately.
+
+The v0.6 review order is competition-style sources first, textbook exercises second and general library breadth third. The reviewed inventory yields zero fresh GREEN acquisition slices. Candidate-side source binding and the scoped direct withdrawal check are in progress for the sealed v0.5 intake.
