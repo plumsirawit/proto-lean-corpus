@@ -14294,3 +14294,9 @@ Five public sources reviewed in order of fit to competition-style statements and
 | 5 | [Mathematics in Lean, Apache-2.0](https://github.com/leanprover-community/mathematics_in_lean/blob/cff01285931648054c4fe6817baed0ccd45c0372/LICENSE) | GREEN candidate at repository scope. Exact authored exercise and solution lineage and notice review remain open. | Lower expected contest overlap. Mathlib and protected-panel overlap unmeasured. |
 
 Risk ratings are based on published source lineage. A proposed slice must pass the isolated exact and normalized checks against miniF2F Valid and Test, PutnamBench and other applicable protected panels before admission. This stage was a public metadata review.
+
+### 29 December 2026 · Revised v0.5 licence decision and custody preflight
+
+Under the owner's declared-licence policy, Formalpedia is rated permissive for redistribution, pair training and statement-only self-training. The candidate remains subject to the exporter's exclusions, existing sketch and open-dependency holds, latest-snapshot alignment, and isolated contamination clearance. The package target for owner approval is about 8 January. [Owner decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/230f4e2c/reports/handoff/notes_from_director/2026-12-29_declared_licence_policy_v05.md)
+
+The signed January coverage check passed through 31 January 2027 at 23:59:59 Zurich. Both pinned release custody preflights stopped at their term check because they require the December term that ended on 27 December at 18:00 Zurich. The prior comparison covers the Mathlib release. Zero Formalpedia comparison jobs were submitted. Candidate counts and the Formalpedia-specific custody preflight are in progress.
