@@ -14240,3 +14240,9 @@ For rights review, 8,122 receipts have an earlier recorded creation date for at 
 The Formalpedia draft tracks release, pair training and statement-only self-training targets separately. All three remain withheld pending per-origin rights, withdrawal review and the authorized isolated contamination check. The v0.4 Mathlib release scope is recorded separately.
 
 The v0.6 review order is competition-style sources first, textbook exercises second and general library breadth third. The reviewed inventory yields zero fresh GREEN acquisition slices. Candidate-side source binding and the scoped direct withdrawal check are in progress for the sealed v0.5 intake.
+
+### 28 December 2026 · v0.5 source bindings and rights readback
+
+Independent readback bound all 39,655 Formalpedia proof file receipts to 37,753 statement paths. The available exact identifiers matched zero recorded direct holds. The dependency inventory verified direct local imports for 10,842 linked receipts and recorded transitive graphs for 2,861 of them. Broader ancestry, withdrawal and dependency rights review remains open.
+
+The citation review identified 434 arXiv articles from explicit references. All three pilot records with exact cited editions report the arXiv distribution licence. Formalpedia's current recommendation for release, pair training and statement-only self-training remains withhold, pending origin and generated-trace rights and the authorized isolated contamination comparison.
