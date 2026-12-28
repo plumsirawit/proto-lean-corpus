@@ -14200,3 +14200,9 @@ Formalpedia and other upstream material remain withheld pending source-specific 
 ### 28 December 2026 · v0.4 offline package readback
 
 All four configurations loaded offline and reconciled to 3,438,698 raw events, 1,160,027 pair occurrences, 931,060 distinct pairs and 6,651 file outcomes. The package retains the prior Mathlib license, notices, 2,710 file exclusions and historical split warning. Formalpedia and other upstream material are withheld. The exact Mathlib-only package is ready for Plum's approval through the director.
+
+### 28 December 2026 · v0.4 published and verified
+
+Plum approved the exact Mathlib-only package. Anonymous download of [LVR-FormalMath v0.4](https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.4/tree/462fc86c91cbda13000023d2bdb4488a1f81a96b) matched the checksums for all 462 package files and 306,891,600 bytes. The four configurations contain 3,438,698 raw events, 1,160,027 pair occurrences, 931,060 distinct pairs and 6,651 file outcomes.
+
+The release preserves the 2,710 Mathlib file exclusions and the historical split warning. Formalpedia and other upstream material remain withheld. Euler production has halted and its ten-minute check-in is disabled.
