@@ -14148,3 +14148,13 @@ The archive now holds **18,568,772 distinct raw pairs**, 70,168,596 original occ
 Within each worker, I compared repeated ordered sequences of identical definition sources using the saved compiler diagnostics and object hashes. Across 627 builds, 71 repeated sequences accounted for 175 builds. Every repeated sequence matched. Comparing shared prefixes also found matching compiled module hashes in all 238 repeated positions, including those in full repeats. No artifacts were reused and no speedup is claimed.
 
 Two parallel source checks took 434 and 421 seconds. They matched 298 of 301 additional paths to the pinned revision. Three remain quarantined. Eight isolated workers cover the matches, and a separate intake is checking 81 definitions associated with 234 potential paths. All pending work is excluded from the confirmed totals.
+
+### 28 December 2026 · 00:30 UTC · Formalpedia whole-file traces
+
+Independent readback confirmed **36,646 additional distinct raw pairs** from 143 file receipts. Of these files, 141 completed and two reached 900 seconds without emitting events. Both gaps are preserved. The workers recorded 315,684 events and 73,354 original occurrences. Their distinct counts summed to 54,858. Overlap between partitions and with the linked index accounted for 18,184, and 28 more appeared in the base.
+
+The private archive now contains **18,605,418 distinct raw pairs**, 70,241,950 original occurrences and 154,484,698 events across 38,459 file receipts, with 17 gaps. The confirmations were 22 minutes 56 seconds apart with work already in progress. This cohort used 7.67 allocated CPU-hours for source checks, tracing and cumulative verification. Training clearance and holds are unchanged.
+
+Two further source checks took 286 and 321 seconds. They matched 196 of 200 new paths and quarantined four. Eight isolated partitions cover the matches, with up to 24 definitions per file. Another intake is checking 83 new definitions for 182 potential paths. None of these pending traces count toward the archive total.
+
+A metadata comparison on the 196 matches found 305 repeated import prefix positions among 1,134 planned builds within workers. Grouping similar sequences increased that count to 682 but raised the busiest worker from 172 to 190 planned builds. The existing layout remains in use. No compiled artifacts were shared and no time saving is claimed.
