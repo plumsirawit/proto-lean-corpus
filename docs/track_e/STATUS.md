@@ -14196,3 +14196,7 @@ All six prospective-v1 replacement decisions passed independent readback and wer
 The input freeze binds the previously reviewed Mathlib selection to the v0.4 acquisition cutoff. All 462 files in the source package matched their recorded checksums. The selection contains **3,438,698 raw events**, **1,160,027 pair occurrences**, **931,060 distinct pairs** and **6,651 file outcomes**. It preserves the 2,710 Mathlib file exclusions.
 
 Formalpedia and other upstream material remain withheld pending source-specific release clearance. Ribeiro can audit the freeze in parallel. The release checks and exact-package approval are pending.
+
+### 28 December 2026 · v0.4 offline package readback
+
+All four configurations loaded offline and reconciled to 3,438,698 raw events, 1,160,027 pair occurrences, 931,060 distinct pairs and 6,651 file outcomes. The package retains the prior Mathlib license, notices, 2,710 file exclusions and historical split warning. Formalpedia and other upstream material are withheld. The exact Mathlib-only package is ready for Plum's approval through the director.
