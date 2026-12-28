@@ -14190,3 +14190,9 @@ The cutoff archive manifest SHA-256 is `6dd1a1e0d05c038bfc63ba2e3c181a1637d50f02
 ### 28 December 2026 · Six-decision renewal verified
 
 All six prospective-v1 replacement decisions passed independent readback and were activated while the predecessor was live. Coverage continues through **31 December 2026 at 23:59:59 Zurich**, subject to the existing validity checks and holds. Acquisition is closed at the published cutoff. Any v0.4 upload requires review and approval of the exact package.
+
+### 28 December 2026 · v0.4 Mathlib input freeze
+
+The input freeze binds the previously reviewed Mathlib selection to the v0.4 acquisition cutoff. All 462 files in the source package matched their recorded checksums. The selection contains **3,438,698 raw events**, **1,160,027 pair occurrences**, **931,060 distinct pairs** and **6,651 file outcomes**. It preserves the 2,710 Mathlib file exclusions.
+
+Formalpedia and other upstream material remain withheld pending source-specific release clearance. Ribeiro can audit the freeze in parallel. The release checks and exact-package approval are pending.
