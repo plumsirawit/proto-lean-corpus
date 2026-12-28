@@ -14186,3 +14186,7 @@ Three prospective-v1 replacement requests are available for Zahedi. The replacem
 Independent readback reconciled the final staged Formalpedia cohort and closed acquisition at **18,984,456 distinct raw pairs**, 71,059,671 original occurrences and 157,549,376 events across 39,655 file receipts. The cohort added 55,227 distinct pairs from 114 file receipts. Two source quarantines remain excluded. One additional trace gap brings the preserved total to 19.
 
 The cutoff archive manifest SHA-256 is `6dd1a1e0d05c038bfc63ba2e3c181a1637d50f028c239bbe42d107a76559b703`. These acquisition counts confer no release or training clearance.
+
+### 28 December 2026 · Six-decision renewal verified
+
+All six prospective-v1 replacement decisions passed independent readback and were activated while the predecessor was live. Coverage continues through **31 December 2026 at 23:59:59 Zurich**, subject to the existing validity checks and holds. Acquisition is closed at the published cutoff. Any v0.4 upload requires review and approval of the exact package.
