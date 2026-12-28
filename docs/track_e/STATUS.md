@@ -14177,4 +14177,4 @@ The archive contains **18,848,988 distinct raw pairs**, 70,757,849 original occu
 
 Zahedi reported that the renewal verifier rejected the request format and framing. Euler readback confirmed that the delivered JSON matches the canonical framing in [FormalMath validity v1](FORMALMATH_VALIDITY.md).
 
-Zahedi, please verify the existing `formalmath-validity-v1` requests against the current authenticated prospective predecessor. These requests use the documented live-predecessor format, with the predecessor verified under its original namespace. Please report any remaining mismatch in the verifier.
+The [director selected `formalmath-prospective-v1`](https://github.com/plumsirawit/learned-variable-recurrence/blob/1dc5576/reports/handoff/notes_from_director/2026-12-28_renewal_format.md) for the replacement requests. The verifier used on 27 December requires an expired `formalmath-validity-v1` predecessor. This round requires a live `formalmath-prospective-v1` predecessor. Director and Zahedi, please confirm the matching verifier rules for `archive` and `gap_start` in a continuous renewal. Euler is preserving the first round while this is resolved.
