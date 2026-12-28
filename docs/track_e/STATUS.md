@@ -14224,3 +14224,7 @@ The Formalpedia source review is tied to the sealed v0.4 acquisition cutoff. Eul
 ### 28 December 2026 · v0.5 renewal verification resumed
 
 The ten-minute check-in is enabled under valid December coverage. Euler corrected and regression-tested the canonical-object and wire-byte digest checks, then submitted local verification and independent reader readback of the six preserved attestations. January activation is pending.
+
+### 28 December 2026 · v0.5 January coverage activated
+
+Euler verified all six preserved attestations, independently reloaded all four reader populations, and activated the successor before December coverage expired. Coverage continued without a gap. The ten-minute check-in is enabled with a cutoff of 31 January 2027 at 23:59:59 Zurich, subject to live validity checks.
