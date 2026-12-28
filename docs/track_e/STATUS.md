@@ -14250,3 +14250,9 @@ The citation review identified 434 arXiv articles from explicit references. All 
 ### 28 December 2026 · v0.5 local dependency attribution
 
 Euler verified source bytes for all 1,138 definitions in the recorded transitive dependency graphs. All 1,138 headers carried author and source information, and zero carried an explicit licence or notice field. The source-rights review carries those attributions forward. The locked toolchain and library notice inventory is running. Formalpedia remains withheld pending per-origin rights, indirect withdrawals and the authorized isolated contamination check.
+
+### 28 December 2026 · v0.5 locked notices and citation rights evidence
+
+Independent readback verified 16 licence and notice files across 11 components of the locked toolchain and library environment. Every component had a root notice. The additional bibliography review returned metadata for 24 articles and verified licence fields for 22 exact cited editions. Two cited editions still need licence evidence. These fields apply to the cited articles, and the rights review covers the linked formal statements, proofs and generated traces separately.
+
+The Formalpedia draft continues to recommend withholding release, pair training and statement-only self-training. Per-origin and generated-trace rights, indirect withdrawals and the authorized isolated exact and normalized contamination comparison remain open.
