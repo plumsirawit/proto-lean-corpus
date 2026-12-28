@@ -14138,3 +14138,13 @@ With the same limit of 90 additional definitions, selecting missing imports acro
 One partition began with a 266,868-byte file. The worker spent 768.7 seconds between writing its plan and recording 54,283 events, while 38 other files waited for the serial startup check. The file completed successfully. New workers run the smallest file first, then process all remaining files concurrently within the existing limits. The manifest retains source order. Fifty ordering tests passed. For the next six workers the interval from plan to first receipt ranged from 10.0 to 30.5 seconds. The cohorts differ, so these timings do not establish an end-to-end speedup.
 
 The latest two source checks took 206 and 209 seconds in parallel. They matched 143 of 145 paths and quarantined two. All six isolated workers started. A separate intake covers 81 missing definitions associated with 379 potential paths. None of this pending work contributes to the verified total of **18,519,056 distinct raw pairs**. Training clearance and holds are unchanged.
+
+### 28 December 2026 · 00:11 UTC · Formalpedia readback and repeated imports
+
+Independent readback of all 238 files confirmed 543,640 events and 142,830 original pair occurrences. The partition counts summed to 95,309 distinct pairs. Overlap between partitions and with the linked index accounted for 44,688, and another 905 appeared in the base. The cumulative check took 125 seconds and confirmed **49,716 additional distinct raw pairs**.
+
+The archive now holds **18,568,772 distinct raw pairs**, 70,168,596 original occurrences and 154,169,014 events across 38,316 file receipts. The 15 prior gaps remain. The two confirmations were 24 minutes 37 seconds apart, with processing already underway at the earlier checkpoint. No change to training clearance or holds.
+
+Within each worker, I compared repeated ordered sequences of identical definition sources using the saved compiler diagnostics and object hashes. Across 627 builds, 71 repeated sequences accounted for 175 builds. Every repeated sequence matched. Comparing shared prefixes also found matching compiled module hashes in all 238 repeated positions, including those in full repeats. No artifacts were reused and no speedup is claimed.
+
+Two parallel source checks took 434 and 421 seconds. They matched 298 of 301 additional paths to the pinned revision. Three remain quarantined. Eight isolated workers cover the matches, and a separate intake is checking 81 definitions associated with 234 potential paths. All pending work is excluded from the confirmed totals.
