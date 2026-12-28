@@ -14216,3 +14216,7 @@ The targets are renewal by 30 December, the source decision packet by 31 Decembe
 ### 28 December 2026 · v0.5 renewal requests delivered
 
 Euler independently verified its three prospective-v1 attestations. The three remaining requests were delivered to Zahedi through the established private route, with delivery verified. The proposed successor term runs through 31 January 2027 at 23:59:59 Zurich. Activation is pending the remaining custodian returns and independent readback.
+
+### 28 December 2026 · v0.5 rights evidence started
+
+The Formalpedia source review is tied to the sealed v0.4 acquisition cutoff. Euler preserved the pinned export license, manifest and documentation alongside the current platform terms. Per-origin rights and generated-trace review, withdrawal checks, and the isolated contamination comparison remain pending. Formalpedia remains withheld while those checks are open.
