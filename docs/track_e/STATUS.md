@@ -14262,3 +14262,9 @@ The Formalpedia draft continues to recommend withholding release, pair training 
 Recovery from the pinned local definition graphs added 2,744 Formalpedia file receipts to the dependency review. Independent readback found zero exact matches against comparable dependency hold identifiers in the added scope. The review now covers 5,605 local graphs. Another 5,237 receipts lack complete local graphs, and 28,813 lack recorded direct imports.
 
 Formalpedia remains withheld for release, pair training and statement-only self-training. Complete ancestry, per-origin and generated-trace rights, and the authorized isolated comparison remain pending.
+
+### 28 December 2026 · v0.5 upstream citation review priorities
+
+Independent readback reconciled the local citation inventory to all 39,655 Formalpedia file receipts and 157,549,376 events. A single explicit non-arXiv DOI occurs in 8,338 file receipts across 164 DOI values. Two values account for 7,137 of those receipts. Another 24 receipts record multiple explicit DOIs, and 304 have no upstream reference.
+
+The rights packet prioritizes those two high-volume references for edition and grant review. Formalpedia remains withheld for release, pair training and statement-only self-training pending origin and generated-trace rights, complete withdrawal review and the authorized isolated comparison.
