@@ -14518,3 +14518,11 @@ The namespace-only candidate adds one freshly created, empty, owner-only 64 MiB 
 ```
 
 The same preflight confirmed two independent launch blockers. The reviewed launcher's exact namespace digest rejected the candidate as `installed reader revision mismatch`. The reviewed worker's exact mount set rejected the added `/dev/shm` as `isolated mount boundary` before and after the synthetic executor ran. All four director-confirmed comparison digests still match. The namespace change remains a separate synthetic fixture. The protected comparison has zero submissions and zero attempts.
+
+### 29 December 2026 · v0.5 full synthetic launch passed with private shared memory
+
+The reviewed production delta changes only the launcher namespace pin and the worker's exact mount check for the private `/dev/shm` entry. The synthetic host-bind control was rejected. All 15 unit tests passed after overlaying the review delta.
+
+The full synthetic launch ran through the launcher, namespace and worker under the active January lease. It processed 37,732 synthetic statements and 39,634 synthetic proofs, rendered all 710 synthetic development-panel statement and proof references, reproduced planted surface flags and counted one deliberate unmatchable row per kind. Two fixture-only adjustments corrected the negative control's error check and kept runtime staging under the synthetic temporary root.
+
+The review ZIP is awaiting exact upload approval. The protected comparison has zero submissions and zero attempts. The authenticated Formalpedia projection and the comparison request are unchanged.
