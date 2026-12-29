@@ -14427,3 +14427,19 @@ The expanded reader-coverage review ZIP was delivered to Zahedi. Drive readback 
 The director confirmed the unchanged transaction and expanded reader diff after Zahedi passed 29 checks and caught all 10 mutations. The confirmed files matched their digests. Activation stopped at the live reader inventory before the append. The installed projection batch still invokes the legacy standalone entry point, and the installed comparison boundary and producer scripts still use their pre-review revisions. The confirmed replacements are staged. There is no authenticated live launcher and route inventory binding all four roles to the same lock, slot, event and reader revision.
 
 Readback verified that the January term is live and the journal still has no supersession event. The panel binding is a separate comparison prerequisite. The director authorized Science's commitment on main and the director's owner-only copy as the custody source. Euler will verify both the committed digest and the pinned Mathlib resolution inside the protected boundary. The Science commitment and private file handoff are pending.
+
+### 29 December 2026 · v0.5 installed reader digests and launcher review
+
+The reviewed reader files were installed byte-for-byte. Four legacy files were sealed as historical copies. The installed SHA-256 values are listed below.
+
+| Installed file | SHA-256 |
+| --- | --- |
+| `bind_candidate.py` | `25e0525513a2aafc28c3af82fe0d1e1a8c573d925955417aeedb3898f1070179` |
+| `candidate_projection.py` | `72487bad4ff85e7153ce9a7fcae873b9219633cb507a79800ca668d8d9b74490` |
+| `boundary_release_january.py` | `586556ca16829468a7acdb137f8aa73e0d35f2d87b667de7d0453617bb62961b` |
+| `january_reader.py` | `71c3f7e96df82f7fdf2a4dfc89f8c372026e98f4c5aa04994673e6566a3012e0` |
+| `formalmath_policy_transition_v1_activate.py` | `d5024afea517cea24325df3324dad9457a6ee07b252e216c29c852f2e030bd39` |
+
+The launcher draft has SHA-256 `3a2d81f5ebd4a4765e01cebed1d5a88258f8e2c2bfcb07947615cbd605072701`. All seven launcher tests passed, including readback of exactly four installed reader callables. The inventory checks rejected missing and extra roles, a legacy target, a different revision, and lock, slot or event mismatches. A separate read-only test reverified the three signed returns and reconstructed the event in memory. The journal has no supersession event. The launcher awaits static review and director confirmation.
+
+The director's private development-panel copy matched Science's commitment for all 710 distinct keys in 231 files and the committed 34,464-byte size. Resolving those keys against pinned Mathlib and binding the complete protected inventory inside isolation remain comparison prerequisites.
