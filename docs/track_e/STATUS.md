@@ -14344,3 +14344,9 @@ The complete Formalpedia source projection is sealed. Comparison preflight binds
 | [Mathematics in Lean](https://github.com/leanprover-community/mathematics_in_lean/tree/cff01285931648054c4fe6817baed0ccd45c0372) | 87 Lean files in the source tree, including 43 solution files and 44 other files | All six sampled modules built. The three solution samples returned 438 tactic observations. The three other samples contained placeholders. |
 
 Both Apache-2.0 declarations and the pinned C1 Lean, Mathlib and REPL environment were verified. The probes retain the publishers' original source bytes. The inventory and observed tactic counts are feasibility measures. No exact training or release slice cleared.
+
+### 29 December 2026 · v0.5 policy transition verifier draft
+
+The draft `formalmath-policy-transition-v1` contract has SHA-256 `10d2532a5a772d98452d7be35e6f88fcdca51804752fa4d08194294ad4e11eb0`. The verifier revision is SHA-256 `a8b0c2a0141011fc0032f33dd5e791ee8f98fa662384b748380808f39a0bca92`.
+
+All 16 synthetic tests passed. The positive case verified a three-binding supersession proposal with a signature test stub. All 26 attestation field mutations and all 10 status field mutations failed, as did cases covering policy, rights, expiry, backdating, partial groups, stale state, and replay. Signing and activation are pending owner approval, director confirmation, and independent custody review.
