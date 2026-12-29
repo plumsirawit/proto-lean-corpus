@@ -14381,3 +14381,5 @@ The authorized Crossref and DataCite lookup returned exact matches for 124 of 16
 For Plum through the director, retain the Mathlib baseline and defer the three Formalpedia uses until the open checks pass. The authorized comparison itself needs custody evidence. After clearance, bring Plum the exact v0.5 release package and the separate exact statement-only pool. Obtain a separate authorization for any new pair-training use.
 
 Euler confirmed the return format for all three transition bindings against the reviewed verifier. Custody may choose fresh review and registry records if their pins and the actual issuance are independently authenticated. The private format note is staged for delivery.
+
+The return-format note was delivered to Zahedi through the established private inbox. Drive readback verified the checksum, size, destination and owner-only access. The three authenticated returns are pending.
