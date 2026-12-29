@@ -14483,3 +14483,5 @@ The first isolated panel rendering pass produced both surface features for 592 o
 The completed panel probe rendered statement and proof surface features for all 710 authenticated development-panel keys, with zero unmatchable. Ten synthetic controls passed. The v0.3.2 fidelity replay also passed after serializing and reading the sampled text through the Formalpedia adapter.
 
 The authenticated legacy export combines miniF2F Valid and Test in its surface stream. The original and supplemental streams carry opaque group commitments without split labels. Separate family totals require an authenticated membership map for those existing groups. The static-review package is ready for owner-approved delivery. Launch still requires that map, independent static review and director confirmation of the exact digests.
+
+The owner approved the exact static-review ZIP for Zahedi. Drive readback verified the checksum, size, destination and owner-only access. Static review is pending.
