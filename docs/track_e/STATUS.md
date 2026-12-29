@@ -14316,4 +14316,8 @@ The existing signed policy binds the current RIGHTS.md bytes. The declared-licen
 
 Euler issues and independently reads back the comparison receipt. Plum authorizes the exact policy transition, and Zahedi and Euler authenticate their respective bindings. Ribeiro's audit is advisory.
 
+The two custody requests are prepared. The owner-approved review bundle reached the established owner-only inbox, with parent, byte count and checksum verified. The January term remains live under the current policy. The transition review requests no signatures on its draft.
+
+The publisher's current default-branch snapshot matched the pinned export for the full candidate. Euler will recheck the latest snapshot at freeze and exclude missing or changed items.
+
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
