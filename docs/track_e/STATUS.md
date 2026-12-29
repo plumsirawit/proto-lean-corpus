@@ -14334,6 +14334,8 @@ For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have 
 
 The full custodian review passed delivery readback and confirmed that a fresh authenticated binding can carry the approved policy at the existing expiry. The separate signing request was delivered and passed owner-only readback. The review did not cover the development panel. Its authenticated reference binding and activation readback are still required before the protected comparison.
 
+All three live predecessor bindings passed readback. The proposed transition stopped at the verifier's status-binding check, which requires the original manifest policy. The lifetime check also requires a later expiry, and the established signed schema carries the rights document through the composite policy commitment. A separately authorized transition contract is needed for the changed policy at the same expiry.
+
 The complete Formalpedia source projection is sealed. Comparison preflight binds the verified candidate projection and January fixture results. The target for contamination results remains 4 January.
 
 | Permissive source | Pinned inventory | Bounded C1 environment probe |
