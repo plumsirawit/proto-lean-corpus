@@ -14528,3 +14528,9 @@ The full synthetic launch ran through the launcher, namespace and worker under t
 The review ZIP is awaiting exact upload approval. The protected comparison has zero submissions and zero attempts. The authenticated Formalpedia projection and the comparison request are unchanged.
 
 The owner-approved private shared-memory delta is in Zahedi's owner-only inbox. Drive verified its checksum, size, destination and permissions. Static review and the director's confirmation are pending.
+
+### 29 December 2026 · v0.5 launch stopped at exact director confirmation
+
+Zahedi's shared-memory review passed all 60 checks. Local readback matched the confirmed artifacts. The unchanged launcher checks the full base archive, combined-family archive, comparison request and effective code manifest checksums in one director commit. Commit `3c2abf02` includes the new full manifest checksum and abbreviates the other three. Commit `af99cab6` includes those three in full and binds the previous manifest. The check returned `director confirmation must bind the exact reviewed request and code` for both commits.
+
+The protected comparison has zero submissions and zero attempts. One director confirmation commit containing all four full checksums would satisfy this preflight without changing the reviewed code or inputs.
