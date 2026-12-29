@@ -14453,3 +14453,9 @@ The director-confirmed launcher completed its single activation attempt. The jou
 The isolated Formalpedia comparison still requires resolution of the authenticated development-panel keys against pinned Mathlib and an exact binding of the full protected inventory.
 
 The isolated development-panel resolver authenticated the Science key file and pinned Mathlib inputs. It resolved 704 of 710 keys across 231 files to unique compiled declarations. Six keys failed exact resolution, with zero ambiguous matches. The exact failed check was `authenticated development-panel keys did not resolve uniquely`. No complete protected binding was emitted, and the Formalpedia comparison was not launched. The approved policy transition remains active.
+
+### 29 December 2026 · v0.5 development-panel resolution passed; comparison launch blocked
+
+The isolated resolver now matches a source declaration prefixed with `_root_.` to the exact compiled name after removing that prefix. All three focused tests passed, including rejection of an unknown name. The unchanged Science key file resolved all 710 keys across 231 files, with zero missing and zero ambiguous. The development-panel resolution receipt binds to the active January event.
+
+The full comparison binding remains pending. The read-only preflight for the available protected worker stopped at `boundaryRelease13.py:22`. It requires the expired December term and the historical v0.3.2 request schema. The available January worker only exercises synthetic fixtures. A January-capable isolated worker and its authenticated full inventory are still needed for the exact Formalpedia statement-and-proof request. No protected comparison job was launched.
