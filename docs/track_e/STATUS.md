@@ -14640,3 +14640,9 @@ Embedded Mathlib text is a plausible explanation. A copied auxiliary proof or a 
 The length histogram covers all 19,740 flagged proofs. Of those, 19,164 are at least 4,096 characters and 76 link to flagged statements. The resulting bound for the 19,664 proof-only flags is **19,088–19,164 long bodies (97.07%–97.46%)**.
 
 The recommendation remains zero generic exceptions. Exclude the 212 flagged statements and their linked proofs from every use and hold the remaining flagged proofs. The statement-only pool can proceed to a private freeze after the remaining rights checks.
+
+### 29 December 2026 · v0.5 private flag review authorized
+
+Plum suspended the proposed exclusions pending review, and all three pools remain held. One seeded, baseline-gated sampling run is authorized. Its two outputs are the director's stratified sample and a sealed file of all 212 flagged statements for the later criteria-based review. Only the counts and SHA-256 of each final file will be recorded here. [Sampling decision and addendum](https://github.com/plumsirawit/learned-variable-recurrence/blob/926ccf4b/reports/handoff/notes_from_director/2026-12-29_v05_flag_sample.md)
+
+The existing Euler benchmark export binds source groups and rendered token lists. The requested original statement text and benchmark split labels require an authenticated statement-only catalog from the same pinned export, keyed by the existing group and signature ordinal. FormalMath is preparing the sampler and synthetic controls. The protected launch depends on the catalog's exact digest, static review and director confirmation.
