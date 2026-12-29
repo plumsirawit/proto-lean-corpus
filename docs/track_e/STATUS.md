@@ -14393,3 +14393,11 @@ Zahedi reported signing and delivery of all three returns. Euler independently l
 All 12 bounded return files matched their recorded Drive SHA-256 values on owner-only local readback. The reviewed verifier accepted all three returns against the pinned January predecessor snapshot, unchanged contract and authenticated detached director confirmation. The original OpenSSH verifier validated all three signatures under the established namespace.
 
 Activation preflight stopped at `unexpected January completion`. The existing comparison reader accepts only the pinned January completion and rejects a distinct transition completion. A reviewed custody transaction must make one supersession event authoritative for every applicable reader and pass independent readback. The protected comparison also requires the authenticated development-panel binding. No activation or protected comparison was run.
+
+### 29 December 2026 · v0.5 atomic activation and reader review draft
+
+The `formalmath-policy-transition-v1-activate` transaction draft has SHA-256 `d5024afea517cea24325df3324dad9457a6ee07b252e216c29c852f2e030bd39`. The reader diff has SHA-256 `c5ce44c3a6530b69a963c6522f6e5c2fe621397e6d5c375bfedf96a1127b2809`.
+
+All 14 synthetic tests and all three unchanged January reader regression tests passed. One atomic append switched both readers to the same event. Stale heads, changed tips or expiry, replays, second events, inconsistent readers and partial writes were rejected. The Formalpedia launch also rejected a missing or mismatched authenticated development-panel binding.
+
+The draft has not been deployed or run against live custody. Independent review, director confirmation, the live reader inventory and the authenticated development-panel binding remain pending.
