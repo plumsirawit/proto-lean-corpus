@@ -14352,3 +14352,5 @@ The draft `formalmath-policy-transition-v1` contract has SHA-256 `10d2532a5a772d
 All 16 synthetic tests passed. The positive case verified a three-binding supersession proposal with a signature test stub. All 26 attestation field mutations and all 10 status field mutations failed, as did cases covering policy, rights, expiry, backdating, partial groups, stale state, and replay. Signing and activation are pending owner approval, director confirmation, and independent custody review.
 
 Plum approved the seven rules. The revised contract SHA-256 is `7c5a0e4b177a580bfb2ae529d6f0321ee2723840977f585d484361187b0a088a`. The revised verifier SHA-256 is `2a019b72af200bf0699a2d571520ac6af9349596e6e6b51bfea29e801926db31`. All 16 synthetic tests passed again, including rejection of a missing director confirmation. Independent custody review and director confirmation are pending.
+
+The transition contract, verifier and synthetic tests were delivered to Zahedi as one private review package. Readback verified the checksum, size, destination and owner-only permissions. Independent review and director confirmation are pending.
