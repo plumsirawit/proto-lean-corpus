@@ -14666,3 +14666,10 @@ The owner approved the exact revised ZIP for Zahedi's static review. Drive readb
 ### 29 December 2026 · v0.5 sampler static review and catalog verification
 
 Zahedi cleared the revised sampler in static review. FormalMath verified the catalog read-only at its approved Euler source. It matched the custodian's SHA-256, `16e79258c1f2b4f9a0a1d573f53623cfe83e1c3bc2394b48133f0dd8ecd85e06`, and contained 1,160 unique reference rows across miniF2F Valid (244), miniF2F Test (244) and PutnamBench (672). The sealed export join is a launch check. The single director confirmation is pending. Protected sampling attempts remain at zero. [Static review](https://github.com/plumsirawit/learned-variable-recurrence/commit/54947979) and [catalog counts](https://github.com/plumsirawit/learned-variable-recurrence/commit/a77cdaca)
+
+### 29 December 2026 · v0.5 private flag sample readback
+
+| Output | Counts | SHA-256 |
+|---|---|---|
+| Director sample | 20 miniF2F Valid ∪ Test, 20 PutnamBench, 20 development-panel statements, 40 proof-only flags | 77ca18b934eaa30f9fb81125e1671c9f3e0c515eadb3f282ec4f79474cb4fec8 |
+| Sealed statement review | 212 distinct statements | d2aa13b9debbbe79da03875ee0c3fca8e77304ce85349e3c88f2f97a1b5e66ed |
