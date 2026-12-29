@@ -14485,3 +14485,9 @@ The completed panel probe rendered statement and proof surface features for all 
 The authenticated legacy export combines miniF2F Valid and Test in its surface stream. The original and supplemental streams carry opaque group commitments without split labels. Separate family totals require an authenticated membership map for those existing groups. The static-review package is ready for owner-approved delivery. Launch still requires that map, independent static review and director confirmation of the exact digests.
 
 The owner approved the exact static-review ZIP for Zahedi. Drive readback verified the checksum, size, destination and owner-only access. Static review is pending.
+
+### 29 December 2026 · v0.5 combined miniF2F family validated
+
+The director approved one miniF2F Valid ∪ Test family under the authenticated legacy export. Zahedi's review of the original ZIP passed 18 of 19 checks and flagged the separate split-map requirement. The delta binds the existing source index and preserves the supplemental lineage, with 493 miniF2F and 691 PutnamBench surface frames across the five legacy surface streams. These are reference-frame counts.
+
+The isolated preflight held the active January text lease and authenticated the frozen projection receipt against its original signed January completion. All 12 synthetic tests passed from the overlaid review archive. The delta is awaiting exact upload approval. Formalpedia launch remains pending Zahedi's review of the delta and the director's digest confirmation.
