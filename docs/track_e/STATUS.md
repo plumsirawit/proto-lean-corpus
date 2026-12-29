@@ -14571,3 +14571,11 @@ Zahedi passed the independent aggregate consistency check in check-in 769. The o
 The completed run retained aggregate counters. The exact statement union, flagged proof-body length distribution, generic-script share and linked flag count require an independently authorized aggregate-only diagnostic pass with the same inputs and matching rules. The pass should reproduce the original counters and retain no item-level output. The original once-only run remains the operative comparison.
 
 The recommendation is to drop flagged statements and all their proofs from every use, keep other flagged proofs held until a verified generic exception can be applied, and retain the exact approval requirement for each pool. Historical Formalpedia tracing suggests a planning proxy of 470–580 core-hours for 39,655 files at the observed per-file tracing rates. A type-only rate remains unmeasured. The packet recommends resolving the surface findings first and measuring a bounded type-only pilot if Plum makes structural screening a gate.
+
+### 29 December 2026 · v0.5 diagnostic delta passed full synthetic custody validation
+
+Plum approved one aggregate-only diagnostic under the reviewed comparison conditions. The generic-proof exception is approved in principle, with the threshold subject to the director's confirmation. Type-level matching is outside the current gate. [Owner decisions](https://github.com/plumsirawit/learned-variable-recurrence/commit/a6789c59)
+
+The delta keeps the confirmed projection, request, matching rules and namespace. It requires exact baseline counter agreement before writing any new aggregates. Full synthetic custody validation processed 37,732 synthetic statements and 39,634 synthetic proofs, reproduced its baseline and recovered the planted cross-family statement union, proof-to-statement link, length measurements and generic proof-only flag. All 19 tests passed from the overlaid archive, including a check that a changed baseline counter leaves no output file.
+
+The one review ZIP is awaiting exact upload approval. The protected diagnostic has zero submissions and zero attempts. The three Formalpedia pools remain held.
