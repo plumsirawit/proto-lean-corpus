@@ -14366,3 +14366,16 @@ The 16 original synthetic tests passed. The positive test with the confirmation 
 The reviewed contract and verifier passed checksum readback. The edited contract is retired. All 16 original synthetic tests passed again. A separate dry run with the exact reviewed contract and the authenticated confirmation verified all three pinned predecessors and carried the confirmation into a synthetic journal event. The test used synthetic successor receipts and a signature stub.
 
 Zahedi holds the original signing authority for all three bindings in scope. Euler awaits the authenticated returns before activation and independent readback. The protected comparison also requires the authenticated development-panel binding.
+
+### 29 December 2026 · v0.5 source decisions for the director
+
+| Source | Verified counts | Rights disposition and recommendation |
+| --- | --- | --- |
+| Formalpedia | 39,655 cutoff file receipts, 71,059,671 pair occurrences and 18,984,456 distinct raw pairs. The successful-trace candidate contains 39,634 files, 37,732 statement paths, 71,058,579 pair occurrences and 18,983,544 distinct raw pairs. | Permissive under Plum's declared-licence decision. Withhold release, pair training and statement-only self-training until the custody transition, publisher and hold checks at freeze, and isolated contamination comparison pass. Keep the 21 failed or partial outcomes withheld and exclude the 127 disproved propositions from the statement-only pool. |
+| Mathlib v0.4 | 6,651 source file outcomes, 1,160,027 pair occurrences and 931,060 distinct pairs in the already approved package. | Apache-2.0, with approval for the exact v0.4 package. Retain the approved content as the v0.5 baseline. Any new package, training use or statement-only pool needs its own applicable approval and coverage. |
+
+The v0.4 Mathlib package passed its isolated comparison with zero remaining flags under the implemented checks. Formalpedia has no protected comparison result. Its exact and normalized statement and proof checks need authenticated transition activation, independent readback and a binding for the development panel as part of the full protected inventory. Existing readers still bind the January completion. Before activation, the custody transaction must show that every applicable reader resolves the same supersession event.
+
+The authorized Crossref and DataCite lookup returned exact matches for 124 of 164 DOI values. The other 40 remain unresolved bibliographic references. The publisher's declaration governs the Formalpedia rating under Plum's decision.
+
+For Plum through the director, retain the Mathlib baseline and defer the three Formalpedia uses until the open checks pass. The authorized comparison itself needs custody evidence. After clearance, bring Plum the exact v0.5 release package and the separate exact statement-only pool. Obtain a separate authorization for any new pair-training use.
