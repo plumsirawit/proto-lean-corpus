@@ -14534,3 +14534,32 @@ The owner-approved private shared-memory delta is in Zahedi's owner-only inbox. 
 Zahedi's shared-memory review passed all 60 checks. Local readback matched the confirmed artifacts. The unchanged launcher checks the full base archive, combined-family archive, comparison request and effective code manifest checksums in one director commit. Commit `3c2abf02` includes the new full manifest checksum and abbreviates the other three. Commit `af99cab6` includes those three in full and binds the previous manifest. The check returned `director confirmation must bind the exact reviewed request and code` for both commits.
 
 The protected comparison has zero submissions and zero attempts. One director confirmation commit containing all four full checksums would satisfy this preflight without changing the reviewed code or inputs.
+
+### 29 December 2026 · v0.5 protected Formalpedia comparison completed
+
+The single isolated comparison completed under the active January text lease using director confirmation `f451da87`. Readback matched the exact request and covered all 37,732 statements and 39,634 proofs. Zero rows were unmatchable. The prior namespace was restored and its digest verified. Zahedi's independent aggregate readback is pending.
+
+| Protected family | Candidate input | Exact flags | Normalized flags |
+| --- | --- | ---: | ---: |
+| miniF2F Valid ∪ Test | Statement | 0 | 55 |
+| PutnamBench | Statement | 0 | 143 |
+| Development panel | Statement | 0 | 92 |
+| Development panel | Proof | 0 | 19,740 |
+
+| Surface channel | Candidate input | Exact flags | Normalized flags |
+| --- | --- | ---: | ---: |
+| miniF2F surface | Statement | 0 | 55 |
+| PutnamBench surface | Statement | 0 | 142 |
+| Scoped native | Statement | 0 | 60 |
+| Scoped common | Statement | 0 | 5 |
+| Fallback | Statement | 0 | 5 |
+| Development panel | Statement | 0 | 92 |
+| Development panel | Proof | 0 | 19,740 |
+
+A candidate row can contribute to multiple family or channel counts. The 710-key development panel supplied the proof reference coverage. The answer-free benchmark inventory supplied statement references. Formalpedia type fingerprints were unavailable, so this run supplies surface evidence only.
+
+- **Release.** Withhold the current Formalpedia snapshot pending disposition of flagged statements and proofs and approval of the exact release package.
+- **Pair training.** Withhold the current pair pool pending disposition of flags on either side of each pair and approval of the exact training pool.
+- **Statement-only self-training.** Withhold the current statement pool pending disposition of its statement flags and approval of the exact pool.
+
+The comparison creates no release or training approval. Plum's decision on whether to require type-level matching remains open.
