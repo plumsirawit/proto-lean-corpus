@@ -14563,3 +14563,11 @@ A candidate row can contribute to multiple family or channel counts. The 710-key
 - **Statement-only self-training.** Withhold the current statement pool pending disposition of its statement flags and approval of the exact pool.
 
 The comparison creates no release or training approval. Plum's decision on whether to require type-level matching remains open.
+
+### 29 December 2026 · v0.5 decision packet evidence and remaining measurements
+
+Zahedi passed the independent aggregate consistency check in check-in 769. The owner decision packet uses the completed comparison and the immutable projection counts. From the verified family totals, the number of distinct flagged statements is bounded by 143–290 of 37,732 (0.3790%–0.7686%). The development panel flagged 19,740 of 39,634 proofs (49.8057%). At most 2,192 of those flagged proofs can link to flagged statements. The bound follows because every projected statement has at least one proof and the projection has 1,902 proofs beyond the first per statement.
+
+The completed run retained aggregate counters. The exact statement union, flagged proof-body length distribution, generic-script share and linked flag count require an independently authorized aggregate-only diagnostic pass with the same inputs and matching rules. The pass should reproduce the original counters and retain no item-level output. The original once-only run remains the operative comparison.
+
+The recommendation is to drop flagged statements and all their proofs from every use, keep other flagged proofs held until a verified generic exception can be applied, and retain the exact approval requirement for each pool. Historical Formalpedia tracing suggests a planning proxy of 470–580 core-hours for 39,655 files at the observed per-file tracing rates. A type-only rate remains unmeasured. The packet recommends resolving the surface findings first and measuring a bounded type-only pilot if Plum makes structural screening a gate.
