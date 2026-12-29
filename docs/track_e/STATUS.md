@@ -14322,4 +14322,6 @@ The publisher's current default-branch snapshot matched the pinned export for th
 
 Both successor launch views authenticated the January term and passed isolated synthetic canaries after three regression tests. The protected comparison remains pending the authenticated policy transition, complete protected-panel binding and live candidate comparison preflight.
 
+Owner approval and local verification of the proposed policy transition are complete. Current coverage remains live. The custodian review is pending.
+
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
