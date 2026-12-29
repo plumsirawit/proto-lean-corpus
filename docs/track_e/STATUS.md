@@ -14697,3 +14697,9 @@ Zahedi cleared the revised sampler in static review. FormalMath verified the cat
 All Workbook and miniF2F signatures normalized successfully. The other 197 FamousTheorems statements had no explicit Mathlib name in the designated source line. Two of the nine hits were already confirmed SAME. The seven new SAME items bring the exclusion list to ten statements and their linked proofs. The director's PutnamBench keep decision changes its earlier NEAR count to zero and GENERAL count to one. All pools remain held.
 
 The combined back-test covers 219 distinct reviewed statements. The frozen signature-window rule caught 2 of 10 SAME items. Adding the two targeted checks caught 9 of 10. Both approaches flagged 0 of the 209 GENERAL or UNRELATED items.
+
+### 30 December 2026 · v0.5 exclusion readback and residual audit
+
+The isolated readback applied the director's 10 SAME exclusions and all 10 linked proofs to the three held Formalpedia candidate views. The manifest binds the original projection and the retained views of 37,722 statements and 39,624 proofs. The statement-only view contains 37,595 proved propositions before the remaining freeze checks. The manifest SHA-256 is `4e215cba300afe72b0f826b30e36aef14fc1fac0e4a323e0b08109a46685ed56`.
+
+The single protected CPU audit normalized 178 of 197 FamousTheorems candidate signatures without declared Mathlib names and all 710 development-panel signatures. It found zero exact α-signature hits. The 19 candidate normalization gaps remain open for the freeze decision. [Owner decision packet](2026-12-30_formalmath_v05_decision_packet.md)
