@@ -14401,3 +14401,5 @@ The `formalmath-policy-transition-v1-activate` transaction draft has SHA-256 `d5
 All 14 synthetic tests and all three unchanged January reader regression tests passed. One atomic append switched both readers to the same event. Stale heads, changed tips or expiry, replays, second events, inconsistent readers and partial writes were rejected. The Formalpedia launch also rejected a missing or mismatched authenticated development-panel binding.
 
 The draft has not been deployed or run against live custody. Independent review, director confirmation, the live reader inventory and the authenticated development-panel binding remain pending.
+
+The activation draft and reader diff were delivered to Zahedi as one private review ZIP. Drive readback verified the checksum, size, destination and owner-only access. Independent review and director confirmation are pending.
