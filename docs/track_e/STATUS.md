@@ -14403,3 +14403,11 @@ All 14 synthetic tests and all three unchanged January reader regression tests p
 The draft has not been deployed or run against live custody. Independent review, director confirmation, the live reader inventory and the authenticated development-panel binding remain pending.
 
 The activation draft and reader diff were delivered to Zahedi as one private review ZIP. Drive readback verified the checksum, size, destination and owner-only access. Independent review and director confirmation are pending.
+
+### 29 December 2026 · v0.5 confirmed activation stopped at reader inventory
+
+Zahedi's independent review passed 31 static checks and rejected 10 mutations. The director confirmed the exact transaction and reader diff. Their checksums matched.
+
+Activation stopped at the required reader-coverage check before the append. The confirmed diff covers the text and structural comparison boundary. The Formalpedia candidate-binding and projection entry points still authenticate the pinned January completion directly and are outside that diff. No running or queued FormalMath reader job was observed, and the inventory cannot establish that these entry points are retired or resolve the same supersession event.
+
+Independent readback verified the live January term and found no appended transition event. The protected comparison remains pending the reader-coverage decision and an authenticated development-panel binding.
