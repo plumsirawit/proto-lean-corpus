@@ -14329,3 +14329,16 @@ The existing review bundle was moved from the custody evidence folder into Zahed
 The private producer projection and readback covered 37,732 Formalpedia statements and 39,634 proof files. Both the full traced source and the publisher proof body matched their pinned digests. Protected comparison still awaits the custody gates.
 
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
+
+### 29 December 2026 · v0.5 custody review and v0.6 source feasibility
+
+The full custodian review passed delivery readback and confirmed that a fresh authenticated binding can carry the approved policy at the existing expiry. The separate signing request is staged. The review did not cover the development panel. Its authenticated reference binding and activation readback are still required before the protected comparison.
+
+The complete Formalpedia source projection is sealed. Comparison preflight binds the verified candidate projection and January fixture results. The target for contamination results remains 4 January.
+
+| Permissive source | Pinned inventory | Bounded C1 environment probe |
+| --- | --- | --- |
+| [Compfiles](https://github.com/dwrensha/compfiles/tree/4c1009c1d328939f3bb9923ffb62a796356d31da) | 653 Lean files in the source tree and 942 lexical problem-command markers | Three of six sampled modules built and returned 298 tactic observations. One import and two elaboration failures. |
+| [Mathematics in Lean](https://github.com/leanprover-community/mathematics_in_lean/tree/cff01285931648054c4fe6817baed0ccd45c0372) | 87 Lean files in the source tree, including 43 solution files and 44 other files | All six sampled modules built. The three solution samples returned 438 tactic observations. The three other samples contained placeholders. |
+
+Both Apache-2.0 declarations and the pinned C1 Lean, Mathlib and REPL environment were verified. The probes retain the publishers' original source bytes. The inventory and observed tactic counts are feasibility measures. No exact training or release slice cleared.
