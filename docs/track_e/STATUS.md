@@ -14383,3 +14383,7 @@ For Plum through the director, retain the Mathlib baseline and defer the three F
 Euler confirmed the return format for all three transition bindings against the reviewed verifier. Custody may choose fresh review and registry records if their pins and the actual issuance are independently authenticated. The private format note is staged for delivery.
 
 The return-format note was delivered to Zahedi through the established private inbox. Drive readback verified the checksum, size, destination and owner-only access. The three authenticated returns are pending.
+
+### 29 December 2026 · v0.5 signed return batch located
+
+Zahedi reported signing and delivery of all three returns. Euler independently located the three private tag folders and all 12 files. Drive metadata confirmed the destination, owner-only permissions, file sizes and SHA-256 values. Local verification of the returned bytes and signatures is pending an authenticated download. Activation and the protected comparison remain pending.
