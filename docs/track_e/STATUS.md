@@ -14473,3 +14473,9 @@ The authenticated Formalpedia projection contains 37,732 statement rows and 39,6
 The legacy surface extractor consumes Lean declaration-signature tokens. The proof rows carry source text, a proof-body offset and a source digest. The reviewed legacy renderer does not emit a proof-body feature. A synthetic fidelity check held the surface tokens constant and changed a resolved constant in the type graph. The legacy type fingerprints differed. Source hashes and surface tokens cannot supply the missing elaborated data.
 
 The exact adapter therefore stopped before any change to the matcher, reference channels or protected comparison. The required inputs are authenticated per-declaration feature records or the exact pinned elaboration inputs and an approved proof-body feature definition. The development-panel resolution and active January term remain verified.
+
+### 29 December 2026 · v0.5 surface comparison validation
+
+The isolated v0.4 replay under the active January reader term reproduced zero flags across the historical scopes. A byte-level fidelity check on 11,105 sampled v0.3.2 rows across five configurations reproduced the legacy surface features. Synthetic controls also exercised exact and normalized flags, a near-miss, and term, schema and binding rejections.
+
+The first isolated panel rendering pass produced both surface features for 592 of the 710 authenticated development-panel keys. It held 118 keys at parser, extent or signature checks. This was a development-panel coverage check. The Formalpedia comparison remains unlaunched, and release, pair training and statement-only self-training remain held. Formalpedia type fingerprints are unavailable for all 77,366 candidate rows.
