@@ -14360,3 +14360,9 @@ The transition contract, verifier and synthetic tests were delivered to Zahedi a
 Zahedi's independent review passed 20 rule checks and rejected 26 mutations. The director confirmed the reviewed draft. The contract with the sole confirmation-field edit has SHA-256 `1cb856c394ed2dd55c3e8441bf4a85dfb9626d2c557e35fe8f13e6be9f057166`.
 
 The 16 original synthetic tests passed. The positive test with the confirmation field filled failed at `owner rules approval and exact draft confirmation`. The reviewed verifier requires that field in the contract to be null. Delivery of the revised contract, signing, activation and protected comparison are on hold pending director resolution.
+
+### 29 December 2026 · v0.5 detached director confirmation
+
+The reviewed contract and verifier passed checksum readback. The edited contract is retired. All 16 original synthetic tests passed again. A separate dry run with the exact reviewed contract and the authenticated confirmation verified all three pinned predecessors and carried the confirmation into a synthetic journal event. The test used synthetic successor receipts and a signature stub.
+
+Zahedi holds the original signing authority for all three bindings in scope. Euler awaits the authenticated returns before activation and independent readback. The protected comparison also requires the authenticated development-panel binding.
