@@ -14300,3 +14300,18 @@ Risk ratings are based on published source lineage. A proposed slice must pass t
 Under the owner's declared-licence policy, Formalpedia is rated permissive for redistribution, pair training and statement-only self-training. The candidate remains subject to the exporter's exclusions, existing sketch and open-dependency holds, latest-snapshot alignment, and isolated contamination clearance. The package target for owner approval is about 8 January. [Owner decision](https://github.com/plumsirawit/learned-variable-recurrence/blob/230f4e2c/reports/handoff/notes_from_director/2026-12-29_declared_licence_policy_v05.md)
 
 The signed January coverage check passed through 31 January 2027 at 23:59:59 Zurich. Both pinned release custody preflights stopped at their term check because they require the December term that ended on 27 December at 18:00 Zurich. The prior comparison covers the Mathlib release. Zero Formalpedia comparison jobs were submitted. Candidate counts and the Formalpedia-specific custody preflight are in progress.
+
+### 29 December 2026 · Formalpedia candidate accounting
+
+| Stage | File receipts | Statement paths | Events | Pair occurrences | Distinct pairs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Sealed cutoff | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
+| Pinned export and accepted non-sketch proof status | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
+| Recorded direct holds | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
+| Successful trace candidate | 39,634 | 37,732 | 157,545,078 | 71,058,579 | 18,983,508–18,984,456, exact count pending |
+
+The successful-trace candidate holds out 21 failed or partial outcomes. The roster was independently rejoined to the cutoff receipts and binds the publisher and trace source digests separately. Its statement paths include 37,605 proved and 127 disproved propositions. The disproved propositions are excluded from the statement-only target pool. Latest-snapshot alignment and protected comparison are pending.
+
+The existing signed policy binds the current RIGHTS.md bytes. The declared-licence amendment is prepared for the authenticated policy transition. The candidate and the v0.4 Mathlib baseline remain separate until the gates pass.
+
+For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
