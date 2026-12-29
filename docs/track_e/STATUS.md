@@ -14421,3 +14421,9 @@ The candidate-binding and projection entry points now use the same shared lock a
 The development-panel binding plan uses the original sealed Science reference for the 710-theorem Programme S panel. The panel's custodian supplies the manifest commitment and scope through the protected-reference route. Euler independently authenticates the custody record and binds it to the exact candidate, request, completion and expiry inside the isolated boundary. The live reader inventory, authenticated binding and independent review are pending.
 
 The expanded reader-coverage review ZIP was delivered to Zahedi. Drive readback verified its checksum, size, destination and owner-only permissions. Independent review and director confirmation are pending.
+
+### 29 December 2026 · v0.5 coverage confirmation and live routing check
+
+The director confirmed the unchanged transaction and expanded reader diff after Zahedi passed 29 checks and caught all 10 mutations. The confirmed files matched their digests. Activation stopped at the live reader inventory before the append. The installed projection batch still invokes the legacy standalone entry point, and the installed comparison boundary and producer scripts still use their pre-review revisions. The confirmed replacements are staged. There is no authenticated live launcher and route inventory binding all four roles to the same lock, slot, event and reader revision.
+
+Readback verified that the January term is live and the journal still has no supersession event. The panel binding is a separate comparison prerequisite. The director authorized Science's commitment on main and the director's owner-only copy as the custody source. Euler will verify both the committed digest and the pinned Mathlib resolution inside the protected boundary. The Science commitment and private file handoff are pending.
