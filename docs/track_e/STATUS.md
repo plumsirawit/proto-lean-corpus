@@ -14445,3 +14445,9 @@ The launcher draft has SHA-256 `3a2d81f5ebd4a4765e01cebed1d5a88258f8e2c2bfcb0794
 The director's private development-panel copy matched Science's commitment for all 710 distinct keys in 231 files and the committed 34,464-byte size. Resolving those keys against pinned Mathlib and binding the complete protected inventory inside isolation remain comparison prerequisites.
 
 The launcher, installed reader code and digest manifest were delivered to Zahedi in one private review ZIP. Drive readback verified the checksum, size, destination and owner-only permissions. Static review and director confirmation are pending.
+
+### 29 December 2026 · v0.5 policy transition activated
+
+The director-confirmed launcher completed its single activation attempt. The journal event SHA-256 is `3f207a44d4269e8ea43a4dc4265a9a8e73b620646d86de1f0c9b9f536cfeefa0`. Independent readback matched the exact verified event bytes and resolved the same event from all four applicable readers. The approved January expiry remains in effect.
+
+The isolated Formalpedia comparison still requires resolution of the authenticated development-panel keys against pinned Mathlib and an exact binding of the full protected inventory.
