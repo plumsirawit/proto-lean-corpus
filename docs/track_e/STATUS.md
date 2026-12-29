@@ -14646,3 +14646,9 @@ The recommendation remains zero generic exceptions. Exclude the 212 flagged stat
 Plum suspended the proposed exclusions pending review, and all three pools remain held. One seeded, baseline-gated sampling run is authorized. Its two outputs are the director's stratified sample and a sealed file of all 212 flagged statements for the later criteria-based review. Only the counts and SHA-256 of each final file will be recorded here. [Sampling decision and addendum](https://github.com/plumsirawit/learned-variable-recurrence/blob/926ccf4b/reports/handoff/notes_from_director/2026-12-29_v05_flag_sample.md)
 
 The existing Euler benchmark export binds source groups and rendered token lists. The requested original statement text and benchmark split labels require an authenticated statement-only catalog from the same pinned export, keyed by the existing group and signature ordinal. FormalMath is preparing the sampler and synthetic controls. The protected launch depends on the catalog's exact digest, static review and director confirmation.
+
+### 29 December 2026 · v0.5 private flag sampler passed synthetic review checks
+
+The full synthetic launch reproduced both prior baselines and verified the seeded witness selection, match metrics and separate mode-600 publication of the director sample and the sealed statement review. All 23 tests passed after overlaying the review ZIP. The review ZIP contains code, tests and synthetic aggregates.
+
+Upload approval is pending. The protected launch also requires a separately authenticated, statement-only catalog from the pinned benchmark export. The catalog supplies the requested split labels and exact reference statement text for the existing group and signature ordinals. The sampler requires the catalog's full digest in the director's confirmation. No protected sample has run, and the pools remain held.
