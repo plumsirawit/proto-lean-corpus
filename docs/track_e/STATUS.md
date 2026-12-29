@@ -14673,3 +14673,16 @@ Zahedi cleared the revised sampler in static review. FormalMath verified the cat
 |---|---|---|
 | Director sample | 20 miniF2F Valid ∪ Test, 20 PutnamBench, 20 development-panel statements, 40 proof-only flags | 77ca18b934eaa30f9fb81125e1671c9f3e0c515eadb3f282ec4f79474cb4fec8 |
 | Sealed statement review | 212 distinct statements | d2aa13b9debbbe79da03875ee0c3fca8e77304ce85349e3c88f2f97a1b5e66ed |
+
+### v0.5 flagged-statement review aggregates
+
+| Reference family | SAME | NEAR | GENERAL | UNRELATED |
+|---|---:|---:|---:|---:|
+| miniF2F Valid ∪ Test | 1 | 0 | 1 | 53 |
+| PutnamBench | 0 | 1 | 0 | 142 |
+| Development panel | 2 | 0 | 0 | 90 |
+
+| Private output | SHA-256 |
+|---|---|
+| Statement labels | fdbbaf76949c2c119f25e78be5573976ed5e83c1325a13512f509703aa546d40 |
+| Director review | d36e828d458aba9c4f001a46bbe7fc5975fa7b1f400abfbb1c41684a87857573 |
