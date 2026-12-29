@@ -14623,3 +14623,20 @@ The union is 0.5619% of the statement projection. Of 19,740 flagged proofs, 76 l
 Character counts include whitespace in the exact publisher proof-body slice. The tactic histogram counts syntactic sequence entries, including entries in nested sequences. 19,164 flagged proofs (97.08%) contain at least 4,096 characters.
 
 The bare-tactic classifier found **0 of 19,740 (0.00%)** using only one of `simp`, `norm_num`, `omega`, `decide` or `linarith`. All five tactic counts are zero. For this snapshot, recommend granting zero generic-proof exceptions and deferring a numeric character cap until qualifying scripts are observed. Apply the owner's flagged-statement exclusion and keep the other flagged proofs held. The statement-only pool can proceed to a private freeze after statement exclusions and the remaining rights checks. Release, pair training and statement-only self-training each require exact owner approval. [Owner decision](https://github.com/plumsirawit/learned-variable-recurrence/commit/a6789c59)
+
+### 29 December 2026 · What the normalized proof flag measures
+
+The proof matcher reads the authenticated publisher proof-body slice at its recorded byte offset. The 710 development-panel reference proofs use authenticated Mathlib proof-value spans. The matcher applies Unicode NFC normalization and the legacy lexical tokenizer. It tests the full candidate token stream, the suffix after the last `⊢` when present, and each line when the normalized body is multiline and exceeds 512 characters. Each tested sequence and each reference proof yield a set of distinct, contiguous five-token windows. A shorter sequence contributes one window.
+
+A normalized proof flag means at least one candidate sequence and one individual reference proof satisfy **either** of these set tests:
+
+- **Jaccard overlap of at least 70%.** The number of shared windows divided by the number of distinct windows in the union.
+- **Containment of at least 90% of the smaller set.** The number of shared windows divided by the size of the smaller window set, in either direction.
+
+The exact flag separately checks equality of the full token sequence being tested against a reference proof sequence. All exact proof flags were zero. A long candidate with 1,000 distinct windows can trigger containment by sharing nine of a reference proof's ten windows. Individual windows are contiguous. The set comparison discards ordering and repetition across windows, so shared windows can come from separate locations in the body.
+
+Embedded Mathlib text is a plausible explanation. A copied auxiliary proof or a larger copied source block can supply most of one development proof's windows while occupying a small part of the candidate text. An import contributes only its written tokens to this matcher. Common proof fragments can also supply shared windows. The retained counts do not locate the matches, identify which threshold triggered each hit, or establish how much of the flagged set contains copied material.
+
+The length histogram covers all 19,740 flagged proofs. Of those, 19,164 are at least 4,096 characters and 76 link to flagged statements. The resulting bound for the 19,664 proof-only flags is **19,088–19,164 long bodies (97.07%–97.46%)**.
+
+The recommendation remains zero generic exceptions. Exclude the 212 flagged statements and their linked proofs from every use and hold the remaining flagged proofs. The statement-only pool can proceed to a private freeze after the remaining rights checks.
