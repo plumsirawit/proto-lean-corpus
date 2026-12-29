@@ -14354,3 +14354,9 @@ All 16 synthetic tests passed. The positive case verified a three-binding supers
 Plum approved the seven rules. The revised contract SHA-256 is `7c5a0e4b177a580bfb2ae529d6f0321ee2723840977f585d484361187b0a088a`. The revised verifier SHA-256 is `2a019b72af200bf0699a2d571520ac6af9349596e6e6b51bfea29e801926db31`. All 16 synthetic tests passed again, including rejection of a missing director confirmation. Independent custody review and director confirmation are pending.
 
 The transition contract, verifier and synthetic tests were delivered to Zahedi as one private review package. Readback verified the checksum, size, destination and owner-only permissions. Independent review and director confirmation are pending.
+
+### 29 December 2026 · v0.5 director confirmation check
+
+Zahedi's independent review passed 20 rule checks and rejected 26 mutations. The director confirmed the reviewed draft. The contract with the sole confirmation-field edit has SHA-256 `1cb856c394ed2dd55c3e8441bf4a85dfb9626d2c557e35fe8f13e6be9f057166`.
+
+The 16 original synthetic tests passed. The positive test with the confirmation field filled failed at `owner rules approval and exact draft confirmation`. The reviewed verifier requires that field in the contract to be null. Delivery of the revised contract, signing, activation and protected comparison are on hold pending director resolution.
