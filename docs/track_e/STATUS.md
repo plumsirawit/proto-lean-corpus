@@ -14387,3 +14387,9 @@ The return-format note was delivered to Zahedi through the established private i
 ### 29 December 2026 · v0.5 signed return batch located
 
 Zahedi reported signing and delivery of all three returns. Euler independently located the three private tag folders and all 12 files. Drive metadata confirmed the destination, owner-only permissions, file sizes and SHA-256 values. Local verification of the returned bytes and signatures is pending an authenticated download. Activation and the protected comparison remain pending.
+
+### 29 December 2026 · v0.5 signed returns verified; activation preflight stopped
+
+All 12 bounded return files matched their recorded Drive SHA-256 values on owner-only local readback. The reviewed verifier accepted all three returns against the pinned January predecessor snapshot, unchanged contract and authenticated detached director confirmation. The original OpenSSH verifier validated all three signatures under the established namespace.
+
+Activation preflight stopped at `unexpected January completion`. The existing comparison reader accepts only the pinned January completion and rejects a distinct transition completion. A reviewed custody transaction must make one supersession event authoritative for every applicable reader and pass independent readback. The protected comparison also requires the authenticated development-panel binding. No activation or protected comparison was run.
