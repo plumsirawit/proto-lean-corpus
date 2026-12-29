@@ -14499,3 +14499,22 @@ The owner-approved combined-family review delta is in Zahedi's owner-only inbox.
 Zahedi passed all 18 delta checks, and all four director-confirmed artifacts and ten source pins matched. A synthetic probe using the exact pinned namespace and one integer reached Python's `ProcessPoolExecutor` constructor. The namespace supplies no `/dev/shm`. The call queue failed at `_multiprocessing.SemLock` with `FileNotFoundError: [Errno 2]`, before a worker could start. The reviewed Formalpedia worker uses that same constructor.
 
 The preflight mounted neither candidate rows nor protected references. The protected comparison has zero submissions and zero attempts, with no statement, proof or unmatchable counts. Formalpedia type fingerprints remain unavailable. Release, pair training and statement-only self-training remain held.
+
+### 29 December 2026 · v0.5 private shared-memory probe and reviewed gate conflicts
+
+The namespace-only candidate adds one freshly created, empty, owner-only 64 MiB tmpfs at `/dev/shm` with `nosuid,nodev,noexec`. The isolated synthetic executor started workers and returned both expected results. The diff SHA-256 is `d916780acf85d162b4a5e68d579bf40c48b493715ae20ff145ba27207bb09670`.
+
+```diff
+--- a/refnamespace.py
++++ b/refnamespace.py
+@@ -47,4 +47,7 @@
+     (root / "tmp").mkdir(exist_ok=True)
+     mount('tmpfs',str(root/'tmp'),'tmpfs',flags=2|4|8,data=b'size=128m')
++    shm = root / 'dev/shm'
++    shm.mkdir(mode=0o700)
++    mount('tmpfs', str(shm), 'tmpfs', flags=2 | 4 | 8, data=b'size=64m,mode=0700')
+     mount(None,str(root),flags=4096|32|1|2|4)
+     command=['/usr/bin/setpriv','--no-new-privs','--bounding-set=-all','--inh-caps=-all','--ambient-caps=-all','--']+spec['command']
+```
+
+The same preflight confirmed two independent launch blockers. The reviewed launcher's exact namespace digest rejected the candidate as `installed reader revision mismatch`. The reviewed worker's exact mount set rejected the added `/dev/shm` as `isolated mount boundary` before and after the synthetic executor ran. All four director-confirmed comparison digests still match. The namespace change remains a separate synthetic fixture. The protected comparison has zero submissions and zero attempts.
