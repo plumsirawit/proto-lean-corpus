@@ -14320,4 +14320,6 @@ The two custody requests are prepared. The owner-approved review bundle reached 
 
 The publisher's current default-branch snapshot matched the pinned export for the full candidate. Euler will recheck the latest snapshot at freeze and exclude missing or changed items.
 
+Both successor launch views authenticated the January term and passed isolated synthetic canaries after three regression tests. The protected comparison remains pending the authenticated policy transition, complete protected-panel binding and live candidate comparison preflight.
+
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
