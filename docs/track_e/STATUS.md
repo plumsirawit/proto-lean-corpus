@@ -14332,7 +14332,7 @@ For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have 
 
 ### 29 December 2026 · v0.5 custody review and v0.6 source feasibility
 
-The full custodian review passed delivery readback and confirmed that a fresh authenticated binding can carry the approved policy at the existing expiry. The separate signing request is staged. The review did not cover the development panel. Its authenticated reference binding and activation readback are still required before the protected comparison.
+The full custodian review passed delivery readback and confirmed that a fresh authenticated binding can carry the approved policy at the existing expiry. The separate signing request was delivered and passed owner-only readback. The review did not cover the development panel. Its authenticated reference binding and activation readback are still required before the protected comparison.
 
 The complete Formalpedia source projection is sealed. Comparison preflight binds the verified candidate projection and January fixture results. The target for contamination results remains 4 January.
 
