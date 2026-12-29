@@ -14581,3 +14581,45 @@ The delta keeps the confirmed projection, request, matching rules and namespace.
 The one review ZIP is awaiting exact upload approval. The protected diagnostic has zero submissions and zero attempts. The three Formalpedia pools remain held.
 
 The owner-approved aggregate diagnostic review ZIP is in Zahedi's owner-only inbox. Drive verified its checksum, size, destination and permissions. The protected diagnostic awaits static review and the director's digest confirmation.
+
+### 29 December 2026 · v0.5 protected diagnostic completed
+
+The single diagnostic completed under director confirmation `67392cd0` and reproduced the entire original aggregate baseline exactly before writing results. Readback verified 37,732 statements, 39,634 proofs, zero exact flags and zero unmatchable rows. The prior namespace was restored and its digest verified. Zahedi's independent readback is pending.
+
+| Distinct flagged statements | Rows |
+| --- | ---: |
+| Union across families and channels | 212 |
+| miniF2F Valid ∪ Test | 55 |
+| PutnamBench | 143 |
+| Development panel | 92 |
+
+The union is 0.5619% of the statement projection. Of 19,740 flagged proofs, 76 link to flagged statements and 19,664 link to unflagged statements. There are 37,520 unflagged statements before other holds. The proof overlap counts flagged proofs only. Any linked proofs also fall under the flagged statement's exclusion.
+
+| Publisher proof-body characters | Flagged proofs |
+| --- | ---: |
+| 0–15 | 0 |
+| 16–31 | 0 |
+| 32–63 | 0 |
+| 64–127 | 0 |
+| 128–255 | 1 |
+| 256–511 | 0 |
+| 512–1,023 | 76 |
+| 1,024–4,095 | 499 |
+| 4,096+ | 19,164 |
+
+| Parsed tactic sequences, entries per proof | Flagged proofs |
+| --- | ---: |
+| 0 | 0 |
+| 1 | 1 |
+| 2 | 1 |
+| 3 | 3 |
+| 4 | 1 |
+| 5–8 | 7 |
+| 9–16 | 58 |
+| 17–32 | 144 |
+| 33+ | 18,728 |
+| Tactic count unresolved | 797 |
+
+Character counts include whitespace in the exact publisher proof-body slice. The tactic histogram counts syntactic sequence entries, including entries in nested sequences. 19,164 flagged proofs (97.08%) contain at least 4,096 characters.
+
+The bare-tactic classifier found **0 of 19,740 (0.00%)** using only one of `simp`, `norm_num`, `omega`, `decide` or `linarith`. All five tactic counts are zero. For this snapshot, recommend granting zero generic-proof exceptions and deferring a numeric character cap until qualifying scripts are observed. Apply the owner's flagged-statement exclusion and keep the other flagged proofs held. The statement-only pool can proceed to a private freeze after statement exclusions and the remaining rights checks. Release, pair training and statement-only self-training each require exact owner approval. [Owner decision](https://github.com/plumsirawit/learned-variable-recurrence/commit/a6789c59)
