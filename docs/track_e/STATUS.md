@@ -14443,3 +14443,5 @@ The reviewed reader files were installed byte-for-byte. Four legacy files were s
 The launcher draft has SHA-256 `3a2d81f5ebd4a4765e01cebed1d5a88258f8e2c2bfcb07947615cbd605072701`. All seven launcher tests passed, including readback of exactly four installed reader callables. The inventory checks rejected missing and extra roles, a legacy target, a different revision, and lock, slot or event mismatches. A separate read-only test reverified the three signed returns and reconstructed the event in memory. The journal has no supersession event. The launcher awaits static review and director confirmation.
 
 The director's private development-panel copy matched Science's commitment for all 710 distinct keys in 231 files and the committed 34,464-byte size. Resolving those keys against pinned Mathlib and binding the complete protected inventory inside isolation remain comparison prerequisites.
+
+The launcher, installed reader code and digest manifest were delivered to Zahedi in one private review ZIP. Drive readback verified the checksum, size, destination and owner-only permissions. Static review and director confirmation are pending.
