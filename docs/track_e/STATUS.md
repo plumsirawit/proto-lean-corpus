@@ -14465,3 +14465,11 @@ The full comparison binding remains pending. The read-only preflight for the ava
 The unchanged worker's reference assertion accepted its synthetic 11-channel baseline and rejected the same inventory with the required development panel added (`custodyRelease13.py:75`). Its Mathlib streams are authenticated but skipped when building the matching indexes (`custodyRelease13.py:89`). An alias under an existing Mathlib channel would therefore miss those matches.
 
 The authenticated Formalpedia projection contains 37,732 statements and 39,634 proofs in a producer JSONL stream. The legacy matching path consumes v0.3.2 surface and type features and prior per-part release flags. A term-and-request-schema-only port cannot index the required development panel or consume this projection as a statement-and-proof comparison. The port stopped under the matching-logic constraint before a worker change, regression replay or protected mount.
+
+### 29 December 2026 · v0.5 matcher extension stopped at adapter fidelity
+
+The authenticated Formalpedia projection contains 37,732 statement rows and 39,634 proof rows. Both row schemas omit the inputs required for the exact legacy type features. Those inputs are the elaborated module and fully qualified declaration identity, the universe-parameter count, and the serialized closed type graph with its root and ordered nodes. All 77,366 projected rows lack those fields. This is a schema count and supplies no clearance result.
+
+The legacy surface extractor consumes Lean declaration-signature tokens. The proof rows carry source text, a proof-body offset and a source digest. The reviewed legacy renderer does not emit a proof-body feature. A synthetic fidelity check held the surface tokens constant and changed a resolved constant in the type graph. The legacy type fingerprints differed. Source hashes and surface tokens cannot supply the missing elaborated data.
+
+The exact adapter therefore stopped before any change to the matcher, reference channels or protected comparison. The required inputs are authenticated per-declaration feature records or the exact pinned elaboration inputs and an approved proof-body feature definition. The development-panel resolution and active January term remain verified.
