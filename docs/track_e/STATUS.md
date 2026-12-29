@@ -14686,3 +14686,14 @@ Zahedi cleared the revised sampler in static review. FormalMath verified the cat
 |---|---|
 | Statement labels | fdbbaf76949c2c119f25e78be5573976ed5e83c1325a13512f509703aa546d40 |
 | Director review | d36e828d458aba9c4f001a46bbe7fc5975fa7b1f400abfbb1c41684a87857573 |
+
+### 30 December 2026 · v0.5 targeted statement audit
+
+| Check | Candidates surveyed | Candidates compared | Reference declarations | Exact matches | SAME | NEAR | GENERAL | UNRELATED |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Lean Workbook vs miniF2F after α-renaming and whitespace normalization | 2,188 | 2,188 | 488 | 1 | 1 | 0 | 0 | 0 |
+| FamousTheorems vs development panel by declared Mathlib name | 800 | 603 | 710 | 8 | 8 | 0 | 0 | 0 |
+
+All Workbook and miniF2F signatures normalized successfully. The other 197 FamousTheorems statements had no explicit Mathlib name in the designated source line. Two of the nine hits were already confirmed SAME. The seven new SAME items bring the exclusion list to ten statements and their linked proofs. The director's PutnamBench keep decision changes its earlier NEAR count to zero and GENERAL count to one. All pools remain held.
+
+The combined back-test covers 219 distinct reviewed statements. The frozen signature-window rule caught 2 of 10 SAME items. Adding the two targeted checks caught 9 of 10. Both approaches flagged 0 of the 209 GENERAL or UNRELATED items.
