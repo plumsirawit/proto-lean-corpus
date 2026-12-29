@@ -14324,4 +14324,8 @@ Both successor launch views authenticated the January term and passed isolated s
 
 Owner approval and local verification of the proposed policy transition are complete. Current coverage remains live. The custodian review is pending.
 
+The existing review bundle was moved from the custody evidence folder into Zahedi's designated inbox after the custodian reported a visibility issue. The same file, checksum, parent and owner-only access passed readback.
+
+The private producer projection and readback covered 37,732 Formalpedia statements and 39,634 proof files. Both the full traced source and the publisher proof body matched their pinned digests. Protected comparison still awaits the custody gates.
+
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
