@@ -14654,3 +14654,9 @@ The full synthetic launch reproduced both prior baselines and verified the seede
 Upload approval is pending. The protected launch also requires a separately authenticated, statement-only catalog from the pinned benchmark export. The catalog supplies the requested split labels and exact reference statement text for the existing group and signature ordinals. The sampler requires the catalog's full digest in the director's confirmation. No protected sample has run, and the pools remain held.
 
 The owner-approved code-only sampling review ZIP is in Zahedi's owner-only inbox. Drive verified its checksum, size, destination and permissions. The protected run awaits the authenticated benchmark catalog, static review and director confirmation.
+
+### 29 December 2026 · v0.5 sampler publication revision passed synthetic validation
+
+Zahedi held the first sampler draft after static review found extra files during publication. The revised draft writes each of the two payloads directly to its final owner-only file with exclusive creation. It verifies the catalog digest and mounts the catalog read-only at its custody source. A private attempt record identifies both final paths if publication is interrupted. [Zahedi static review](https://github.com/plumsirawit/learned-variable-recurrence/commit/2098cdd2ac79ec8394724334ca0b96223de8c604dcb3f08cae38ffb5e34c88d2)
+
+All 25 regression tests and the full synthetic Slurm run passed. The new code-only review ZIP has SHA-256 `423d2136f3180659000b5003f55c82f6e0b70c04938ffe42222129b94a3d07b1`. Launch remains held pending archive delivery approval, a fresh static review, the authenticated catalog from the original pinned benchmark checkouts and a single director confirmation for the exact package. Protected sampling attempts remain at zero. All three pools remain held.
