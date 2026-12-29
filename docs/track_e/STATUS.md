@@ -14308,10 +14308,12 @@ The signed January coverage check passed through 31 January 2027 at 23:59:59 Zur
 | Sealed cutoff | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
 | Pinned export and accepted non-sketch proof status | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
 | Recorded direct holds | 39,655 | 37,753 | 157,549,376 | 71,059,671 | 18,984,456 |
-| Successful trace candidate | 39,634 | 37,732 | 157,545,078 | 71,058,579 | 18,983,508–18,984,456, exact count pending |
+| Successful trace candidate | 39,634 | 37,732 | 157,545,078 | 71,058,579 | 18,983,544 |
 
 The successful-trace candidate holds out 21 failed or partial outcomes. The roster was independently rejoined to the cutoff receipts and binds the publisher and trace source digests separately. Its statement paths include 37,605 proved and 127 disproved propositions. The disproved propositions are excluded from the statement-only target pool. Latest-snapshot alignment and protected comparison are pending.
 
 The existing signed policy binds the current RIGHTS.md bytes. The declared-licence amendment is prepared for the authenticated policy transition. The candidate and the v0.4 Mathlib baseline remain separate until the gates pass.
+
+Euler issues and independently reads back the comparison receipt. Plum authorizes the exact policy transition, and Zahedi and Euler authenticate their respective bindings. Ribeiro's audit is advisory.
 
 For v0.6 the competition ranking stands. Compfiles and Mathematics in Lean have permissive publisher declarations. Any generated slices still need generator and output terms. NuminaMath-LEAN and Goedel-Pset-v1 retain teacher-terms checks, and Lean Workbook retains its documented restriction on direct Qwen extraction outputs. Zero sources passed exact protected-panel screening.
