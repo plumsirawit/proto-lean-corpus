@@ -14411,3 +14411,11 @@ Zahedi's independent review passed 31 static checks and rejected 10 mutations. T
 Activation stopped at the required reader-coverage check before the append. The confirmed diff covers the text and structural comparison boundary. The Formalpedia candidate-binding and projection entry points still authenticate the pinned January completion directly and are outside that diff. No running or queued FormalMath reader job was observed, and the inventory cannot establish that these entry points are retired or resolve the same supersession event.
 
 Independent readback verified the live January term and found no appended transition event. The protected comparison remains pending the reader-coverage decision and an authenticated development-panel binding.
+
+### 29 December 2026 · v0.5 expanded January reader review draft
+
+The expanded reader diff has SHA-256 `336fec2dd1fbefd4ead07ca98e9a2a3e4381edef5781f0083dc3ecc9fab013f0`. The transaction matched the previously reviewed SHA-256 `d5024afea517cea24325df3324dad9457a6ee07b252e216c29c852f2e030bd39`.
+
+The candidate-binding and projection entry points now use the same shared lock and supersession event as the text and structural boundaries in the draft. All 10 reader-coverage tests, 14 activation tests and three January reader regression tests passed on synthetic state. Both producer entry points accepted the appropriate lease, and the tests rejected stale heads, changed tips, replay, second events, inconsistent readers, partial appends and superseded completions. The inventory checks rejected missing and uncovered routes.
+
+The development-panel binding plan uses the original sealed Science reference for the 710-theorem Programme S panel. The panel's custodian supplies the manifest commitment and scope through the protected-reference route. Euler independently authenticates the custody record and binds it to the exact candidate, request, completion and expiry inside the isolated boundary. The live reader inventory, authenticated binding and independent review are pending.
