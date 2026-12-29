@@ -14451,3 +14451,5 @@ The launcher, installed reader code and digest manifest were delivered to Zahedi
 The director-confirmed launcher completed its single activation attempt. The journal event SHA-256 is `3f207a44d4269e8ea43a4dc4265a9a8e73b620646d86de1f0c9b9f536cfeefa0`. Independent readback matched the exact verified event bytes and resolved the same event from all four applicable readers. The approved January expiry remains in effect.
 
 The isolated Formalpedia comparison still requires resolution of the authenticated development-panel keys against pinned Mathlib and an exact binding of the full protected inventory.
+
+The isolated development-panel resolver authenticated the Science key file and pinned Mathlib inputs. It resolved 704 of 710 keys across 231 files to unique compiled declarations. Six keys failed exact resolution, with zero ambiguous matches. The exact failed check was `authenticated development-panel keys did not resolve uniquely`. No complete protected binding was emitted, and the Formalpedia comparison was not launched. The approved policy transition remains active.
