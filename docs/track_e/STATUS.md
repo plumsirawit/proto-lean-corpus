@@ -14493,3 +14493,9 @@ The director approved one miniF2F Valid ∪ Test family under the authenticated 
 The isolated preflight held the active January text lease and authenticated the frozen projection receipt against its original signed January completion. All 12 synthetic tests passed from the overlaid review archive. The delta is awaiting exact upload approval. Formalpedia launch remains pending Zahedi's review of the delta and the director's digest confirmation.
 
 The owner-approved combined-family review delta is in Zahedi's owner-only inbox. Drive readback verified its checksum, size, destination and permissions. Delta review is pending.
+
+### 29 December 2026 · v0.5 launch stopped at isolated executor preflight
+
+Zahedi passed all 18 delta checks, and all four director-confirmed artifacts and ten source pins matched. A synthetic probe using the exact pinned namespace and one integer reached Python's `ProcessPoolExecutor` constructor. The namespace supplies no `/dev/shm`. The call queue failed at `_multiprocessing.SemLock` with `FileNotFoundError: [Errno 2]`, before a worker could start. The reviewed Formalpedia worker uses that same constructor.
+
+The preflight mounted neither candidate rows nor protected references. The protected comparison has zero submissions and zero attempts, with no statement, proof or unmatchable counts. Formalpedia type fingerprints remain unavailable. Release, pair training and statement-only self-training remain held.
