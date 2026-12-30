@@ -98,6 +98,15 @@ while procs:
             start(w, n + 1)
 wall = time.time() - t0
 
+# --- keep the raw tracer output (lets ATOM be re-derived without re-tracing)
+import shutil
+with open(f'{OUT}/raw-{TASK}.jsonl.zst', 'wb') as fz:
+    zp = subprocess.Popen(['zstd', '-q', '-6', '-T2', '-c'], stdin=subprocess.PIPE, stdout=fz)
+    for w in state:
+        with open(state[w]['out'], 'rb') as fi:
+            shutil.copyfileobj(fi, zp.stdin)
+    zp.stdin.close(); zp.wait()
+
 # --- atomize
 import pyarrow as pa, pyarrow.parquet as pq
 C = collections.Counter(); rows = collections.defaultdict(list)

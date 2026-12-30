@@ -46,7 +46,12 @@ byparent = collections.defaultdict(list)
 pp = dict(zip(T.column('proof_id').to_pylist(), T.column('parent_id').to_pylist()))
 for p in pids:
     byparent[pp[p]].append(p)
-pvi = {p: i for L in byparent.values() for i, p in enumerate(sorted(L, key=lambda x: (x.split(':')[0], int(x.split(':')[1]))))}
+def _pk(x):
+    a, b = x.split(':', 1); n, _, m = b.partition('~')
+    return (a, int(n), m)
+
+
+pvi = {p: i for L in byparent.values() for i, p in enumerate(sorted(L, key=_pk))}
 D = pa.concat_tables([pq.read_table(f) for d in TD for f in glob.glob(d + '/decls-*.parquet')], promote_options='default')
 dk = list(zip(D.column('decl_sig_sha256').to_pylist(), D.column('decl_body_sha256').to_pylist()))
 copies = collections.Counter(k for k, m in zip(dk, D.column('is_main').to_pylist()) if not m)
@@ -91,7 +96,7 @@ it_by_src = collections.defaultdict(collections.Counter)
 for it in items:
     s = it['id'].split(':')[0]
     it_by_src[s]['attempted'] += 1; it_by_src[s]['verified' if it['ok'] else 'failed'] += 1
-    if it.get('migrated'): it_by_src[s]['migrated_verified' if it['ok'] else 'migrated_failed'] += 1
+    if '~m' in it['id']: it_by_src[s]['migrated_verified' if it['ok'] else 'migrated_failed'] += 1
 stats = dict(per_source_rows=stats, per_source_proofs={k: dict(v) for k, v in it_by_src.items()},
              trace_counters=dict(stats_in), advisory_parents_hit=sum(1 for p in adv), rows=T.num_rows)
 # write payloads

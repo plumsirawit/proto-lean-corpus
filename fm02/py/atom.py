@@ -95,15 +95,20 @@ def atomize(steps):
     """steps: tracer step dicts of one item (one file). Returns (rows, Counter)."""
     C = collections.Counter()
     # the reference keeps only original-syntax rows (raw `original`)
+    # one row per exact span among *eligible* nodes (ATOM v1.1: lowest eligible ordinal per span). Wrappers such as
+    # tacticSeq share their span with the single tactic they wrap, so deduplicating before the step filter would drop
+    # the tactic; non-step original nodes are kept here and rejected below exactly as in the reference.
     seen, uniq = set(), []
-    for st in steps:
+    for st in sorted(steps, key=lambda s: s['ord']):
         C['nodes'] += 1
         if not st['original']:
             C['drop_synthetic'] += 1; continue
-        sp = (st['start']['byte'], st['end']['byte'])
-        if sp in seen:
-            C['dup_span'] += 1; continue
-        seen.add(sp); uniq.append(st)
+        if isstep(st['kind']):
+            sp = (st['start']['byte'], st['end']['byte'])
+            if sp in seen:
+                C['dup_span'] += 1; continue
+            seen.add(sp)
+        uniq.append(st)
     # child counts: strictly larger enclosing step spans
     L = [(_key(s['start']), _key(s['end']), i) for i, s in enumerate(uniq) if isstep(s['kind'])]
     L.sort(key=lambda x: (x[0], (-x[1][0], -x[1][1])))

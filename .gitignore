@@ -10,3 +10,4 @@ __pycache__/
 *.olean
 *.ilean
 .lake/
+fm02/tmp/
