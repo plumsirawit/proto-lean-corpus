@@ -14725,3 +14725,24 @@ The approval target is **31 December 18:00 CET**. The package stages below use C
 | Approval and publication | The director brings the exact digests to Plum after screening. Allow 1–3 hours of transfer and independent download verification after exact release approval, subject to available bandwidth. |
 
 The release candidate can reach the director on 30 December if static review and exact confirmation are available the same day and screening yields no unresolved findings. An ETA for any flagged-item review depends on the combined release-screen readback.
+
+### 30 December 2026 · v0.5 offline-verified package candidate and review handoff
+
+The four Parquet configurations passed independent offline loading and reconciled all origin addresses. The final documentation revision preserved all 598 Parquet files byte-for-byte, restored the Mathlib reproduction settings layout and included the 16 verified Formalpedia dependency notices. The package has 608 files. SHA-256 of its checksum inventory is `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217`. The final offline readback is `29cc6be7ebde246eb0d1f8170ece78c2c7fe9eeefcf98057c3cae5016051d484`.
+
+| Source | File records | Raw observations | Pair occurrences | Distinct pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Mathlib | 6,651 | 3,438,698 | 1,160,027 | 931,060 |
+| Formalpedia | 39,603 | 157,545,024 | 71,058,539 | 18,983,520 |
+| Combined | 46,254 | 160,983,722 | 72,218,566 | 19,914,300 |
+
+Addendum 4 measured 28,978 publisher directory rows and the named collections. The historical Mathlib training-view parity check passed. Formalpedia retained 68,548,426 occurrences after the legacy filters and 68,547,254 occurrences after Mathlib deduplication, representing **18,071,623 effective distinct input–tactic views**. The card and its aggregate CSV contain the breakdowns, sequential filter shares and length quantiles. Measurement SHA-256 is `b099c9f94e1bdd0a28a687267297bc95770eb9bbddae50391f6c3ccae458272f`. [Owner measurements](https://github.com/plumsirawit/learned-variable-recurrence/commit/75830670887622803d9abbfdd1b15a68fd5b00ce28a5e9693760fa97c418541f)
+
+Zahedi's designated inbox has the owner-approved code-only package-screen review ZIP. Drive verified the exact 102,063 bytes, checksum, destination and owner-only access. The synthetic exact and normalized controls and January namespace rehearsal passed. The final protected package screen awaits independent static review and the director's exact confirmation. The release and training approvals remain separate and pending.
+
+| Screening commitment | SHA-256 |
+| --- | --- |
+| Review ZIP | `c1b3399ba5cff52c5dcd3cb7a02deca7ede8b413a39960222fb51660ce2a4694` |
+| Exact package-screen request | `4a7e68963269d036875a8632ab30290b6d971070be90f676b937b1da0a8c3e80` |
+| Reader code manifest | `8a73067953b4a18e07c07e9ae170ac9ff44baba5c8050c6fc90ce2842328c170` |
+| Arrow dependency inventory | `2c2c5802da0ce5575e5af8c3387dc0c44299c6e3723444cc447ed8b32c0cb090` |
