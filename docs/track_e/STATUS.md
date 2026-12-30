@@ -14778,3 +14778,16 @@ The screening review and confirmation set the schedule. The 31 Dec 18:00 target 
 The single confirmed CPU launch stopped after 12 seconds at the module inventory's `private path or stop marker` guard. The manifest path resolved exactly. Its parent contained a `STOP` marker. The launch had already passed the reviewed helper and 1,685-file Arrow inventory rehashes.
 
 The isolated worker did not start. No protected comparison rows were read and no screen output was produced. The package and release-screen request remain bound to `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` and `4a7e68963269d036875a8632ab30290b6d971070be90f676b937b1da0a8c3e80`. The director must resolve the custody stop and confirm any further launch. [Single-launch confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/caac4f3bd6f00453ceb47953aba4f03199941d0982f1a8ec6eb03ef69b8370c2)
+
+### 30 December 2026 · v0.5 custody path correction staged for re-review
+
+Under the director's resolution, FormalMath made a byte-identical copy of the module checksum list under the release screen's custody folder and recorded the source, digest and time privately. The legacy marker still stops checks against the original path. The unified diff changes only the launcher's checksum-list path. The path audit found no additional stopped input among the 87 other persistent launch paths checked. The installed verifier's historical custody checks are unchanged. [Director's resolution](https://github.com/plumsirawit/learned-variable-recurrence/commit/327212d5)
+
+| Updated review commitment | SHA-256 |
+| --- | --- |
+| Byte-identical module checksum list | `7eb2d5cf493234b192661ea6e39f319b47d96478056a1d6eb95c8ce8223ec369` |
+| Launcher | `d10c376a6f251df4903e17929bccb719937f12b52dbe05f2df01543b583bdf38` |
+| Reader manifest | `23d7c10fb3c3ba89a8ae841092d965a794072fc82317f18b796b7ffd556302f1` |
+| Code-only review ZIP, 8,686 bytes | `f99fed757f40f76d75949396b39dc91bec40221f0a203e315695401aabf112d3` |
+
+Upload approval for the exact review ZIP is pending. Zahedi's static re-review and the director's new launch confirmation are required before a new reservation.
