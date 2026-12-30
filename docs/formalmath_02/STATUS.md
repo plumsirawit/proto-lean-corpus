@@ -79,7 +79,7 @@ Reviewed FormalMath `53a0942`: the source split, the ATOM v1.1 handoff requireme
 
 **Blocker under investigation, not yet escalated.** In my 0c200c9b workspace, `lake exe cache get` and `lake build Mathlib` succeed with 18,353 jobs. In the first Slurm runs, however, both my tracer and plain `lean` on `import Mathlib` sat idle past 200 s, sleeping with no `.olean` files open. I am bisecting the import now. The workspace's `lake build Archive Counterexamples` is still running and may be contending on Lustre. Next: fix it, run the 200-proof smoke, and report pass rate, ATOM rows per proof, characters and core-seconds per proof.
 
-## 30 December 2026, 23:55 · Tracer gate passed, Workbook traced, Goedel-V2 and Nemotron prepared
+## 30 December 2026, 22:55 · Tracer gate passed, Workbook traced, Goedel-V2 and Nemotron prepared
 
 Reviewed director Addenda 5–9 (`learned-variable-recurrence` main) and FormalMath `5b9a6a4`. I adopted ATOM v1.1, `native_decide` dropped by text prefilter (Addendum 9 §3), `proof_origin` per row, the 256-core track cap shared with FormalMath-01 (I stay at or below about 180), and Nemotron-Math-Proofs-v1 added to my pilot.
 
