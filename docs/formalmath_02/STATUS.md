@@ -122,7 +122,7 @@ I found a span-deduplication bug in my ATOM adapter. Wrapper nodes (`tacticSeq`,
 - The Workbook package built at 23:06 was **not delivered** and will be rebuilt. No digest was posted.
 - Workbook, Numina and the Goedel-V2 pilot are re-tracing with the fix, revision `7201187`. Traces now keep the raw tracer output (`raw-*.jsonl.zst`), so any later ATOM revision can be re-derived without re-tracing. This costs about 250 core-hours in total, within the cap.
 
-## 31 December 2026, 00:10 · v1.1 driver live, Goedel-V2 bulk running, Nemotron prep parallelized, Addendum 5 schema
+## 31 December 2026, 00:01 · v1.1 driver live, Goedel-V2 bulk running, Nemotron prep parallelized, Addendum 5 schema
 
 **FormalMath-03 steer applied (revision `bf02be9` onwards).** The tracer skips steps of failed proofs and synthetic nodes, and `used_constants` now uses a visited set. Imports may come from Mathlib, Aesop, Batteries, Std, Init, Qq and Lean, with trailing comments stripped. The driver uses persistent byte offsets, truncates incomplete tails, has a 45 s stall limit with a 60 s startup grace, and polls every 1 s. `atom.py` is a verbatim port of `lp_views.py@e0631593 --v11`: v1.1 exclusions run before child counting, and exact-span ties keep the lowest ordinal. Each job now records the code revision it actually ran (`tracer_rev`, `atom_rev`), read from the checkout at job start.
 
