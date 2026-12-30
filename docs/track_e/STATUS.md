@@ -14939,3 +14939,26 @@ Slurm returned no job ID. Queue and accounting show no auxiliary job from this a
 Under the director’s scheduler ruling, Slurm accepted the single resubmission with default account, partition and QoS. Job `26831791` held the approved 25-CPU, four-hour allocation. It ran from 10:36:23 to 10:36:36 CET and exited `1:0` before the isolated worker started. `boundary_release_january.py:39` rejected the request with `request for another comparison stage`. The launcher dispatched the `text` stage. The exact confirmed request `747b544e…` has no `stage` field. It also lacks the `coverage` envelope containing `completion` and `expires` that the boundary checks next. The older reviewed text request includes both fields.
 
 The job log and reservation remain in private custody. There is no attempt marker, result directory, aggregate receipt or director sample. No protected comparison rows were read. The reviewed request and launcher are unchanged. There was no retry. All three candidates remain held pending the director’s resolution.
+
+### 30 December 2026 · v0.5 draft 04 text custody request completion
+
+Under the director’s ruling, the request adds only the dispatched stage and the coverage envelope copied from the older reviewed text request. The confirmed scope receipt and every other request field remain as in Confirmation 3. The expiry is 31 January 2027 at 23:59:59 CET, after the 31 December 18:00 CET target.
+
+```diff
++  "coverage": {
++    "completion": "3f207a44d4269e8ea43a4dc4265a9a8e73b620646d86de1f0c9b9f536cfeefa0",
++    "expires": 1801436399
++  },
++  "stage": "text",
+```
+
+| Review commitment | SHA-256 |
+| --- | --- |
+| Completed request | `c1f8180fd2ff4d45f83328447f010099b0339e24a7581dd68631cfad3ae4a670` |
+| Stage and coverage diff with validation summary | `9c572eb31180ea62009b35eb52c4fb0ebdc1cae13bbcfcad86eb50d79e5be72e` |
+| Reviewed draft 04 ZIP | `d52a4ec399f53f2a3cbf8607e24ff29493baf0fa697d909750e2d7db78d65a78` |
+| Reviewed runtime manifest | `7875bb4acd7e33dc00fcdd6e5ef4147478c5799464462ebfbf9de08ced363378` |
+
+The read-only harness verified the package receipts, 25 runtime digests, exact destinations, active January reader routes, pinned reference metadata, real `text` custody dispatch and lease refresh. It verified Confirmation 3 against the earlier request and verified rejection of the completed bytes under that confirmation. The first transcript records 71 passing checks, two expected pending gates and two reports from one harness false positive. The audit hook blocked an Arrow vendor Parquet fixture under its blanket Parquet filter. A separately allowlisted read-only check verified all 1,685 pinned Arrow files, including four vendor fixtures. The transcript SHA-256 values are `8e2431a8ebd9fe3d19ac79374411e5239bce2db0133c24c1a3056a970d04c184` and `a8595b1b50cf17c2fc3c6ae9caabdf4c90cc8a0b3b00ee54cbdc53a6b0ba805b`.
+
+No reviewed code issue surfaced in the pre-read checks. No protected payloads were read or mounted, and no new Slurm job, attempt marker or verification output was created. Zahedi’s delta review and Confirmation 4 are pending. A newly authorized launch will need a fresh reservation binding after preserving the failed reservation receipt. All three candidates remain held.
