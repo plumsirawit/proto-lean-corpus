@@ -14709,3 +14709,19 @@ The single protected CPU audit normalized 178 of 197 FamousTheorems candidate si
 The isolated readback identified and withheld all 19 unresolved FamousTheorems statements and their 21 linked proofs from the three candidate pools. The separate manifest records the reason `withheld: unresolved signature` and has SHA-256 `3d5959ed8a123fcdfc51f14fcbb002e04c0c514600eb442537ed8bd97d8c8107`. With the earlier SAME exclusions, the total is 29 statements and 31 proofs. [Plum's decision](https://github.com/plumsirawit/learned-variable-recurrence/commit/27a97ad58e139dc658616b7790eb7669214cb3aff437cbd75d206b1f9007d667)
 
 The shared source freeze verified the latest Formalpedia default branch against the pinned export, rejoined both exclusion manifests and reverified all 462 Mathlib v0.4 package files. The selected Formalpedia view retains 37,703 statements, 39,603 proof files and 37,576 proved statement-only targets before the final release checks. The source selection SHA-256 is `053ac61586bc599d237a08ecfcf6529e9c62edef5d21be026f6e1df21f399e12`. The readback SHA-256 is `313ed18ac9c210de1d035616d8ab98927b41653909cc6e7f570ccdd2e7cc19f0`. Ribeiro can audit the freeze in parallel. Release screening, four-configuration offline load and separate exact-package approvals remain pending.
+
+### 30 December 2026 · v0.5 package schedule and release-card measurements
+
+The approval target is **31 December 18:00 CET**. The package stages below use CPU allocations only. [Revised target](https://github.com/plumsirawit/learned-variable-recurrence/commit/7e3dfb528a2916476d307e3d8f6ee40b10c2ff37e4ff955d8b0570b25e962d54) · [Addendum 4 measurements](https://github.com/plumsirawit/learned-variable-recurrence/commit/75830670887622803d9abbfdd1b15a68fd5b00ce28a5e9693760fa97c418541f)
+
+| Step | Wall-time projection and CPU |
+| --- | --- |
+| Shared source freeze | Completed in 16 seconds with 2 allocated CPUs. The separate unresolved-exclusion readback completed in under 3 minutes with 8 CPUs. |
+| Four Parquet views and offline load | The private stage completed in 14 minutes with 25 CPUs. The 14-CPU offline readback is in progress. Allow 15–35 minutes for its full row and origin reconciliation. |
+| Addendum 4 measurements | Allow 30–90 minutes on 16–24 CPUs for collection and directory accounting, the v0.3.2 training-view filters, Mathlib deduplication and length quantiles. |
+| Card and final source scope | Allow 5–15 minutes with 3 CPUs after the measurements and offline readback. The card revision reuses the verified Parquet bytes. |
+| Combined release checks | Allow 1–4 hours on up to 25 CPUs for the exact and normalized text checks after static review and the director's exact-request confirmation. The source-scope readback binds the Mathlib structural receipt and Formalpedia signature dispositions. |
+| Separate training candidates | The 37,576-item statement target manifest has been built. Allow 15–60 minutes with 12 CPUs for the pair candidate after offline readback. |
+| Approval and publication | The director brings the exact digests to Plum after screening. Allow 1–3 hours of transfer and independent download verification after exact release approval, subject to available bandwidth. |
+
+The release candidate can reach the director on 30 December if static review and exact confirmation are available the same day and screening yields no unresolved findings. An ETA for any flagged-item review depends on the combined release-screen readback.
