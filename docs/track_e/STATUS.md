@@ -14833,3 +14833,16 @@ The verified package receipt `0c5972e2…` is the source for the exact and norma
 6. **Residual pools.** No existing output gives residual Distinct pairs, pair occurrences or statement-only targets for either removal scenario. The current held package has 19,914,300 Distinct pairs and 72,218,566 pair occurrences. The separate held statement-only pool has 37,576 targets. These are pre-removal counts.
 
 All three candidates remain held. The approval target remains 31 December at 18:00 CET. [Earlier Formalpedia decisions](2026-12-30_formalmath_v05_decision_packet.md)
+
+### 30 December 2026 · v0.5 auxiliary verification review draft
+
+The director’s adjudication retires the current pair flags as a basis for exclusions. The draft proposes one verification with 30 flagged Distinct rows in each of four strata, crossing source with exact or normalized-only flags. It also proposes checking all declarations in the 46,254 packaged source files for development-panel names, α-normalized signatures and equality to available traced reference root goals. FormalMath will apply the 29 December labels to the private hits. The director reviews SAME and NEAR before any package disposition. [Director’s adjudication](https://github.com/plumsirawit/learned-variable-recurrence/commit/ab33b4655d95db2dd2db487d7c958e2e32b72b739bd5d2c708dc806b220352ab)
+
+| Review artifact | SHA-256 |
+| --- | --- |
+| `formalmath-v05-auxiliary-verification-draft01-20261230.zip`, 57,280 bytes | `cc73270e601a8ff6fab3fb9d52fc1c5bb5618e920580ac3319b3fb9a53ddd7fe` |
+| Draft request | `9c75ec158e3fc6aadfc4f3e8a0161ce0c29a3471d8a2701148487ceb2b30c305` |
+
+All 13 tests passed from the extracted code-only ZIP. They cover bounded sampling, witness checks against the original matcher, source and proof attribution, root-event joins, private output and the manual label ledger. The production entrypoint still needs a complete declaration and proof-span census tied to the exact package source bytes, traced reference root coverage, and isolated custody input bindings. The existing Formalpedia projection covers its designated statements. It supplies no complete auxiliary-declaration census. Zahedi’s static review and the director’s exact launch confirmation are pending. Protected submissions and attempts are both zero.
+
+The 31 December 18:00 CET target still stands. For planning, allow 15–60 minutes for sample and origin readback and 2–6 hours for the auxiliary scan after a confirmed launch if the declaration extents and trace records can be reused. Queue and manual adjudication add time. The earlier Formalpedia tracing proxy of 470–580 core-hours would take roughly 20–25 hours on 24 effective CPUs if a frontend replay is necessary, before Mathlib and review. A verified finish estimate depends on production input coverage and the launch path. Release, pair training and statement-only use remain held.
