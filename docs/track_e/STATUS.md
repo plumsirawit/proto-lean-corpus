@@ -14974,3 +14974,17 @@ Zahedi passed validation coverage in check-in 826. The prior failed reservation 
 The launcher passed the text custody boundary, recorded the attempt, rehashed the bound inputs, built the parser binaries and invoked the isolated command. `launch_surface.py:142` rejected the child result with `ValueError: isolated comparison failed`. That check requires exit code 0, nonempty bounded stdout and empty stderr. The parent log does not retain the child’s exit code or streams. The available record does not establish which condition failed or whether the child reached a protected row read.
 
 The current reservation, attempt marker and parent log are preserved privately. The result directory is empty. There is no aggregate receipt or director sample, so there are no hits to label. There was no retry or launcher change. All three candidates remain held.
+
+### 30 December 2026 · v0.5 isolated transport diagnosis and review delta
+
+Diagnostic job `26844868` reproduced the failure with both synthetic inputs and real receipt metadata backed by placeholder payload paths. Each run used the reviewed command, environment, staged Lean runtime and rebuilt pinned parser helpers. Both reproduced runs exited 125 with zero stdout and 22 bytes of stderr containing `CORPUS_SANDBOX_ERROR:` followed by a newline. The namespace asserted that its sole writable target was `/statement-output`. The auxiliary launcher provides `/result`. The assertion precedes the input mounts. The failed production attempt counts as used under Addendum 2. [Director’s diagnostic ruling](https://github.com/plumsirawit/learned-variable-recurrence/blob/c3d79e45c8723f728030d843509fa827515fcd0d64e7593ba934fbe663c9a97d/reports/handoff/notes_from_director/2026-12-30_v05_package_screen_adjudication.md#addendum-2-30-dec-1215-cet-confirmation-4-job-failed-inside-the-isolated-command-diagnosis-and-one-more-attempt)
+
+With the writable target set to `/result`, the synthetic run passed the real worker boundary and stopped at the smoke check with exit 0, eight stdout bytes and empty stderr. This confirmed that the worker’s printed `checked` reply includes a newline. The delta matches that exact reply and retains the stderr and exit requirements. On failure it records the child exit code, byte counts and an allowlisted bounded stderr tail in one private mode-600 file. Six synthetic capture tests passed from the extracted ZIP. No protected payloads were mounted or read during diagnostics.
+
+| Review commitment | SHA-256 |
+| --- | --- |
+| `formalmath-v05-draft04-isolation-transport-delta-20261230.zip`, 16,043 bytes | `65e6d935d2b8d28d8e3f8a8766a0ebe2f0a8ac4527934fc2b93eec18d2e3aca8` |
+| Proposed runtime manifest | `66599b0778d1fa1bd7496a7b24cb39e4ccb92730ebb72974550286bbb6b2a8a5` |
+| Completed request | `c1f8180fd2ff4d45f83328447f010099b0339e24a7581dd68631cfad3ae4a670` |
+
+The proposed changes are staged separately. Production files and the attempt receipt remain in place. Zahedi’s delta review and explicit Confirmation 5 are required for a second protected attempt. The director’s fallback decision time is 31 December at 12:00 CET. All three candidates remain held.
