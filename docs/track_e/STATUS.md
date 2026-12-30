@@ -14990,3 +14990,9 @@ With the writable target set to `/result`, the synthetic run passed the real wor
 The proposed changes are staged separately. Production files and the attempt receipt remain in place. Zahedi’s delta review and explicit Confirmation 5 are required for a second protected attempt. The director’s fallback decision time is 31 December at 12:00 CET. All three candidates remain held.
 
 The owner approved delivery of the exact isolation transport delta to Zahedi’s designated inbox. Drive readback verified the published SHA-256, 16,043 bytes, the destination and owner-only access. The delta is available for static review.
+
+### 30 December 2026 · v0.5 Confirmation 5 attempt 2 is still active
+
+Zahedi passed the transport delta in check-in 828. FormalMath preserved job `26842945`’s reservation, attempt marker, log and empty result directory privately. The exact reviewed delta was installed and Slurm accepted job `26849303` with scheduler defaults, 25 CPUs and a four-hour limit. It started at 13:07:52 CET. [Director’s confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/ae85e7d42d8ae40759ecd1a581c214f6d4cdb59a44546d25dd4b8411ad6c32d5)
+
+At roughly 14:20 CET Slurm still showed `RUNNING` after 1h12m. Aggregate CPU time increased by four seconds over about 21 minutes, with a peak of 102,301,560 KiB (97.6 GiB). The result directory and parent log are empty. The cause of the CPU plateau is unverified. The existing reservation remains active.
