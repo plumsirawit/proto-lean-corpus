@@ -15071,3 +15071,30 @@ The freeze remains **5 January at 23:59 CET**. All new work from 1 January uses 
 - **ATOM v1.1.** The v0.5.2 and v0.6 filter excludes `Lean.Parser.Term.*`, stray `then` and `else`, `decreasingBy`, bare punctuation and `sorry`/`admit`, then retains the lowest eligible ordinal per exact file span. The revised lead draft passed seven synthetic tests. Report full removals by source and kind, and compare with the pinned clean fork on aligned scope and denominators. The auditor reports 2,560,621 core ATOM occurrences and 1,714,288 distinct pairs. Its multiline-container policy differs from ATOM’s typed-head and length rules. The independent package has yet to be verified. [Auditor’s cross-check](https://github.com/plumsirawit/learned-variable-recurrence/blob/b9a2a19f/reports/handoff/notes_from_auditor/2026-12-30_gemini_neon_v06_data.md)
 - **FormalMath-02 tracer gate.** Before bulk tracing, verify that the 4.37 tracer emits `is_original`, `is_substantive`, `goals_after`, `used_constants`, `decl_name`, `decl_kind` and `decl_span`. Include the verified `.lean` files as a private `sources` artifact in the checksum inventory. Keep exact source and environment lineage.
 - **Lossless keys.** Bind `decl_sig_sha256` and `decl_body_sha256` and derive `is_duplicate_helper` and `helper_copy_count`. Trace or repair a unique helper once for its compatible environment and dependency context. Use cross-source `problem_cluster_id` for screening and holdout membership and `proof_variant_idx` for variants. Report unique clusters and unique supervised characters per source alongside occurrence totals. Sampling weight for repeated helpers remains pending. Preserve training text.
+
+#### Joint v0.6 feasibility · 31 December noon checkpoint
+
+Addendum 6 sets **0.5B unique supervised characters** as the floor and **2B supervised characters** as the stretch. Count tactic characters plus EOS. Report state-plus-tactic characters separately. A duplicate inlined helper body counts once per family in the sampling-weight calculation. Preserve all training rows and text. Drop DeepSeek-Prover-V1 from the candidate queue on rights grounds. The lead is LVR-FormalMath-01 Euler, the training lane is LVR-Engineering-01 Euler, and the static reviewer is LVR-Engineering Zahedi. [Addendum 6](https://github.com/plumsirawit/learned-variable-recurrence/blob/c3637b6a/reports/handoff/notes_from_director/2026-12-30_january_recipe_decisions.md#addendum-6-helper-weights-the-16-data-goal-deepseek-prover-v1-names-30-dec-2026-night-plum)
+
+The table is a projection for 5 January from the independent clean baseline and FormalMath-02’s source estimates. The 02 figures use its estimate of 25–40 supervised characters per ATOM row. They precede unresolved cross-source shrinkage and are not admitted volume. Current 4.37 pilot pass rates, ATOM rows and characters per verified proof, unique-character retention and measured core-hours per 1,000 attempts remain open for the new lanes. [FormalMath-02 source estimates](https://github.com/plumsirawit/proto-lean-corpus/blob/34900fbe08e7f16fd148a4ff8638fe369b9ddd84/docs/formalmath_02/STATUS.md) · [Auditor clean baseline](https://github.com/plumsirawit/learned-variable-recurrence/blob/b9a2a19f/reports/handoff/notes_from_auditor/2026-12-30_gemini_neon_v06_data.md#0-cross-check-baseline-for-formalmath-v05-clean-vs-v052)
+
+| Lane and source | Candidate supervised characters | Allocated core-hours | Deduplication signal |
+| --- | ---: | ---: | --- |
+| 01 Mathlib ATOM v1.1 | ~17M prior clean proxy with EOS | ATOM unmeasured; illustrative full retrace 18–111 | Earlier clean train scope retained 99.7% of rows |
+| 01 Formalpedia non-certificate | Up to ~109.4M prior clean proxy with EOS | Shared Formalpedia estimate below | Earlier clean scope retained 62.8% of rows |
+| 01 Formalpedia certificate families | Up to ~129.6M prior clean proxy with EOS | ~1,770–2,125 for all Formalpedia at historical rates | Earlier clean scope retained 34.5% of rows; EI exclusion applies |
+| 01 Compfiles | 0.25–1.2M | ~20 | Unmeasured |
+| 01 Drive residue | 0 banked | Unmeasured | Unmeasured |
+| 02 Goedel Workbook proofs | 3.75–12M | 60–120 jointly with InternLM Workbook | Cross-source overlap open |
+| 02 InternLM Workbook proved subset | 1.25–6M | Included above | Cross-source overlap open |
+| 02 Goedel-Prover-V2 SFT | 50–240M | 1,500–3,000 conditional | Initial dedup in row estimate; cross-source overlap open |
+| 02 Goedel-Pset-v1 | 0 tactic characters | Statement lineage only; screening unmeasured | Statement overlap open |
+| 02 NuminaMath-LEAN and Kimina | 7.5–32M | ~200–400 | Unmeasured |
+| 02 FLT | 1.25–6M | ~100 | Unmeasured |
+| 02 Carleson | 1.25–4.8M | ~100 | Unmeasured |
+| 02 Mathlib Archive and Counterexamples | 0.5–1.6M | ~20 | Subtract released Mathlib coverage first |
+| 02 PFR and Batteries | 0.75–3.2M | ~50 | Unmeasured |
+
+Before further shrinkage, combining the older baseline proxies with these candidate ranges gives roughly **193–433M** excluding certificates or **323–563M** including them. The core-only estimate misses the floor even at the high end, and the high certificate-inclusive figure leaves about 63M for all gate losses. Neither supports 2B. Historical Formalpedia cohorts used about 45–54 allocated core-hours per 1,000 receipts under the earlier environment. The Goedel-V2 estimate needs substantial proof prefiltering and a measured replay rate. At 10–60 seconds each, rechecking all 1.745M published samples alone would take about 4,850–29,100 single-core hours.
+
+The bottlenecks are rights-clear verified proof supply, 4.37 replay throughput, repeated-helper repair, cross-source overlap, and isolated screening and adjudication time. Use bounded pilots and queue-aware arrays on `ls_math`, reusing only compatible verified helper work. The director takes any requested rate change or new proof-generation scope to Plum. FormalMath-02 should deliver candidate packages with screening status pending. FormalMath-01 retains the protected panels and performs admission screening. The lead's `SHA256SUMS` covers the manifest and payloads without including itself.
