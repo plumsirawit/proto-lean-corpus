@@ -5,7 +5,7 @@ At most 2 proofs per statement (uuid), preferring those without native_decide, t
 Flags for the vacuity screen: n_local_defs, placeholder_def (a prompt def whose body is `True`/`False`).
 usage: prep_nemotron.py map LEAN_JSONL OUTDIR TASK NT   (byte range TASK/NT of the file, newline-aligned)
        prep_nemotron.py reduce OUTDIR NT                 (merge map-*.jsonl; at most 2 proofs per uuid)"""
-import sys, os, json, re, collections
+import sys, os, json, re, collections, signal
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from normalize import statement_of, norm_statement, digitmask, h
 
@@ -37,17 +37,33 @@ def lines_in_range(path, task, nt):
 def do_map(inp, OUT, task, nt):
     C = collections.Counter(); parents = {}
     fo = open(f'{OUT}/map-{task:04d}.jsonl', 'w')
+    def _alarm(*a):
+        raise TimeoutError
+    signal.signal(signal.SIGALRM, _alarm)
     for line in lines_in_range(inp, task, nt):
         C['rows'] += 1
+        signal.alarm(5)                 # per-row guard: some rows make the statement regexes backtrack for hours
+        try:
+            map_row(line, C, parents, fo)
+        except TimeoutError:
+            C['skip_row_timeout'] += 1
+        finally:
+            signal.alarm(0)
+    fo.close()
+    json.dump(dict(C), open(f'{OUT}/map-{task:04d}.stats.json', 'w'))
+
+
+def map_row(line, C, parents, fo):
+    if True:
         try:
             r = json.loads(line)
         except ValueError:
-            C['bad_json'] += 1; continue
+            C['bad_json'] += 1; return
         C['lic_' + str(r.get('license'))] += 1
         fs = r.get('formal_statement') or ''
         m = re.search(r'(?m)^\s*(?:theorem|lemma)\s+(\S+)', fs)
         if not m:
-            C['no_theorem'] += 1; continue
+            C['no_theorem'] += 1; return
         name = m.group(1); uid = r['uuid']
         if uid not in parents:
             ps = statement_of(fs, name) or ''
@@ -62,25 +78,23 @@ def do_map(inp, OUT, task, nt):
         msgs = r.get('messages') or []
         asst = [x.get('content') or '' for x in msgs if x.get('role') == 'assistant']
         if not asst:
-            C['no_proof'] += 1; continue
+            C['no_proof'] += 1; return
         ab = BLOCK.findall(asst[-1])
         if not ab:
-            C['no_block'] += 1; continue
+            C['no_block'] += 1; return
         proof = ab[-1]
         if re.search(r'\bsorry\b|\badmit\b', proof):
-            C['skip_sorry'] += 1; continue
+            C['skip_sorry'] += 1; return
         P = parents[uid]
         qs = statement_of(proof, name)
         if qs is None or ws(qs) != ws(P['statement']):
-            C['skip_statement_mismatch'] += 1; continue
+            C['skip_statement_mismatch'] += 1; return
         wp = ws(proof)
         if not all(d in wp for d in P['_defs']):
-            C['skip_def_changed'] += 1; continue
+            C['skip_def_changed'] += 1; return
         code = proof if re.search(r'(?m)^\s*import\s', proof) else P['_hdr'] + '\n' + proof
         fo.write(json.dumps(dict(kind='proof', uid=uid, code=cap(code)), ensure_ascii=False) + '\n')
         C['proof_candidates'] += 1
-    fo.close()
-    json.dump(dict(C), open(f'{OUT}/map-{task:04d}.stats.json', 'w'))
 
 
 def do_reduce(OUT, nt):
