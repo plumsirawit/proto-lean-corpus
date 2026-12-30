@@ -107,18 +107,21 @@ def do_reduce(OUT, nt):
             if r['kind'] == 'parent':
                 parents.setdefault(r['uid'], r['P']); continue
             code = r['code']; k = hash(ws(code))
-            if k in seen[r['uid']]:
+            P = parents.get(r['uid'])
+            # group by normalized statement; statements that depend on prompt-local defs are never merged
+            g = P['norm_sha256'] if P and P.get('statement') and not P.get('n_local_defs') else 'uid:' + r['uid']
+            if k in seen[g]:
                 C['dup_code'] += 1; continue
-            seen[r['uid']].add(k)
-            L = best[r['uid']]; L.append(code)
-            L.sort(key=lambda c: ('native_decide' in c, len(c)))
+            seen[g].add(k)
+            L = best[g]; L.append((code, r['uid']))
+            L.sort(key=lambda c: ('native_decide' in c[0], len(c[0]), c[1]))
             if len(L) > 2:
                 L.pop(); C['dropped_over_2'] += 1
     n = 0
     with open(f'{OUT}/items.jsonl', 'w') as fo:
-        for uid, L in best.items():
-            P = parents[uid]
-            for j, code in enumerate(L):
+        for g, L in best.items():
+            for j, (code, uid) in enumerate(L):
+                P = parents[uid]
                 fo.write(json.dumps(dict(id=f'nemotron:{n}', source='nemotron-math-proofs-v1', source_revision=REV,
                                          source_licence=P['licence'] or 'CC-BY-SA-4.0', theorem=P['theorem'], code=code,
                                          parent_id=P['parent_id'], family_id=P['family_id'], family_method='digitmask_normalized_statement',
@@ -126,7 +129,7 @@ def do_reduce(OUT, nt):
                                          selection_rank=j, placeholder_def=P['placeholder_def'], n_local_defs=P['n_local_defs']),
                                     ensure_ascii=False) + '\n')
                 n += 1
-    C['items'] = n; C['parents_with_proof'] = len(best); C['parents'] = len(parents)
+    C['items'] = n; C['statements_with_proof'] = len(best); C['parents'] = len(parents)
     with open(f'{OUT}/parents.jsonl', 'w') as f:
         for P in parents.values():
             f.write(json.dumps(P, ensure_ascii=False) + '\n')
