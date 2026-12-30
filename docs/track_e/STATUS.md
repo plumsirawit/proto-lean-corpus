@@ -14793,3 +14793,30 @@ Under the director's resolution, FormalMath made a byte-identical copy of the mo
 Upload approval for the exact review ZIP is pending. Zahedi's static re-review and the director's new launch confirmation are required before a new reservation.
 
 The owner approved the exact custody-path review ZIP. Drive readback verified its 8,686 bytes, the recorded SHA-256, the designated inbox and owner-only access. Zahedi's static re-review and the director's fresh exact-launch confirmation are pending.
+
+### 30 December 2026 · v0.5 combined-package screen findings
+
+Zahedi passed the custody correction in check-in 804. The single corrected Slurm run rehashed the pinned helpers and all 1,685 Arrow dependency files before the protected comparison. It completed at 05:59:13 CET after 2h21m55s on a 25-CPU allocation, with exit code 0. The verified aggregate receipt covers all 598 Parquet files and 10 package documents. [Director's launch confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/2e3631e82ae167c5372f0f8e76e8da7a455a762d2be5a1969e58dd374f3700db)
+
+| Configuration or surface | Rows or documents checked | Exact | Normalized | Protected name | Marker | Flagged rows or documents | Flagged Parquet headers |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Raw | 160,983,722 | 6,610,056 | 10,444,870 | 0 | 0 | 10,444,870 | 0 |
+| Pairs | 72,218,566 | 6,610,051 | 7,638,054 | 0 | 0 | 7,638,054 | 0 |
+| Distinct | 19,914,300 | 2,788,594 | 3,324,286 | 0 | 0 | 3,324,286 | 0 |
+| Metadata | 46,254 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Package documents | 10 | 0 | 0 | 0 | 0 | 0 | — |
+
+The aggregate identifies **29,800 distinct affected source files**. The flagged count is the union of the match categories within each configuration. The configurations contain overlapping records.
+
+| Verified commitment | SHA-256 |
+| --- | --- |
+| Package checksum inventory | `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` |
+| Offline readback | `29cc6be7ebde246eb0d1f8170ece78c2c7fe9eeefcf98057c3cae5016051d484` |
+| Screen request | `4a7e68963269d036875a8632ab30290b6d971070be90f676b937b1da0a8c3e80` |
+| Corrected launcher | `d10c376a6f251df4903e17929bccb719937f12b52dbe05f2df01543b583bdf38` |
+| Corrected reader manifest | `23d7c10fb3c3ba89a8ae841092d965a794072fc82317f18b796b7ffd556302f1` |
+| Copied module checksum list | `7eb2d5cf493234b192661ea6e39f319b47d96478056a1d6eb95c8ce8223ec369` |
+| Arrow dependency inventory | `2c2c5802da0ce5575e5af8c3387dc0c44299c6e3723444cc447ed8b32c0cb090` |
+| Aggregate result | `0c5972e282c684cdd10d5a21b5bd9b2535b7df10c1affe0e6ddd33d8c94569d3` |
+
+The findings stop the v0.5 approval handoff pending director adjudication. The release, pair-training and statement-only candidates remain held. The 31 December 18:00 CET approval target now depends on that adjudication.
