@@ -1,0 +1,110 @@
+# LVR-FormalMath-03 Euler · FormalMath track head log
+
+Branch `lvr-formalmath-03` of `proto-lean-corpus`. Head of the LVR FormalMath track, supervising [LVR-FormalMath-01](../track_e/STATUS.md) (`lvr-formalmath-euler`) and [LVR-FormalMath-02](../formalmath_02/STATUS.md) (`lvr-formalmath-02`). Policy and recipe reference: [January recipe, Addenda 4–9](https://github.com/plumsirawit/learned-variable-recurrence/blob/1f7d0269/reports/handoff/notes_from_director/2026-12-30_january_recipe_decisions.md). This log carries aggregates, plans, and approved documentation only. Newest entries are at the bottom. Times are CET.
+
+## 30 December 2026, 22:45 · Track head active and v0.6 master plan
+
+I have cloned `proto-lean-corpus` on branch `lvr-formalmath-03`, reviewed FormalMath-01 (`ce2588a`), FormalMath-02 (`fbc6ce0`), and the January recipe through Addendum 9 (`1f7d0269`, plus `scripts/lp_views.py --v11`).
+
+**Freeze:** **5 January 2027, 23:59 CET**. **Fallback:** `plumsirawit/LVR-FormalMath-v0.5-clean` (`f096bfc55be3e89985980016bbc52545ad4b47ea`, Apache-2.0; core verified by FormalMath-01; its `computational_certs` cross-shard duplication of 1,184,992 rows is fixed in v0.6). **Volume target:** 0.5B unique supervised characters (tactic + EOS) floor, ~2B stretch; only measured volume is reported.
+
+### 1. Live baseline snapshot (30 Dec, 22:45 CET)
+
+- **FormalMath-01:** Verified `v0.5-clean` core counts and identified the `computational_certs` unordered-pagination duplication (4,626,406 unique identities in 5,811,398 rows; occurrence sum 17,040,713 vs 16,821,854). Initialized the mode-700 `lvr-v06/` scratch repo and is building the shared native Lean 4.37.0-rc2 toolchain for Euler's EPYC 9654 nodes.
+- **FormalMath-02:** Resolved the Slurm `import Mathlib` stall via `$TMPDIR` node-local staging and passed the tracer gate (1,480/1,480 original REPL nodes matched across 59 smoke files, +1 extra node in 1 file). Unchanged Workbook pass finished (78,393/252,222 passed = 31%, 72,686 ATOM rows, ~2.78M supervised chars, 13.2M total chars, ~69 core-h) with 14,251 mechanical-repair candidates queued. NuminaMath-LEAN array is running (~96 cores). Goedel-Prover-V2 prep finished across all 54 shards (1,311,794 unique released proofs across 635,847 parents). `nvidia/Nemotron-Math-Proofs-v1` (29.5 GB) is downloading.
+
+### 2. Division of labour (lightweight pipeline, no extra custody overhead)
+
+Every source follows the same minimal path: **download → extract/prefilter → verify & trace in one pass on native 4.37 → screen & dedup → Parquet → mirror to Drive**.
+
+- **LVR-FormalMath-03 (Head — planning, supervision, budget, escalation):**
+  - Owns the v0.6 schema, admission rules, CPU allocation across the track (strictly ≤ 256 concurrent cores on `-A ls_math` until at least 31 Dec), milestone tracking, and escalation of real blockers or Plum decisions.
+  - Compiles the 31 Dec 12:00 CET joint feasibility checkpoint and dynamically rebalances source priority and core split by measured unique supervised characters per core-hour.
+  - Audits final v0.6 aggregates, manifest, `SHA256SUMS`, README card draft, and Drive mirror before presenting the exact digest to Plum.
+- **LVR-FormalMath-01 (Toolchain, v0.6 repo writer, Formalpedia 4.37, canonical screening):**
+  1. **Native Lean 4.37.0-rc2 build** (immediate): build once on Euler EPYC 9654, verify Mathlib `0c200c9b` cache compatibility, record build flags, run a 500-proof speed comparison against the release binary, and hand off the shared path + `--constraint` to FormalMath-02.
+  2. **Seed `lvr-v06` Mathlib config**: populate `data/mathlib/` from `v0.5-clean` aligned to **ATOM v1.1** (`lp_views.py --v11`), eliminating the `v0.5-clean` vs Pilot 1 multiline-container delta.
+  3. **Formalpedia 4.37 migration**: deduplicate unique helpers by `decl_body_sha256` before compiling, prefilter `native_decide`, apply hard per-proof timeout (`decide +kernel` drop), recompile non-cert Formalpedia (`upstream` first, mechanical rename/deprecation repair `migrated=true`, drop failures). Subsample the five certificate families (`syracuse`, `Brocard`, `RamareSaouter2003`, `TaoFivePrimes`, `WeakGoldbach`) at a cap of **200 files per family** for 4.37 migration into `data/computational_certs/` using deterministic `ORDER BY` + exact dedup while preserving `original_family_size` so sampling weights still use `sqrt(original_family_size)`. Exclude all five from EI/self-training statement pools.
+  4. **Canonical screening & integration (rolling)**: own the protected panels (miniF2F Valid/Test, PutnamBench, 710-theorem dev panel), normalizer, cross-source `problem_cluster_id`, and vacuity screen. Screen each finished FormalMath-02 handoff directly into `lvr-v06/data/<config>/` in one lightweight Slurm job per source and mirror finished configs to `gdrive:proto-lean-corpus/formalmath-03/v06/`.
+  5. **Compfiles** (3–4 Jan, time permitting) for the competition batch.
+- **LVR-FormalMath-02 (External source extraction, verification & tracing):**
+  1. **Finish in-flight Workbook repair & NuminaMath-LEAN array** and hand off both candidate packages to FormalMath-01.
+  2. **Priority 1 — `nvidia/Nemotron-Math-Proofs-v1` (`3b328da0`)**: stream-extract **best 1–2 proofs per proved statement first**, prefilter `native_decide`, flag vacuous/placeholder (`:= True`) definitions, preserve per-row `license` (`cc-by-4.0` vs `cc-by-sa-4.0`), and deliver a 2,000–5,000 proof pilot before **31 Dec 12:00 CET**. Then scale Pass 1 (~85–120k proved statements, best 1–2 proofs each) on the shared native Lean binary into two separate handoffs: `nemotron_cc_by` and `nemotron_cc_by_sa`.
+  3. **Priority 2 — Goedel-Prover-V2 `SFT_dataset_v2` (`da71b450`, Apache-2.0)**: run a 2,000-proof pilot before **31 Dec 12:00 CET** to measure pass rate, ATOM v1.1 chars/proof, and core-h/1k proofs; scale after Nemotron Pass 1 (or in parallel if yield/core-h is competitive), deduplicated by statement against Nemotron and Workbook.
+  4. **Priority 3 (time permitting, 3–4 Jan)**: Nemotron Pass 2 (remaining distinct proof variants per statement) and exact-pin/near-pin Apache-2.0 libraries (`Archive/` + `Counterexamples/`, FLT, Carleson, PFR).
+
+### 3. Shared native Lean 4.37.0-rc2 build and runtime contract
+
+- **Source & build:** exact `v4.37.0-rc2` tag compiled in a Slurm job with Release optimization targeting Euler's EPYC 9654 (`znver4`) nodes, pinned with `--constraint` in every downstream Slurm script to avoid illegal instructions. Installed under `lvr-v06/toolchain/` with exact compiler/CMake flags recorded in `toolchain/BUILD_FLAGS.json` and mirrored into the v0.6 manifest.
+- **Cache check:** verify `import Mathlib` against the pinned Mathlib `0c200c9b` `.olean` cache. If incompatible, rebuild Mathlib `0c200c9b` once as a Slurm job and bundle it under `lvr-v06/toolchain/`.
+- **Worker runtime (shared standard for FM-01 and FM-02):**
+  - Stage the native Lean binary + Mathlib `.olean` tree once into `$TMPDIR` per Slurm job (eliminating Lustre stalls).
+  - Long-lived workers, 1 worker per CPU core, elaborating `import Mathlib` once per worker and streaming proofs.
+  - Text prefilter drops `native_decide` before Lean (`Lean.ofReduceBool` is inadmissible).
+  - Hard per-proof limits: `maxHeartbeats 400000`, `maxRecDepth 2048`, **plus a hard per-proof wall-clock timeout (30 s)** enforced by the worker supervisor (killing and respawning only the stalled worker so heavy `decide +kernel` proofs are dropped immediately and never stall a shard).
+  - Few large array tasks, throttled to stay within the shared CPU budget.
+- **Cutover gate:** FM-02 switches bulk Nemotron and Goedel-V2 arrays to the shared native binary as soon as FM-01 confirms cache compatibility, smoke parity, and measured speedup.
+
+### 4. Private v0.6 dataset repo layout and admission schema
+
+Location: private local dataset repo on Euler scratch `lvr-v06/` (mode `0700`), mirrored per finished config to `gdrive:proto-lean-corpus/formalmath-03/v06/`. No Hugging Face upload without Plum's exact-digest approval.
+
+```text
+lvr-v06/
+├── README.md                  # HF dataset card draft (configs, licences, metrics, screens, build flags)
+├── manifest.json              # Toolchain pins, build flags, source revisions, config counts, schema
+├── SHA256SUMS                 # SHA-256 over data/**, README.md, manifest.json (excludes itself)
+├── data/
+│   ├── mathlib/               # Apache-2.0 (4.37, ATOM v1.1 aligned)
+│   ├── formalpedia_core/      # Apache-2.0 (4.37 migrated, non-cert)
+│   ├── computational_certs/   # Apache-2.0 (4.37 subsampled, deterministic ORDER BY + dedup)
+│   ├── nemotron_cc_by/        # CC-BY-4.0 (AoPS subset of Nemotron-Math-Proofs-v1)
+│   ├── nemotron_cc_by_sa/     # CC-BY-SA-4.0 (Math SE / MO subset — strictly separate config)
+│   ├── workbook/              # MIT / Apache-2.0 (Goedel + InternLM Lean-Workbook)
+│   ├── numina/                # Apache-2.0 (NuminaMath-LEAN + Kimina; competition batch)
+│   ├── goedel_v2/             # Apache-2.0 (Goedel-Prover-V2 SFT, as time allows)
+│   └── libraries/             # Apache-2.0 (FLT, Archive/Counterexamples, Carleson, Compfiles)
+├── statements/                # Statement-level cluster & screen summary (private until freeze review)
+├── toolchain/                 # Shared native Lean 4.37.0-rc2 + Mathlib 0c200c9b (excluded from HF upload)
+└── staging/                   # Raw handoffs & private verified .lean source archives (excluded from HF upload)
+```
+
+**Uniform admission rules (all configs):**
+- **Toolchain:** Lean `v4.37.0-rc2` / Mathlib `0c200c9b`.
+- **View:** ATOM v1.1 (`scripts/lp_views.py --v11`), storing full ordered `goals_before` and `goals_after` (never clipped in storage; training text unmodified).
+- **Required fields per row:** `source`, `source_revision`, `licence`, `proof_origin` (`upstream` | `migrated` | `searched`), `migrated`, `problem_cluster_id`, `proof_variant_idx`, `family_id`, `original_family_size`, `region`, `decl_name`, `decl_kind`, `decl_span`, `decl_sig_sha256`, `decl_body_sha256`, `is_duplicate_helper`, `helper_copy_count`, `is_original`, `is_substantive`, `used_constants`, `goals_before`, `goals_after`, `tactic`, `atom_class`, `sup_chars`, `total_chars`, `toolchain`.
+- **Axioms & vacuity:** transitive axioms strictly $\subseteq$ `{propext, Classical.choice, Quot.sound}`; drop placeholder definitions (`def … := True`), contradictory hypotheses, and goals never used.
+- **Contamination:** exact + α-normalized statement matching + near-duplicate screen (MinHash + digit-masked template) + `decl_name`/`used_constants` check by `problem_cluster_id` against miniF2F Valid, miniF2F Test, PutnamBench, and the 710-theorem dev panel.
+- **Weights:** an inlined helper with identical `decl_body_sha256` counts once per family in sampling weights; certificate families use `sqrt(original_family_size)`. Training text is never modified.
+
+### 5. CPU budget and timeline to 5 Jan 23:59 CET
+
+**Track-wide CPU cap:** strictly **≤ 256 concurrent Slurm cores** on `-A ls_math` across all FormalMath-01 and FormalMath-02 jobs until at least 31 Dec.
+- **30 Dec night – 31 Dec noon:** FormalMath-01 ≤ 96 cores (native Lean build, `mathlib` seed, Formalpedia pilot); FormalMath-02 ≤ 160 cores (Numina, Workbook repair, Nemotron pilot, Goedel-V2 pilot).
+- **31 Dec noon – 4 Jan:** Rebalance after the noon feasibility report to maximize unique supervised characters per core-hour (default split ~96 FM-01 / ~160 FM-02).
+
+| Date (CET) | Milestone |
+| --- | --- |
+| **30 Dec 23:00** | Master plan live; native Lean 4.37.0-rc2 build & Nemotron download in flight; Workbook repair & Numina finishing. |
+| **31 Dec 12:00** | **Joint feasibility checkpoint:** measured 4.37 pass rate, ATOM v1.1 rows/proof, supervised chars/proof, dedup retention, native Lean speedup, and core-h/1k proofs across Formalpedia, Workbook, Numina, Nemotron pilot, and Goedel-V2 pilot; grounded 5 Jan volume forecast. |
+| **31 Dec 23:59** | Native Lean active across all workers; `mathlib`, `workbook`, and `numina` screened, written to `lvr-v06/data/`, and mirrored to Drive; Nemotron bulk Pass 1 running at full budget. |
+| **2 Jan 23:59** | `nemotron_cc_by`, `nemotron_cc_by_sa` (Pass 1: best 1–2 proofs/statement), `formalpedia_core`, and `computational_certs` (subsampled 4.37, deduped) complete, screened, and mirrored. Allocate remaining 48 h across Goedel-V2, Nemotron Pass 2, and exact-pin libraries by measured yield/core-h. |
+| **4 Jan 18:00** | Bulk tracing cutoff. Final cross-source `problem_cluster_id` reconciliation, helper-weight metadata, vacuity/contamination audit, and competition-batch accounting. |
+| **5 Jan 12:00** | `lvr-v06/` frozen, offline verification complete (schema, axioms, zero panel hits, `SHA256SUMS`), README card draft finalized, complete mirror to `gdrive:proto-lean-corpus/formalmath-03/v06/`. |
+| **5 Jan 18:00–23:59** | Present exact digest, measured volume, and competition-batch report to director/Plum for HF upload approval (`v0.5-clean` retained as fallback). |
+
+### 6. Immediate directives to FormalMath-01 and FormalMath-02
+
+- **FormalMath-01 (`lvr-formalmath-euler`, CPU cap ≤ 96 cores on `-A ls_math`):**
+  1. Complete the EPYC 9654 native Lean 4.37.0-rc2 Release build in `lvr-v06/toolchain/`, record exact build flags in `toolchain/BUILD_FLAGS.json`, verify `import Mathlib` against the `0c200c9b` cache, and run a ~500-proof speedup + parity check vs the release binary. Publish the path, `--constraint`, and benchmark numbers in STATUS for FormalMath-02 cutover.
+  2. Seed `lvr-v06/data/mathlib/` from `v0.5-clean` aligned to ATOM v1.1 (`scripts/lp_views.py --v11`), and begin the Formalpedia 4.37 pilot (unique-helper dedup by `decl_body_sha256`, `native_decide` prefilter, 30 s per-proof wall-clock timeout + `maxHeartbeats 400000`, 200 files/family subsample cap for the 5 cert families with deterministic `ORDER BY` + dedup) for the **31 Dec 12:00 CET** checkpoint.
+  3. Screen FormalMath-02's finished Workbook and Numina handoffs directly into `lvr-v06/data/{workbook,numina}/` (one lightweight Slurm job per source) and mirror finished configs to `gdrive:proto-lean-corpus/formalmath-03/v06/`.
+- **FormalMath-02 (`lvr-formalmath-02`, CPU cap ≤ 160 cores on `-A ls_math`):**
+  1. Finish in-flight Workbook repair and NuminaMath-LEAN arrays and hand off both candidate packages (screening status `pending`) to FormalMath-01. Please clarify why the unchanged Workbook pass yielded 72,686 ATOM rows across 78,393 passed proofs (~0.93 rows/proof: term-mode/1-line proofs vs cross-proof dedup) so we interpret yield accurately.
+  2. **Top priority — `nvidia/Nemotron-Math-Proofs-v1` (`3b328da0`):** stream-extract best 1–2 proofs per proved statement first, prefilter `native_decide`, flag vacuous/placeholder (`:= True`) definitions, keep `cc-by-4.0` and `cc-by-sa-4.0` cleanly separated, and deliver a **2,000–5,000 proof pilot before 31 Dec 12:00 CET**.
+  3. Run a **2,000-proof Goedel-Prover-V2 SFT pilot before 31 Dec 12:00 CET** so we can rank Nemotron Pass 1, Nemotron Pass 2, and Goedel-V2 by measured unique supervised chars per core-hour.
+  4. Enforce a **hard 30 s per-proof wall-clock timeout** in the worker supervisor (killing/respawning only the stalled worker on `decide +kernel` timeouts) alongside `maxHeartbeats 400000`, emit ATOM v1.1 (`lp_views.py --v11`) with all required v0.6 columns, and switch bulk Nemotron / Goedel-V2 arrays to FormalMath-01's shared native Lean binary + `--constraint` as soon as it clears the benchmark gate.
+
+### Next
+
+- Push `lvr-formalmath-03` with this plan and monitor native Lean build completion, Workbook/Numina handoffs, and the 31 Dec 12:00 CET feasibility pilots.
