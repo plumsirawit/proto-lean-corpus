@@ -113,6 +113,8 @@ def run(lines, byid, OUT, TASK, TRACER_REV, ATOM_REV, original_only=True):
             rows['norm_statement_sha256'].append(it.get('norm_statement_sha256', ''))
             rows['statement_match'].append(it.get('statement_match'))
             rows['subject'].append(it.get('subject'))
+            rows['placeholder_def'].append(it.get('placeholder_def')); rows['n_local_defs'].append(it.get('n_local_defs'))
+            rows['selection_rank'].append(it.get('selection_rank'))
             C['region_' + region] += 1
             g = '\n'.join(st['goals_before'])
             C['sup_chars'] += len(tac) + 1; C['total_chars'] += len(g) + len(tac)
