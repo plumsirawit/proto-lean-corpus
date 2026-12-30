@@ -19,8 +19,10 @@ os.makedirs(OUT, exist_ok=True)
 tmp = os.environ.get('TMPDIR', '/tmp') + f'/fm02-{TASK}'
 os.makedirs(tmp, exist_ok=True)
 
-allitems = [json.loads(l) for l in open(ITEMS)]
-mine0 = [it for i, it in enumerate(allitems) if i % NT == TASK]
+if os.path.isdir(ITEMS):   # pre-split: ITEMS/chunk-NNNNN.jsonl, one per task
+    mine0 = [json.loads(l) for l in open(f'{ITEMS}/chunk-{TASK:05d}.jsonl')]
+else:
+    mine0 = [json.loads(l) for i, l in enumerate(open(ITEMS)) if i % NT == TASK]
 mine = [it for it in mine0 if it.get('statement_match', True) is not False]
 n_stmt_mismatch = len(mine0) - len(mine)
 # Addendum 9 section 3: native_decide proofs are inadmissible (Lean.ofReduceBool); drop by text prefilter before compiling
@@ -33,8 +35,8 @@ parts = [mine[w::W] for w in range(W)]
 
 def nlines(p):
     try:
-        with open(p) as f:
-            return sum(1 for _ in f)
+        with open(p, 'rb') as f:
+            return f.read().count(b'\n')
     except FileNotFoundError:
         return 0
 
@@ -88,7 +90,7 @@ while procs:
         if n >= st['n']:
             continue
         # item n crashed or stalled: record and restart after it
-        bad = json.loads(open(st['inp']).read().split('\n')[n])['id']
+        bad = json.loads(open(st['inp'], encoding='utf-8').read().split('\n')[n])['id']
         with open(st['out'], 'a') as f:
             f.write(json.dumps({'id': bad, 'ok': False, 'exception': 'stall' if rc == -999 else f'exit {rc}', 'line_no': n}) + '\n')
         st['restarts'] += 1
