@@ -2,15 +2,18 @@
 only (a) whole-identifier renames from a fixed table of Mathlib renames whose targets are checked to exist in the
 pinned environment, and (b) the big-operator binder notation change `∑ x in s, f` -> `∑ x ∈ s, f` (also ∏).
 usage: repair.py ITEMS.jsonl TRACE_DIR OUT_ITEMS.jsonl [RENAMES.json]
-Emits one migrated item per failed proof that changed, id '<orig>~m1', migrated=True, migration_note."""
+Emits one migrated item per failed proof that changed, id '<orig>~<FM02_MSUFFIX, default m1>', migrated=True, migration_note.
+TRACE_DIR may be a comma-separated list."""
 import sys, os, re, json, glob, hashlib, collections
 
 ITEMS, TD, OUTP = sys.argv[1:4]
 REN = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}
+RENAMES_SHA = hashlib.sha256(open(sys.argv[4], 'rb').read()).hexdigest()[:12] if len(sys.argv) > 4 else 'none'
 ID = r"[A-Za-z_\u0370-\u03ff\u2080-\u209c][A-Za-z0-9_'!?.\u0370-\u03ff\u2080-\u209c]*"
 BIG = re.compile(r'([∑∏])\s+([^,∈\n]*?)\s+in\s+')
 fails = {}
-for f in glob.glob(TD + '/items-*.jsonl'):
+SUF = os.environ.get('FM02_MSUFFIX', 'm1')
+for f in [g for d in TD.split(',') for g in glob.glob(d + '/items-*.jsonl')]:
     for l in open(f):
         r = json.loads(l)
         if not r['ok']:
@@ -37,8 +40,8 @@ with open(OUTP, 'w') as fo:
             notes += [f'rename:{k}->{REN[k]}' for k in sorted(used)]; code = new
         if not notes:
             C['unchanged_no_rule'] += 1; continue
-        m = dict(it, id=it['id'] + '~m1', code=code, migrated=True,
-                 migration_note=';'.join(notes) + ';orig_sha256=' + hashlib.sha256(it['code'].encode()).hexdigest())
+        m = dict(it, id=it['id'] + '~' + SUF, code=code, migrated=True,
+                 migration_note=';'.join(notes) + f';renames={RENAMES_SHA}' + ';orig_sha256=' + hashlib.sha256(it['code'].encode()).hexdigest())
         fo.write(json.dumps(m, ensure_ascii=False) + '\n'); n += 1
         for x in notes: C['rule_' + x.split(':')[0]] += 1
 C['emitted'] = n
