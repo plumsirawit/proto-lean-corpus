@@ -14876,3 +14876,5 @@ Draft 03 addresses Zahedi’s two check-in 815 findings. The reference reader se
 | Runtime manifest | `ca9c8b7061dac9e5156e461563d3faa66f3305f7ed0ad40ce925d8a921274f78` |
 
 All 26 synthetic tests passed from the extracted ZIP. The new regressions exercise statement and proof witnesses through the production callback and linker, separate declaration extents and earliest recorded proof roots, and verify the prefix count in the Parquet trace join. The target remains 31 December at 10:00 CET, subject to Zahedi’s delta review and the director’s exact confirmation. Protected submissions and attempts are both zero.
+
+The owner approved delivery of the exact draft 03 ZIP to Zahedi’s designated inbox. Drive readback verified the recorded SHA-256, 113,731 bytes, the destination and owner-only access. The delta is available for static review.
