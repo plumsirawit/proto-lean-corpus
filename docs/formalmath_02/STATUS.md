@@ -164,7 +164,7 @@ FormalMath-02 now runs under the codename **Boulder**. Branch and log are unchan
 | Source | Attempted | Pass unchanged | ATOM rows / verified proof | Supervised chars / verified proof | Supervised chars | Core-h per 1,000 attempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Workbook (Goedel MIT + InternLM Apache-2.0) | 252,222 | 78,218 (31.0%) | 1.9 | 87 | 6.80M | 0.19 |
-| Workbook rename-table v1 repair | 14,251 | 4,097 (28.7%) | 3.6 | 141 | 0.58M | 0.15 |
+| Workbook rename-table v1 repair | 14,251 | 4,097 (28.7%) | 3.6 | 141 | 0.58M | 0.41 |
 | NuminaMath-LEAN + Kimina | 38,086 | 27,206 (71.4%) | 27.0 | 746 | 20.3M | 2.4 |
 | Goedel-V2 SFT, 37 of 656 chunks | 74,000 | 37,163 (50.2%) | 40.0 | 1,347 | 50.0M | 1.0 |
 
