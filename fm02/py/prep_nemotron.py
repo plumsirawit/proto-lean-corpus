@@ -74,7 +74,7 @@ def map_row(line, C, parents, fo):
             placeholder = any(re.search(r':=\s*(True|False)\s*$', d) for d in defs)
             parents[uid] = dict(parent_id='nem:' + uid, theorem=name, statement=ps, norm=ns, norm_sha256=h(ns),
                                 family_id='dm:' + h(digitmask(ns))[:16], source=r.get('source'), licence=r.get('license'),
-                                n_local_defs=len(defs), placeholder_def=placeholder, _defs=defs, _hdr=hdr)
+                                n_local_defs=len(defs), placeholder_def=placeholder, fs_sha256=h(ws(fs)), _defs=defs, _hdr=hdr)
             fo.write(json.dumps(dict(kind='parent', uid=uid, P={k: v for k, v in parents[uid].items() if not k.startswith('_')}), ensure_ascii=False) + '\n')
         msgs = r.get('messages') or []
         asst = [x.get('content') or '' for x in msgs if x.get('role') == 'assistant']
@@ -110,10 +110,11 @@ def do_reduce(OUT, nt):
             code = r['code']; k = hash(ws(code))
             P = parents.get(r['uid'])
             # group by normalized statement; statements that depend on prompt-local defs are never merged
-            g = P['norm_sha256'] if P and P.get('statement') and not P.get('n_local_defs') else 'uid:' + r['uid']
+            # with local defs: the whole formal statement (defs + theorem, whitespace-normalized) is the problem identity
+            g = (P['norm_sha256'] if not P.get('n_local_defs') else 'fs:' + P['fs_sha256']) if P and P.get('statement') else 'uid:' + r['uid']
             if k in seen[g]:
                 C['dup_code'] += 1; continue
-            seen[g].add(k)
+            seen[g].add(k); C['distinct_proofs'] += 1
             L = best[g]; L.append((code, r['uid']))
             L.sort(key=lambda c: ('native_decide' in c[0], len(c[0]), c[1]))
             if len(L) > 2:
@@ -131,6 +132,7 @@ def do_reduce(OUT, nt):
                                     ensure_ascii=False) + '\n')
                 n += 1
     C['items'] = n; C['statements_with_proof'] = len(best); C['parents'] = len(parents)
+    C['distinct_formal_statements'] = len({('fs:' + P['fs_sha256']) if P.get('n_local_defs') else P['norm_sha256'] for P in parents.values()})
     with open(f'{OUT}/parents.jsonl', 'w') as f:
         for P in parents.values():
             f.write(json.dumps(P, ensure_ascii=False) + '\n')
