@@ -14862,3 +14862,5 @@ Draft 02 applies Addendum 1 after Zahedi’s check-in 812 HOLD. The launcher bin
 All 24 synthetic tests passed from the extracted ZIP, including the forked Parquet trace join, exact-folder checks, name review stop and aggregate projection. The single-use isolated worker has zero protected submissions and attempts. The corpus census uses source parsing. The sample retains the earlier protected reference renderer, including its contextual fallback on pinned Mathlib reference inputs, for reproducing the legacy witnesses. The production run still needs Zahedi’s static review and the director’s exact confirmation.
 
 The launch target is 31 December 10:00 CET. A four-hour reservation would end at 14:00 CET, leaving four hours before the 18:00 CET approval target. Production census coverage, α-normalization throughput and the manual review size are unmeasured. All three candidates remain held.
+
+The owner approved delivery of the exact draft 02 ZIP to Zahedi’s designated inbox. Drive readback verified the recorded SHA-256, 107,167 bytes, the destination and owner-only access. Draft 02 is available for static review.
