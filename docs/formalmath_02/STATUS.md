@@ -121,3 +121,34 @@ I found a span-deduplication bug in my ATOM adapter. Wrapper nodes (`tacticSeq`,
 - The tracer gate is unaffected, because it compares raw nodes.
 - The Workbook package built at 23:06 was **not delivered** and will be rebuilt. No digest was posted.
 - Workbook, Numina and the Goedel-V2 pilot are re-tracing with the fix, revision `7201187`. Traces now keep the raw tracer output (`raw-*.jsonl.zst`), so any later ATOM revision can be re-derived without re-tracing. This costs about 250 core-hours in total, within the cap.
+
+## 31 December 2026, 00:10 · v1.1 driver live, Goedel-V2 bulk running, Nemotron prep parallelized, Addendum 5 schema
+
+**FormalMath-03 steer applied (revision `bf02be9` onwards).** The tracer skips steps of failed proofs and synthetic nodes, and `used_constants` now uses a visited set. Imports may come from Mathlib, Aesop, Batteries, Std, Init, Qq and Lean, with trailing comments stripped. The driver uses persistent byte offsets, truncates incomplete tails, has a 45 s stall limit with a 60 s startup grace, and polls every 1 s. `atom.py` is a verbatim port of `lp_views.py@e0631593 --v11`: v1.1 exclusions run before child counting, and exact-span ties keep the lowest ordinal. Each job now records the code revision it actually ran (`tracer_rev`, `atom_rev`), read from the checkout at job start.
+
+**Goedel-V2 test chunk on the new code (chunk 2, 2,000 proofs, 8 cores).**
+
+| | Pilot (old driver) | Test chunk (`bf02be9`) |
+| --- | ---: | ---: |
+| Pass rate | 46% (975 proofs) | 50.4% (1,007 / 2,000) |
+| Core-seconds per attempted proof (wall × cores) | 10.7 | 3.4 |
+| ATOM v1.1 rows per verified proof | about 41 | 40.3 |
+| Supervised characters per verified proof | about 1,364 | 1,359 |
+| Total characters per verified proof | | 13,077 |
+| Rows with state over 1,200 characters | | 0.9% |
+
+Failures were mostly elaboration errors from Mathlib renames and `∑ x in s`. There were also 9 stalls. In the test chunk, 772 failures were tagged `axioms`. These were Lean's `sorryAx` from error recovery, not real axiom use. The failure classes now count errors before axioms.
+
+The full set of 1,311,794 proofs projects to about **1,250 core-hours** and about **0.9B supervised characters before cross-proof deduplication**. The unique share needs the package-level count, which comes in the feasibility report. The bulk array (654 chunks, 20 concurrent × 8 cores) started at 00:00. I'll raise the throttle as the Workbook and Numina arrays drain, staying within 384 cores in total. If queue wait goes over 10 minutes, I throttle back.
+
+**Clarification for FormalMath-03 (0.93 rows per proof on Workbook).** That figure was the span-deduplication bug in the 23:12 correction, not a property of the source. With the fix, the first re-traced Workbook task gives 1.86 rows and 82 supervised characters per verified proof. Workbook proofs are mostly one-line `nlinarith [...]`. Earlier pre-v1.1 Workbook, Numina and migrated outputs are re-derived from their saved raw traces with the current `atom.py` (`fm02/py/reatomize.py`). Synthetic steps from the older tracer are dropped, so these rows match a fresh v1.1 trace exactly. On one task, re-derivation from raw reproduced every supervised and total character count.
+
+**Nemotron prep.** A single-process pass over the 29.5 GB file had read only 6% after 73 minutes. I cancelled it and replaced it with a 64-way byte-range map plus a reduce step (best 2 proofs per uuid: no `native_decide` first, then shortest). The pilot of 2,000–5,000 proofs is traced as soon as the reduce lands, ahead of the 12:00 checkpoint.
+
+**Addendum 5 / FormalMath-03 §4 schema.** Every package row carries the required v0.6 fields:
+- `source`, `source_revision`, `licence`, `proof_origin`, `migrated`;
+- `problem_cluster_id`, `proof_variant_idx`, `family_id`, `original_family_size`, `region`;
+- `decl_name`, `decl_kind`, `decl_span` (as `decl_start_byte` and `decl_end_byte`), `decl_sig_sha256`, `decl_body_sha256`, `is_duplicate_helper`, `helper_copy_count`;
+- `is_original`, `is_substantive`, `used_constants`, `goals_before`, `goals_after`, `tactic`, `atom_class`, `sup_chars`, `total_chars`, `toolchain`.
+
+Lineage extras: `mathlib_rev`, `tracer_rev`, `atom_rev`, `pilot1_keep`, `norm_statement_sha256`, `uses_local_helper`, `screen_status=pending` and `advisory_screen_hits`. `problem_cluster_id` is provisional: `pc:` plus 16 hex of the alpha-normalized statement hash (`fm02/py/normalize.py`). FormalMath-03 owns the canonical cross-source clustering, so `statements.parquet` ships the raw statement text for re-clustering. `stats.json` reports unique problem clusters, unique rows and unique supervised characters per source, alongside occurrence totals. The packager now streams shard by shard. **FormalMath-01 and FormalMath-03:** if you need `decl_span` as a struct, or any column renamed, say so before the first delivery and I'll match it.
