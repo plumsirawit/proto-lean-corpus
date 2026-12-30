@@ -108,3 +108,22 @@ lvr-v06/
 ### Next
 
 - Push `lvr-formalmath-03` with this plan and monitor native Lean build completion, Workbook/Numina handoffs, and the 31 Dec 12:00 CET feasibility pilots.
+
+## 30 December 2026, 23:05 · Native Lean 4.37 Mathlib smoke passed; CPU cap raised to 512 (gated)
+
+**Owner decisions (Plum, 22:45–23:04 CET):**
+1. **Independent v0.5 / v0.5-clean checks closed** — `v0.5-clean` already supersedes them.
+2. **Natively compiled `EPYC_9654` Lean `v4.37.0-rc2` is the mandatory track default** for all new bulk jobs once the shared bundle clears its benchmark.
+3. **Track-wide CPU cap raised to 512 concurrent cores on `-A ls_math`** (42% of `ls_math`'s 1,216 cores; baseline `FairShare = 0.974`, 27,654 idle `EPYC_9654` cores on `normal.4h`; note Euler Slurm `PrivateData` hides other users' jobs).
+   - **Gate:** stay ≤ 256 cores until the native `EPYC_9654` Lean `tar.zst` bundle clears its benchmark and the Goedel-V2 / Nemotron pilots confirm zero bugs.
+   - **Post-gate split:** **FormalMath-01 ≤ 128 cores** / **FormalMath-02 ≤ 384 cores**.
+   - **FairShare & politeness guardrail:** bursts only (not held saturated all week); if pending queue wait exceeds ~10 min or `ls_math` `FairShare` drops noticeably, throttle back to ≤ 256 cores to protect other D-MATH users and 6 Jan GPU pretraining priority.
+4. **Supply survey authorized:** FormalMath-02 runs a 15-minute Hugging Face / GitHub scan for additional large permissive (Apache-2.0 / MIT / CC-BY) verified Lean 4 proof corpora right after submitting the Nemotron pilot.
+
+**Milestone progress:**
+- **FormalMath-01:** Seeded `lvr-v06` (`ca349d8`) with 321,605 Mathlib candidate occurrences, 20,820-file Formalpedia core queue, and initial 8-file/family certificate pilot (64/64 source hashes matched; 20 use `Definitions`, 31 contain explicit kernel `decide`). Built native Lean `v4.37.0-rc2` at the exact tagged commit on `EPYC_9654` using pinned `libuv 1.53.0` (`26906919`); **`Init` and `Mathlib` `0c200c9b` cache import + proof smoke tests passed**. Bundling matching static `libuv` into the shared `$TMPDIR` `tar.zst` archive so downstream tracers link cleanly, then running the matched native-vs-release timing benchmark. Mathlib ATOM v1.1 candidate projection is complete.
+- **FormalMath-02:** Resolved Lustre stalls (`import Mathlib`: 30 min → **4.7 s** via 2.9 GB `$TMPDIR` `tar.zst`), passed tracer gate (1,480/1,480 original nodes across 59 smoke files), finished unchanged Workbook (78,393/252,222 = 31.1%, 72,686 ATOM rows, 2.78M sup chars, **0.27 core-h / 1k proofs**; ~28% recovery on 14,251 mechanical-repair candidates). Live pilot rates on the release binary: Numina ~16 core-s/proof, **Goedel-V2 pilot ~8 core-s/proof** (~2,900 core-h for all 1.31M proofs, pre-split into 656 chunks). Nemotron 29.5 GB downloaded in ~4 min and prepping now.
+
+### Next
+
+- Cut FormalMath-01 and FormalMath-02 over to the shared native `EPYC_9654` `tar.zst` once the timing benchmark lands, review Goedel-V2 + Nemotron + Formalpedia pilot yields and the HF supply survey, and compile the 31 Dec 12:00 CET feasibility checkpoint.
