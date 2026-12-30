@@ -14758,3 +14758,17 @@ The pair review applied the producer's existing formal tactic and goal checks to
 | Statement-only self-training | 37,576 proved Formalpedia statement targets | `2a22ddac8ea53d6ea17c7d59a457b5908239e409818be9ea769fbae3cdb82811` |
 
 All three candidates remain held. The exact-package protected screen awaits Zahedi's independent review and the director's confirmation of the posted request and reader pins. Bring each exact candidate to Plum through the director after the applicable screening and dispositions.
+
+### 30 December 2026 · v0.5 deadline projection after package readback
+
+All times are CET. The approval target is **31 December at 18:00**. The original projection was posted before the Addendum 4 Slurm run. The table incorporates measured finishes, the exact package size and the current screening dependency. [Target decision](https://github.com/plumsirawit/learned-variable-recurrence/commit/7e3dfb528a2916476d307e3d8f6ee40b10c2ff37e4ff955d8b0570b25e962d54)
+
+| Step | Wall time and CPU | Finish or earliest finish |
+| --- | --- | --- |
+| Latest publisher snapshot and shared freeze | Unresolved exclusions took 2m32s on 8 CPUs. Shared freeze took 16s on 2 CPUs. The freeze readback incorporates the 10 SAME exclusions, 19 withholds and their linked proofs. | Complete 30 Dec at 01:16:50. |
+| Combined package release screen | Allow 1–4 hours on up to 25 CPUs for the exact and normalized text checks and readback. The source-scope readback is complete. | Earliest about 1 hour after launch. Launch awaits Zahedi's independent review, the director's exact confirmation and a Slurm allocation. |
+| Parquet configurations, card and offline load | Build took 13m14s on 25 CPUs. Offline load took 13m18s on 14 CPUs. Addendum 4 took 6m on 24 CPUs. Final card and notice readback took 1m18s on 3 CPUs and preserved all 598 verified Parquet files byte for byte. | Complete 30 Dec at 02:06:33. |
+| Statement-only pool manifest | Built and independently checked in about 5s in one CPU process. The digest binds 37,576 held proved targets. | Complete 30 Dec at 01:29. |
+| Hugging Face transfer and verification | 608 files totaling 11,493,127,072 bytes (11.49 GB). Budget 1–3 hours with 1–2 CPUs for upload and independent download verification. This assumes 25–100 Mbit/s sustained throughput and allows time for file and checksum overhead. | Earliest about 1 hour after Plum's exact release approval. Transfer follows the approval-ready milestone. |
+
+The screening review and confirmation set the schedule. The 31 Dec 18:00 target is feasible if the protected job starts by 13:30 that day and its readback leaves no findings requiring adjudication. For a launch at 03:00 on 30 Dec, the earliest approval-ready handoff is about 04:00 that day, with the screen budget extending through 07:00. Both card measurements are complete.
