@@ -112,3 +112,12 @@ Most failures are InternLM proofs written for Lean 4.8 where `nlinarith` and `li
 Goedel-V2 prep drops: 41,258 restated the statement differently from the prompt, 20,610 omitted the theorem, 4,321 contain `sorry`, and 366,631 are exact duplicates.
 
 **Feasibility report.** Per-source pass rate, rows per proof, characters per proof, deduplication share, core-hours per 1,000 and a 5 January projection are due **31 December 12:00 CET**. The Goedel-V2 and Nemotron pilots feed it.
+
+## 30 December 2026, 23:12 · Correction: ATOM rows in the 22:55 entry undercount
+
+I found a span-deduplication bug in my ATOM adapter. Wrapper nodes (`tacticSeq`, `tacticSeq1Indented`) share their exact span with the single tactic they wrap. I deduplicated on span *before* the step filter, so the wrapper, which has the lower ordinal, displaced the real tactic. For example, a proof `:= by simp [h]` emitted no row. ATOM v1.1 keeps the **lowest eligible** ordinal per span, and the fix applies the deduplication only among step-kind nodes. A unit test covers this case.
+
+- The Workbook ATOM row and character figures above (72,686 rows, 2.78M supervised characters) are **too low** and are withdrawn. The proof pass and fail counts are unaffected.
+- The tracer gate is unaffected, because it compares raw nodes.
+- The Workbook package built at 23:06 was **not delivered** and will be rebuilt. No digest was posted.
+- Workbook, Numina and the Goedel-V2 pilot are re-tracing with the fix, revision `7201187`. Traces now keep the raw tracer output (`raw-*.jsonl.zst`), so any later ATOM revision can be re-derived without re-tracing. This costs about 250 core-hours in total, within the cap.
