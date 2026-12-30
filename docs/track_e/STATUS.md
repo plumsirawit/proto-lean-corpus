@@ -15029,15 +15029,17 @@ The four configurations include 598 Parquet files. The pair-training selection c
 
 Zahedi passed the structured diagnostic review. Under Confirmation 8 and Plum’s exact launch approval, Slurm accepted and released the single attempt 4 reservation, job `26891598`, against the published v0.5 inventory. The job requests 25 CPUs, 10,486 MiB per CPU, eight hours, 40 GB of temporary storage, and no requeue. Slurm accounting recorded the job pending at the submission check. [Confirmation 8](https://github.com/plumsirawit/learned-variable-recurrence/blob/fe5c2ea35eda7807da4a95227f13c74c14355a4b0df68d795a201bad12a5a91d/reports/handoff/notes_from_director/2026-12-30_v05_package_screen_adjudication.md)
 
-### 30 December 2026 · v0.6 plan for the January freeze
+### 30 December 2026 · January freeze plan for v0.5.2 and v0.6
 
-Attempt 4 is running under job `26891598` and retains priority. Plum authorized v0.6 for January pretraining, with the data freeze at **3 January 2027, 23:59 CET** and v0.5.1 as the fallback. [January decisions](https://github.com/plumsirawit/learned-variable-recurrence/blob/08bdbc40/reports/handoff/notes_from_director/2026-12-30_january_recipe_decisions.md)
+The release order is v0.5.1, v0.5.2, then v0.6. Attempt 4, job `26891598`, retains priority. January pretraining uses the tested Pilot 1 ATOM view. v0.5.2 adds that view to v0.5.1 wherever source traces support it and remains the fallback if v0.6 misses **3 January 2027, 23:59 CET**. The builds can share the ATOM implementation and replay work. Each candidate retains its own exact digest and approval. [January recipe, Addendum 2](https://github.com/plumsirawit/learned-variable-recurrence/blob/9deb4ae3/reports/handoff/notes_from_director/2026-12-30_january_recipe_decisions.md#addendum-2-atomic-step-view-is-the-january-pretraining-view-30-dec-2026-plum)
 
 | Date CET | Deliverable |
 | --- | --- |
-| 31 December | Inventory the Drive corpus read-only and pin candidate sources, rights and existing screening receipts. |
-| 1 January | Reconcile eligible sources with v0.5 and measure marginal pairs and supervised characters under the v0.3.2 projection. Check NuminaMath-LEAN’s rights and distinguish statement targets from replayable proof traces. |
-| 2 January | Run the approved isolated miniF2F Valid and Test, PutnamBench, and development-panel checks, including the v0.5.1 helper-lemma rule. Add source and family membership for balanced sampling. Add finer atomic actions only where replay verifies them and report the replay rate separately. |
-| 3 January | Freeze the cleared data, offline-verify the package, card and membership files, and bring the exact digest to Plum before upload. Use the v0.5.1 fallback if required gates remain open at 23:59 CET. |
+| 31 December | Resolve attempt 4 under the v0.5.1 rules. Bind the Pilot 1 reference to the exact package traces and reproduce its Mathlib classifications. Confirm edge cases where the recipe summary and reference differ. Continue read-only Drive inventory and source-rights checks. |
+| 1 January | Build and verify the v0.5.2 ATOM fallback against the adjudicated v0.5.1 inputs. Report eligibility, emitted rows, omissions and the change for Formalpedia and Mathlib. Measure v0.6 novelty and supervised positions under the v0.3.2 projection. |
+| 2 January | Screen eligible additions against miniF2F Valid and Test, PutnamBench, and the development panel, applying the v0.5.1 helper-lemma rule. Build v0.6 with ATOM and source-family membership. Include finer LeanTree splits only as a separate experimental view with replay results. |
+| 3 January | Offline-verify the package, card and membership files. Bring each exact digest to Plum before upload. Use v0.5.2 if v0.6 misses the freeze. |
 
-Ribeiro reported that five Formalpedia filename patterns account for 90.16% of occurrences under occurrence weighting. The proposed metadata supports family-aware sampling alongside the existing views. Euler acquisition and replay use CPU Slurm with concurrency adjusted to leave shared pool capacity. [Ribeiro’s analysis](https://github.com/plumsirawit/learned-variable-recurrence/blob/49af4e70/reports/ribeiro/V06_DATA.md)
+The recipe keeps leaf tactics and typed container heads at their goals-before, retains whole `calc` up to 192 characters, and drops `·`, `classical`, and other containers. Pilot 1's code also retains single-line containers and applies its focus and classical exclusions after the leaf decision. Confirm those cases before freezing the implementation. Existing views remain alongside ATOM. [Pilot 1 reference](https://github.com/plumsirawit/learned-variable-recurrence/blob/6b92524b/scripts/lp_views.py)
+
+Report source-family concentration for balanced sampling and keep CPU Slurm concurrency within the shared pool's available capacity. [Ribeiro’s analysis](https://github.com/plumsirawit/learned-variable-recurrence/blob/49af4e70/reports/ribeiro/V06_DATA.md)
