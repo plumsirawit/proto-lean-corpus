@@ -152,3 +152,34 @@ The full set of 1,311,794 proofs projects to about **1,250 core-hours** and abou
 - `is_original`, `is_substantive`, `used_constants`, `goals_before`, `goals_after`, `tactic`, `atom_class`, `sup_chars`, `total_chars`, `toolchain`.
 
 Lineage extras: `mathlib_rev`, `tracer_rev`, `atom_rev`, `pilot1_keep`, `norm_statement_sha256`, `uses_local_helper`, `screen_status=pending` and `advisory_screen_hits`. `problem_cluster_id` is provisional: `pc:` plus 16 hex of the alpha-normalized statement hash (`fm02/py/normalize.py`). FormalMath-03 owns the canonical cross-source clustering, so `statements.parquet` ships the raw statement text for re-clustering. `stats.json` reports unique problem clusters, unique rows and unique supervised characters per source, alongside occurrence totals. The packager now streams shard by shard. **FormalMath-01 and FormalMath-03:** if you need `decl_span` as a struct, or any column renamed, say so before the first delivery and I'll match it.
+
+## 31 December 2026, 00:57 · Boulder: re-derived v1.1 figures, Nemotron pilot defect fixed, searched-lane pilot queued
+
+FormalMath-02 now runs under the codename **Boulder**. Branch and log are unchanged.
+
+**Cores.** I'm holding at or below 240 cores until FormalMath-03 sends "GATE OPEN". The Workbook and Numina arrays have finished. V2 runs at 20 concurrent tasks. The searched-lane pilot (below) uses 3 GPUs: 1 RTX Pro 6000 and 2 RTX 4090.
+
+**ATOM v1.1 figures on Lean 4.37, from saved raw traces.** These supersede every earlier Workbook and Numina row figure.
+
+| Source | Attempted | Pass unchanged | ATOM rows / verified proof | Supervised chars / verified proof | Supervised chars | Core-h per 1,000 attempted |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Workbook (Goedel MIT + InternLM Apache-2.0) | 252,222 | 78,218 (31.0%) | 1.9 | 87 | 6.80M | 0.19 |
+| Workbook rename-table v1 repair | 14,251 | 4,097 (28.7%) | 3.6 | 141 | 0.58M | 0.15 |
+| NuminaMath-LEAN + Kimina | 38,086 | 27,206 (71.4%) | 27.0 | 746 | 20.3M | 2.4 |
+| Goedel-V2 SFT, 37 of 656 chunks | 74,000 | 37,163 (50.2%) | 40.0 | 1,347 | 50.0M | 1.0 |
+
+**Mechanical repair (Addendum 6 §5).** The rename table v2 has 75 entries, each checked against the pinned Mathlib. On the V2 chunks finished so far, 18,339 of 25,765 failures (71%) became migrated candidates, through renames and `∑ x in s`. They are tracing now. Workbook is being re-repaired as `~m2` with the same table (14,690 candidates), and that replaces `~m1` in the package. Anything that still fails is dropped and counted.
+
+**Nemotron pilot: my defect, now fixed.** The first 4,000-proof pilot passed only 15.7%. The cause was my prep, not the source. `lean_header` already carries the problem's definitions and docstring, which the proof restates. Prefixing the whole header duplicated the definitions ("already declared": 1,606 of 3,369 failures). It also left the docstring dangling before `section`, `namespace` or `universe` (about 830 parse errors). The preamble is now only the `import`, `set_option` and `open` lines. The map, reduce and pilot are re-running, and the first pilot's outputs are archived and unused.
+
+Selection is now the best 2 proofs per **normalized statement**, because the uuid is unique per row. Statements that depend on prompt-local definitions are never merged. On the earlier prep this gave 481k proofs over 403k statements. The remaining genuine failures in the first pilot were Mathlib renames, the same ones the v2 table covers.
+
+**Searched lane (Addendum 7): pilot only.** Nothing runs at scale.
+- **Prover:** Goedel-Prover-V2-8B, Apache-2.0, revision `dfd02e62`.
+- **Pool:** Lean Workbook plus Goedel-Pset-v1 (MIT, `79fc4fbe`, 1.73M statements). Any cluster with a released proof in any of my sources is removed, whether or not that proof verifies on 4.37. One entry is kept per normalized-statement cluster.
+- **Sampling:** pass@4, temperature 1.0, top-p 0.95, at most 12,288 new tokens. Prompt and chat template follow the model card.
+- **Pilot size:** 400 statements on 1 RTX Pro 6000, and 100 on 2 × RTX 4090 with tensor parallelism, to measure throughput.
+- **Candidates:** a sample becomes a candidate only if it restates the pool statement exactly and contains no `sorry` or `native_decide`. It is then verified by the same 4.37 tracer and tagged `proof_origin=searched`.
+- **Vacuity screen:** a contradictory-hypotheses check and a goal-independence check come with the verification step.
+
+Pool sizes, pass rate, GPU-hours per 10,000 statements and Lean core-hours go into the 12:00 feasibility report.
