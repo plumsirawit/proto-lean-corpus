@@ -29,7 +29,9 @@ def ws(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-shards, OUT = sorted(glob.glob(sys.argv[1])), sys.argv[2]
+_a = sys.argv[1]
+shards = sorted(glob.glob(_a + '/train-*.parquet')) if os.path.isdir(_a) else [_a]
+OUT = sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
 C = collections.Counter(); seen = set(); parents = {}
 fo = open(f'{OUT}/items.jsonl', 'w'); n = 0

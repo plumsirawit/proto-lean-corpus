@@ -11,7 +11,7 @@ import hashlib
 
 ITEMS, TASK, NT, W, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
 TR, ML = os.environ['FM02_TRACER'], os.environ['FM02_MATHLIB']
-STALL = int(os.environ.get('FM02_STALL', '300'))
+STALL = int(os.environ.get('FM02_STALL', '150'))
 TOOLCHAIN = 'leanprover/lean4:v4.37.0-rc2'
 MATHLIB = '0c200c9b54fe785fbaeea52be8f47c60245788bc'
 TRACER_REV = os.environ.get('FM02_TRACER_REV', 'unknown')
@@ -23,6 +23,9 @@ allitems = [json.loads(l) for l in open(ITEMS)]
 mine0 = [it for i, it in enumerate(allitems) if i % NT == TASK]
 mine = [it for it in mine0 if it.get('statement_match', True) is not False]
 n_stmt_mismatch = len(mine0) - len(mine)
+# Addendum 9 section 3: native_decide proofs are inadmissible (Lean.ofReduceBool); drop by text prefilter before compiling
+n_native = sum('native_decide' in it['code'] for it in mine)
+mine = [it for it in mine if 'native_decide' not in it['code']]
 byid = {it['id']: it for it in mine}
 # split among workers
 parts = [mine[w::W] for w in range(W)]
@@ -186,6 +189,7 @@ for w in state:
             region = 'solution' if (main and st['decl'] == main) else 'pre-solution'
             rows['region'].append(region); rows['region_method'].append('elaborated_decl_name')
             rows['toolchain'].append(TOOLCHAIN); rows['mathlib_rev'].append(MATHLIB)
+            rows['proof_origin'].append('migrated' if it.get('migrated') else 'upstream')
             rows['migrated'].append(bool(it.get('migrated', False))); rows['migration_note'].append(it.get('migration_note', ''))
             rows['tracer_rev'].append(TRACER_REV)
             rows['norm_statement_sha256'].append(it.get('norm_statement_sha256', ''))
@@ -204,6 +208,6 @@ if srcs:
     pq.write_table(pa.table(dict(srcs)), f'{OUT}/sources-{TASK}.parquet', compression='zstd')
 if decls:
     pq.write_table(pa.table(dict(decls)), f'{OUT}/decls-{TASK}.parquet', compression='zstd')
-C['skip_statement_mismatch'] = n_stmt_mismatch; C['wall_s'] = int(wall); C['restarts'] = sum(s['restarts'] for s in state.values())
+C['skip_statement_mismatch'] = n_stmt_mismatch; C['skip_native_decide'] = n_native; C['wall_s'] = int(wall); C['restarts'] = sum(s['restarts'] for s in state.values())
 json.dump(dict(C), open(f'{OUT}/stats-{TASK}.json', 'w'), indent=1)
 print(json.dumps(dict(C)))
