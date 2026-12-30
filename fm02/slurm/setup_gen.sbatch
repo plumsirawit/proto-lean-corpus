@@ -17,7 +17,7 @@ uv pip install --no-config --python $R/venv-gen/bin/python vllm huggingface_hub 
 $R/venv-gen/bin/python -c "import vllm, torch; print('vllm', vllm.__version__, 'torch', torch.__version__)"
 $R/venv-gen/bin/python - <<'PY'
 from huggingface_hub import snapshot_download
-p = snapshot_download('Goedel-LM/Goedel-Prover-V2-8B', revision='dfd02e6271', local_dir='/cluster/scratch/spongnakintr/lvr-formalmath-02/models/Goedel-Prover-V2-8B')
+p = snapshot_download('Goedel-LM/Goedel-Prover-V2-8B', revision='dfd02e6271a58375dfbf3ece0175277cf6b6a89a', local_dir='/cluster/scratch/spongnakintr/lvr-formalmath-02/models/Goedel-Prover-V2-8B')
 print('model at', p)
 PY
 ls -la $R/models/Goedel-Prover-V2-8B
