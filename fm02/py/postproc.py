@@ -107,7 +107,7 @@ def run(lines, byid, OUT, TASK, TRACER_REV, ATOM_REV, original_only=True):
             region = 'solution' if (main and st['decl'] == main) else 'pre-solution'
             rows['region'].append(region); rows['region_method'].append('elaborated_decl_name')
             rows['toolchain'].append(TOOLCHAIN); rows['mathlib_rev'].append(MATHLIB)
-            rows['proof_origin'].append('migrated' if it.get('migrated') else 'upstream')
+            rows['proof_origin'].append(it.get('proof_origin') or ('migrated' if it.get('migrated') else 'upstream'))
             rows['migrated'].append(bool(it.get('migrated', False))); rows['migration_note'].append(it.get('migration_note', ''))
             rows['tracer_rev'].append(TRACER_REV); rows['atom_rev'].append(ATOM_REV)
             rows['norm_statement_sha256'].append(it.get('norm_statement_sha256', ''))
