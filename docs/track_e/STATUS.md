@@ -14848,3 +14848,17 @@ All 13 tests passed from the extracted code-only ZIP. They cover bounded samplin
 The 31 December 18:00 CET target still stands. For planning, allow 15–60 minutes for sample and origin readback and 2–6 hours for the auxiliary scan after a confirmed launch if the declaration extents and trace records can be reused. Queue and manual adjudication add time. The earlier Formalpedia tracing proxy of 470–580 core-hours would take roughly 20–25 hours on 24 effective CPUs if a frontend replay is necessary, before Mathlib and review. A verified finish estimate depends on production input coverage and the launch path. Release, pair training and statement-only use remain held.
 
 The owner approved delivery of the exact ZIP to Zahedi’s designated inbox. Drive readback verified the recorded SHA-256, 57,280 bytes, the destination and owner-only access. The bundle is available for static review.
+
+### 30 December 2026 · v0.5 auxiliary verification draft 02
+
+Draft 02 applies Addendum 1 after Zahedi’s check-in 812 HOLD. The launcher binds the exact private director and FormalMath output folders. The source-only corpus census authenticates each packaged file, records declaration and proof extents, and joins them to Raw observations and the pinned trace inventory. It stops above 1% uncovered pair-bearing files. The auxiliary readback separates full-name hits from final-only hits, marks corroborated final-only hits for manual labelling, and draws a seeded review sample of up to 100 from the rest. The receipt enumerates α-signature gaps and unavailable roots per panel. The private result binds the realized census digest. Its Git projection is limited to the enumerated aggregate fields. [Director’s rulings](https://github.com/plumsirawit/learned-variable-recurrence/commit/61a8414e70a4ef94acc14cb5a4ffd0b37de2cff21eee6100b29f1e6191ead22b)
+
+| Draft 02 artifact | SHA-256 |
+| --- | --- |
+| `formalmath-v05-auxiliary-verification-draft02-20261230.zip`, 107,167 bytes | `a45bbaf98210544c620dff76a608cd5c1220fbd1d9ffe59224b33dbb9f4da992` |
+| Request | `02d8a395311657091701674100b875fa93e4ba0f7095ad9af3754868b8220d2f` |
+| Runtime manifest | `32196db18cc266ed5dcc2a6cf36bec6bdbcf34ed22d70001df76c0b07da3689c` |
+
+All 24 synthetic tests passed from the extracted ZIP, including the forked Parquet trace join, exact-folder checks, name review stop and aggregate projection. The single-use isolated worker has zero protected submissions and attempts. The corpus census uses source parsing. The sample retains the earlier protected reference renderer, including its contextual fallback on pinned Mathlib reference inputs, for reproducing the legacy witnesses. The production run still needs Zahedi’s static review and the director’s exact confirmation.
+
+The launch target is 31 December 10:00 CET. A four-hour reservation would end at 14:00 CET, leaving four hours before the 18:00 CET approval target. Production census coverage, α-normalization throughput and the manual review size are unmeasured. All three candidates remain held.
