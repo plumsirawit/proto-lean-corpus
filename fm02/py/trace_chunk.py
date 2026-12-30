@@ -1,7 +1,7 @@
 """Trace one chunk of items with W parallel tracer workers, then atomize and write rows.
 
 usage: trace_chunk.py ITEMS.jsonl TASK_ID N_TASKS WORKERS OUTDIR
-Env: FM02_TRACER (exe), FM02_MATHLIB (workspace dir for `lake env`), FM02_LAKE, FM02_STALL (s, default 300)
+Env: FM02_TRACER (exe), FM02_MATHLIB (cwd), FM02_LEAN_PATH (node-local copy), FM02_STALL (s, default 300)
 Item-level outcome goes to OUTDIR/items-<task>.jsonl; ATOM rows to OUTDIR/rows-<task>.parquet.
 """
 import sys, os, re, json, time, subprocess, collections, hashlib
@@ -10,7 +10,7 @@ from atom import atomize, v11_ok
 import hashlib
 
 ITEMS, TASK, NT, W, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
-TR, ML, LAKE = os.environ['FM02_TRACER'], os.environ['FM02_MATHLIB'], os.environ['FM02_LAKE']
+TR, ML = os.environ['FM02_TRACER'], os.environ['FM02_MATHLIB']
 STALL = int(os.environ.get('FM02_STALL', '300'))
 TOOLCHAIN = 'leanprover/lean4:v4.37.0-rc2'
 MATHLIB = '0c200c9b54fe785fbaeea52be8f47c60245788bc'
@@ -20,7 +20,9 @@ tmp = os.environ.get('TMPDIR', '/tmp') + f'/fm02-{TASK}'
 os.makedirs(tmp, exist_ok=True)
 
 allitems = [json.loads(l) for l in open(ITEMS)]
-mine = [it for i, it in enumerate(allitems) if i % NT == TASK]
+mine0 = [it for i, it in enumerate(allitems) if i % NT == TASK]
+mine = [it for it in mine0 if it.get('statement_match', True) is not False]
+n_stmt_mismatch = len(mine0) - len(mine)
 byid = {it['id']: it for it in mine}
 # split among workers
 parts = [mine[w::W] for w in range(W)]
@@ -46,7 +48,7 @@ for w, part in enumerate(parts):
     state[w] = dict(inp=inp, out=f'{tmp}/out-{w}.jsonl', n=len(part), done=0, failed=[], restarts=0)
 
 
-LEAN_PATH = subprocess.check_output([LAKE, 'env', 'printenv', 'LEAN_PATH'], cwd=ML, text=True).strip()
+LEAN_PATH = os.environ['FM02_LEAN_PATH']
 ENV = dict(os.environ, LEAN_PATH=LEAN_PATH)
 
 
@@ -157,12 +159,13 @@ for w in state:
             decls['decl_start_byte'].append(cm['decl_span'][0]['byte'] if cm.get('decl_span') else None)
             decls['decl_end_byte'].append(cm['decl_span'][1]['byte'] if cm.get('decl_span') else None)
             decls['decl_sig_sha256'].append(d['decl_sig_sha256']); decls['decl_body_sha256'].append(d['decl_body_sha256'])
-        for st, cls, tac in A:
+        for st, cls, tac, p1 in A:
             d = dinfo.get(st['decl'], {})
             ok11, why = v11_ok(st, cls, tac)
             if not ok11:
                 C['v11_drop_' + why] += 1
-            rows['atom_v11'].append(ok11)
+            rows['atom_v11'].append(ok11); rows['pilot1_keep'].append(p1)
+            C['pilot1_keep_' + str(p1)] += 1
             rows['is_original'].append(st['original']); rows['is_substantive'].append(st.get('substantive'))
             rows['used_constants'].append(st.get('used_constants') or [])
             rows['decl_kind'].append(d.get('decl_kind'))
@@ -201,6 +204,6 @@ if srcs:
     pq.write_table(pa.table(dict(srcs)), f'{OUT}/sources-{TASK}.parquet', compression='zstd')
 if decls:
     pq.write_table(pa.table(dict(decls)), f'{OUT}/decls-{TASK}.parquet', compression='zstd')
-C['wall_s'] = int(wall); C['restarts'] = sum(s['restarts'] for s in state.values())
+C['skip_statement_mismatch'] = n_stmt_mismatch; C['wall_s'] = int(wall); C['restarts'] = sum(s['restarts'] for s in state.values())
 json.dump(dict(C), open(f'{OUT}/stats-{TASK}.json', 'w'), indent=1)
 print(json.dumps(dict(C)))

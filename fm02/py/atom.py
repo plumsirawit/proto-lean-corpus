@@ -2,7 +2,7 @@
 tracer output. Constants and decision order are copied verbatim from the reference; only the input adapter differs.
 
 Input: one tracer item (dict with 'steps': list of TacticInfo nodes with kind/start/end/original/text/goals_*).
-Output: list of (step, atom_class, emitted_tactic) plus a Counter of decisions.
+Output: list of (step, atom_class, emitted_tactic, pilot1_keep) plus a Counter of decisions.
 
 Differences from the reference, all deliberate and reported:
   * one row per distinct (start, end) span: the first occurrence in elaboration order is kept, later repeats of the
@@ -122,21 +122,23 @@ def atomize(steps):
         if not g.strip() or not raw.strip():
             C['drop_empty'] += 1; continue
         t = raw.strip(); k = st['kind']
-        if len(raw) > MAXLEN and not (isstep(k) and child[i] and '\n' in t and head_of(t) is not None):
-            C['atom_drop_gt192'] += 1; continue
+        # Pilot 1 drops tactics over 192 raw characters (its model-view cap). Clipping is a projection decision for
+        # v0.6, so such rows are emitted with pilot1=False; pilot1=True marks exactly the reference's kept rows.
+        long_ = len(raw) > MAXLEN and not (isstep(k) and child[i] and '\n' in t and head_of(t) is not None)
         if not isstep(k):
             C['atom_drop_fragment_or_wrapper'] += 1; continue
         if not child[i]:
-            rows.append((st, 'leaf', t)); C['atom_leaf'] += 1; continue
+            rows.append((st, 'leaf', t, not long_)); C['atom_leaf' + ('_gt192' if long_ else '')] += 1; continue
         if k in ('Lean.cdot', 'Lean.Parser.Tactic.classical'):
             C['atom_drop_cdot_classical'] += 1; continue
         if 'calc' in k.lower():
-            rows.append((st, 'calc', t)); C['atom_calc'] += 1; continue
+            rows.append((st, 'calc', t, not long_)); C['atom_calc' + ('_gt192' if long_ else '')] += 1; continue
         if '\n' not in t:
-            rows.append((st, 'oneline', t)); C['atom_oneline_container'] += 1; continue
+            rows.append((st, 'oneline', t, not long_)); C['atom_oneline_container' + ('_gt192' if long_ else '')] += 1; continue
         h = head_of(t)
-        if h is not None and len(h) <= MAXLEN:
-            rows.append((st, 'head', h)); C['atom_head'] += 1; continue
+        if h is not None:
+            ok = len(h) <= MAXLEN
+            rows.append((st, 'head', h, ok)); C['atom_head' + ('' if ok else '_gt192')] += 1; continue
         C['atom_drop_multiline_container'] += 1
     return rows, C
 
