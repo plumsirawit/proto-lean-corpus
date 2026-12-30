@@ -17,6 +17,9 @@ echo "stage $(( $(date +%s) - t0 )) s"
 export PATH=$E/toolchain/lean-4.37.0-rc2/bin:$PATH
 export FM02_LEAN_PATH=$(sed "s|\([^:]*\)|$E/\1|g" $R/env-437.leanpath)
 export FM02_TRACER=$E/ws/tracer/.lake/build/bin/fm02trace FM02_MATHLIB=$TMPDIR
-export FM02_TRACER_REV=${TRACER_REV:-unknown}
+# lineage: the revision actually used is the checkout at job start (TRACER_REV from submit time is ignored)
+REV=$(git -C ~/lvr-formalmath-02 rev-parse --short HEAD); git -C ~/lvr-formalmath-02 diff --quiet HEAD -- fm02 || REV=$REV-dirty
+export FM02_TRACER_REV=$REV FM02_ATOM_REV=$REV
+echo "code rev $REV (submit-time TRACER_REV=${TRACER_REV:-none})"
 W=${W:-$SLURM_CPUS_PER_TASK}
 /usr/bin/time -v $R/venv/bin/python -I ~/lvr-formalmath-02/fm02/py/trace_chunk.py $ITEMS ${SLURM_ARRAY_TASK_ID:-0} ${NT:-1} $W $OUTDIR 2>&1 | egrep -v '^\s+(Average|Socket|Signals|Swaps|File system|Page size|Voluntary|Involuntary|Exit|Percent|Minor|Major|Command)'
