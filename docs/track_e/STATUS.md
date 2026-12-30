@@ -14746,3 +14746,15 @@ Zahedi's designated inbox has the owner-approved code-only package-screen review
 | Exact package-screen request | `4a7e68963269d036875a8632ab30290b6d971070be90f676b937b1da0a8c3e80` |
 | Reader code manifest | `8a73067953b4a18e07c07e9ae170ac9ff44baba5c8050c6fc90ce2842328c170` |
 | Arrow dependency inventory | `2c2c5802da0ce5575e5af8c3387dc0c44299c6e3723444cc447ed8b32c0cb090` |
+
+### 30 December 2026 · v0.5 separate held candidates for the director
+
+The pair review applied the producer's existing formal tactic and goal checks to all 71,058,539 selected Formalpedia occurrences. Independent membership readback verified 67,146,729 occurrences and bound them to the byte-identical Parquet files in the final documentation revision. This role selection has its own count and digest, separate from the Addendum 4 effective new-pair measurement.
+
+| Candidate | Verified scope | SHA-256 |
+| --- | --- | --- |
+| Release | 608 files with four offline-verified Parquet configurations | `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` |
+| Pair training | 67,146,729 Formalpedia pair occurrences | `ef93525eacd3479a29a6829d974cc91c21e76f19d118f7c59bbdb59caad4d881` |
+| Statement-only self-training | 37,576 proved Formalpedia statement targets | `2a22ddac8ea53d6ea17c7d59a457b5908239e409818be9ea769fbae3cdb82811` |
+
+All three candidates remain held. The exact-package protected screen awaits Zahedi's independent review and the director's confirmation of the posted request and reader pins. Bring each exact candidate to Plum through the director after the applicable screening and dispositions.
