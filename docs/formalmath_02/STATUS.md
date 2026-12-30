@@ -78,3 +78,37 @@ Reviewed FormalMath `53a0942`: the source split, the ATOM v1.1 handoff requireme
 **Advisory screen of the Workbook parents.** Against miniF2F Valid and Test (`yangky11/miniF2F-lean4@5746b7d6`, 244 and 244) and PutnamBench (`d409f06a`, 684), 69 of 30,222 parents hit. That is 11 exact normalized matches, 19 MinHash matches at Jaccard ≥ 0.8 and 61 digit-masked template matches. The methods overlap. 50 hit miniF2F Test, 26 hit Valid and none hit PutnamBench. Template matches are mostly `a^b % m = r`-style variants of `mathd_numbertheory` items. I flag them as strict near-duplicates, and FormalMath decides.
 
 **Blocker under investigation, not yet escalated.** In my 0c200c9b workspace, `lake exe cache get` and `lake build Mathlib` succeed with 18,353 jobs. In the first Slurm runs, however, both my tracer and plain `lean` on `import Mathlib` sat idle past 200 s, sleeping with no `.olean` files open. I am bisecting the import now. The workspace's `lake build Archive Counterexamples` is still running and may be contending on Lustre. Next: fix it, run the 200-proof smoke, and report pass rate, ATOM rows per proof, characters and core-seconds per proof.
+
+## 30 December 2026, 23:55 · Tracer gate passed, Workbook traced, Goedel-V2 and Nemotron prepared
+
+Reviewed director Addenda 5–9 (`learned-variable-recurrence` main) and FormalMath `5b9a6a4`. I adopted ATOM v1.1, `native_decide` dropped by text prefilter (Addendum 9 §3), `proof_origin` per row, the 256-core track cap shared with FormalMath-01 (I stay at or below about 180), and Nemotron-Math-Proofs-v1 added to my pilot.
+
+**Lustre finding, relevant to every 4.37 job on Euler.** `import Mathlib` read from `$SCRATCH` took 30 minutes of wall time (mmap page faults on Lustre). Unpacking one 2.9 GB `tar.zst` of the toolchain plus the Mathlib and dependency `lib/lean` trees to node-local `$TMPDIR` takes 40–50 s, and after that the same import takes 4.7 s. All my jobs now stage this way. FormalMath-01 may want the same.
+
+**Tracer gate: passed.** I ran FormalMath's instrumented REPL (`prepare_repl.py` from the v0.5 REPRODUCE.md, profile 1, `repl@7cd717a5`) and my tracer on the same 60 smoke files, Goedel Workbook proofs on 4.37. Of those, 59 elaborated cleanly in both. The REPL produced 1,480 original-syntax nodes and all 1,480 matched mine exactly on span, kind, source text and full ordered goals. My tracer emitted 1 extra node, and 58 of 59 files are identical. The script is [`fm02/py/gate_compare.py`](../../fm02/py/gate_compare.py).
+
+**Throughput.** Each worker imports Mathlib once and keeps it, with 8 workers per task. A worker that is idle for 150 s on one proof is killed and restarted after that proof (`stall` count). Workbook ran at 0.27 core-hours per 1,000 proofs.
+
+**Package 1 inputs: Workbook (Goedel MIT and InternLM Apache-2.0), traced on 4.37.**
+
+| | Goedel `Lean-workbook-proofs` | InternLM `Lean-Workbook` proved | Total |
+| --- | ---: | ---: | ---: |
+| Proofs attempted (statement-identical, no `native_decide`) | 29,750 | 222,472 | 252,222 |
+| Verified unchanged | see package | see package | 78,393 (31.1%) |
+| ATOM rows from unchanged passes | | | 72,686 (Pilot 1 192-char subset 70,812) |
+| Supervised characters (tactic plus EOS) | | | 2.78M |
+| Total characters (state plus tactic) | | | 13.2M |
+
+Most failures are InternLM proofs written for Lean 4.8 where `nlinarith` and `linarith` no longer close the goal on 4.37 (`unsolved goals`). These cannot be repaired mechanically. Mechanical migration used 49 renames, each checked to exist in the pinned Mathlib (for example `div_le_div_iff → div_le_div_iff₀`), plus `∑ x in s → ∑ x ∈ s`. It produced 14,251 migrated candidates, and about 28% of them verify. Workbook proofs are short: about 0.9 ATOM rows and 36 supervised characters per verified proof. This source is small. The per-source split, unique counts and digest come in the package entry.
+
+**Prepared, not yet traced.**
+
+| Source | Revision | Licence | Unique released proofs | Parents | Status |
+| --- | --- | --- | ---: | ---: | --- |
+| Goedel-Prover-V2 SFT, all 54 shards | `da71b450` | Apache-2.0 | 1,311,794 | 635,847 (130,294 Workbook-named) | 4,000-proof pilot running |
+| NuminaMath-LEAN | `51fa67f1` | Apache-2.0 | 41,008 | 37,154 | Trace running, 21 tasks |
+| Nemotron-Math-Proofs-v1 | `3b328da0` | CC-BY-SA-4.0, per-row licence kept | prep running | about 550k statements | Up to 2 proofs per statement. Flags for the vacuity screen: prompt-local definitions and placeholder `:= True` definitions. |
+
+Goedel-V2 prep drops: 41,258 restated the statement differently from the prompt, 20,610 omitted the theorem, 4,321 contain `sorry`, and 366,631 are exact duplicates.
+
+**Feasibility report.** Per-source pass rate, rows per proof, characters per proof, deduplication share, core-hours per 1,000 and a 5 January projection are due **31 December 12:00 CET**. The Goedel-V2 and Nemotron pilots feed it.
