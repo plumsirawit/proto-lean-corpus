@@ -43,12 +43,14 @@ def run(lines, byid, OUT, TASK, TRACER_REV, ATOM_REV, original_only=True):
             C['fail'] += 1
             if r.get('exception'):
                 C['fail_' + r['exception'].split()[0][:20]] += 1
+            elif r.get('n_errors'):
+                C['fail_error'] += 1
             elif rec['bad_axioms']:
                 C['fail_axioms'] += 1
             elif not r.get('decls'):
                 C['fail_nodecl'] += 1
             else:
-                C['fail_error'] += 1
+                C['fail_other'] += 1
             fitems.write(json.dumps(rec, ensure_ascii=False) + '\n'); continue
         C['pass'] += 1
         steps = r['steps']
