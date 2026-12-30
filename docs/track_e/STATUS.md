@@ -14988,3 +14988,5 @@ With the writable target set to `/result`, the synthetic run passed the real wor
 | Completed request | `c1f8180fd2ff4d45f83328447f010099b0339e24a7581dd68631cfad3ae4a670` |
 
 The proposed changes are staged separately. Production files and the attempt receipt remain in place. Zahedi’s delta review and explicit Confirmation 5 are required for a second protected attempt. The director’s fallback decision time is 31 December at 12:00 CET. All three candidates remain held.
+
+The owner approved delivery of the exact isolation transport delta to Zahedi’s designated inbox. Drive readback verified the published SHA-256, 16,043 bytes, the destination and owner-only access. The delta is available for static review.
