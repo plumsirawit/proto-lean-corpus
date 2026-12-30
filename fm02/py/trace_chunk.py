@@ -11,7 +11,8 @@ import hashlib
 
 ITEMS, TASK, NT, W, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
 TR, ML = os.environ['FM02_TRACER'], os.environ['FM02_MATHLIB']
-STALL = int(os.environ.get('FM02_STALL', '150'))
+STALL = int(os.environ.get('FM02_STALL', '45'))       # per-proof wall limit (s)
+GRACE = int(os.environ.get('FM02_GRACE', '60'))       # extra allowance after (re)start for the Mathlib import
 TOOLCHAIN = 'leanprover/lean4:v4.37.0-rc2'
 MATHLIB = '0c200c9b54fe785fbaeea52be8f47c60245788bc'
 TRACER_REV = os.environ.get('FM02_TRACER_REV', 'unknown')
@@ -33,12 +34,23 @@ byid = {it['id']: it for it in mine}
 parts = [mine[w::W] for w in range(W)]
 
 
-def nlines(p):
+def grow(st):
+    """Advance st['off'] over complete lines appended since the last call; return the complete-line count."""
     try:
-        with open(p, 'rb') as f:
-            return f.read().count(b'\n')
+        with open(st['out'], 'rb') as f:
+            f.seek(st['off']); b = f.read()
     except FileNotFoundError:
-        return 0
+        return st['n_done']
+    k = b.rfind(b'\n')
+    if k >= 0:
+        st['n_done'] += b[:k + 1].count(b'\n'); st['off'] += k + 1
+    return st['n_done']
+
+
+def truncate_tail(st):
+    """Drop an incomplete last line (worker killed mid-write)."""
+    with open(st['out'], 'ab') as f:
+        f.truncate(st['off'])
 
 
 procs = {}
@@ -50,7 +62,7 @@ for w, part in enumerate(parts):
     with open(inp, 'w') as f:
         for it in part:
             f.write(json.dumps({'id': it['id'], 'code': it['code']}, ensure_ascii=False) + '\n')
-    state[w] = dict(inp=inp, out=f'{tmp}/out-{w}.jsonl', n=len(part), done=0, failed=[], restarts=0)
+    state[w] = dict(inp=inp, out=f'{tmp}/out-{w}.jsonl', n=len(part), done=0, failed=[], restarts=0, off=0, n_done=0)
 
 
 LEAN_PATH = os.environ['FM02_LEAN_PATH']
@@ -62,17 +74,17 @@ def start(w, skip):
     cmd = [TR, 'items', 'Mathlib', st['inp'], st['out'], str(skip)]
     procs[w] = subprocess.Popen(cmd, cwd=ML, env=ENV, stdout=subprocess.DEVNULL, stderr=open(f'{tmp}/err-{w}.log', 'a'),
                                 start_new_session=True)
-    st['last'] = time.time(); st['lastn'] = nlines(st['out'])
+    st['last'] = time.time() + GRACE; st['lastn'] = grow(st)
 
 
 for w in state:
     start(w, 0)
 t0 = time.time()
 while procs:
-    time.sleep(5)
+    time.sleep(1)
     for w in list(procs):
         st, p = state[w], procs[w]
-        n = nlines(st['out'])
+        n = grow(st)
         if n != st['lastn']:
             st['lastn'] = n; st['last'] = time.time()
         rc = p.poll()
@@ -87,12 +99,15 @@ while procs:
         if rc is None:
             continue
         del procs[w]
+        n = grow(st); truncate_tail(st)
         if n >= st['n']:
             continue
-        # item n crashed or stalled: record and restart after it
-        bad = json.loads(open(st['inp'], encoding='utf-8').read().split('\n')[n])['id']
-        with open(st['out'], 'a') as f:
-            f.write(json.dumps({'id': bad, 'ok': False, 'exception': 'stall' if rc == -999 else f'exit {rc}', 'line_no': n}) + '\n')
+        # item n crashed or stalled: record it and restart after it
+        bad = parts[w][n]['id']
+        rec = json.dumps({'id': bad, 'ok': False, 'exception': 'stall' if rc == -999 else f'exit {rc}', 'line_no': n}) + '\n'
+        with open(st['out'], 'ab') as f:
+            f.write(rec.encode())
+        grow(st)
         st['restarts'] += 1
         if n + 1 < st['n']:
             start(w, n + 1)

@@ -12,13 +12,14 @@ Usage (run under `lake env` of the Mathlib workspace so LEAN_PATH is set):
       whole file with its own header.
 -/
 import Lean
+import Std.Data.HashSet
 open Lean Elab Meta
 
-def ltrim (s : String) : String := (s.toList.dropWhile Char.isWhitespace).asString
+def ltrim (s : String) : String := String.ofList (s.toList.dropWhile Char.isWhitespace)
 def trimS (s : String) : String :=
-  ((s.toList.dropWhile Char.isWhitespace).reverse.dropWhile Char.isWhitespace).reverse.asString
-def takeS (s : String) (n : Nat) : String := (s.toList.take n).asString
-def dropS (s : String) (n : Nat) : String := (s.toList.drop n).asString
+  String.ofList ((s.toList.dropWhile Char.isWhitespace).reverse.dropWhile Char.isWhitespace).reverse
+def takeS (s : String) (n : Nat) : String := String.ofList (s.toList.take n)
+def dropS (s : String) (n : Nat) : String := String.ofList (s.toList.drop n)
 
 def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
 
@@ -46,14 +47,19 @@ def isSubstantive (t : TacticInfo) : Bool :=
   | _ => false
 
 /-- Copied from repl@7cd717a5 (`TacticInfo.getUsedConstantsAsSet`). -/
-partial def usedConstsGo (mvars : Array MVarId) (mctx : MetavarContext) (acc : NameSet) : NameSet := Id.run do
-  let assignments := mvars.filterMap mctx.getExprAssignmentCore?
+/-  Same result as the REPL's version; a visited set avoids re-traversing shared metavariables (DAG blow-up). -/
+partial def usedConstsGo (mvars : Array MVarId) (mctx : MetavarContext) (acc : NameSet)
+    (seen : Std.HashSet MVarId) : NameSet := Id.run do
+  let fresh := mvars.filter (fun m => !seen.contains m)
+  if fresh.isEmpty then return acc else
+  let seen := fresh.foldl (fun s m => s.insert m) seen
+  let assignments := fresh.filterMap mctx.getExprAssignmentCore?
   if assignments.isEmpty then return acc else
   let usedCs : NameSet := assignments.map Expr.getUsedConstantsAsSet |>.foldl .merge {}
   let childMVars := assignments.map fun expr => (expr.collectMVars {}).result
-  return usedConstsGo childMVars.flatten mctx <| acc.merge usedCs
+  return usedConstsGo childMVars.flatten mctx (acc.merge usedCs) seen
 
-def usedConsts (t : TacticInfo) : Array Name := (usedConstsGo t.goalsBefore.toArray t.mctxAfter {}).toArray
+def usedConsts (t : TacticInfo) : Array Name := (usedConstsGo t.goalsBefore.toArray t.mctxAfter {} {}).toArray
 
 partial def findKind (s : Syntax) (ks : List Name) : Option Syntax :=
   if ks.contains s.getKind then some s else s.getArgs.findSome? (findKind · ks)
@@ -93,6 +99,8 @@ def collectSteps (src : String) (fm : FileMap) (cmdIdx : Nat) (decl : String)
       match stx.getPos? (canonicalOnly := false), stx.getTailPos? (canonicalOnly := false) with
       | some p, some e =>
         let orig := (stx.getPos? (canonicalOnly := true)).isSome
+        -- ATOM uses original-syntax nodes only; synthetic (macro) nodes are not rendered.
+        if !orig then return acc
         let gb ← ppGoalsIn ctx ti.mctxBefore ti.goalsBefore
         let ga ← ppGoalsIn ctx ti.mctxAfter ti.goalsAfter
         let text := String.fromUTF8! (src.toUTF8.extract p.byteIdx e.byteIdx)
@@ -144,7 +152,8 @@ def runCommands (env : Environment) (opts : Options) (src fileName : String) : I
       decls := decls.push (Json.mkObj [("name", n.toString),
         ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString))])
     | _ => pure ()
-  -- steps, one tree per command (in order)
+  -- steps, one tree per command (in order); only rendered for verified proofs
+  let ok := nerr == 0 && allOk && !decls.isEmpty
   let trees := st.infoState.trees.toArray
   let mut steps : Array Json := #[]
   let mut cmds : Array Json := #[]
@@ -154,9 +163,9 @@ def runCommands (env : Environment) (opts : Options) (src fileName : String) : I
       | .context _ (.node (.ofCommandInfo c) _) => ((findDeclId c.stx).getD "", declInfo fm c.stx)
       | _ => ("", Json.null)
     cmds := cmds.push (dj.setObjVal! "decl_name" (Json.str decl) |>.setObjVal! "cmd" (toJson ci))
-    steps ← collectSteps src fm ci decl t steps
+    if ok then steps ← collectSteps src fm ci decl t steps
     ci := ci + 1
-  return Json.mkObj [("ok", nerr == 0 && allOk && !decls.isEmpty), ("n_errors", nerr),
+  return Json.mkObj [("ok", ok), ("n_errors", nerr),
     ("errors", Json.arr errs), ("decls", Json.arr decls), ("cmds", Json.arr cmds), ("steps", Json.arr steps)]
 
 /-- Blank `import` lines (keep newlines so positions are unchanged). -/
@@ -164,7 +173,11 @@ def stripImports (code : String) : List String × String :=
   let lines := code.splitOn "\n"
   let imps := lines.filterMap fun l =>
     let t := ltrim l
-    if t.startsWith "import " then some (trimS (dropS t 7)) else none
+    if t.startsWith "import " then
+      let body := (dropS t 7)
+      let body := match body.splitOn "--" with | b :: _ => b | [] => body
+      some (trimS body)
+    else none
   let out := lines.map fun l => if (ltrim l).startsWith "import " then "" else l
   (imps, "\n".intercalate out)
 
@@ -189,7 +202,8 @@ unsafe def itemsMain (imports : List String) (inp outp : String) (skip : Nat) : 
     let (imps, body) := stripImports code
     let t0 ← IO.monoMsNow
     let res ←
-      if imps.all (fun m => imports.contains m || m == "Aesop" || m.startsWith "Mathlib") then
+      if imps.all (fun m => imports.contains m || ["Aesop", "Batteries", "Std", "Init", "Qq", "Lean"].contains m ||
+          ["Mathlib", "Aesop.", "Batteries.", "Std.", "Init.", "Qq."].any (m.startsWith ·)) then
         try runCommands env baseOpts body s!"{id}.lean"
         catch e => pure (Json.mkObj [("ok", false), ("exception", toString e)])
       else pure (Json.mkObj [("ok", false), ("exception", s!"unsupported imports {imps}")])

@@ -20,8 +20,30 @@ HEAD_KW = ('have', 'haveI', 'suffices', 'obtain', 'replace')
 MAXLEN = 192
 
 
-def isstep(k):
+V11_KINDS = {'then', 'else', 'Lean.Parser.Termination.decreasingBy', 'sorry', 'admit',
+             'Lean.Parser.Tactic.tacticSorry', 'Lean.Parser.Tactic.tacticAdmit'}
+
+
+def isstep_v1(k):
     return k not in WRAP and k not in ('Lean.cdotTk', 'by', 'null', 'ident') and (k.startswith(TACPFX) or k.startswith('«tactic'))
+
+
+def v11_reason(k, t=None):
+    """Verbatim from lp_views.py@e0631593: why ATOM v1.1 removes a v1 step kind (None: kept)."""
+    if k.startswith('Lean.Parser.Term.'):
+        return 'term_kind'
+    if k in V11_KINDS:
+        return 'keyword_termination_sorry'
+    if not any(c.isalnum() for c in k):
+        return 'bare_punctuation'
+    if t is not None and t.strip() in ('sorry', 'admit'):
+        return 'keyword_termination_sorry'
+    return None
+
+
+def isstep(k):
+    """ATOM v1.1 step kind (lp_views.py@e0631593 with --v11)."""
+    return isstep_v1(k) and v11_reason(k) is None
 
 
 OPEN, CLOSE = "([{⟨⦃⟦", ")]}⟩⦄⟧"
@@ -92,25 +114,25 @@ def _key(p):
 
 
 def atomize(steps):
-    """steps: tracer step dicts of one item (one file). Returns (rows, Counter)."""
+    """ATOM v1.1 = lp_views.py@e0631593 --v11, on one proof file's tracer nodes.
+    Returns (rows, Counter); a row is (step, atom_class, emitted_tactic, pilot1_keep) where pilot1_keep marks rows that
+    also satisfy the reference's 192-character model-view cap (kept here as a flag, the projection decides)."""
     C = collections.Counter()
-    # the reference keeps only original-syntax rows (raw `original`)
-    # one row per exact span among *eligible* nodes (ATOM v1.1: lowest eligible ordinal per span). Wrappers such as
-    # tacticSeq share their span with the single tactic they wrap, so deduplicating before the step filter would drop
-    # the tactic; non-step original nodes are kept here and rejected below exactly as in the reference.
-    seen, uniq = set(), []
+    orig = []
     for st in sorted(steps, key=lambda s: s['ord']):
         C['nodes'] += 1
         if not st['original']:
             C['drop_synthetic'] += 1; continue
-        if isstep(st['kind']):
-            sp = (st['start']['byte'], st['end']['byte'])
-            if sp in seen:
-                C['dup_span'] += 1; continue
-            seen.add(sp)
-        uniq.append(st)
-    # child counts: strictly larger enclosing step spans
-    L = [(_key(s['start']), _key(s['end']), i) for i, s in enumerate(uniq) if isstep(s['kind'])]
+        orig.append(st)
+    # step candidates for exact-span ties and child counts (reference: isstep and not sorry/admit text)
+    cand = [i for i, s in enumerate(orig) if isstep(s['kind']) and (s['text'] or '').strip() not in ('sorry', 'admit')]
+    best = {}
+    for i in cand:
+        sp = (orig[i]['start']['byte'], orig[i]['end']['byte'])
+        if sp not in best:
+            best[sp] = i                          # sorted by ordinal: first is lowest
+    keep = set(best.values()); tie_dup = {i for i in cand if i not in keep}
+    L = [(_key(orig[i]['start']), _key(orig[i]['end']), i) for i in cand if i in keep]
     L.sort(key=lambda x: (x[0], (-x[1][0], -x[1][1])))
     child = collections.Counter(); stck = []
     for s, e, i in L:
@@ -121,25 +143,26 @@ def atomize(steps):
                 child[a[2]] += 1
         stck.append((s, e, i))
     rows = []
-    for i, st in enumerate(uniq):
+    for i, st in enumerate(orig):
         C['rows'] += 1
         g = '\n'.join(st['goals_before'] or []); raw = st['text'] or ''
         if not g.strip() or not raw.strip():
             C['drop_empty'] += 1; continue
         t = raw.strip(); k = st['kind']
-        # Pilot 1 drops tactics over 192 raw characters (its model-view cap). Clipping is a projection decision for
-        # v0.6, so such rows are emitted with pilot1=False; pilot1=True marks exactly the reference's kept rows.
         long_ = len(raw) > MAXLEN and not (isstep(k) and child[i] and '\n' in t and head_of(t) is not None)
+        if isstep_v1(k) and (v11_reason(k, t) is not None or i in tie_dup):
+            C['atom_drop_v11_' + ('tie_dup' if v11_reason(k, t) is None else v11_reason(k, t))] += 1; continue
         if not isstep(k):
             C['atom_drop_fragment_or_wrapper'] += 1; continue
+        sfx = '_gt192' if long_ else ''
         if not child[i]:
-            rows.append((st, 'leaf', t, not long_)); C['atom_leaf' + ('_gt192' if long_ else '')] += 1; continue
+            rows.append((st, 'leaf', t, not long_)); C['atom_leaf' + sfx] += 1; continue
         if k in ('Lean.cdot', 'Lean.Parser.Tactic.classical'):
             C['atom_drop_cdot_classical'] += 1; continue
         if 'calc' in k.lower():
-            rows.append((st, 'calc', t, not long_)); C['atom_calc' + ('_gt192' if long_ else '')] += 1; continue
+            rows.append((st, 'calc', t, not long_)); C['atom_calc' + sfx] += 1; continue
         if '\n' not in t:
-            rows.append((st, 'oneline', t, not long_)); C['atom_oneline_container' + ('_gt192' if long_ else '')] += 1; continue
+            rows.append((st, 'oneline', t, not long_)); C['atom_oneline_container' + sfx] += 1; continue
         h = head_of(t)
         if h is not None:
             ok = len(h) <= MAXLEN
@@ -147,22 +170,9 @@ def atomize(steps):
         C['atom_drop_multiline_container'] += 1
     return rows, C
 
-
 PUNCT = set('()[]{}⟨⟩;,.:·<>|$')
 
 
 def v11_ok(st, cls, tac):
-    """ATOM v1.1 extra exclusions (FormalMath STATUS c8cb7c6): Lean.Parser.Term.*, stray then/else, decreasingBy,
-    bare punctuation, sorry/admit. Applied on top of the Pilot 1 decision; reported as a flag, never a silent drop."""
-    k = st['kind']; t = tac.strip()
-    if k.startswith('Lean.Parser.Term.'):
-        return False, 'term_kind'
-    if t in ('then', 'else') or t.startswith(('then ', 'else ')) and '\n' not in t and len(t.split()) == 1:
-        return False, 'stray_then_else'
-    if 'decreasingBy' in k or t.startswith('decreasing_by'):
-        return False, 'decreasing_by'
-    if t and all(c in PUNCT or c.isspace() for c in t):
-        return False, 'punctuation'
-    if t in ('sorry', 'admit') or k in ('Lean.Parser.Tactic.tacticSorry', 'Lean.Parser.Tactic.tacticAdmit'):
-        return False, 'sorry_admit'
+    """Rows from atomize() already satisfy ATOM v1.1; kept for the atom_v11 column."""
     return True, ''

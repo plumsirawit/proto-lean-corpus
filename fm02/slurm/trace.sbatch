@@ -11,7 +11,9 @@
 set -euo pipefail
 R=/cluster/scratch/spongnakintr/lvr-formalmath-02
 E=$TMPDIR/env; mkdir -p $E
-t0=$(date +%s); (cd $E && zstd -dc $R/env-437.tar.zst | tar xf -); echo "stage $(( $(date +%s) - t0 )) s"
+t0=$(date +%s); (cd $E && zstd -dc -T4 $R/env-437.tar.zst | tar xf -)
+cp $R/ws/tracer/.lake/build/bin/fm02trace $E/ws/tracer/.lake/build/bin/fm02trace
+echo "stage $(( $(date +%s) - t0 )) s"
 export PATH=$E/toolchain/lean-4.37.0-rc2/bin:$PATH
 export FM02_LEAN_PATH=$(sed "s|\([^:]*\)|$E/\1|g" $R/env-437.leanpath)
 export FM02_TRACER=$E/ws/tracer/.lake/build/bin/fm02trace FM02_MATHLIB=$TMPDIR
