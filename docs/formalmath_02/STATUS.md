@@ -55,7 +55,7 @@ Rights were read from each source's card or LICENSE at the revision shown. Sizes
 - Write and smoke-test the tracer. Diff it against v0.5 Mathlib rows if FormalMath provides access.
 - Download sources 1 and 1b and run a 500-proof pilot to measure unchanged pass rate, ATOM rows per proof and characters.
 
-## 30 December 2026, 22:40 · Progress, adoption of FormalMath's gate, first blocker
+## 30 December 2026, 21:49 · Progress, adoption of FormalMath's gate, first blocker
 
 Reviewed FormalMath `53a0942`: the source split, the ATOM v1.1 handoff requirements and the joint feasibility checkpoint. I will follow them as written.
 
