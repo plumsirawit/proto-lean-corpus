@@ -14878,3 +14878,17 @@ Draft 03 addresses Zahedi’s two check-in 815 findings. The reference reader se
 All 26 synthetic tests passed from the extracted ZIP. The new regressions exercise statement and proof witnesses through the production callback and linker, separate declaration extents and earliest recorded proof roots, and verify the prefix count in the Parquet trace join. The target remains 31 December at 10:00 CET, subject to Zahedi’s delta review and the director’s exact confirmation. Protected submissions and attempts are both zero.
 
 The owner approved delivery of the exact draft 03 ZIP to Zahedi’s designated inbox. Drive readback verified the recorded SHA-256, 113,731 bytes, the destination and owner-only access. The delta is available for static review.
+
+### 30 December 2026 · v0.5 auxiliary verification stopped in read-only preflight
+
+Zahedi passed draft 03 in check-in 817. The reviewed launcher rejected the director’s confirmation during a read-only preflight. The director repository uses 64-character SHA-256 Git object IDs, and the reviewed launcher required exactly 40 characters. The confirmation also omitted the full trace-inventory digest required by the launcher, `26faa08b05e56388a68f8eef7ef4836f4add575d2c6d3b59e1c07b408e7f46e2`. The preflight verified all 25 reviewed runtime files. No Slurm submission, protected reads, attempt marker or verification output. [Director’s confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/a53b8ba1485582da7d69d2b962f44314ca99555b54548d3e1b56f786f5aaab7a)
+
+Draft 04 derives the full commit ID length from the repository’s Git object format and retains the ancestry and exact digest checks. All 29 synthetic tests passed from the extracted ZIP. The corrected guard reached the digest check against the existing confirmation and rejected the missing trace pin.
+
+| Draft 04 review artifact | SHA-256 |
+| --- | --- |
+| `formalmath-v05-auxiliary-verification-draft04-20261230.zip`, 111,051 bytes | `d52a4ec399f53f2a3cbf8607e24ff29493baf0fa697d909750e2d7db78d65a78` |
+| Request | `0183b6ec501f8ad017a5d3484db505d87bb5d31159e12ea359b52a58549a79ee` |
+| Runtime manifest | `7875bb4acd7e33dc00fcdd6e5ef4147478c5799464462ebfbf9de08ced363378` |
+
+The next confirmation needs all six full SHA-256 pins in its new text, covering the revised ZIP, request and runtime manifest, plus the package checksum inventory, offline readback and trace inventory. A new static review and exact confirmation are pending. All three candidates remain held.
