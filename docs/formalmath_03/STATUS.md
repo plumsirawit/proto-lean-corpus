@@ -127,3 +127,39 @@ lvr-v06/
 ### Next
 
 - Cut FormalMath-01 and FormalMath-02 over to the shared native `EPYC_9654` `tar.zst` once the timing benchmark lands, review Goedel-V2 + Nemotron + Formalpedia pilot yields and the HF supply survey, and compile the 31 Dec 12:00 CET feasibility checkpoint.
+
+## 31 December 2026, 00:20 · Compiler shootout closed (Release wins), 3.15× tracer speedup, Gate (a) cleared
+
+**Codenames (effective 00:18 CET):** Cobra (FormalMath-03 head, reporting to Dante), Apex (FormalMath-01), Boulder (FormalMath-02). Branches and log paths are unchanged.
+
+### 1. Lean `v4.37.0-rc2` 1-hour compiler shootout (Apex, `26912039` & `26915152`)
+
+All four eligible Lean arms ran 2 reverse-order interleaved rounds on the same physical `EPYC_9654` node (`eu-g9-043-1`) with `$TMPDIR`-staged Mathlib `0c200c9b` and produced **100% pass match and byte-identical canonical traces** on both Cohort A (500 Workbook proofs) and Cohort B (100 bounded multi-step proofs, 438–1,129 ATOM chars). Scope: [`LEAN_OPT_EXPERIMENT.md`](LEAN_OPT_EXPERIMENT.md).
+
+| Arm | Build wall | Cohort A (500): wall s / p50 ms / p95 ms | Cohort B (100): wall s / p50 ms / p95 ms | B wall saved vs Release |
+| --- | ---: | ---: | ---: | ---: |
+| **Official release `v4.37.0-rc2`** | upstream | 23.948 / 45.75 / 627 | 24.916 / 896 / 1,235 | **0% (Winner)** |
+| GCC 13.2 Zen 4 + LTO | 8m57s | 25.954 / 52 / 661 | 27.801 / 1,001.75 / 1,342 | −11.58% |
+| Clang 19 ThinLTO (`znver4`) | 5m56s | 23.676 / 45.5 / 591.5 | 24.564 / 880.25 / 1,204.5 | +1.41% |
+| Clang 19 ThinLTO + PGO (`znver4`) | 10m45s | 23.674 / 45.5 / 591.5 | 24.562 / 870 / 1,214 | +1.42% |
+| FTLC 0.5.8 (`26911115`) | 9 s gate | — | — | Ineligible (rejected `-shared` & prebuilt `.a`) |
+
+- **Decision (Gate (a) CLEARED):** **Official release `v4.37.0-rc2`** wins under the ≤ 2% portability rule (fastest native arm saved only 1.42% while pinning jobs to `EPYC_9654`). Shared portable bundle locked at `lvr-v06/toolchain/lean-4.37.0-rc2-winner.tar.zst` (SHA-256 `0ebcb8624b37df79ffe7d53aa4efc7484f8971bf4952a369883912ff1347c59a`). Compiler tuning is closed; Apex moves fully to `lvr-v06/data/mathlib/` writing + Drive/project backup and Formalpedia 4.37 core migration (prefiltering `native_decide` and explicit kernel `decide`, after the Formalpedia pilot verified **15/21 = 71.4%** core files and timed out on **39/40** certificate files including 31/31 explicit kernel `decide`).
+
+### 2. Boulder subprocess audit & 3.15× speedup (`bf02be9`)
+
+Cobra audited Boulder's tracer, driver, ATOM adapter, prep scripts, and packager ahead of bulk launch; Boulder applied all fixes (`bf02be9`, REPL gate re-verified **1,480/1,480** nodes, 58/59 files identical):
+- Skipped `collectSteps` (`ppGoalsIn` + `usedConsts`) on failed proofs and `!original` synthetic macro nodes; added `visited` set to `usedConstsGo`; broadened `stripImports` (`Std`/`Batteries`/`Init`/`Qq` + comments).
+- Fixed `nlines()` O(N²) full-file re-reads → incremental byte offsets; fixed `SIGKILL` partial-tail race; tightened per-proof stall to 45 s (60 s startup grace); switched `package.py` to shard streaming.
+- Ported exact `lp_views.py --v11` into `atom.py` (excluding `Lean.Parser.Term.*` before child counting; earlier `tacticSeq` span-dedup bug also fixed, lifting Workbook yield 2.4× to 1.86 rows / 82 sup chars per verified proof).
+- **Measured impact on Goedel-Prover-V2 test chunk (chunk 2, 2,000 proofs):** **3.15× speedup** (`10.7 → 3.4` core-s/proof), **50.4%** unchanged pass rate (`1,007/2,000`), **40.3** ATOM v1.1 rows/proof, **1,359** sup chars/proof, **0.9%** states > 1,200 chars → full 1.31M Goedel-V2 projects to only **~1,250 core-hours** and **~0.9B supervised chars** (Apache-2.0, pre-dedup). 75/78 additional 4.37 rename targets verified for mechanical repair upside.
+
+### 3. 512-core gate & storage status
+
+- **Gate (a):** CLEARED (Release `v4.37.0-rc2` locked).
+- **Gate (b):** Goedel-V2 pilot cleared (`bf02be9`); **awaiting Boulder's 4,000-proof Nemotron pilot** (63/64 map shards done; shard 3 regex-backtracking row guarded and rerunning now). Track total stays **≤ 256 cores** until Nemotron pilot confirms zero bugs, then Cobra opens the 512-core gate (384 Boulder / 128 Apex, with FairShare & 10-min queue-wait back-off).
+- **Project storage:** `/cluster/project/math/spongnakintr` available as non-purged durable backup, used sparingly (quota `2.64 / 3.00 TB`, 88% full) for compact finished Parquet configs only.
+
+### Next
+
+- Verify Boulder's 4,000-proof Nemotron pilot → open 512-core gate → compile the **31 Dec 12:00 CET** joint feasibility report (including Boulder's 15-min HF supply survey).
