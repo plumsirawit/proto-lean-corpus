@@ -9,7 +9,7 @@
 #SBATCH -o /cluster/scratch/spongnakintr/lvr-formalmath-02/logs/%x-%j.out
 set -euo pipefail
 R=/cluster/scratch/spongnakintr/lvr-formalmath-02; G=$R/src/repl-gate
-E=$TMPDIR/env; mkdir -p $E; (cd $E && zstd -dc $R/env-437.tar.zst | tar xf -)
+E=$TMPDIR/env; mkdir -p $E; (cd $E && zstd -dc -T4 $R/env-437.tar.zst | tar xf -); cp $R/ws/tracer/.lake/build/bin/fm02trace $E/ws/tracer/.lake/build/bin/fm02trace
 export PATH=$E/toolchain/lean-4.37.0-rc2/bin:$PATH
 LP=$(sed "s|\([^:]*\)|$E/\1|g" $R/env-437.leanpath)
 P=$TMPDIR/repl1
@@ -41,4 +41,4 @@ for f in $W/*.lean; do
   printf '{"path":"%s","allTactics":true}\n\n' $f | (cd $E/ws && LEAN_PATH=$P:$LP timeout 300 lean -j1 --run $P/REPL/Main.lean) > $b.repl.json 2> $b.repl.err || true
   (cd $E/ws && LEAN_PATH=$LP timeout 300 $E/ws/tracer/.lake/build/bin/fm02trace file $f $b.mine.json) 2> $b.mine.err || true
 done
-$R/venv/bin/python -I ~/lvr-formalmath-02/fm02/py/gate_compare.py $W $G | tee $R/work/smoke/gate.json
+$R/venv/bin/python -I ~/lvr-formalmath-02/fm02/py/gate_compare.py $W $G | tee $R/work/smoke/gate-v3.json
