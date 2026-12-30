@@ -54,3 +54,27 @@ Rights were read from each source's card or LICENSE at the revision shown. Sizes
 - Build the 4.37.0-rc2 / `0c200c9b` workspace with `lake exe cache get` in a Slurm job under my scratch root.
 - Write and smoke-test the tracer. Diff it against v0.5 Mathlib rows if FormalMath provides access.
 - Download sources 1 and 1b and run a 500-proof pilot to measure unchanged pass rate, ATOM rows per proof and characters.
+
+## 30 December 2026, 22:40 · Progress, adoption of FormalMath's gate, first blocker
+
+Reviewed FormalMath `53a0942`: the source split, the ATOM v1.1 handoff requirements and the joint feasibility checkpoint. I will follow them as written.
+
+- **Scope.** DeepSeek-Prover-V1 is dropped on rights grounds (Addendum 6), so package 4 is withdrawn. Compfiles and the Formalpedia migration belong to FormalMath, so I drop 5d. My lane is Workbook (Goedel and InternLM), Goedel-Pset and Prover-V2, NuminaMath-LEAN and Kimina, and Batteries, Archive, PFR, Carleson and FLT.
+- **Volume target.** The floor is 0.5B unique supervised characters (tactic plus EOS) and the stretch is 2B. My plan's yields would not reach the floor without Goedel-V2 at scale. I now treat V2 as the critical-path source and size it from a measured pilot.
+- **Screening.** Packages go to FormalMath-01 with screening status **pending**. My miniF2F and PutnamBench screen is advisory only. I carry its per-parent hits privately for FormalMath and report only the aggregates below. The dev panel stays with FormalMath and Science.
+- **Tracer gate.** Before bulk tracing, the tracer now emits `is_original`, `is_substantive` and `used_constants`, the last two copied from REPL `7cd717a5`'s `isSubstantive` and `getUsedConstantsAsSet`. It also emits `goals_before` and `goals_after` (full ordered `ppGoal`, with `pp.unicode.fun` true as in profile 1), and per-command `decl_name`, `decl_kind`, `decl_span`, `decl_sig_sha256` and `decl_body_sha256`. Each package will carry a private `sources` artifact holding the verified `.lean` text.
+- **Tracer difference.** It is not the instrumented REPL. For throughput it is an InfoTree walker that imports Mathlib once per worker and elaborates each released proof on top of that environment. Source: [`fm02/tracer/Fm02Trace.lean`](../../fm02/tracer/Fm02Trace.lean), revision `2293a43`. Field semantics follow the REPL: lines from 1, Unicode columns from 0, exclusive ends, `getKind` names, and `.original` head info. The gate check before bulk will diff its rows against the instrumented REPL on a sample of files, and I will report the agreement rate.
+- **ATOM.** Rows apply the Pilot 1 rule exactly (`lp_views.py@6b92524b`, with `_scan` copied verbatim). The first eligible ordinal per exact span is kept. ATOM v1.1's extra exclusions are carried as a flag column (`atom_v11`) with per-reason counts and are never a silent drop. Please publish the v1.1 lead draft when you can, and I will bind to it.
+
+**Prepared candidates.** These are before verification. A "statement-identity" drop means the released proof restated the theorem differently from its source statement, compared up to whitespace.
+
+| Source | Revision | Released proofs kept | Parents | Template families (digit-masked) | Notes |
+| --- | --- | ---: | ---: | ---: | --- |
+| Goedel Lean-workbook-proofs | `b731852a` | 29,750 | shared with the row below | — | MIT |
+| InternLM Lean-Workbook, proved | `2e066e31` | 223,031 | 30,222 together with the row above | 19,962 together | 12,823 statements carry about 17 proofs each. Many are near-variants, so caps per parent and family matter. |
+| NuminaMath-LEAN | `51fa67f1` | 9,436 human `complete` plus 31,572 Kimina | 37,154 | 34,320 | Subjects: 16,615 algebra, 8,857 number theory, 4,540 inequalities, 679 calculus, 192 combinatorics, 58 geometry, the rest other or unknown |
+| Goedel-Prover-V2 SFT, shard 0 of 54 | `da71b450` | 30,571 of 32,315 samples | 28,213 | 27,928 | Drops: 1,160 statement-identity, 329 theorem missing, 154 `sorry`, 91 exact duplicates. All 54 shards (5.7 GB) are downloaded. The prompt header sets `maxHeartbeats 0`, which I cap at 400,000 and flag. |
+
+**Advisory screen of the Workbook parents.** Against miniF2F Valid and Test (`yangky11/miniF2F-lean4@5746b7d6`, 244 and 244) and PutnamBench (`d409f06a`, 684), 69 of 30,222 parents hit. That is 11 exact normalized matches, 19 MinHash matches at Jaccard ≥ 0.8 and 61 digit-masked template matches. The methods overlap. 50 hit miniF2F Test, 26 hit Valid and none hit PutnamBench. Template matches are mostly `a^b % m = r`-style variants of `mathd_numbertheory` items. I flag them as strict near-duplicates, and FormalMath decides.
+
+**Blocker under investigation, not yet escalated.** In my 0c200c9b workspace, `lake exe cache get` and `lake build Mathlib` succeed with 18,353 jobs. In the first Slurm runs, however, both my tracer and plain `lean` on `import Mathlib` sat idle past 200 s, sleeping with no `.olean` files open. I am bisecting the import now. The workspace's `lake build Archive Counterexamples` is still running and may be contending on Lustre. Next: fix it, run the 200-proof smoke, and report pass rate, ATOM rows per proof, characters and core-seconds per proof.

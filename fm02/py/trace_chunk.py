@@ -46,10 +46,15 @@ for w, part in enumerate(parts):
     state[w] = dict(inp=inp, out=f'{tmp}/out-{w}.jsonl', n=len(part), done=0, failed=[], restarts=0)
 
 
+LEAN_PATH = subprocess.check_output([LAKE, 'env', 'printenv', 'LEAN_PATH'], cwd=ML, text=True).strip()
+ENV = dict(os.environ, LEAN_PATH=LEAN_PATH)
+
+
 def start(w, skip):
     st = state[w]
-    cmd = [LAKE, 'env', TR, 'items', 'Mathlib', st['inp'], st['out'], str(skip)]
-    procs[w] = subprocess.Popen(cmd, cwd=ML, stdout=subprocess.DEVNULL, stderr=open(f'{tmp}/err-{w}.log', 'a'))
+    cmd = [TR, 'items', 'Mathlib', st['inp'], st['out'], str(skip)]
+    procs[w] = subprocess.Popen(cmd, cwd=ML, env=ENV, stdout=subprocess.DEVNULL, stderr=open(f'{tmp}/err-{w}.log', 'a'),
+                                start_new_session=True)
     st['last'] = time.time(); st['lastn'] = nlines(st['out'])
 
 
@@ -66,7 +71,12 @@ while procs:
         rc = p.poll()
         stalled = rc is None and time.time() - st['last'] > STALL
         if stalled:
-            p.kill(); p.wait(); rc = -999
+            import signal
+            try:
+                os.killpg(p.pid, signal.SIGKILL)   # own process group only (start_new_session)
+            except ProcessLookupError:
+                pass
+            p.wait(); rc = -999
         if rc is None:
             continue
         del procs[w]
