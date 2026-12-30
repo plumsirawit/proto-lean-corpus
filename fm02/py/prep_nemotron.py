@@ -68,7 +68,8 @@ def map_row(line, C, parents, fo):
         if uid not in parents:
             ps = statement_of(fs, name) or ''
             ns = norm_statement(ps)
-            hdr = r.get('lean_header') or ''
+            # lean_header also carries the problem's defs and docstring, which the proof restates: keep only the preamble
+            hdr = '\n'.join(l for l in (r.get('lean_header') or '').split('\n') if re.match(r'\s*(import|set_option|open)\b', l))
             defs = [ws(d) for d in DEF.findall(fs.split(m.group(0).strip())[0])] if m.group(0).strip() in fs else []
             placeholder = any(re.search(r':=\s*(True|False)\s*$', d) for d in defs)
             parents[uid] = dict(parent_id='nem:' + uid, theorem=name, statement=ps, norm=ns, norm_sha256=h(ns),
