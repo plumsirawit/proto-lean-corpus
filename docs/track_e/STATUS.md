@@ -14905,3 +14905,23 @@ Zahedi passed draft 04 in check-in 819. The reviewed launcher’s read-only conf
 | Final package receipt read by the reviewed launcher | `3a913031b5dccd2700de185273b61dc014c2022c8301323d0e7392019519ca33` | `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` |
 
 Both receipts bind the same freeze, trace inventory and 46,254-file source counts. The final receipt also matches the source-scope digest in the prior combined-package screen request. The reviewed guard and request are unchanged. Submissions, attempts, protected reads and verification outputs remain at zero. All three candidates remain held pending the director’s resolution.
+
+### 30 December 2026 · v0.5 draft 04 source-scope request correction
+
+Under the director’s ruling, the request changes one field. The package inventory remains `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217`.
+
+```diff
+-  "scope_readback": "4bbc9abed22834586611b230013d5f2f627dd75a7bc6b2da928c97ab85f0078c",
++  "scope_readback": "3a913031b5dccd2700de185273b61dc014c2022c8301323d0e7392019519ca33",
+```
+
+| Confirmation 3 commitment | SHA-256 |
+| --- | --- |
+| Reviewed draft 04 code ZIP | `d52a4ec399f53f2a3cbf8607e24ff29493baf0fa697d909750e2d7db78d65a78` |
+| Corrected request | `747b544e9d49b8b8c4abcd555690af80ca6278e1adc8d6b4cd2599c94f415834` |
+| Runtime manifest | `7875bb4acd7e33dc00fcdd6e5ef4147478c5799464462ebfbf9de08ced363378` |
+| Final package checksum inventory | `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` |
+| Offline readback | `29cc6be7ebde246eb0d1f8170ece78c2c7fe9eeefcf98057c3cae5016051d484` |
+| Trace inventory | `26faa08b05e56388a68f8eef7ef4836f4add575d2c6d3b59e1c07b408e7f46e2` |
+
+The binding audit found no other pin to the earlier package inventory. The final receipt binds the shared freeze, both earlier exclusion manifests, the trace inventory and all 46,254 source files. The prior screen request and outputs also bind the final package. All 25 runtime files matched the existing manifest. The review note with the one-field diff and audit hashes to `9d8fd34258df949f28edeb237385f2d660bda9f52e592a328f703fdfea3c98e4`. Zahedi’s delta review and Confirmation 3 are pending. Submissions, attempts and protected reads remain at zero.
