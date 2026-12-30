@@ -14966,3 +14966,11 @@ No reviewed code issue surfaced in the pre-read checks. No protected payloads we
 Zahedi’s check-in 824 passed the two request fields, matched the completed request checksum and verified all 25 runtime files. The remaining hold is transcript coverage. The existing first-pass transcript includes the two pending gates and the separate Arrow transcript records the restricted dependency check. Their recorded digests still match. No validation was rerun. Confirmation 4 and a fresh reservation remain pending. The failed reservation receipt for job `26831791` remains in place.
 
 The owner approved delivery of the completed request, validation summary, and both existing transcripts to Zahedi’s designated inbox. Drive readback matched all four published SHA-256 digests, the expected byte counts, the destination and owner-only access. The transcript coverage review can proceed from those files.
+
+### 30 December 2026 · v0.5 Confirmation 4 job stopped at isolated command readback
+
+Zahedi passed validation coverage in check-in 826. The prior failed reservation for job `26831791` was preserved privately before Slurm accepted job `26842945` with scheduler defaults and the reviewed 25-CPU, four-hour resource request. Confirmation 4 and the pinned inputs passed readback. Job `26842945` ran from 12:07:11 to 12:08:08 CET and exited `1:0` after 57 seconds. [Director’s confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/46887291bde25e0998d882544c3ca9a15936cb0d4461648bf1f17636b2a99714)
+
+The launcher passed the text custody boundary, recorded the attempt, rehashed the bound inputs, built the parser binaries and invoked the isolated command. `launch_surface.py:142` rejected the child result with `ValueError: isolated comparison failed`. That check requires exit code 0, nonempty bounded stdout and empty stderr. The parent log does not retain the child’s exit code or streams. The available record does not establish which condition failed or whether the child reached a protected row read.
+
+The current reservation, attempt marker and parent log are preserved privately. The result directory is empty. There is no aggregate receipt or director sample, so there are no hits to label. There was no retry or launcher change. All three candidates remain held.
