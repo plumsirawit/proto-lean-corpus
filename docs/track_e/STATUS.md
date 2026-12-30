@@ -14772,3 +14772,9 @@ All times are CET. The approval target is **31 December at 18:00**. The original
 | Hugging Face transfer and verification | 608 files totaling 11,493,127,072 bytes (11.49 GB). Budget 1–3 hours with 1–2 CPUs for upload and independent download verification. This assumes 25–100 Mbit/s sustained throughput and allows time for file and checksum overhead. | Earliest about 1 hour after Plum's exact release approval. Transfer follows the approval-ready milestone. |
 
 The screening review and confirmation set the schedule. The 31 Dec 18:00 target is feasible if the protected job starts by 13:30 that day and its readback leaves no findings requiring adjudication. For a launch at 03:00 on 30 Dec, the earliest approval-ready handoff is about 04:00 that day, with the screen budget extending through 07:00. Both card measurements are complete.
+
+### 30 December 2026 · v0.5 combined-package screen stopped during custody preflight
+
+The single confirmed CPU launch stopped after 12 seconds at the module inventory's `private path or stop marker` guard. The manifest path resolved exactly. Its parent contained a `STOP` marker. The launch had already passed the reviewed helper and 1,685-file Arrow inventory rehashes.
+
+The isolated worker did not start. No protected comparison rows were read and no screen output was produced. The package and release-screen request remain bound to `313ed1ac289453f704375f540d380550005e67a6f359e8dd88c65ec9b4ed9217` and `4a7e68963269d036875a8632ab30290b6d971070be90f676b937b1da0a8c3e80`. The director must resolve the custody stop and confirm any further launch. [Single-launch confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/caac4f3bd6f00453ceb47953aba4f03199941d0982f1a8ec6eb03ef69b8370c2)
