@@ -15008,3 +15008,13 @@ The attempt 3 read-only preflight found all seven full hashes in the newly added
 The reviewed guard accepted Confirmation 7. All seven pins, 25 runtime files, package and offline receipts, and the Arrow dependency inventory matched. The attempt 3 wrapper changed only the memory and wall-time directives to `--mem=256G` and `--time=08:00:00`. The Slurm submission plugin rejected the request with `Requesting memory by node is not supported. Use --mem-per-cpu.` Slurm returned no job ID. Its queue and accounting show no attempt 3 job, and no reservation receipt, attempt marker or results were created. [Director’s confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/d59f522cd85d095f0ab74efc9a6ed20fd815b3c0eadee0f121458e0bdfc1690e)
 
 At 25 CPUs, `--mem-per-cpu=10486M` is the smallest whole-MiB request that meets 256 GiB. It requests 262,150 MiB, six MiB above the target. The reviewed launcher and request remain unchanged. The scheduler rejection is referred to the director for the per-CPU rounding decision and authorization to resubmit.
+
+### 30 December 2026 · v0.5 attempt 3 stopped inside the isolated child
+
+The director approved the per-CPU rounding under Confirmation 7. Slurm accepted job `26862685` with 25 CPUs, 10,486 MiB per CPU (262,150 MiB total), an eight-hour limit and scheduler defaults. It ran from 15:37:01 to 16:10:20 CET and exited `1:0` after 33m19s. The launcher and request were unchanged. [Director’s confirmation](https://github.com/plumsirawit/learned-variable-recurrence/commit/d59f522cd85d095f0ab74efc9a6ed20fd815b3c0eadee0f121458e0bdfc1690e)
+
+The scheduled private memory snapshot recorded 123,933,444 KiB (118.2 GiB) and 1h02m13s aggregate CPU at 30m56s elapsed. Terminal Slurm accounting reports 133,984,820 KiB (127.8 GiB) peak batch memory and 1h16m02s TotalCPU. CPU continued advancing through the last sample, so the 30-minute stall rule did not trigger.
+
+The mode-600 failure receipt records `isolated_child_status`, child exit code `1`, zero stdout bytes and 575 stderr bytes. All 12 lines in the retained stderr tail were omitted by the allowlist. The parent log reports `ValueError: isolated comparison failed`. The captured evidence identifies the isolated child stage and nonzero exit. It leaves the internal failing check unresolved. Only the failure receipt exists in the result directory. There is no aggregate, director sample or hit ledger to adjudicate.
+
+The private monitor, reservation, attempt marker, parent log and diagnostic receipt remain in custody. There was no retry or patch. All three candidates remain held for the director’s disposition under the Addendum 2 fallback.
