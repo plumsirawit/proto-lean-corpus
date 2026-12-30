@@ -15146,3 +15146,22 @@ Slurm jobs `26909020` and `26909648` replayed **61 of 64** source files with the
 All **31** files with explicit kernel `decide` hit the wall limit. One additional core file failed elaboration or the axiom check. The 16 verified files contain **92** verified theorem declarations before helper deduplication and yield **590** distinct projected ATOM identities in this cohort. The pilot traces are private candidates pending the v0.6 admission screens. These are file-level measurements for the bounded cohort.
 
 The single Clang 19.1.3 trial built the exact Lean tag in job `26908885` on EPYC 9654 in **5m56s**, using LLD, mimalloc and `-O3 -DNDEBUG -march=znver4 -flto=thin`. Job `26910205` verified the same 500-proof Workbook cohort digest as the prior paired run. Both builds passed all 500 proofs with matching traces after excluding duration. The release binary took **23.900 seconds** wall and **49 ms** median per proof. Clang took **23.689 seconds** wall and **47 ms** median. The **0.9%** wall-time gain fell short of the **5%** cutover threshold. The release binary is the bulk default. The earlier GCC build also enabled mimalloc, so this paired run does not isolate an allocator effect.
+
+#### 31 December 2026 · Lean compiler comparison on short and long proof cohorts
+
+Slurm job `26912039` completed both Cohort A rounds for the release compiler, tuned GCC, Clang ThinLTO and Clang PGO on one EPYC 9654 node. With four workers, the pinned Mathlib `0c200c9b` cache and the same tracer, every arm verified all 500 original Workbook proofs in both orders and emitted identical canonical traces. The PGO build used 200 separate proofs. All timed artifacts use the source commit `97c12b4b3a30da846df0acb6ea9bedffa21428ea`.
+
+The original 100-proof Cohort B had 1,766 archived CPU-seconds per arm and 22 proofs with archived times above 25 seconds. It was stopped before any B timing run completed. Replacement job `26915152` selected 100 verified multi-step proofs using an independent archived time cap of **1.8 seconds**, with the Cohort A and PGO input IDs excluded. The bounded B input has **438–1,129** ATOM supervised characters, with one proof in the original 1,000–3,000-character band. Both cohorts used the same physical EPYC 9654 node. The narrower B sample limits conclusions about the originally targeted long proofs.
+
+The FTLC 0.5.8 gate in job `26911115` verified the official binary checksum and passed a standalone C++ compile and run. The compiler rejected shared-library output and linking a prebuilt static archive. These are required by the unmodified Lean build and standalone tracer gate. FTLC therefore has no paired runtime result. [FTLC toolchain documentation](https://github.com/rysana-os/ftlc/blob/master/docs/differences.md)
+
+Job `26915152` completed both bounded B rounds before 00:20 CET. Each of the four Lean builds accepted every proof in both cohorts, with identical canonical trace content across arms and rounds. The table reports the median across the two rounds for wall seconds, median milliseconds per proof and p95 milliseconds per proof. Wall-time savings use the release binary on the same cohort as the denominator.
+
+| Compiler | Successful build wall | A wall / median / p95 | B wall / median / p95 | B wall time saved |
+| --- | ---: | ---: | ---: | ---: |
+| Official release | Upstream | 23.948 s / 45.75 ms / 627 ms | 24.916 s / 896 ms / 1,235 ms | Reference |
+| GCC 13.2 Zen 4 LTO | 8m57s | 25.954 s / 52 ms / 661 ms | 27.801 s / 1,001.75 ms / 1,342 ms | −11.58% |
+| Clang 19 ThinLTO | 5m56s | 23.676 s / 45.5 ms / 591.5 ms | 24.564 s / 880.25 ms / 1,204.5 ms | 1.41% |
+| Clang 19 ThinLTO with PGO | 10m45s | 23.674 s / 45.5 ms / 591.5 ms | 24.562 s / 870 ms / 1,214 ms | 1.42% |
+
+PGO had the lowest native wall time. Its gain over release was **1.14% on A and 1.42% on bounded B**, within the 2% portability margin on both cohorts. The release binary is the selected bulk default. The private winner archive `toolchain/lean-4.37.0-rc2-winner.tar.zst` has SHA-256 `0ebcb8624b37df79ffe7d53aa4efc7484f8971bf4952a369883912ff1347c59a`. `toolchain/BUILD_FLAGS.json` records the tested builds and the selected archive. The 512-core gate remains under Cobra’s coordination pending the Nemotron pilot.
