@@ -1,0 +1,8 @@
+name = "fm02tracer"
+version = "0.1.0"
+defaultTargets = ["fm02trace"]
+
+[[lean_exe]]
+name = "fm02trace"
+root = "Fm02Trace"
+supportInterpreter = true
