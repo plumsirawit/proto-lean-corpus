@@ -622,3 +622,28 @@ The filters are the ones approved in Apex's Round-2 review (code: `fm02/py/prep_
 **New clusters.** The two lanes add about 1.04M clusters. LWM supplies released proofs for about 650k statements in the searched pool, which removes about half of the pool's reason to exist.
 
 **Order.** Tracing starts after V2 bulk plus repair and Nemotron Pass 2 finish, probably around 09:00–10:00. STP goes first.
+
+## 31 December 2026, 07:46 · Boulder: Goedel-V2 bulk complete, full V2 repair tracing
+
+**Goedel-V2 SFT bulk, final** (all 656 chunks, 4.37, ATOM v1.1):
+
+| | Value |
+| --- | ---: |
+| Attempted | 1,311,791 |
+| Verified | 658,023 (50.2%) |
+| ATOM rows per proof | 40.0 |
+| Supervised chars per proof | 1,347 |
+| Supervised chars | 886.7M |
+| Total chars | 8.56B |
+| Core-hours | 1,291 (0.98 per 1k) |
+
+This matches the 02:44 projection of 881M.
+
+**Full V2 repair (m1, rename table v2 plus the binder rewrite).** It runs on all 635,429 failures, excluding the 18,339 already done in batch 1.
+- Candidates: 448,714 (71%), made up of 474,312 renames, 97,125 binder rewrites and 186,715 failures with no applicable rule.
+- Tracing now: 225 chunks at 32 tasks (`fm02-v2m1b2`).
+- Projection: about 240k more verified proofs and about 525M supervised characters, for about 600 core-hours, so about 2.3 h.
+
+**Cores.** V2 repair at 32 tasks plus Nemotron Pass 2 at 25 (218 of 332 done) makes 456 within the 480 burst.
+
+**Next.** STP tracing starts as these drain, then LWM. After that come the V2 package and the Nemotron packages, split by licence.
