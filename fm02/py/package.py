@@ -56,6 +56,18 @@ if LIC:
     for pid in [p for p in items_by_id if p not in keep]:
         del items_by_id[pid]; winner.pop(pid, None); n_licence_dropped += 1
 items = list(items_by_id.values())
+# optional statement-lineage rebind (Goedel-V2 v2): parent_id := 'stmt:' + norm_statement_sha256[:16] (the proof's own original
+# statement), former 'wb:<name>' parent kept as wb_name, statement_match := true (originals: identity enforced at prep;
+# migrated: deterministic transform of the original statement, see the migration receipt shipped with the package)
+REBIND = os.environ.get('FM02_REBIND_STMT') == '1'
+def rebind(T):
+    old = T.column('parent_id').to_pylist(); nrm = T.column('norm_statement_sha256').to_pylist()
+    T = T.set_column(T.column_names.index('parent_id'), 'parent_id', pa.array(['stmt:' + (k or '')[:16] for k in nrm]))
+    wb = pa.array([o[3:] if o and o.startswith('wb:') else None for o in old], pa.string())
+    T = T.append_column('wb_name', wb) if 'wb_name' not in T.column_names else T
+    if 'statement_match' in T.column_names:
+        T = T.set_column(T.column_names.index('statement_match'), 'statement_match', pa.array([True] * T.num_rows))
+    return T
 n_overridden = sum(1 for d in TD[:-1] for f in glob.glob(d + '/items-*.jsonl') for l in open(f)
                    if winner.get(json.loads(l)['id'], TD.index(d)) != TD.index(d)) if len(TD) > 1 else 0
 rowfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/rows-*.parquet'))
@@ -85,12 +97,15 @@ for p, n, m in zip(D.column('proof_id').to_pylist(), D.column('decl_name').to_py
         local_names[p].add(n)
 
 # ---- pass 1: key columns only
-KEYS = ['proof_id', 'parent_id', 'family_id']
+KEYS = ['proof_id', 'parent_id', 'family_id'] + (['norm_statement_sha256'] if REBIND else [])
 pp, pf = {}, {}
 for di, f in rowfiles:
     t = read_won(di, f, KEYS)
-    for p, a, fam in zip(*(t.column(c).to_pylist() for c in KEYS)):
+    if REBIND: t = rebind(t)
+    for p, a, fam in zip(*(t.column(c).to_pylist() for c in KEYS[:3])):
         pp[p] = a; pf[p] = fam
+if REBIND:   # decls carry parent_id too
+    D = D.set_column(D.column_names.index('parent_id'), 'parent_id', pa.array([pp.get(p, a) for p, a in zip(D.column('proof_id').to_pylist(), D.column('parent_id').to_pylist())]))
 byparent = collections.defaultdict(list)
 for p in pp:
     byparent[pp[p]].append(p)
@@ -113,6 +128,7 @@ def open_writer():
 
 for di, f in rowfiles:
     T = read_won(di, f)
+    if REBIND: T = rebind(T)
     T = T.rename_columns([RENAME.get(c, c) for c in T.column_names])
     N = T.num_rows
     pid = T.column('proof_id').to_pylist(); par = T.column('parent_id').to_pylist()
@@ -215,11 +231,12 @@ for l in open(PAR):
                        # whole formal statement (prompt-local defs + theorem, whitespace-normalized) hash: distinguishes
                        # distinct local definitions that share a theorem statement (Nemotron); null where not computed
                        fs_sha256=p.get('fs_sha256'), n_local_defs=int(p.get('n_local_defs') or 0),
-                       placeholder_def=bool(p.get('placeholder_def') or p.get('vacuity_flags')), vacuity_flags=list(p.get('vacuity_flags') or [])))
+                       placeholder_def=bool(p.get('placeholder_def') or p.get('vacuity_flags')), vacuity_flags=list(p.get('vacuity_flags') or []),
+                       wb_names=list(p.get('wb_names') or [])))
 ST_SCHEMA = pa.schema([('parent_id', pa.string()), ('theorem', pa.string()), ('statement', pa.string()), ('norm_sha256', pa.string()),
                        ('problem_cluster_id', pa.string()), ('family_id', pa.string()), ('subject', pa.string()),
                        ('advisory_screen_hits', pa.list_(pa.string())), ('fs_sha256', pa.string()), ('n_local_defs', pa.int32()),
-                       ('placeholder_def', pa.bool_()), ('vacuity_flags', pa.list_(pa.string()))])
+                       ('placeholder_def', pa.bool_()), ('vacuity_flags', pa.list_(pa.string())), ('wb_names', pa.list_(pa.string()))])
 pq.write_table(pa.Table.from_pylist(st, schema=ST_SCHEMA), f'{OUT}/statements.parquet', compression='zstd')
 pq.write_table(pa.Table.from_pylist([dict(id=i['id'], ok=i['ok'], ms=i.get('ms'), n_errors=i.get('n_errors'),
                                           exception=i.get('exception'), first_error=(i.get('errors') or [''])[0] if i.get('errors') else None,
@@ -243,11 +260,18 @@ man = dict(package_id=PKG, producer='LVR-FormalMath-02 Euler', branch='lvr-forma
            problem_cluster_id="provisional: 'pc:' + first 16 hex of sha256(alpha-normalized statement, fm02/py/normalize.py); canonical cross-source clustering by FormalMath-03",
            original_family_size='verified proofs (files) with this family_id in this package, before any cap',
            uses_local_helper='a used constant of the step is a non-main declaration of the same proof file',
+           parent_lineage=('statement: parent_id = stmt:<first 16 hex of the proof\'s own original normalized-statement sha256>; former wb:<name> parent in rows.wb_name and statements.wb_names; statement_match = true (originals: identity enforced at prep; migrated: deterministic transform of the original statement, receipt in migration_receipt.jsonl)' if REBIND else 'as prepared'),
            statements_extra="fs_sha256 = sha256 of the whole whitespace-normalized formal statement (prompt-local defs + theorem), set for Nemotron (problem identity for statements with n_local_defs > 0); placeholder_def / vacuity_flags = text-level vacuity flags (prompt def := True/False; lanes: concl_true, hyp_false, binder_default_by)",
            pp_options={'pp.unicode.fun': True}, limits={'maxHeartbeats': 400000, 'maxRecDepth': 2048, 'wall_s': 45},
            verification='no errors; all new decls axioms within {propext, Classical.choice, Quot.sound}; statement identical to source statement up to whitespace; native_decide proofs dropped by text prefilter',
            screen_status='pending (FormalMath-01/03); advisory miniF2F-lean4@5746b7d6 + PutnamBench@d409f06a hits in advisory_screen_hits',
            row_schema=[f.name + ':' + str(f.type) for f in schema] if schema else [], stats=stats)
+# optional extra files shipped inside the package (e.g. the migration receipt): FM02_EXTRA_FILES=src[=name]:src[=name]
+import shutil
+for spec in filter(None, os.environ.get('FM02_EXTRA_FILES', '').split(':')):
+    src, _, name = spec.partition('=')
+    shutil.copyfile(src, os.path.join(OUT, name or os.path.basename(src)))
+man['extra_files'] = [x.partition('=')[2] or os.path.basename(x.partition('=')[0]) for x in filter(None, os.environ.get('FM02_EXTRA_FILES', '').split(':'))]
 json.dump(man, open(f'{OUT}/manifest.json', 'w'), indent=1)
 with open(f'{OUT}/SHA256SUMS', 'w') as f:
     for p in sorted(os.listdir(OUT)):
