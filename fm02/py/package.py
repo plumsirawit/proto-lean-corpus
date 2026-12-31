@@ -1,6 +1,7 @@
 """Assemble a FormalMath-02 candidate package from trace outputs, streaming shard by shard.
 
 usage: package.py PACKAGE_ID OUT_DIR PARENTS.jsonl SCREEN_PRIVATE.jsonl|- TRACE_DIR [TRACE_DIR ...]
+Optional licence split: FM02_LICENCE=<source_licence> FM02_LICENCE_ITEMS=<prep items.jsonl,...> keeps only proofs whose prep item has it.
 Writes OUT_DIR/{rows-NNN.parquet, sources.parquet, decls.parquet, statements.parquet, proofs.parquet,
 stats.json, manifest.json, SHA256SUMS}. SHA256SUMS covers every other file (not itself).
 Screening status is 'pending' (FormalMath-01/03 screen); advisory miniF2F/PutnamBench hits are a column.
@@ -42,9 +43,21 @@ for di, d in enumerate(TD):                     # a later TRACE_DIR overrides an
         for k, v in json.load(open(f)).items():
             if isinstance(v, (int, float)):
                 stats_in[k] += v
+# optional licence split (e.g. nemotron_cc_by / nemotron_cc_by_sa): keep only proofs whose prep item carries this source_licence
+LIC, LIC_ITEMS = os.environ.get('FM02_LICENCE'), os.environ.get('FM02_LICENCE_ITEMS', '')
+n_licence_dropped = 0
+if LIC:
+    keep = set()
+    for path in filter(None, LIC_ITEMS.split(',')):
+        for l in open(path):
+            i = l.find('"source_licence": "'); j = l.find('"id": "')
+            if i >= 0 and j >= 0 and l[i + 19:l.find('"', i + 19)].lower() == LIC.lower():
+                keep.add(l[j + 7:l.find('"', j + 7)])
+    for pid in [p for p in items_by_id if p not in keep]:
+        del items_by_id[pid]; winner.pop(pid, None); n_licence_dropped += 1
 items = list(items_by_id.values())
 n_overridden = sum(1 for d in TD[:-1] for f in glob.glob(d + '/items-*.jsonl') for l in open(f)
-                   if winner[json.loads(l)['id']] != TD.index(d)) if len(TD) > 1 else 0
+                   if winner.get(json.loads(l)['id'], TD.index(d)) != TD.index(d)) if len(TD) > 1 else 0
 rowfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/rows-*.parquet'))
 declfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/decls-*.parquet'))
 srcfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/sources-*.parquet'))
@@ -53,7 +66,7 @@ srcfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/so
 def read_won(di, f, columns=None):
     """Rows of f whose proof_id is owned by trace dir di."""
     t = pq.read_table(f, columns=columns if columns is None or 'proof_id' in columns else columns + ['proof_id'])
-    if len(TD) == 1:
+    if len(TD) == 1 and not LIC:
         return t
     mask = pa.array([winner.get(p) == di for p in t.column('proof_id').to_pylist()])
     return t.filter(mask)
@@ -184,7 +197,8 @@ for it in items:
         it_by_src[s]['migrated_verified' if it['ok'] else 'migrated_failed'] += 1
 stats = dict(per_source_rows=stats_rows, per_source_proofs={k: dict(v) for k, v in it_by_src.items()},
              trace_counters=dict(stats_in), advisory_parents_hit=len(adv), rows=n_rows, overridden_proof_records=n_overridden,
-             unique_problem_clusters_all=len(set().union(*uclus.values())) if uclus else 0)
+             unique_problem_clusters_all=len(set().union(*uclus.values())) if uclus else 0,
+             licence_filter=LIC, licence_filtered_out_proof_records=n_licence_dropped)
 
 # ---- small tables
 pq.write_table(D, f'{OUT}/decls.parquet', compression='zstd')
