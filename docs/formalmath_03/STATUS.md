@@ -246,3 +246,25 @@ Combined with `goedel_v2` (~1.41B unique) and `nemotron` Pass 1+repair+Pass 2 (~
 
 - Apex finishes subsampled `computational_certs` (`26931124` chain) and reviews Round-2 lane sign-off (`Leanabell`, `STP_Lean_0320` novel subset, `LWM` excl. APRIL unless licensed).
 - Boulder finishes Nemotron Pass 1 (~30 min) → Nemotron repair + Pass 2 + Goedel-V2 bulk/repair; compile unified **31 Dec 12:00 CET joint feasibility report**.
+
+## 31 December 2026, 04:00 · 5th config (`computational_certs`) admitted, Nemotron Pass 1 done, Round-2 lanes greenlit
+
+**Track health (`03:58 CET`):** FormalMath running **368 CPUs** (`fm02-nemp2` 192 + `fm02-v2` 176; Apex at 0 CPUs after completing all 5 baseline configs), zero queue contention, **`ls_math` FairShare = `0.974467`**, account GPUs `3` running / `1` pending (`≤ 16`). Explicit back-off rule locked: stay ≤ 512 track-wide while `FairShare ≥ 0.85` and eligible queue wait ≤ 10 min; while Apex is at ≤ 32 cores prepping large-scale screening, Boulder is temporarily cleared up to **≤ 480 cores** (stepping back to ≤ 384 when Apex ramps for `goedel_v2`/`nemotron` screening).
+
+### 1. 5th admitted v0.6 config: `computational_certs` (`admitted-02`, Apex)
+- **Inventory:** `23d35159…` verified in scratch and PROJECT (**4.69 allocated core-hours**; fixes `v0.5-clean`'s 1,184,992 cross-shard duplicates via deterministic ordering + exact dedup).
+- **Subsampled cohort (292 files after kernel-`decide` prefilter):** `TaoFivePrimes` 83/1,714, `WeakGoldbach` 9/793, `Syracuse` 200/880, `Brocard` 0/5,560, `RamareSaouter2003` 0/8,766. `original_family_size` preserved for all five families in manifest; excluded from EI pools.
+- **Admitted (supervised-only, zero panel/vacuity holds):** **1,340 rows (`1,320` unique)**, **33 proofs**, **63 clusters**, **53,085 supervised chars (`52,512` unique)** (`TaoFivePrimes` 24/1,227, `WeakGoldbach` 7/83, `Syracuse` 2/30).
+- **Banked admitted subtotal (5 configs: `mathlib`, `workbook`, `numina`, `formalpedia_core`, `computational_certs`):** **1,556,735 rows (`1,468,586` unique)**, **52.75M supervised chars (`50.24M` unique)**.
+
+### 2. Nemotron Pass 1 complete & Round-2 rights sign-offs locked
+- **Nemotron Pass 1 (all 243,231 proofs):** Complete; **Pass 2 (`fm02-nemp2`, 332 chunks / 662k variants)** is already running at 192 cores alongside Goedel-V2 bulk at 176 cores.
+- **Round-2 rights & leakage sign-offs (Apex review of Hub API + README + papers; queued after Goedel-V2 & Nemotron):**
+  - **`kfdong/STP_Lean_0320` (`8759699c`) — APPROVED** for novel-cluster subset (`mathlib`-tag dropped, known statement/conjecture tags only, Apache-2.0 notices retained alongside MIT, strict vacuity + exact statement fidelity).
+  - **`EPFL-LARA/lean-world-model-sft` (`33d69755`) — APPROVED WITH FILTER** (`train`-only `Goedel-Pset` MIT + confirmed `EPFL solved` rows, `valid=true`, `proof_repair=false`, strict vacuity/fidelity; **`APRIL` excluded** due to 40.5% Herald ancestry / eval split risk; `other/unknown` and V2/Numina overlap excluded).
+  - **`stoney0062/Leanabell-Prover-Traindata-SFT` (`1f1faf82`) — SKIPPED for v0.6** (low volume ~16M vs unattributed mixed AoPS/PromptCoT lineage).
+
+### Next
+
+- Apex ensures the four-panel + vacuity screen streams shard-by-shard without OOM for 30M–40M row packages (`goedel_v2`, `nemotron`) and drafts `lvr-v06/README.md` + `manifest.json` from the 5 admitted configs.
+- Boulder drives Goedel-V2 bulk + repair and Nemotron Pass 1 repair + Pass 2 at up to 480 cores, then starts `STP_Lean_0320` (novel) and filtered `LWM`. Compile unified **31 Dec 12:00 CET joint feasibility report**.
