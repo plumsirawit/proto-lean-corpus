@@ -15165,3 +15165,53 @@ Job `26915152` completed both bounded B rounds before 00:20 CET. Each of the fou
 | Clang 19 ThinLTO with PGO | 10m45s | 23.674 s / 45.5 ms / 591.5 ms | 24.562 s / 870 ms / 1,214 ms | 1.42% |
 
 PGO had the lowest native wall time. Its gain over release was **1.14% on A and 1.42% on bounded B**, within the 2% portability margin on both cohorts. The release binary is the selected bulk default. The private winner archive `toolchain/lean-4.37.0-rc2-winner.tar.zst` has SHA-256 `0ebcb8624b37df79ffe7d53aa4efc7484f8971bf4952a369883912ff1347c59a`. `toolchain/BUILD_FLAGS.json` records the tested builds and the selected archive. The 512-core gate remains under Cobra’s coordination pending the Nemotron pilot.
+
+#### 31 December 2026, 03:34 UTC · v0.6 baseline inventories and bulk intake readiness
+
+Five baseline configurations matched their inventories in scratch and PROJECT. Counts use ATOM v1.1 rows and supervised tactic characters plus EOS. Mathlib carries the inherited split assignments and its figures include validation and test. The sum of **50,248,855** per-configuration unique supervised characters precedes cross-configuration deduplication.
+
+| Configuration | Rows | Unique rows | Unique supervised characters |
+| --- | ---: | ---: | ---: |
+| Mathlib | 306,859 | 305,823 | 12,522,054 |
+| Workbook | 162,583 | 137,426 | 6,624,185 |
+| Numina | 817,721 | 799,618 | 22,442,949 |
+| Formalpedia core | 268,232 | 224,399 | 8,607,155 |
+| Computational certificates | 1,340 | 1,320 | 52,512 |
+
+Job `26936433` streamed **40 million synthetic rows across 80 shards** in 4,096-row batches at **429 MiB peak process RSS**. It verified that a hit in the final shard holds the same cluster in earlier shards. Job `26936729` reproduced all **817,721** admitted Numina rows and the **96-cluster** hold ledger through the isolated four-panel runner, matching both storage copies. Nemotron handoffs carry the producer’s `fs_sha256` alongside `parent_id` and `norm_sha256` in `statements.parquet` for statements with local definitions. The intake holds clusters with missing definition-context bindings.
+
+The private package draft binds the five baseline inventories, the portable Lean `v4.37.0-rc2` and Mathlib `0c200c9b` bundle, all five original certificate family sizes and the Numina subject counts. The Round 2 review approved the STP novel-cluster lane for acquisition and screening, with Leanabell and Lean World Model SFT conditional on lineage and screening.
+
+The bulk entry point retains Goedel-V2 and the two Nemotron licence configurations in scratch. The isolated pass emits the decisions and checksum inventory before the admission Parquet is written. Measure the admitted footprint with `du -sh` and check `lquota /cluster/project/math` before any multi-GB PROJECT copy. Keep projected usage below 2.85 TB. The readback was **2.64 TB used** against a **3.00 TB soft quota**. Prepare exact admission inventory digests for Plum’s mirror decision once the handoffs pass screening. Apex awaits the pinned handoffs with zero Slurm cores during Boulder’s burst.
+
+#### 31 December 2026, 10:53 UTC · Nemotron bulk admissions
+
+The two pinned Nemotron handoffs passed independent payload verification. Jobs `26979863` and `26979862` screened them separately through the four protected panels, the pinned standard-library origin exemption and the structural vacuity gate. Definition-aware clustering used the producer’s full statement digest for proofs with local definitions. The statement and row metadata agreed on all local-definition counts and placeholder flags. Five verified CC BY-SA proofs had no ATOM rows.
+
+| Configuration | Licence | Admitted rows | Admitted proofs | Admitted clusters | Held rows | Held clusters | Unique supervised characters |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `nemotron_cc_by` | CC BY 4.0 | 3,179,708 | 45,234 | 15,960 | 1,882 | 39 | 124,587,324 |
+| `nemotron_cc_by_sa` | CC BY-SA 4.0 | 10,875,293 | 243,505 | 76,963 | 20,995 | 323 | 378,374,637 |
+
+For the share-alike handoff, the producer’s source summary sampled shards before the licence split. Every one of the 10,896,288 candidate rows and every admitted row carries CC BY-SA 4.0. The approved disposition uses the verified row licence and the separate share-alike configuration. The per-configuration character counts precede cross-configuration deduplication. The admitted inventories were independently verified in scratch and private mirror inventories prepared for the exact owner decision.
+
+#### 31 December 2026, 11:51 UTC · STP and Lean World Model admissions
+
+Jobs `26986080` and `26986097` independently checked the exact producer inventories, named Lean statements, all four protected panels and structural vacuity. The scratch admissions passed a separate inventory and row-licence verification.
+
+| Configuration | Admitted rows | Admitted proofs | Admitted clusters | Held rows | Held clusters | Unique supervised characters |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `stp_lean` | 3,686,229 | 345,983 | 206,419 | 78,962 | 4,790 | 104,979,754 |
+| `lwm_filtered` | 3,685,102 | 606,906 | 583,380 | 138,388 | 15,319 | 91,113,357 |
+
+STP retained 3,674,406 MIT rows and 11,823 MIT rows with Apache-2.0 Workbook statements. Lean World Model retained 2,510,263 Apache-2.0 dataset rows with MIT Goedel-Pset-v1 statements and 1,174,839 with Apache-2.0 EPFL solved-set statements. The screens held every producer-flagged vacuity parent, three in STP and 201 in Lean World Model. The draft sums to 749,303,927 supervised characters after deduplication within each of the nine current configurations. Cross-configuration deduplication is pending. Private mirror inventories await owner approval.
+
+The follow-up Numina audit matched the exact candidate underlying the banked admission. The six substantive parent mismatches were already held, covering 615 candidate rows across six clusters. Those clusters contribute zero admitted rows. The other three audited proofs contributed 82 admitted rows, and their compiled statements independently reproduced the stored parent's canonical digest.
+
+#### 31 December 2026, 11:54 UTC · Goedel-V2 fallback admission
+
+The original Goedel-V2 handoff contains 41,720,261 candidate rows across 604,625 clusters. The independent projection matched 667,732 of 908,966 proofs to the stored named statement and held 241,234 at the lineage gate. The isolated four-panel job `26980251` sealed the decisions before a separate materialization step exhausted memory. Job `26988393` reused those decisions and completed bounded row accounting, exact deduplication and admission writing. A separate readback verified the full scratch inventory and Apache-2.0 row licence.
+
+The fallback admits **25,023,591 rows, 579,813 proofs and 384,363 clusters** with **826,834,991** unique supervised characters. The decision holds **16,696,670 rows** across **220,262 clusters**. The draft with this fallback sums to **1,576,138,918** within-configuration unique supervised characters before cross-configuration deduplication.
+
+The producer audit confirmed same-name Workbook parent collisions, including 185,408 proofs whose compiled statements differed substantively from their stored parents in that subgroup. The corrected handoff will govern the freeze after independent statement, migration, four-panel and structural vacuity checks. The verified fallback remains banked in scratch while that handoff is prepared.
