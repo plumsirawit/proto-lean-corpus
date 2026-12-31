@@ -1,6 +1,7 @@
 """Private scratch sidecar (stays on scratch, not packaged): per migrated proof, its own ORIGINAL named-statement text, so the
 mechanical rewrite can be reapplied to each proof's own header (a statement-lineage parent may keep an alpha-equivalent
-representative with different theorem/binder spelling). Same inventory and order as migrated_lineage_private.jsonl and
+representative with different theorem/binder spelling). Same inventory as migrated_lineage_private.jsonl (join on proof_id;
+row order differs) and same inventory and row order as
 migrated_statements_private.jsonl (b1 then b2).
 Fields: proof_id, original_id, parent_id ('stmt:'+norm_statement_sha256[:16] of the original item, as rebind_parents.py),
 original_statement (normalize.statement_of text: up to depth-0 `:=`, comments stripped, NOT whitespace-collapsed),
