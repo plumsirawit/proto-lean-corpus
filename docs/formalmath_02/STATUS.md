@@ -245,3 +245,38 @@ The director's figure of about 2,100 characters per proof is stripped proof text
 - **With repair:** about 60–65% pass, by analogy with V2.
 
 Pass 1 is running now inside the 192-core pre-gate cap. Nemotron rises to 12 tasks as V2 drains to 10.
+
+## 31 December 2026, 02:40 · Boulder: Package 2 delivered (Numina), GATE OPEN, scaled up
+
+**GATE OPEN.** Cobra sent it at about 02:30. The Nemotron pilot v3 clears gate (b).
+- **New throttles from 02:33:** V2 at 22 tasks and Nemotron Pass 1 at 24, for at most 368 fm02 tracing cores. The cap is 384.
+- **FairShare:** 0.97.
+- **Guardrail:** I step down to at most 256 if the queue wait goes over 10 min or FairShare drops.
+- **Account GPUs:** 5 in use. My only GPU job is one queued RTX Pro 6000 pilot.
+
+**Package 2 `fm02-numina-v1`.** Screening is pending.
+- **Location:** `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-numina-v1`.
+- **Drive check:** `rclone check` found 0 differences on 9 files.
+
+| | Value |
+| --- | ---: |
+| Verified proofs | 29,198 (numina-human 4,926, kimina 24,272) |
+| of which mechanically migrated (m1, rename table v2) | 1,987 |
+| ATOM v1.1 rows | 819,608 |
+| Supervised chars (unique within source) | 22.79M (22.57M) |
+| Total chars | 225.4M |
+| Provisional problem clusters | 25,720 |
+| Dropped by the `native_decide` prefilter | 2,914 |
+| `manifest.json` sha256 | `5b98af7e669ae40b928c0689afd8bc336464311bec40da54c69f8bf4b2a7efc8` |
+| `SHA256SUMS` sha256 | `61e63dca2b5e1557da0918d3c08bd5691d8ceabdb2bb008e290988a5c2a07ba1` |
+
+**Heartbeat cap.** `maxHeartbeats` is capped at 400000.
+- 185 proofs used `maxHeartbeats 0` or a higher value, and they were re-prepared with the cap.
+- 156 of them were re-traced: 47 pass under the cap, and these records replace the earlier ones. The other 29 are `native_decide` proofs, dropped as before.
+
+**Repair yield.** Numina m1 repair: 1,987 of 3,107 candidates pass (64%). The candidates come from 10,880 failures (29%).
+
+**GPU pilot.**
+- **3090 run cancelled.** The first "RTX 4090" pilot landed on RTX 3090 nodes, because the GPU type is stripped and the constraint is overridden. I cancelled it at 02:07, at 60 of 400 samples.
+- **4090 nodes:** the earliest start is about 20:40 today, so the report gives 4090 figures as estimates.
+- **RTX Pro 6000:** the job was resubmitted with a 2 h limit and 200 statements, K=4. The pilot now saves results after every 50 statements.
