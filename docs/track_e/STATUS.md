@@ -15252,3 +15252,17 @@ All emitted text passed UTF-8 validation. Goal-before lists were present across 
 The overlap audit found 11,618 exact pairs shared by Goedel-V2 and Nemotron CC BY-SA, 10,990 by Goedel-V2 and STP, and 10,791 by Goedel-V2 and Nemotron CC BY. The largest canonical overlap was 5,833 clusters between Goedel-V2 and Workbook. CC BY-SA retains its separate configuration. Explicit helper tags identify 9,343 declaration occurrences across 2,378 family-body weight keys, with 6,965 occurrences above once-per-family counting.
 
 Numina has 24,998 digit-masked statement families with zero canonical clusters assigned to several Numina families. It shares 579 admitted clusters with another configuration, which the competition-family holdout must account for. The exact overlap matrices and row-level diagnostics are private. HF publication remains pending owner review.
+
+#### 31 December 2026, 18:09 UTC · v0.6 public release
+
+The [public Hugging Face revision](https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.6/tree/65426d5b9facc3b0e86ef92d264261ead991711e) contains 154 release files and 6,395,280,259 bytes. Full byte readback verified the sealed release on Hugging Face, Drive and PROJECT. All 149 files under the ten configuration paths match the original freeze, including the 138 Parquet shards and all ten configuration inventories. Hugging Face adds its repository-managed `.gitattributes` entry.
+
+The dataset card declares per-configuration licences. The separate `nemotron_cc_by_sa` configuration carries CC-BY-SA-4.0. The other nine configurations retain their permissive source and component terms.
+
+| Root file | SHA-256 |
+| --- | --- |
+| `SHA256SUMS` | `65205b4e9ada8cad7f9bef7483ae1a131e0d09fe89330c06904b0db4d81b31f5` |
+| `README.md` | `6a5b95849540b9d52a9a9011743c1ef68331d2f11458c0b78bd4a221a2294aaf` |
+| `LICENSE` | `62e85eb6e3b9ca6ea213753c7abfad14bb868151a5f42950b209f78cefe9f013` |
+| `NOTICE` | `0b630d3f447ad030097a46bb3cd49ec35d499b109e31f8d3727913e132462ab3` |
+| `manifest.json` | `6b4b1dd107566fb6b261bffb9c2256e7c5aa42e31b24aae5a3a1d5f35a3df6e3` |
