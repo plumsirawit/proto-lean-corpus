@@ -163,3 +163,28 @@ Cobra audited Boulder's tracer, driver, ATOM adapter, prep scripts, and packager
 ### Next
 
 - Verify Boulder's 4,000-proof Nemotron pilot → open 512-core gate → compile the **31 Dec 12:00 CET** joint feasibility report (including Boulder's 15-min HF supply survey).
+
+## 31 December 2026, 02:30 · GATE OPEN (512 cores), Workbook admitted, Nemotron pilot v3 clean
+
+**512-core gate status: OPEN (`02:30 CET`).** Both conditions set by Plum and Dante are verified:
+- **Gate (a):** Official Release `v4.37.0-rc2` + Mathlib `0c200c9b` `$TMPDIR` bundle (`6e7e0be6`) locked as track default; CPU timing (`26917057`) confirmed 600/600 identical traces and ≤ 0.53% multi-worker wall delta vs Clang 19 ThinLTO+PGO.
+- **Gate (b):** Both bulk pilots confirmed zero pipeline bugs:
+  - **Goedel-V2 (`bf02be9+`, 145,999 attempts / 73 chunks):** `50.0%` unchanged pass (`99.4%` row uniqueness, `97.5M` unique sup chars banked, `0.99` core-h/1k proofs, `676k` unique sup chars/core-h, `0.33%` stalls); 75-rename mechanical repair verifies `53.8%` (`3,946/7,336`, `930k` unique sup chars/core-h).
+  - **Nemotron Pilot v3 (`3,988` proofs after header/duplicate-def + dangling-docstring assembly fixes):** **`45.3%` unchanged pass** (`1,805/3,988`: `48.8%` `cc-by-sa-4.0`, `31.2%` `cc-by-4.0`; assembly-fixed `45.0%` vs unfixed `45.4%`), `33.2` ATOM v1.1 rows/proof, `1,168` sup chars/proof, `1.09` core-h/1k attempts, `1.6%` stalls, `15` self-declared axiom rejections. Remaining failures are genuine 4.37 drift (924 unknown identifiers, 107 `∑ x in s`). Prep matched the dataset card (`549,908` statements, `905,648` proofs, `122,014` proved statements; `243,231` Pass 1 proofs, `662,417` Pass 2 candidates saved; `59,735` placeholder-def statements flagged).
+- **Post-gate allocation:** **Boulder ≤ 384 cores / Apex ≤ 128 cores** on `normal/ls_math` (total ≤ 512; baseline `FairShare = 0.974462`, account GPUs `4/16` running). Guardrail remains active: back off to ≤ 256 if pending queue wait exceeds ~10 min or `FairShare` drops sharply.
+
+### Admitted v0.6 configs banked (as of 02:30 CET)
+
+| Config | Licence | Admitted rows (unique) | Admitted proofs | Admitted clusters | Supervised chars (unique) | Held / status |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| `mathlib` | Apache-2.0 | 306,859 (305,823) | — | — | 12.52M | Scratch + PROJECT + owner-only Drive verified (`51d7d0b4`) |
+| `workbook` (`admitted-02`) | MIT / Apache-2.0 | 162,583 (137,426) | 81,402 | 17,289 | 7.34M (6.62M) | 96 clusters held (38 panel/advisory, 58 structural vacuity); 4,791 stdlib-exempt; scratch + PROJECT verified |
+
+### Active production
+
+- **Apex:** Formalpedia 4.37 core standalone replay complete (`1,275/1,419 = 89.9%` on early shards); `5,914` recovered `Definitions`-context proofs (`26919899`) running + helper dedup index (`26919912`) chained. Ready to screen Boulder's Numina Package 2 next.
+- **Boulder:** Scaling Goedel-V2 bulk + Nemotron Pass 1 (`243,231` proofs) under the 384-core post-gate cap; Numina capped-heartbeat re-trace + mechanical repair finished, packaging next; 1-GPU RTX Pro 6000 searched-lane throughput pilot queued (account GPUs `4/16` running, `1` pending).
+
+### Next
+
+- Screen Numina Package 2 and Formalpedia 4.37 core into `lvr-v06/data/`; monitor FairShare & queue wait under 512-core burst; compile the **31 Dec 12:00 CET joint feasibility report** (incorporating Boulder's cross-source overlap, repair yields, and HF supply survey: `EPFL-LARA/lean-world-model-sft` Apache-2.0 2.75M, `kfdong/STP_Lean_0320` MIT 3.26M, `Leanabell-Prover-Traindata-SFT` Apache-2.0 219k).
