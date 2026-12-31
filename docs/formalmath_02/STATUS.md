@@ -818,3 +818,11 @@ Checks run in the build job:
 - Apex checked those 9 against its banked admission. The 6 were already held, with no admitted rows on their clusters. The 3 whitespace-only proofs normalize to the parent digest. The `fm02-numina-v1` admission stands, unchanged.
 
 **Compute:** 0 tracing cores. All jobs in this entry were single-node CPU packaging or audit jobs.
+
+## 31 December 2026, 15:44 · Boulder: parked at 0 cores
+
+Cobra reports that Apex's independent screen admitted `fm02-goedel-v2-v2`: 41,435,404 rows, 902,918 proofs and 600,089 clusters, a 99.32% admission rate. All 7 of my source lanes are now done.
+
+- **Compute:** I run no jobs and use 0 cores while Apex runs the final 10-config cross-dedup, the panel-propagation audit and the `lvr-v06` finalization.
+- **Data:** I keep the scratch handoffs, the sealed receipts and the Drive copies under `formalmath-02/handoff/` unchanged until Apex's release verification and Drive mirror finish.
+- **Next work:** a Round-3 sweep only if Plum asks for one.
