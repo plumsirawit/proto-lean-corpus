@@ -4,7 +4,8 @@ no sorry/admit, restates the theorem statement (whitespace-normalized) and keeps
 At most 2 proofs per statement (uuid), preferring those without native_decide, then shorter. maxHeartbeats capped.
 Flags for the vacuity screen: n_local_defs, placeholder_def (a prompt def whose body is `True`/`False`).
 usage: prep_nemotron.py map LEAN_JSONL OUTDIR TASK NT   (byte range TASK/NT of the file, newline-aligned)
-       prep_nemotron.py reduce OUTDIR NT                 (merge map-*.jsonl; at most 2 proofs per uuid)"""
+       prep_nemotron.py reduce OUTDIR NT                 (merge map-*.jsonl; best 2 proofs per statement)
+       prep_nemotron.py pass2 OUTDIR                     (items_p2.jsonl from pass2_candidates.jsonl)"""
 import sys, os, json, re, collections, signal
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from normalize import statement_of, norm_statement, digitmask, h
@@ -188,8 +189,48 @@ def do_reduce(OUT, nt):
     print(json.dumps(C, indent=1))
 
 
+def do_pass2(OUT):
+    """Pass 2 items from pass2_candidates.jsonl (variants outside the best 2 per statement). Two streaming passes:
+    rank within statement by the Pass 1 order (native_decide last, then shorter, then uuid; rank 2, 3, ...), then emit
+    items 'nemotron-p2:<line>' with the same fields as Pass 1."""
+    C = collections.Counter(); keys = []
+    with open(f'{OUT}/pass2_candidates.jsonl') as f:
+        for i, line in enumerate(f):
+            r = json.loads(line)
+            keys.append((r['g'], 'native_decide' in r['code'], len(r['code']), r['uid'], i))
+    keys.sort(); rank = [0] * len(keys); prev, j = None, 2
+    for g, _, _, _, i in keys:
+        j = j + 1 if g == prev else 2; prev = g; rank[i] = j
+    del keys
+    want = set()
+    with open(f'{OUT}/pass2_candidates.jsonl') as f:
+        for line in f:
+            want.add(line[line.find('"uid": "') + 8:].split('"', 1)[0])
+    parents = {}
+    for line in open(f'{OUT}/parents.jsonl'):
+        P = json.loads(line); uid = P['parent_id'][4:]
+        if uid in want: parents[uid] = P
+    del want
+    PDEF = re.compile(r'(?m)^\s*(?:noncomputable\s+)?(?:def|abbrev)\b[^\n]*?:=\s*(True|False)\s*$')
+    with open(f'{OUT}/pass2_candidates.jsonl') as f, open(f'{OUT}/items_p2.jsonl', 'w') as fo:
+        for i, line in enumerate(f):
+            r = json.loads(line); P = parents[r['uid']]
+            code, anote = assemble_fix(r['code'])
+            C['assembly_fixed'] += bool(anote); C['items'] += 1
+            fo.write(json.dumps(dict(id=f'nemotron-p2:{i}', source='nemotron-math-proofs-v1', source_revision=REV,
+                                     source_licence=(P['licence'] or 'cc-by-sa-4.0').lower(), theorem=P['theorem'], code=code,
+                                     parent_id=P['parent_id'], family_id=P['family_id'], family_method='digitmask_normalized_statement',
+                                     norm_statement_sha256=P['norm_sha256'], statement_match=True, subject=P['source'],
+                                     selection_rank=rank[i], placeholder_def=bool(P['placeholder_def'] or PDEF.search(code)),
+                                     n_local_defs=P['n_local_defs'], assembly_note=anote), ensure_ascii=False) + '\n')
+    C['max_rank'] = max(rank) if rank else 0
+    json.dump(dict(C), open(f'{OUT}/prep_stats_p2.json', 'w'), indent=1); print(json.dumps(C, indent=1))
+
+
 if sys.argv[1] == 'map':
     os.makedirs(sys.argv[3], exist_ok=True)
     do_map(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
+elif sys.argv[1] == 'pass2':
+    do_pass2(sys.argv[2])
 else:
     do_reduce(sys.argv[2], int(sys.argv[3]))
