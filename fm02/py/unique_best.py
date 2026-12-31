@@ -7,7 +7,7 @@ bound). Row identity = (goals_before, tactic); supervised chars = len(tactic) + 
 import sys, json, glob, hashlib, collections
 import numpy as np, pyarrow.parquet as pq
 OUT = sys.argv[1]; res = {}
-key = lambda g, t: hashlib.blake2b((g + '\x00' + t).encode(), digest_size=8).digest()
+key = lambda g, t: hashlib.blake2b(json.dumps([g, t], ensure_ascii=False).encode(), digest_size=8).digest()
 def uniq(keys, sup):
     if not keys: return 0
     k = np.frombuffer(b''.join(keys), dtype='<u8'); s = np.asarray(sup, dtype=np.int64)
@@ -34,7 +34,7 @@ for a in sys.argv[2:]:
         t = pq.read_table(f, columns=['proof_id', 'goals_before', 'tactic'])
         for pid, g, tac in zip(t.column('proof_id').to_pylist(), t.column('goals_before').to_pylist(), t.column('tactic').to_pylist()):
             if owner.get(pid) != d: continue
-            k = key(g or '', tac); s = len(tac) + 1
+            k = key(g, tac); s = len(tac) + 1
             ka.append(k); sa.append(s)
             if pid in bestset: kb.append(k); sb.append(s)
     res[name] = dict(proofs=len(pclu), statements=len(best), rows_all=len(ka), sup_all=int(sum(sa)), unique_sup_all=uniq(ka, sa),
