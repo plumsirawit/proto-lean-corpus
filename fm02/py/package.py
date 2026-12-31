@@ -230,11 +230,12 @@ srcs = sorted(set(zip(SR.column('source').to_pylist(), SR.column('source_revisio
 lic = {}
 for di, f in rowfiles[:50]:
     t = pq.read_table(f, columns=['source', 'source_licence'])
-    lic.update(zip(t.column('source').to_pylist(), t.column('source_licence').to_pylist()))
+    for a, b in zip(t.column('source').to_pylist(), t.column('source_licence').to_pylist()):
+        lic.setdefault(a, set()).add(b)
 man = dict(package_id=PKG, producer='LVR-FormalMath-02 Euler', branch='lvr-formalmath-02',
            code_revs=sorted([a or '', b or ''] for a, b in revs), toolchain='leanprover/lean4:v4.37.0-rc2',
            mathlib='0c200c9b54fe785fbaeea52be8f47c60245788bc', lake_manifest_sha256_expected='1248d33d3a6dcea8891d2144373c3b22d608df2f414a1efac9eb9050a8aa5b65',
-           sources=[dict(source=a, revision=b, licence=lic.get(a)) for a, b in srcs],
+           sources=[dict(source=a, revision=b, licence=' | '.join(sorted(lic.get(a) or [])), licences=sorted(lic.get(a) or [])) for a, b in srcs],
            atom_rule='ATOM v1.1 = learned-variable-recurrence scripts/lp_views.py@e0631593 --v11 (isstep and v1.1 exclusions applied before child counting; '
                      'exact-span ties keep the lowest ordinal); pilot1_keep flags the Pilot 1 192-char subset',
            span_dedup='one row per (proof file, start_byte, end_byte), lowest ordinal among eligible steps',
