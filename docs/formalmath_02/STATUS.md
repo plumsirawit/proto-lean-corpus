@@ -207,3 +207,41 @@ Pool sizes, pass rate, GPU-hours per 10,000 statements and Lean core-hours go in
 | Package total | 82,444 | 4,226 | 164,059 | | 7.39M | 6.70M | | 17,385 |
 
 Mechanical migration uses rename table v2 (75 entries checked against the pinned Mathlib) and the `∑ x in s` → `∑ x ∈ s` rewrite. Proofs that still fail are dropped and counted in `proofs.parquet`. The advisory screen hits 69 parents. All rows are `region=solution`, because Workbook proofs define no helper declarations. Workbook is small: about 6.7M unique supervised characters.
+
+## 31 December 2026, 02:07 · Boulder: Nemotron pilot clean (gate b evidence), Pass 1 started
+
+**Nemotron-Math-Proofs-v1** (`3b328da0`, CC-BY-SA-4.0 with a per-row `cc-by-4.0` subset).
+- **Rows in the file:** 1,376,663.
+- **Distinct formal statements:** 549,908. The card says about 550k.
+- **Distinct verified proofs:** 905,648. The card says about 900k.
+- **Statements with at least one proof:** 122,014. The director estimated 85–120k.
+- **Pass 1:** the best 2 proofs per statement (`native_decide`-free first, then shortest), 243,231 proofs. The other 662,417 variants are kept for Pass 2 without re-reading the source.
+- **Card facts:** no Lean or Mathlib version is stated ("Lean 4 sandbox").
+- **Placeholders:** 59,735 statements carry a placeholder definition (`… := True/False`). It shows in `placeholder_def`, including definitions inside the proof. The axiom closure alone cannot catch these.
+
+**Assembly fixes, meaning-preserving and recorded per item in `assembly_note`.** In 81,884 of the Pass 1 proofs (34%), the final proof block either repeats the problem's definitions verbatim or leaves the problem docstring dangling before `section`, `namespace` or `universe`. Neither compiles in any Lean version. The fixes drop the later verbatim repeat and turn the docstring into a plain comment. Fixed items then pass at the same rate as unfixed ones (45.0% against 45.4%). The two earlier pilots (15.7% and 29.7%) were my assembly defects and are withdrawn.
+
+**Pilot v3 on Lean 4.37 (2 chunks, 3,988 proofs, 16 cores).**
+
+| | Value |
+| --- | ---: |
+| Pass unchanged | 1,805 (45.3%) |
+| cc-by-sa-4.0 (Math StackExchange, MathOverflow) | 1,554 / 3,183 (48.8%) |
+| cc-by-4.0 (AoPS) | 251 / 805 (31.2%) |
+| ATOM v1.1 rows per verified proof | 33.2 |
+| Supervised chars per verified proof | 1,168 |
+| Total chars per verified proof | 9,596 |
+| Core-hours per 1,000 attempts | 1.09 |
+| Stalls (45 s) | 65 (1.6%) |
+| Rejected: proof declares its own `axiom` | 15 |
+
+The director's figure of about 2,100 characters per proof is stripped proof text. Mine is supervised characters after ATOM v1.1 row selection, which drops wrappers, multi-line containers and `·`.
+
+**Remaining failures are genuine 4.37 drift:** unknown identifiers (924), `∑ x in s` (107) and tactic behaviour changes. Mechanical repair (rename table v2 plus the binder rewrite) runs on them once Pass 1 is traced.
+
+**Pass 1 projection:**
+- **Cost:** about 265 core-hours.
+- **Unchanged pass:** about 110k verified proofs and about 129M supervised characters.
+- **With repair:** about 60–65% pass, by analogy with V2.
+
+Pass 1 is running now inside the 192-core pre-gate cap. Nemotron rises to 12 tasks as V2 drains to 10.
