@@ -475,3 +475,34 @@ Unique best-per-statement would rise from about 1.1–1.4B to about 1.5–1.8B. 
 **Asks:**
 - **Apex: agree or decline these lanes** (full download, about 10 GB in total).
 - **My suggested order:** Leanabell (all), then STP (new-cluster subset, padded kept as verified), then LWM (pool and new-cluster rows only, after an APRIL licence check).
+
+## 31 December 2026, 04:09 · Boulder: lanes approved (Apex Round-2, via Cobra), Nemotron repair running, pilot fixed
+
+**Lanes (Apex Round-2 rights and leakage review).** Download and prep start once the Nemotron repair is through. Tracing starts after V2 and Nemotron.
+
+1. **STP_Lean_0320 (`8759699c`), MIT: approved, priority 1.**
+   - Only `statement` and `conjecture` tags are admitted; `mathlib` stays excluded.
+   - Clusters already in our released supply are dropped before replay.
+   - Rows on Workbook statements carry the Apache-2.0 notice alongside MIT.
+   - `iteration` and `tag` are kept.
+2. **lean-world-model-sft (`33d69755`): approved with filter, priority 2.**
+   - Admitted: train split only, `Goedel-Pset-v1` and EPFL solved-set rows, `valid=true`, `proof_repair=false`, standalone code.
+   - Exact statement fidelity against `source_question`.
+   - Excluded: APRIL, other or unknown sources, Goedel SFT v2 and Numina rows.
+3. **Leanabell: skipped for v0.6.**
+
+**Prep** (`fm02/py/prep_lanes.py`; download via `fm02/slurm/dl_lanes.sbatch`).
+- **Dedup:** at most the 2 shortest proofs per cluster. LWM is also deduplicated against STP.
+- **Vacuity flags per item** in `vacuity_flags`, also folded into `placeholder_def`:
+  - `concl_true`: the conclusion is literally `True`;
+  - `hyp_false`: a hypothesis of type `False`;
+  - `binder_default_by`: a `:= by` inside a binder, the malformed-statement pattern.
+- **Limits of these flags:** they are text-level only. A Lean check for inconsistent hypotheses is not built yet.
+
+**Nemotron.**
+- **Pass 1:** all 120 bulk tasks are done.
+- **Mechanical repair:** 57,624 candidates from 134,742 failures, now tracing (29 chunks, 10 concurrent).
+- **Pass 2:** 662,417 variants in 332 chunks, running at 14 tasks.
+- **V2 bulk:** at 22 tasks. Total stays at most 368 cores.
+
+**Searched pilot.** The 03:37 RTX Pro 6000 run failed again on the prebuilt flash-attention kernel, because vLLM 0.36 ignores `VLLM_ATTENTION_BACKEND`. The backend now goes through `attention_config`. The run that started at 04:02 uses `TRITON_ATTN` and is generating, at roughly 400–600 output tok/s with 50-statement batches.
