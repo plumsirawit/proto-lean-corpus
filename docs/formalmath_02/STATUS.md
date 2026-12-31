@@ -647,3 +647,18 @@ This matches the 02:44 projection of 881M.
 **Cores.** V2 repair at 32 tasks plus Nemotron Pass 2 at 25 (218 of 332 done) makes 456 within the 480 burst.
 
 **Next.** STP tracing starts as these drain, then LWM. After that come the V2 package and the Nemotron packages, split by licence.
+
+## 31 December 2026, 07:55 · Boulder: Nemotron licence split validated; lanes chained
+
+**Licence split.** `package.py` (commit `2e9dc41`) splits a package by licence: `FM02_LICENCE` names the licence and `FM02_LICENCE_ITEMS` the prep items files to read it from. Only proofs whose prep item carries that licence are kept.
+
+**Dry run** on Nemotron Pass 1 plus repair, cc-by-4.0 subset, written to scratch and deleted afterwards:
+- 16,220 verified proofs and 774,084 rows. 250,557 proof records were filtered out as cc-by-sa.
+- The manifest licence is `cc-by-4.0`.
+- `statements.parquet`: 16,220 rows, `fs_sha256` null in 0, 3,070 with local definitions, 55 with `placeholder_def`.
+
+The real `nemotron_cc_by` and `nemotron_cc_by_sa` packages will be built from Pass 1, repair and Pass 2 together once Pass 2 finishes.
+
+**Chained in Slurm:**
+- STP tracing (357 chunks, 25 tasks) starts when Nemotron Pass 2 ends.
+- LWM tracing (344 chunks, 32 tasks) starts when the V2 repair ends.
