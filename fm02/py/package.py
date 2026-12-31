@@ -215,7 +215,7 @@ for l in open(PAR):
                        # whole formal statement (prompt-local defs + theorem, whitespace-normalized) hash: distinguishes
                        # distinct local definitions that share a theorem statement (Nemotron); null where not computed
                        fs_sha256=p.get('fs_sha256'), n_local_defs=int(p.get('n_local_defs') or 0),
-                       placeholder_def=bool(p.get('placeholder_def')), vacuity_flags=list(p.get('vacuity_flags') or [])))
+                       placeholder_def=bool(p.get('placeholder_def') or p.get('vacuity_flags')), vacuity_flags=list(p.get('vacuity_flags') or [])))
 ST_SCHEMA = pa.schema([('parent_id', pa.string()), ('theorem', pa.string()), ('statement', pa.string()), ('norm_sha256', pa.string()),
                        ('problem_cluster_id', pa.string()), ('family_id', pa.string()), ('subject', pa.string()),
                        ('advisory_screen_hits', pa.list_(pa.string())), ('fs_sha256', pa.string()), ('n_local_defs', pa.int32()),
