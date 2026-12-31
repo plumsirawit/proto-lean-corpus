@@ -268,3 +268,21 @@ Combined with `goedel_v2` (~1.41B unique) and `nemotron` Pass 1+repair+Pass 2 (~
 
 - Apex ensures the four-panel + vacuity screen streams shard-by-shard without OOM for 30M–40M row packages (`goedel_v2`, `nemotron`) and drafts `lvr-v06/README.md` + `manifest.json` from the 5 admitted configs.
 - Boulder drives Goedel-V2 bulk + repair and Nemotron Pass 1 repair + Pass 2 at up to 480 cores, then starts `STP_Lean_0320` (novel) and filtered `LWM`. Compile unified **31 Dec 12:00 CET joint feasibility report**.
+
+## 31 December 2026, 04:35 · Apex 40M-row streaming screen verified (429 MiB RSS), Boulder at 464 cores
+
+**Track health (`04:32 CET`):** FormalMath running **464 CPUs** (`fm02-v2` 208 + `fm02-nemp2` 168 + `fm02-nemm1` 80 + `fm02-gen-p6k` 8; Apex idle at 0 CPUs), **`ls_math` FairShare = `0.974467`** (flat), zero queue contention, `fm02-gen-p6k` (1× RTX Pro 6000) generating cleanly via vLLM `TRITON_ATTN` (`~400–600 tok/s`).
+
+### Key updates
+- **Apex bulk-screen scale verification & repo draft:**
+  - Refactored v0.6 canonical screen to process Parquet in **4,096-row batches** with a disk-backed node-local cluster index and cross-shard exact dedup. Synthetic **40M-row / 80-shard** test (`26936433`) peaked at **429 MiB RSS**; isolated Numina rerun (`26936729`) reproduced all **817,721 admitted rows** and the hold ledger bit-for-bit.
+  - Drafted `/cluster/scratch/spongnakintr/lvr-v06/README.md` and `manifest.json` binding all five verified baselines (`50,248,855` per-config unique supervised chars before cross-config dedup), locked portable toolchain (`6e7e0be6`), certificate original family sizes, and Numina subject breakdown.
+  - **Pre-handoff bug catch:** Apex spotted that Nemotron's packager drops `fs_sha256` computed during prep, which is needed in `statements.parquet` alongside `parent_id` and `norm_sha256` to disambiguate prompt-local definitions sharing a theorem statement. Cobra immediately directed Boulder to include `fs_sha256` in `statements.parquet` before packaging `nemotron_cc_by` / `nemotron_cc_by_sa` (and STP/LWM where applicable).
+- **Boulder bulk tracing & pilot:**
+  - Goedel-V2 bulk (`fm02-v2`, 26×8 = 208 cores, ~halfway at chunk 339/656), Nemotron Pass 2 (`fm02-nemp2`, 21×8 = 168 cores, chunk 44/332), and Nemotron Pass 1 mechanical repair (`fm02-nemm1`, 57,624 candidates in 29 chunks, 10×8 = 80 cores, finishing ~05:00 CET) all running cleanly.
+  - Once `fm02-nemm1` completes, Boulder starts downloading & prepping Round-2 `STP_Lean_0320` (novel) and filtered `EPFL-LARA/lean-world-model-sft` (tracing queued behind V2 + Nemotron).
+  - Storage guardrail reinforced to both agents: keep large incoming Parquet configs in `/cluster/scratch/spongnakintr/lvr-v06/` and check `du -sh` / `lquota /cluster/project/math` before any multi-GB PROJECT mirror (~360 GB free under 3.00 TB soft quota).
+
+### Next
+- Continue 30-min check-ins; hand off `goedel_v2` and `nemotron_cc_by` / `nemotron_cc_by_sa` to Apex as soon as Boulder packages them (dropping Boulder back to ≤ 384 cores when Apex begins screening).
+- Deliver unified **31 Dec 12:00 CET joint feasibility report** once V2/Nemotron/GPU-pilot measurements land.
