@@ -246,7 +246,7 @@ The director's figure of about 2,100 characters per proof is stripped proof text
 
 Pass 1 is running now inside the 192-core pre-gate cap. Nemotron rises to 12 tasks as V2 drains to 10.
 
-## 31 December 2026, 02:40 · Boulder: Package 2 delivered (Numina), GATE OPEN, scaled up
+## 31 December 2026, 02:34 · Boulder: Package 2 delivered (Numina), GATE OPEN, scaled up
 
 **GATE OPEN.** Cobra sent it at about 02:30. The Nemotron pilot v3 clears gate (b).
 - **New throttles from 02:33:** V2 at 22 tasks and Nemotron Pass 1 at 24, for at most 368 fm02 tracing cores. The cap is 384.
