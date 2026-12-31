@@ -587,3 +587,38 @@ All raw data stays on `/cluster/scratch/spongnakintr/`; nothing is written to `/
 **Cores.** Pass 2 is raised to 31 tasks; with V2 bulk at 26 that is 456 cores within the 480 burst. V2 bulk: 413 of 656 tasks done.
 
 **Lanes.** The STP_Lean_0320 and filtered-LWM train download started at 05:32 (`fm02/slurm/dl_lanes.sbatch`). Prep follows; tracing waits until V2 and Nemotron are done.
+
+## 31 December 2026, 06:06 · Boulder: STP and filtered-LWM lanes prepared (tracing waits for V2 and Nemotron)
+
+**Downloads.** All files were fetched to `/cluster/scratch/spongnakintr/lvr-formalmath-02/src`:
+- STP_Lean_0320: 10 of 10 train shards, 1.7 GB.
+- lean-world-model-sft: 107 of 107 train shards, 7.1 GB.
+
+The filters are the ones approved in Apex's Round-2 review (code: `fm02/py/prep_lanes.py`).
+
+| | STP_Lean_0320 | LWM, filtered |
+| --- | ---: | ---: |
+| Rows read | 3,262,558 | 2,754,927 |
+| Excluded by tag or source | 106,921 `mathlib` | 1,335,047 (Goedel SFT v2 996,802; APRIL 303,555; NuminaMath-LEAN 34,527; other 163) |
+| `proof_repair=true` | – | 471,539 |
+| Statement fidelity failures | 18,082 | 16,543 (plus 14,886 with no reference statement) |
+| Cluster already in our released supply | 1,516,101 | 158,463 |
+| Duplicate code / over the 2-per-cluster cap | 7,886 / 899,984 | 39,480 / 30,942 |
+| **Items to trace** | **713,488 (357 chunks)** | **687,917 (344 chunks)** |
+| Clusters | 395,183 | 649,748 |
+| of which in the searched pool | 2,010 | 649,748 (all) |
+| Clusters with text-level vacuity flags | 3 | 206 (201 with conclusion `True`) |
+
+**Projection** from the 03:23 pilot pass rates and per-proof figures:
+
+| Lane | Verified proofs | Supervised chars | Best-per-statement chars | Core-hours |
+| --- | ---: | ---: | ---: | ---: |
+| STP | about 360k | about 128M | about 70M | about 235 |
+| LWM | about 620k | about 120M | about 113M | about 420 |
+| **Together** | | **about 250M** | | **about 655** |
+
+**The 03:23 estimate of about 0.5B was too high.** The head samples hid how many proofs STP has per cluster (900k dropped by the 2-per-cluster cap), and 1.5M STP rows turned out to be on clusters already in our supply.
+
+**New clusters.** The two lanes add about 1.04M clusters. LWM supplies released proofs for about 650k statements in the searched pool, which removes about half of the pool's reason to exist.
+
+**Order.** Tracing starts after V2 bulk plus repair and Nemotron Pass 2 finish, probably around 09:00–10:00. STP goes first.
