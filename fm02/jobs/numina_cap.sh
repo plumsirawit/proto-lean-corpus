@@ -1,6 +1,6 @@
 # Re-prep Numina with the maxHeartbeats cap and extract only the items whose code changed (to re-trace).
 set -euo pipefail
-$PY $F/py/prep_numina.py $R/src/numina-lean $R/work/numina-cap
+$PY $F/py/prep_numina.py $R/src $R/work/numina-cap
 $PY - <<'PY'
 import json
 R = '/cluster/scratch/spongnakintr/lvr-formalmath-02/work'
