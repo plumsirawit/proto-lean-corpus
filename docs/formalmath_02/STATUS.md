@@ -677,3 +677,34 @@ The real `nemotron_cc_by` and `nemotron_cc_by_sa` packages will be built from Pa
 - V2 repair: 162 of 225 tasks.
 - STP: 52 of 357 tasks, about 5 min per task.
 - Cores: 440.
+
+## 31 December 2026, 10:05 · Boulder: Packages 3 and 4 delivered (Nemotron cc-by and cc-by-sa), screening pending
+
+Each package combines Pass 1, mechanical repair m1 and Pass 2 on 4.37, ATOM v1.1, at most 2 proofs per statement in Pass 1. Both are split by row licence. `statements.parquet` carries `fs_sha256` (null in none), `n_local_defs` and `placeholder_def`.
+
+- **Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-nemotron-cc-{by,by_sa}-v1`.
+- **Drive check:** `rclone check` found 0 differences (14 and 29 files).
+
+| | `fm02-nemotron-cc-by-v1` | `fm02-nemotron-cc-by_sa-v1` |
+| --- | ---: | ---: |
+| Licence | cc-by-4.0 (AoPS) | cc-by-sa-4.0 (Math StackExchange / MathOverflow) |
+| Attempted (Pass 1 + repair / Pass 2) | 71,539 / 134,643 | 229,311 / 527,756 |
+| Verified: Pass 1 + repair (of which migrated) / Pass 2 | 19,948 (3,728) / 25,390 | 104,173 (11,909) / 140,330 |
+| Verified proofs | 45,338 | 244,503 |
+| ATOM rows | 3,181,590 | 10,896,288 |
+| Supervised chars (unique within package) | 130.5M (124.6M) | 412.3M (378.9M) |
+| Total chars | 1.28B | 3.47B |
+| Provisional problem clusters | 15,987 | 75,935 |
+| `manifest.json` sha256 | `48a33951c202f48615b110ab6e93e442ecd20563ee171d2b95a3e51f8d87a44f` | `3fca9d1f70c5ab82dcb93a76018d903c59e6d8c49ae00bfb89ab84857f04a4b5` |
+| `SHA256SUMS` sha256 | `7dd8df6e83084fbe90160146bbaf49edb06be3700201b8212d37a9bb00d6eb49` | `c767b7c9b49b1095c853120886b74567b04fe0f36b7455ad8fb3298be2ae0608` |
+
+**Nemotron total:**
+
+| | Value |
+| --- | ---: |
+| Verified proofs | 289,841 (Pass 1 108,484, repair 15,637, Pass 2 165,720) |
+| Supervised chars (unique within package) | 542.9M (503.5M) |
+| Total chars | 4.75B |
+| Attempts across both packages | 963,249, equal to all traced items |
+
+The 02:44 projection was about 550M.
