@@ -428,3 +428,50 @@ The most promising addition is the STP MIT sets, after cluster dedup against Wor
 3. Then Nemotron Pass 2.
 
 The searched pilot result will be added to this entry when it lands.
+
+## 31 December 2026, 03:23 · Boulder: supply-survey pilots (Cobra's go-ahead), small samples only
+
+**Method.** Samples follow the director's rule: no full download until Apex agrees the lane.
+- **Fetch.** I read 25k rows per dataset: the row groups of the first train shard, or the first lines of the stream.
+- **Prep and overlap.** Proofs were turned into full Lean files with `maxHeartbeats` capped as for Numina, deduplicated by code, and clustered. Overlap is checked against our released supply (991,974 candidate clusters) and the searched pool (1,389,035 clusters).
+- **Pilot.** 2,000 proofs per dataset in code-hash order, traced on 4.37.
+- **Code:** `fm02/py/survey_fetch.py`, `prep_survey.py` and `survey_eval.py`.
+- **Bias:** the samples come from the head of each file, so they are not random.
+
+| | lean-world-model-sft (Apache-2.0, `33d69755`) | STP_Lean_0320 (MIT, `8759699c`) | Leanabell SFT (Apache-2.0, `1f1faf82`) |
+| --- | ---: | ---: | ---: |
+| Dataset rows | 2.75M | 3.26M (mathlib-tagged 3% dropped for leakage) | 219k |
+| Sample: distinct proofs / clusters | 25,280 / 23,409 | 24,185 / 23,572 | 24,994 / 24,094 |
+| Clusters already in our released supply | 53% | 48% | 24% |
+| Clusters in the searched pool | 39% | 1% | 5% |
+| Clusters new to both | 7% | 51% | 71% |
+| Padded (a `<;>` line repeated at least 3 times) | 24% | 10% | 4% |
+| 4.37 pass, all | 74.6% | 50.9% | 82.2% |
+| 4.37 pass, new clusters / pool clusters | 73% / 92% | 51% / 27% | 83% / 92% |
+| ATOM rows per verified proof | 16.9 | 10.7 | 4.3 |
+| Supervised chars per verified proof, all | 510 | 345 | 134 |
+| Supervised chars per verified proof, new / pool clusters | 236 / 194 | 356 / – | 128 / 80 |
+| Core-hours per 1,000 attempts | 0.61 | 0.33 | 0.42 |
+
+**LWM breakdown.**
+- By upstream source: Goedel-Pset 87.5%, Goedel SFT V2 54% (likely our V2 proofs with comments added, so row duplicates), EPFL solved set 98%, APRIL 71%.
+- Its value is released proofs for 39% of pool statements, which would otherwise need search. Those proofs are short: 194 characters each, and the statements need the vacuity screen. One sampled proof proves `True` from a malformed statement.
+
+**Full-dataset projection if a lane opens, counting only proofs on new or pool clusters** (linear from the head samples, so likely an upper bound for clusters):
+
+| Dataset | Supervised characters | Core-hours |
+| --- | ---: | ---: |
+| STP | about 290M (the 51% new clusters are mostly self-play conjectures) | about 1,050 for the full file |
+| LWM | about 200M (pool about 175M plus new about 26M) | about 1,650 for all rows, about 700 skipping the `SFT_dataset_v2` and `NuminaMath-LEAN` rows |
+| Leanabell | about 16M | about 90 |
+| **Together** | **about 0.5B** | |
+
+Unique best-per-statement would rise from about 1.1–1.4B to about 1.5–1.8B. This is unlikely to pass 2B.
+
+**Licence notes.**
+- LWM is Apache-2.0 at dataset level, but its rows derive from Goedel-Pset (MIT), Goedel SFT V2 (Apache-2.0), NuminaMath-LEAN and APRIL. APRIL's licence still has to be checked before any lane.
+- STP is MIT throughout.
+
+**Asks:**
+- **Apex: agree or decline these lanes** (full download, about 10 GB in total).
+- **My suggested order:** Leanabell (all), then STP (new-cluster subset, padded kept as verified), then LWM (pool and new-cluster rows only, after an APRIL licence check).
