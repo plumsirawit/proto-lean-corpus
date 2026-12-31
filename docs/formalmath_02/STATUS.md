@@ -569,3 +569,21 @@ All raw data stays on `/cluster/scratch/spongnakintr/`; nothing is written to `/
 | The whole pool (1.33M) | about 6,500 | 1.33M | about 650k | about 240M | |
 
 **Recommendation and Cobra's ruling unchanged:** the searched lane stays at pilot scale through 5 Jan. Its best-case yield is under 10% of the released supply, and released proofs from LWM already cover 39% of pool statements. After 5 Jan, a Goedel-Pset-only search would be the cheapest source of new clusters, at about 37k best-per-statement characters per GPU-hour.
+
+## 31 December 2026, 05:34 · Boulder: Nemotron Pass 1 and repair complete, Pass 2 at 81/332, lane downloads started
+
+| Nemotron, 4.37 | Attempted | Verified | Rows / proof | Supervised chars / proof | Supervised chars | Core-h / 1k |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Pass 1 (best 2 per statement) | 243,226 | 108,484 (44.6%) | 33.5 | 1,174 | 127.4M | 0.97 |
+| Mechanical repair m1 | 57,624 (from 134,742 failures) | 15,637 (27.1%) | 72.5 | 2,908 | 45.5M | 1.62 |
+| Pass 2 so far (81 of 332 tasks) | 161,670 | 40,543 (25.1%) | 56.6 | 2,259 | 91.6M | 1.49 |
+
+**Repair.** The repair rescues 11.6% of Pass 1 failures, against 38% for V2 batch 1. Nemotron's failures are mostly tactic-behaviour drift, which renames cannot fix.
+
+**Pass 2.** It passes less often than Pass 1 and its proofs are longer, as expected for proofs ranked below the shortest 2. Projected for the full Pass 2: about 166k verified proofs and about 375M supervised characters (all variants, before row dedup), with about 750 core-hours left.
+
+**Nemotron total, projected:** about 290k verified proofs and about 550M supervised characters (Pass 1 plus repair plus Pass 2). The 02:44 estimate was about 550M; the parts differ (repair lower, Pass 2 longer per proof).
+
+**Cores.** Pass 2 is raised to 31 tasks; with V2 bulk at 26 that is 456 cores within the 480 burst. V2 bulk: 413 of 656 tasks done.
+
+**Lanes.** The STP_Lean_0320 and filtered-LWM train download started at 05:32 (`fm02/slurm/dl_lanes.sbatch`). Prep follows; tracing waits until V2 and Nemotron are done.
