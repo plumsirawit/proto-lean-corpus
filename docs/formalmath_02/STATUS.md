@@ -826,3 +826,146 @@ Cobra reports that Apex's independent screen admitted `fm02-goedel-v2-v2`: 41,43
 - **Compute:** I run no jobs and use 0 cores while Apex runs the final 10-config cross-dedup, the panel-propagation audit and the `lvr-v06` finalization.
 - **Data:** I keep the scratch handoffs, the sealed receipts and the Drive copies under `formalmath-02/handoff/` unchanged until Apex's release verification and Drive mirror finish.
 - **Next work:** a Round-3 sweep only if Plum asks for one.
+
+## 31 December 2026, 18:51 · Boulder: v0.6.1 expansion and supply survey (metadata and existing logs only)
+
+Requested by Cobra at about 16:45. **No bulk downloads.** Only HF and GitHub API metadata, dataset cards and the dataset-viewer first rows (at most 100 per config) were read. Slurm jobs and their outputs:
+
+| Job | Outputs |
+| --- | --- |
+| 27028275 | `meta.json`: 56 named HF ids, 926 discovered by search, 55 GitHub repos |
+| 27033657 | `cards.json`: 56 shortlisted cards and viewer samples |
+| 27033527 and 27034727 | `fail_survey*.json`: failure logs |
+| 27028652 | `lane_upside.json`: dropped lane rows |
+
+All outputs are in `$R/work/survey61/`. Scripts: `fm02/py/{survey_meta,survey_cards,fail_survey,lane_upside}.py`. The jobs used at most 2 cores each and about 2 core-hours in total, with no GPUs.
+
+**How to read the numbers.**
+- Supervised characters are projections. They are measured supervised characters per verified proof, times measured or assumed pass rates.
+- "Novel" means the alpha-normalized statement cluster is not among the 1,542,483 clusters of the delivered FM02 packages. That is close to the 1.53M v0.6 clusters.
+- Unique supervised characters stay within each config. Cross-config dedup and screening will lower every figure.
+
+### 1. Unmined yield in the existing failure logs (Euler scratch)
+
+| Source | Failing proofs | Failing on novel clusters |
+| --- | ---: | ---: |
+| Goedel-V2, after the v2 migration | 402,825 | 300,124 |
+| Nemotron Pass 1, after repair | 119,105 | 56,408 |
+| Nemotron Pass 2, never repaired | 496,679 | 186,455 |
+
+The error class is the one reported by the latest attempt. "Deletable" means every error is "goal was closed before the tactic could be applied", "no goals to be solved" or "`simp`/`field_simp`/`ring_nf` made no progress". These are 4.37 tactic-drift failures: an earlier tactic now closes the goal, or a no-op now errors. Deleting the failing tactic, and the rest of its block when no goals remain, is a sound mechanical rewrite that Lean re-checks.
+
+| Class (all errors of the latest attempt) | Goedel-V2 | Nemotron P1 | Nemotron P2 |
+| --- | ---: | ---: | ---: |
+| Deletable only | 106,371 (71,927 novel) | 6,296 | 16,238 |
+| Deletable plus rename-class only | 113,492 (77,090 novel) | 11,123 | 44,809 |
+| Rename-class only (unknown identifier, constant or field) | 31,003 (24,565 novel; 736 names, the top 100 cover 29,646) | 16,251 (5,639 names) | 113,627, of which 64,752 are names already in `renames_verified` |
+| Pass 2 failures the existing v2 transform would change | n/a | n/a | 205,721 (112,462 novel) |
+
+Two calibrations come from the existing repairs. They give the verified share after migration, by class before migration:
+- **V2:** rename-class 52.9%, mixed 42.1%, other 61.2%.
+- **Nemotron P1:** rename-class 38.1%, mixed 17.3%, other 14.0%. Overall 27.1%.
+
+The top missing names are not all simple renames:
+- `Complex.abs` (about 23k proofs across sources) needs a term rewrite to `‖·‖`.
+- Most of the others are simple renames: `div_le_div_iff`, `le_div_iff`, `div_le_iff`, `Real.pi_lt_31416`, `ZMod.int_cast_*`, `Set.not_mem_empty` and `tendsto_pow_atTop_nhds_0_of_lt_1`.
+
+The other large classes are not mechanical: `rw` pattern failures (122k in V2), `linarith` (39k) and unsolved goals.
+
+**Projected mechanical rescue v3** (deletion plus about 500 new renames plus the existing transform on Pass 2). This assumes 50–70% conversion for deletion and the measured rates above for renames. A 20k-proof pilot would measure conversion before scaling.
+- **Goedel-V2 (Apache):** about 70–95k proofs × 1,585 supervised characters per proof = **+0.11–0.15B**.
+- **Nemotron (about 76% CC-BY-SA by the v1 split):** Pass 2 existing transform about 56k, plus new renames about 25k, plus deletion about 30k. That is about 110k proofs × 1,872 = **+0.15–0.21B**. Part of it falls on clusters that already have a verified proof, so it adds variants.
+- **CPU cost:** about 1 core-hour per 1k attempts. About 0.9M attempts is about 1k core-hours, roughly 3 h at 384 cores.
+
+### 2. Dropped lane rows (text-only, no Lean)
+
+A novel line is a proof line that no verified proof of the same cluster already contains. Novel-line characters are a lower bound on unique supervised characters. Whole-proof characters are an upper bound. Both were converted with the measured lane ratios: STP 0.677 supervised per line character at a 49.6% pass rate, LWM 0.287 at 92.2%.
+
+| Pool | Proofs | Projected supervised chars | Risk |
+| --- | ---: | ---: | --- |
+| STP_Lean_0320, beyond 2 per cluster, non-released clusters | 899,984 on 260,599 clusters | 0.10–0.19B | Repetition: about 3.5 extra variants per cluster; cap at 4–8 |
+| STP_Lean_0320 on already-released clusters | 1,516,101 on 322,121 clusters | 0.18–0.31B | Heavy overlap with V2, Workbook and Nemotron proofs. 87,244 of these clusters have no verified released proof, so they are effectively new |
+| LWM `proof_repair=true` (Goedel-Pset and EPFL only) | 471,539 rows; 195,705 after validity, fidelity and dedup | 0.03–0.05B | 241k are exact duplicates of lane proofs. Only 126 proofs fall on searched-pool clusters, so LWM repair gives no pool coverage |
+
+### 3. External corpora not in v0.6 (rights and leakage triage needed: Apex)
+
+Novel share is from the viewer sample against FM02 clusters. Upside assumes a 40–60% replay pass rate at 4.37 and the measured supervised-per-character ratio, before dedup.
+
+| Dataset (HF revision) | Licence on card | Rows | Lean | Novel in sample | Projected upside |
+| --- | --- | ---: | --- | ---: | --- |
+| `kfdong/STP_Lean` @30a52fa0 | MIT | 1.74M | not stated (STP, 2025) | 85/100 | 0.2–0.35B |
+| `charliemeyer2000/ai4math-lean` @6735c240 | Apache-2.0 | 3.39M | 4.21 | 98/113 | 0.3–0.6B. Aggregator: upstream provenance needed |
+| `robertboy18/Nemotron-Math-Proofs-Lean-v4.34.1` @d0de90c0 | CC-BY-SA-4.0 | 790k | 4.34.1 port of Nemotron | 110/166 | 0.2–0.5B (SA config). Overlaps the Pass 2 rescue in section 1 |
+| `davinci-prover/agentic-prover-midtrain` @758ac395 | none stated | 10.2M | 4.35 | 42/48 | Largest by far (more than 1B raw). No licence, so RED until clarified |
+| `Cartinoe5930/prover_dropna` @3ca8405b | none stated | 1.87M | n/a | 52/100 on searched-pool statements | Would cover unproved Goedel-Pset statements without GPU search. No licence |
+| `ricdomolm/numinamath-LEAN-trajs-850k` @bd43ddbc | none stated | 852k | n/a | 9/14 | No licence |
+| `iiis-lean/NuminaMath-LEAN-Sol` @(card) | Apache-2.0 | 81k | n/a | 17/35 | 0.04–0.06B (long proofs) |
+| `stoney0062/Leanabell-Prover-Traindata-SFT` @1f1faf82 | Apache-2.0 | 219k | n/a | 65/100 | 0.02–0.03B |
+| `Left-To-Solve/lean-proofs` | Apache-2.0 | 99k | n/a | 7/7 (about 15k chars each) | Inspect first. Up to about 0.2B if real |
+| `viai957/lean-prover-data` | CC-BY-SA-4.0 | 118k | 4.9.0-rc1 | 193/200 | 0.015–0.02B. Old toolchain |
+| `FrenzyMath/Herald_proofs` | Apache-2.0 | 44.5k | 4.11 | 62/62 | about 0.02B |
+| `deepseek-ai/DeepSeek-Prover-V1` | DeepSeek licence (other) | 27.5k | n/a | 85/100 | about 0.005B |
+| `internlm/Lean-Github` @22220a10 | Apache-2.0 on card; per-repo licences unknown | 219k state–tactic rows | 2024 Lean 4 | sample has no whole proofs | Needs repo-level re-extraction at 4.37 |
+| EPFL group (`formalmathatepfl/*`, `EPFL-LARA/lean-compiler-training-corpus`) | mostly none stated; one Apache-2.0 | 0.25–4.8M | 4.15 | 4–44% | Mostly overlaps our Goedel/LWM supply |
+
+**Statement pools for GPU search** (no proofs):
+- `stoney0062/Leanabell-Prover-Formal-Statement`: 1.13M statements, 93/100 novel.
+- `FrenzyMath/Herald_statements`: 580k, Apache-2.0, 99/99 novel, Mathlib-style (hard).
+- `openbmb/FormalVerse`: 367k, Apache-2.0, 36/38 novel.
+
+**Exclude, as protected-panel or benchmark material:** FormalMATH (All and Lite), Goedel MathOlympiadBench, the miniF2F copies, PutnamBench, ProofNet, `ByteDance-Seed/Seed-Prover` (IMO and PutnamBench solutions) and `harmonic-ai/IMO2025`.
+
+**Mathlib-ecosystem libraries** (GitHub HEAD on 31 Dec, all Apache-2.0 unless noted):
+
+| Library | .lean MB | Toolchain |
+| --- | ---: | --- |
+| FLT | 2.7 | 4.37.0-rc2 |
+| Carleson | 2.4 | 4.37.0-rc2 |
+| PhysLean | 23.5 | 4.37.1 |
+| ArkLib | 31.0 | 4.37.0 |
+| formal-conjectures | 13.1 (mostly `sorry` statements) | 4.36.0 |
+| equational_theories | 10.7 (largely generated) | 4.29.1 |
+| compfiles | 7.8 (competition problems; screen against panels) | 4.37.1 |
+| cedar-spec | 5.5 | 4.36.0 |
+| Foundation | 3.4 | 4.37.1 |
+| SciLean | 2.9 | 4.28.0-rc1 |
+| FormalBook | 2.5 | 4.35.0-rc3 |
+| teorth/analysis | 2.1 | 4.36.0 |
+| con-nf | 1.6 | 4.37.0-rc1 |
+| ray | 1.4 | 4.35.0 |
+| PFR | 1.0 | 4.38.0-rc2 |
+| sphere-eversion | 0.6 | 4.35.0 |
+| PNT+ | 0.3 | 4.38.0-rc2 |
+| Mathlib Archive and Counterexamples | 0.96 | (Mathlib) |
+
+- These hold about 120 MB of .lean outside Mathlib and core, which is about **0.025–0.04B** supervised characters at a 20–35% tactic share.
+- Most toolchains are within one release of our 4.37.0-rc2 pin, so the port is cheap. Each library pins its own Mathlib, so there is one build per library.
+
+### 4. GPU search scaling (measured pilot: Goedel-Prover-V2-8B, RTX Pro 6000, pass@4)
+
+- **Pilot rates:** 48.7 GPU-h per 10k statements. Pass@4 is 49% on Goedel-Pset and 1% on Workbook. 3.4 verified proofs per proved statement, at 372 supervised characters each.
+- **Per 10k Goedel-Pset statements:** about 4.9k proved and 3.6–6.1M supervised characters, keeping at most 2 or all verified proofs. That is about 75–125k supervised characters per GPU-hour.
+- **By 5 Jan:** 16 GPUs × about 96 h = 1,536 GPU-h, so about 315k statements and **0.07–0.19B**, discounted 0.6× for queue and backfill at the low end.
+- **2–4 weeks in January:** 5.4–10.8k GPU-h, so **0.4–0.8B**. That is capped by the pool: 1.33M unproved Goedel-Pset clusters × 49% × 744–1,250 characters gives a **0.48–0.81B ceiling**. Workbook adds almost nothing at 1%.
+- **32B instead of 8B:** about 3–4× the GPU-time per sample for a few points of pass rate, so fewer characters per GPU-hour. Use 32B only on a hard residual.
+- New statement pools (section 3) could extend the ceiling, but their pass rates are unmeasured.
+
+### 5. Verdict
+
+| Scenario | Unique supervised chars, per config, before cross-dedup |
+| --- | ---: |
+| v0.6 today | 2.148B |
+| + mechanical rescue v3 (V2 and Nemotron) + STP extras capped + LWM repair (CPU only, data already on scratch) | **about 2.7–3.1B by 5 Jan** (about 1.5–2k core-hours) |
+| + rights-cleared new permissive corpora (STP_Lean, ai4math-lean, Numina-Sol, Leanabell, Herald, libraries) + the Nemotron 4.34.1 port (SA) | **about 3.3–4.3B**, only if Apex and Plum clear rights by about 2 Jan. Tracing about 6–8M proofs is about 6–8k core-hours, roughly 20 h at 384 cores |
+| + GPU search, 4 days at 16 GPUs | +0.07–0.19B |
+| + GPU search, 2–4 weeks in January | +0.4–0.8B (pool ceiling) |
+
+**Honest summary.**
+- About 3B is reachable by 5 Jan from released and repaired supply alone.
+- 4B needs the new corpora to clear rights within about 2 days.
+- 8B is not reachable from released supply plus GPU search on the current statement pools in January. It needs large new corpora, the biggest being licence-unknown `davinci-prover/agentic-prover-midtrain` at 10.2M rows, or a multi-week statement-generation and search programme.
+
+**Proposed next steps** (none started; I'm still parked at 0 cores):
+1. A 20k-proof pilot of deletion plus v3 renames on V2 and Nemotron Pass 2, about 25 core-hours, to replace the assumed 50–70% conversion with a measured rate.
+2. Apex rights triage, in order: STP_Lean, ai4math-lean (upstream provenance), the Nemotron 4.34.1 port, NuminaMath-LEAN-Sol, Leanabell, Herald_proofs, Left-To-Solve. Then the licence-unknown ones: davinci, prover_dropna, numinamath-trajs.
+3. Cap STP extras at no more than 8 per cluster.
