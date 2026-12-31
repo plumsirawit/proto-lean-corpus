@@ -531,3 +531,41 @@ Unique best-per-statement would rise from about 1.1–1.4B to about 1.5–1.8B. 
 The manifest documents them under `statements_extra`. Nemotron's `parents.jsonl` already carries `fs_sha256`; for example, statements with 3 local definitions have one. The column applies to `nemotron_cc_by`, `nemotron_cc_by_sa` and the STP and LWM packages. Packages 1 and 2 (Workbook, Numina) have no prompt-local definitions, so they are unchanged.
 
 All raw data stays on `/cluster/scratch/spongnakintr/`; nothing is written to `/cluster/project/math`.
+
+## 31 December 2026, 05:10 · Boulder: searched-lane pilot measured (addendum to the 02:44 feasibility report)
+
+**Setup.** Goedel-Prover-V2-8B (`dfd02e62`, Apache-2.0) on 1 RTX Pro 6000 (96 GB) with vLLM 0.36 and `TRITON_ATTN`.
+- 200 pool statements: 100 Workbook-origin and 100 Goedel-Pset-only.
+- K=4, temperature 1.0, top-p 0.95, 12,288 tokens.
+- Verified with the same 4.37 trace as the released sources (`proof_origin=searched`).
+- Code: `fm02/py/gen_pilot.py` and `gen_eval.py`.
+
+| | Value |
+| --- | ---: |
+| Samples / well-formed candidates | 800 / 648 (no block 47, `sorry` or `native_decide` 95, statement changed 10) |
+| Candidates verified on 4.37 | 168 (25.9%) |
+| **pass@4, statements** | **50 / 200 (25%)** |
+| pass@4, Workbook-origin | 1 / 100 (1%) |
+| pass@4, Goedel-Pset-only | 49 / 100 (49%) |
+| Verified proofs per proved statement | 3.4 |
+| Supervised chars per verified proof | 372 |
+| Text-level vacuity flags on proved statements | 0 |
+| Generated tokens per sample | 6,404 |
+| Throughput | 1,514 output tok/s (50-statement batches) |
+| **GPU-hours per 10k statements (RTX Pro 6000)** | **48.7** (including model load) |
+| Lean core-hours per 10k statements | 40 |
+| Stalls | 16 |
+
+**Estimates now measured.** The 02:44 Pro 6000 estimate of 40–80 GPU-hours is confirmed at 48.7. RTX 4090 and RTX 3090 stay scaled estimates at 1/3 to 1/4 of the Pro 6000 rate per GPU: about 120–200 and 150–250 GPU-hours.
+
+**Pass rate.** My 5–15% prior was too low for Goedel-Pset statements (49%) and too high for unproved Workbook statements (1%). The Goedel-Pset statements proved here are mostly short, at 372 supervised characters per proof, and are autoformalized. They need the full vacuity screen; the text flags caught none.
+
+**Yield.** Goedel-Pset-only pool, per 10k statements: about 4.9k proved and about 1.8M supervised characters on the best proof per statement.
+
+| Scenario | GPU-hours | Statements | Proved | Best-per-statement chars | All-variant chars |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 8 Pro 6000 GPUs for 72 h | 576 | about 118k | about 58k | about 22M | about 70M |
+| 16 GPUs for 72 h | 1,152 | about 237k | about 116k | about 43M | about 145M |
+| The whole pool (1.33M) | about 6,500 | 1.33M | about 650k | about 240M | |
+
+**Recommendation and Cobra's ruling unchanged:** the searched lane stays at pilot scale through 5 Jan. Its best-case yield is under 10% of the released supply, and released proofs from LWM already cover 39% of pool statements. After 5 Jan, a Goedel-Pset-only search would be the cheapest source of new clusters, at about 37k best-per-statement characters per GPU-hour.
