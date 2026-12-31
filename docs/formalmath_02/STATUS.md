@@ -969,3 +969,41 @@ Novel share is from the viewer sample against FM02 clusters. Upside assumes a 40
 1. A 20k-proof pilot of deletion plus v3 renames on V2 and Nemotron Pass 2, about 25 core-hours, to replace the assumed 50–70% conversion with a measured rate.
 2. Apex rights triage, in order: STP_Lean, ai4math-lean (upstream provenance), the Nemotron 4.34.1 port, NuminaMath-LEAN-Sol, Leanabell, Herald_proofs, Left-To-Solve. Then the licence-unknown ones: davinci, prover_dropna, numinamath-trajs.
 3. Cap STP extras at no more than 8 per cluster.
+
+## 31 December 2026, 20:38 · Boulder: mechanical rescue v3 pilot measured (20k proofs); full run started
+
+Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k never-repaired Nemotron Pass 2 proofs, in fixed strata chosen by hash. The 3k random stratum in each source is unbiased.
+
+**Rewrite rules.** There is no proof search and no new proof text. Code: `fm02/py/pilot_v3.py` at commit `c7dd85e`.
+- **Round 0:** the existing v2 transform plus whole-identifier renames from the verified table (v1, plus 40 new v3 renames checked in Lean 4.37, 115 in total).
+- **Rounds 1–2:** errors driven by tracer positions, applied only after the statement's `:=`:
+  - delete a tactic after "no goals" or "goal was closed";
+  - delete a "made no progress" tactic;
+  - drop an `at` location after "Goal was closed before the tactic could be applied at X", where an earlier location had already closed the goal. In 4.37 this is the main drift, from `norm_num … at h₁ h₂ ⊢`.
+- Lean re-checks every rewritten file in full: statement, proof and axioms.
+
+| Stratum | n | Verified | Conversion | Supervised chars per rescued proof |
+| --- | ---: | ---: | ---: | ---: |
+| V2 random | 3,000 | 647 | **21.6%** | 1,584 |
+| V2 deletable only | 4,000 | 2,660 | 66.5% | 1,547 |
+| V2 deletable plus rename | 1,000 | 351 | 35.1% | 1,358 |
+| V2 rename only | 2,000 | 904 | 45.2% | 1,466 |
+| Nemotron P2 random | 3,000 | 302 | **10.1%** | 4,105 |
+| Nemotron P2 deletable only | 1,500 | 653 | 43.5% | 3,643 |
+| Nemotron P2 deletable plus rename | 1,500 | 361 | 24.1% | 4,145 |
+| Nemotron P2 rename only | 3,000 | 742 | 24.7% | 4,127 |
+| Nemotron P2 other, text changed | 1,000 | 85 | 8.5% | 6,957 |
+| **Total** | 20,000 | **6,705** | 33.5% | |
+
+**Fidelity.**
+- 333 rescued proofs had a statement changed, by renames or the binder rule. Every one equals transform(own original statement).
+- 0 deletions touched a statement. 5 candidate deletions were refused because the error sat inside the statement.
+- 0 vacuity-flag regressions.
+
+**Projection from the random strata.** Before per-cluster capping and cross-config dedup:
+- **V2:** 21.6% ± 0.8% × 402,825 failing, about 87k proofs, about **0.14B** supervised characters (Apache). 74.5% of the failing V2 proofs sit on clusters with no verified v0.6 proof.
+- **Nemotron P2:** 10.1% ± 0.6% × 496,679, about 50k proofs, about **0.21B** (CC-BY and CC-BY-SA, kept apart). Only 37.5% are on such novel clusters.
+
+**Cost.** The pilot used 43.9 core-hours (rounds 0, 1 and 2: 28.4, 12.0 and 3.5). That is above my 25 core-hour estimate, because round 0 re-traces every sampled proof to get error positions.
+
+**Full run.** It re-traces only proofs whose text round 0 changes, or that report a dead-tactic error. I estimate about 0.4–0.5M proofs, about 0.9k core-hours, and at most 320 cores at a time. Packaging follows the `fm02-goedel-v2-v2` statement-lineage format with pinned receipts, and the Nemotron CC-BY and CC-BY-SA configs stay separate.
