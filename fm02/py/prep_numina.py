@@ -3,6 +3,18 @@ Items: human `formal_ground_truth` with ground_truth_type == 'complete', and rel
 (non-empty). Both are re-verified on 4.37; nothing is written by us. Parent = problem uuid."""
 import sys, os, json, re, collections
 import pyarrow.parquet as pq
+
+HB = re.compile(r'set_option\s+maxHeartbeats\s+(\d+)')
+
+
+def cap(code):
+    n = [0]
+    def f(m):
+        v = int(m.group(1))
+        if v == 0 or v > 400000:
+            n[0] += 1; return 'set_option maxHeartbeats 400000'
+        return m.group(0)
+    return HB.sub(f, code), n[0] > 0
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from normalize import statement_of, norm_statement, digitmask, h
 
@@ -42,6 +54,7 @@ for r in T:
         qs = statement_of(code, name) if name in mm else None
         match = qs is not None and re.sub(r'\s+', ' ', qs).strip() == re.sub(r'\s+', ' ', s).strip()
         C[f'statement_match_{kind}_{match}'] += 1
+        code, capped = cap(code); C['heartbeats_capped'] += capped
         items.append(dict(id=f'numina-{kind}:{len(items)}', source=f'numina-lean-{kind}', source_revision=REV,
                           source_licence='Apache-2.0', theorem=thm, code=code, parent_id=pid,
                           family_id=parents[pid]['family_id'], family_method='digitmask_normalized_statement',

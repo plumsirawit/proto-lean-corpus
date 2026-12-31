@@ -100,6 +100,7 @@ def map_row(line, C, parents, fo):
 
 def do_reduce(OUT, nt):
     C = collections.Counter(); parents = {}; best = collections.defaultdict(list); seen = collections.defaultdict(set)
+    f2 = open(f'{OUT}/pass2_candidates.jsonl', 'w')     # Pass 2 (remaining variants) without re-reading 29.5 GB
     for t in range(nt):
         for k, v in json.load(open(f'{OUT}/map-{t:04d}.stats.json')).items():
             C[k] += v
@@ -118,17 +119,20 @@ def do_reduce(OUT, nt):
             L = best[g]; L.append((code, r['uid']))
             L.sort(key=lambda c: ('native_decide' in c[0], len(c[0]), c[1]))
             if len(L) > 2:
-                L.pop(); C['dropped_over_2'] += 1
+                code2, uid2 = L.pop(); C['dropped_over_2'] += 1     # definitively outside the best 2: keep for Pass 2
+                f2.write(json.dumps(dict(g=g, uid=uid2, code=code2), ensure_ascii=False) + '\n')
+    f2.close()
     n = 0
+    PDEF = re.compile(r'(?m)^\s*(?:noncomputable\s+)?(?:def|abbrev)\b[^\n]*?:=\s*(True|False)\s*$')
     with open(f'{OUT}/items.jsonl', 'w') as fo:
         for g, L in best.items():
             for j, (code, uid) in enumerate(L):
                 P = parents[uid]
                 fo.write(json.dumps(dict(id=f'nemotron:{n}', source='nemotron-math-proofs-v1', source_revision=REV,
-                                         source_licence=P['licence'] or 'CC-BY-SA-4.0', theorem=P['theorem'], code=code,
+                                         source_licence=(P['licence'] or 'cc-by-sa-4.0').lower(), theorem=P['theorem'], code=code,
                                          parent_id=P['parent_id'], family_id=P['family_id'], family_method='digitmask_normalized_statement',
                                          norm_statement_sha256=P['norm_sha256'], statement_match=True, subject=P['source'],
-                                         selection_rank=j, placeholder_def=P['placeholder_def'], n_local_defs=P['n_local_defs']),
+                                         selection_rank=j, placeholder_def=bool(P['placeholder_def'] or PDEF.search(code)), n_local_defs=P['n_local_defs']),
                                     ensure_ascii=False) + '\n')
                 n += 1
     C['items'] = n; C['statements_with_proof'] = len(best); C['parents'] = len(parents)
