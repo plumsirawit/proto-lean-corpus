@@ -189,6 +189,39 @@ def sample(OUT, RENP):
                 C[src + '_' + stratum] = k
     json.dump(dict(C), open(OUT + '/sample_stats.json', 'w'), indent=1); print(json.dumps(C, indent=1))
 
+def full(OUT, RENP):
+    """Full v3 rescue r0: every still-failing proof whose text the r0 transform changes, or whose latest attempt reports a
+    dead-tactic error (deletion needs the r0 error positions). Proofs with neither would replay unchanged and are skipped."""
+    REN = json.load(open(RENP)); os.makedirs(OUT + '/r0', exist_ok=True)
+    G = W + '/goedel-v2'; N = W + '/nemotron'; C = collections.Counter()
+    srcs = {'goedel_v2': (G + '/items.jsonl', G + '/trace-v3', [(G + '/items_m1_b1.jsonl', G + '/trace-v3-m1-b1'), (G + '/items_m1_b2.jsonl', G + '/trace-v3-m1-b2')]),
+            'nemotron_p2': (N + '/items_p2.jsonl', N + '/trace-p2', [])}
+    with open(OUT + '/r0/items.jsonl', 'w') as fo, open(OUT + '/sample.jsonl', 'w') as fs:
+        for src, (items, tdir, mig) in srcs.items():
+            T0 = trace([tdir]); MT = {}; MI = {}
+            for mi, md in mig:
+                MT.update(trace([md]))
+                for l in open(mi):
+                    it = json.loads(l); MI[it['id'].split('~')[0]] = it
+            for l in open(items):
+                i = l.find('"id": "'); oid = l[i + 7:l.find('"', i + 7)]
+                r0 = T0.get(oid)
+                if r0 is None or r0.get('ok'): continue
+                mit = MI.get(oid); rm = MT.get(mit['id']) if mit else None
+                if rm and rm.get('ok'): continue
+                C[src + '_failing'] += 1
+                S = classes(rm if rm is not None else r0); orig = json.loads(l); base = mit if mit else orig
+                new, big, used = transform(base['code'], REN)
+                if new == base['code'] and 'deletable' not in S: C[src + '_skip_unchanged_no_deletable'] += 1; continue
+                C[src + '_selected'] += 1; C[src + '_selected_changed'] += new != base['code']
+                m = dict(base, id=oid + '~v3', code=new, migrated=True,
+                         migration_note='v3:r0' + (';bigop' if big else '') + ''.join(f';rename:{u}' for u in sorted(used)) + ';orig_sha256=' + hk(orig['code']))
+                fo.write(json.dumps(m, ensure_ascii=False) + '\n')
+                fs.write(json.dumps(dict(id=m['id'], src=src, stratum='full', classes=sorted(S), v2_migrated=bool(mit), r0_changed=new != base['code'],
+                                         orig_statement=statement_of(orig['code'], orig['theorem']) or '', theorem=orig['theorem']), ensure_ascii=False) + '\n')
+            del T0, MT, MI
+    json.dump(dict(C), open(OUT + '/sample_stats.json', 'w'), indent=1); print(json.dumps(C, indent=1))
+
 def rnd(OUT, K):
     prev = f'{OUT}/r{K - 1}'; T = trace([prev + '/trace']); os.makedirs(f'{OUT}/r{K}', exist_ok=True); C = collections.Counter()
     with open(f'{OUT}/r{K}/items.jsonl', 'w') as fo:
@@ -255,5 +288,6 @@ def report(OUT, KMAX, RENP):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'sample': sample(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == 'full': full(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == 'round': rnd(sys.argv[2], int(sys.argv[3]))
     else: report(sys.argv[2], int(sys.argv[3]), sys.argv[4])
