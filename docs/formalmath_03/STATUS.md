@@ -366,3 +366,13 @@ All approved Round-2 filters (`mathlib`/APRIL/V2/Numina exclusions, `proof_repai
 
 ### Next
 - Forward `fm02-stp-v1` and `fm02-lwm-v1` exact digests to Apex as soon as Boulder posts them; deliver this Joint Feasibility Report to Dante at 12:00 CET; batch-push local `lvr-formalmath-03` commits once Plum returns.
+
+## 31 December 2026, 16:30 · v0.6 `freeze-01` Complete (`2.147B` Cross-Config Unique Chars) & Chapter Close Published
+
+- **All 10 v0.6 configs admitted & cross-config verified in `/cluster/scratch/spongnakintr/lvr-v06/` (`freeze-01`, Slurm `27014098`, 151/151 payloads verified, `6.39 GB` / `152` files):**
+  - `goedel_v2` (`fm02-goedel-v2-v2` statement-lineage fix recovered `+16.41M` rows over `v1`): `41,435,404` Apache-2.0 rows, `902,918` proofs, `600,089` clusters, `1,398,861,594` within-config unique chars.
+  - `stp_lean`: `3,686,229` rows / `206,419` clusters / `104,979,754` unique chars; `lwm_filtered`: `3,685,102` rows / `583,380` clusters / `91,113,357` unique chars; `nemotron_cc_by`: `3,179,708` rows / `124,587,324` unique chars; `nemotron_cc_by_sa` (strictly separate): `10,875,206` rows / `378,370,360` unique chars (2 incomplete decl-body variants / 87 rows held).
+  - **Exact cross-config unions:** **9 permissive configs** = **`1,769,146,977` unique supervised chars** (`1,080,517,181` shortest/statement, `1,457,100` clusters); **all 10 configs** = **`2,147,143,359` unique supervised chars** (`1,210,434,317` shortest/statement, `1,533,790` clusters). **Zero admitted rows** across all 9 lineage-bearing configs on the union of `2,837` protected-panel-held clusters.
+  - **Exact top-level digests:** `SHA256SUMS` `3a17682f…` · `manifest.json` `90b96ee7…` · `README.md` `9b5441bc…`.
+- **Compute & storage:** `0 / 512` FormalMath CPUs and `0 / 16` GPUs active; `/cluster/project/math` fresh `lquota` = `2.64 / 3.00 TB` (`+6.21 GB` for 5 bulk configs stays well below `2.85 TB`).
+- **Chapter-close handoff:** Published full 28–31 Dec handoff note for Dante and the incoming January director at `docs/formalmath_03/CHAPTER_CLOSE_2026-12-31.md`. Awaiting Plum's exact-digest sign-off for Drive mirror, optional PROJECT backup, and HF upload.
