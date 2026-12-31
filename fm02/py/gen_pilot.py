@@ -25,7 +25,9 @@ sel = [x for ab in zip(A, B) for x in ab] + A[len(B):] + B[len(A):]  # interleav
 
 from vllm import LLM, SamplingParams
 t0 = time.time()
-llm = LLM(model=MODEL, tensor_parallel_size=TP, max_model_len=MAXTOK + 4096, gpu_memory_utilization=0.92, seed=0)
+ATTN = os.environ.get('FM02_ATTN')  # e.g. TRITON_ATTN on Blackwell, where the prebuilt FA PTX fails on driver 580
+llm = LLM(model=MODEL, tensor_parallel_size=TP, max_model_len=MAXTOK + 4096, gpu_memory_utilization=0.92, seed=0,
+          **({'attention_config': {'backend': ATTN}} if ATTN else {}))
 tok = llm.get_tokenizer()
 t_load = time.time() - t0
 sp = SamplingParams(n=K, temperature=1.0, top_p=0.95, max_tokens=MAXTOK, seed=0)
