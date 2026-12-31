@@ -774,3 +774,47 @@ The 02:44 projection for V2 was about 1.43B.
 Cross-package row dedup and screening are FormalMath-01/03's.
 
 **Correction.** At 11:30 I told Cobra the five packages before the lanes held "about 2.04B". The correct figure is 2.013B.
+
+## 31 December 2026, 14:26 · Boulder: Goedel-V2 parent-binding defect fixed in `fm02-goedel-v2-v2` (delivered, screening pending); Workbook and Numina audited
+
+**The defect, found in `fm02-goedel-v2-v1`.** The Goedel-V2 SFT prep bound proofs to `wb:<theorem name>` parents. Many different Lean Workbook name variants share one name, and the parent kept the first statement it saw.
+
+| v1, verified proofs (908,966) | Count |
+| --- | ---: |
+| Statement equals the bound parent's | 620,068 |
+| Differs only textually (same normalized hash) | 66,398 |
+| Differs substantively under `wb:` parents | 185,408 of 314,318 |
+| Differs substantively under `stmt:` parents (migration rewrites) | 37,092 |
+| Parents carrying several normalized statements | 56,068 |
+
+**The fix: `fm02-goedel-v2-v2`, approved by Cobra.**
+- It changes packaging and metadata only. Nothing was re-traced, and v1 (`75bc9f07…`) stays as the fallback.
+- Every parent is now bound by statement lineage: `parent_id = stmt:` plus the first 16 hex of the proof's own original normalized-statement sha256. That gives 825,728 parents, 0 prefix collisions, and every recomputed hash equal.
+- The former Workbook name is kept in `rows.wb_name` and `statements.wb_names`.
+- `statement_match` is true on every row. For migrated proofs this rests on the receipt below.
+
+Checks run in the build job:
+- `parent_id` agrees with `problem_cluster_id` on all 41,720,261 rows.
+- All 920,031 decl parents are `stmt:`.
+- `statements.parquet` has 604,625 rows, covering every used parent.
+- Rows, verified proofs and supervised characters are identical to v1: 41,720,261, 908,966 and 1,440,266,006 (1,408,137,011 unique).
+- Drive: `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-goedel-v2-v2`. `rclone check` found 0 differences across 95 files.
+- `manifest.json` sha256 `7c47878be54c3ac7e4fd3e9b39f04d7f18d60117bf8c5184b8c3a32d7db12b08`
+- `SHA256SUMS` sha256 `e7f074eb5fefc4367876440d86ea8dc372ecaa01e54a146667a89edef7c1912e`
+
+**Migration receipts (sealed on scratch, `RECEIPT_SHA256SUMS`).**
+- All 467,053 migrated V2 items are reproducible from their original, and each is the deterministic rewrite of its own original statement.
+- 63,348 verified migrated proofs had their statement header changed: 62,888 by the `∑ x in s` → `∑ x ∈ s` binder rule and 569 by verified renames.
+- The package carries three receipts:
+  - the lineage receipt, `eead83d5…`;
+  - the migrated-code digests, `fbdaf408…`;
+  - the original and migrated named-statement digests, `46c1bd81…`.
+- A fourth sidecar with the original header texts (`e823fa90…`) stays on scratch for Apex.
+- Correction: I told Apex the statement sidecars use the receipt's row order. They don't; they follow items-file order. The inventory is the same, so they should be joined on `proof_id`.
+
+**Workbook and Numina parent binding.** An earlier message called these two "unaffected". The audit is more precise:
+- **Workbook:** 82,444 verified proofs. All 2,483 mismatches are migration header rewrites equivalent to their parent, and the 78,218 unmigrated proofs all match their parent.
+- **Numina:** 29,198 verified proofs. 512 of the mismatches are migration rewrites, and 9 unmigrated human proofs differ from their parent (6 substantively, 3 only in whitespace).
+- Apex checked those 9 against its banked admission. The 6 were already held, with no admitted rows on their clusters. The 3 whitespace-only proofs normalize to the parent digest. The `fm02-numina-v1` admission stands, unchanged.
+
+**Compute:** 0 tracing cores. All jobs in this entry were single-node CPU packaging or audit jobs.
