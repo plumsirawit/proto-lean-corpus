@@ -23,9 +23,9 @@ def transform(code):
     n2 = re.sub(ID, sub, n)
     return n2, big, used
 
-CL = [('unknown_id', re.compile(r"[Uu]nknown (?:identifier|constant) '([^']+)'")),
-      ('invalid_field', re.compile(r"[Ii]nvalid field '([^']+)'")),
-      ('unknown_namespace', re.compile(r"[Uu]nknown namespace '([^']+)'")),
+CL = [('unknown_id', re.compile(r"[Uu]nknown (?:identifier|constant) [`']([^`']+)[`']")),
+      ('invalid_field', re.compile(r"[Ii]nvalid field [`']([^`']+)[`']")),
+      ('unknown_namespace', re.compile(r"[Uu]nknown namespace [`']([^`']+)[`']")),
       ('unknown_tactic', re.compile(r"unknown tactic")),
       ('syntax', re.compile(r"unexpected token|expected '|unexpected identifier|expected term")),
       ('timeout', re.compile(r"[Tt]imeout|heartbeats")),
@@ -90,6 +90,7 @@ def survey(name, items, tdir, mig, sup_per_proof, transform_failures=False):
     C = collections.Counter(); names = collections.Counter(); names_in_table = collections.Counter()
     calib = collections.Counter(); cls_ct = collections.Counter(); single = collections.Counter()
     rename_only_names = collections.Counter(); per_proof_names = []
+    other = collections.Counter()
     fail_keys_cov = collections.Counter(); trans = collections.Counter(); code_len_fail = 0; code_len_ok = 0
     for l in open(items):
         i = l.find('"id": "'); oid = l[i + 7:l.find('"', i + 7)]
@@ -110,6 +111,8 @@ def survey(name, items, tdir, mig, sup_per_proof, transform_failures=False):
         S = set(cls)
         for c in S: cls_ct[c] += 1
         single[cls[0] if cls else 'none'] += 1
+        for c, e in zip(cls, last.get("errors") or []):
+            if c == "other": other[re.sub(r"[0-9]+", "N", e.split("\n")[0])[:70]] += 1; break
         k = norm_key(l)
         cov = 'cluster_has_verified' if k in VC else 'cluster_novel'
         fail_keys_cov[cov] += 1
@@ -135,7 +138,7 @@ def survey(name, items, tdir, mig, sup_per_proof, transform_failures=False):
     for N in (25, 50, 100, 200, 500, 1000, 2000):
         top = set(ranked[:N]); curve[N] = sum(1 for u in per_proof_names if u and u <= top)
     rate = {k[:-2]: round(calib[k[:-2] + '_ok'] / calib[k], 4) for k in calib if k.endswith('_n') and calib[k]}
-    res = dict(counts=dict(C), latest_attempt_error_classes=dict(cls_ct.most_common()), first_error_class=dict(single.most_common(25)),
+    res = dict(counts=dict(C), latest_attempt_error_classes=dict(cls_ct.most_common()), first_error_class=dict(single.most_common(25)), other_top=other.most_common(30),
                failing_cluster_coverage=dict(fail_keys_cov), migration_calibration=dict(calib), migration_ok_rate_by_pre_class=rate,
                rename_only_top_names=rename_only_names.most_common(60), all_failing_top_unknown_names=names.most_common(40),
                rename_only_fixable_by_top_n_names=curve, distinct_unknown_names_rename_only=len(rename_only_names),
