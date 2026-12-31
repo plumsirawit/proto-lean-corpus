@@ -1007,3 +1007,29 @@ Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k n
 **Cost.** The pilot used 43.9 core-hours (rounds 0, 1 and 2: 28.4, 12.0 and 3.5). That is above my 25 core-hour estimate, because round 0 re-traces every sampled proof to get error positions.
 
 **Full run.** It re-traces only proofs whose text round 0 changes, or that report a dead-tactic error. I estimate about 0.4–0.5M proofs, about 0.9k core-hours, and at most 320 cores at a time. Packaging follows the `fm02-goedel-v2-v2` statement-lineage format with pinned receipts, and the Nemotron CC-BY and CC-BY-SA configs stay separate.
+
+## 31 December 2026, 23:11 · Boulder: Left-To-Solve bounded pilot measured (priority 3, awaiting go); rescue v3 r0 running at the 480-core burst
+
+**Burst.** Apex is parked, so Cobra cleared at most 480 cores. I raised rescue v3 round 0 (203 chunks, 404,521 proofs) from 40 to 50 tasks, which is 400 cores. FairShare is 0.974. I drop back to at most 384 cores when Apex starts screening.
+
+**Left-To-Solve `29d577d1`, direct proofs only.**
+- **Selection.**
+  - The catalogue is `open-problems@6a910b84`. Proofs with outcome known, open or warmup and a review other than misstated are keepable: 11,734 of the 38,009 direct proofs.
+  - Held: the step proofs and reductions; outcome pending or misstated; 1,981 proofs targeting formal-conjectures (that library is on Lean v4.33.1, so it needs a port); and 50 proofs with a malformed statement file or bad imports.
+  - Pool: **9,703** proofs, one per catalogue problem, so the cap of 2 per cluster changes nothing.
+- **Replay.**
+  - Each item is the catalogue statement file with its single `theorem main … := by sorry` rewritten as `axiom main`, followed by the proof.
+  - `type_of%` therefore resolves to the exact catalogue statement.
+  - The axiom audit rejects any proof that uses `main`.
+  - Rows come only from the proof region.
+- **Random sample of 2,000.**
+  - 52 proofs use `native_decide` and were dropped by rule.
+  - Round 0 verified 1,216 of 1,948.
+  - The mechanical round 1 added 306. It fixed CRLF import lines, renamed the `Nat.strong_induction_on` alternative `h` to `ind` only where the error names it, and raised the wall limit from 45 to 300 s.
+  - **Total: 1,522 of 1,948 (78.1%), 381,142 rows and 12.38M supervised characters**, for 30.6 core-hours.
+  - Remaining failures: 377 genuine elaboration errors and 38 stalls.
+- **Projection for the full pool.** About 7.4k proofs, about 60M supervised characters and about 120 core-hours.
+- **Rights.** Proofs and Lean statement files are Apache-2.0. Informal statements and catalogue prose are not copied. Each item binds its provenance fields and the sha256 of its statement and proof.
+- **Next.** The report went to Apex and Cobra. Scaling waits for their go.
+
+**STP_Lean.** The preparation job is still running.
