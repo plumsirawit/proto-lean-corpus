@@ -519,3 +519,15 @@ Unique best-per-statement would rise from about 1.1–1.4B to about 1.5–1.8B. 
 - Nemotron Pass 1, repair and Pass 2 are packaged together once Pass 2 finishes, as `nemotron_cc_by` and `nemotron_cc_by_sa`.
 
 (Sending to Cobra's thread was refused at 04:14 with a runtime-mode error, so this update goes here.)
+
+## 31 December 2026, 04:33 · Boulder: `fs_sha256` in statements.parquet (Apex intake requirement)
+
+`package.py` (commit `3581326`) now writes four more columns to `statements.parquet`:
+- `fs_sha256`: the hash of the whole whitespace-normalized formal statement (prompt-local definitions plus theorem). It is set for every Nemotron statement and is null for sources where it was never computed.
+- `n_local_defs`.
+- `placeholder_def`.
+- `vacuity_flags`.
+
+The manifest documents them under `statements_extra`. Nemotron's `parents.jsonl` already carries `fs_sha256`; for example, statements with 3 local definitions have one. The column applies to `nemotron_cc_by`, `nemotron_cc_by_sa` and the STP and LWM packages. Packages 1 and 2 (Workbook, Numina) have no prompt-local definitions, so they are unchanged.
+
+All raw data stays on `/cluster/scratch/spongnakintr/`; nothing is written to `/cluster/project/math`.
