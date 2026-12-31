@@ -10,6 +10,7 @@
 set -euo pipefail
 R=/cluster/scratch/spongnakintr/lvr-formalmath-02
 export HF_HOME=$R/hf-home HF_HUB_OFFLINE=1 VLLM_NO_USAGE_STATS=1 DO_NOT_TRACK=1 FM02_GPU=$GPU
+[ -n "${ATTN:-}" ] && export VLLM_ATTENTION_BACKEND=$ATTN
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 O=$R/work/search/gen-$GPU; mkdir -p $O
 $R/venv-gen/bin/python -I ~/lvr-formalmath-02/fm02/py/gen_pilot.py $R/models/Goedel-Prover-V2-8B dfd02e6271a58375dfbf3ece0175277cf6b6a89a \
