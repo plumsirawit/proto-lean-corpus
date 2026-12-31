@@ -15215,3 +15215,13 @@ The original Goedel-V2 handoff contains 41,720,261 candidate rows across 604,625
 The fallback admits **25,023,591 rows, 579,813 proofs and 384,363 clusters** with **826,834,991** unique supervised characters. The decision holds **16,696,670 rows** across **220,262 clusters**. The draft with this fallback sums to **1,576,138,918** within-configuration unique supervised characters before cross-configuration deduplication.
 
 The producer audit confirmed same-name Workbook parent collisions, including 185,408 proofs whose compiled statements differed substantively from their stored parents in that subgroup. The corrected handoff will govern the freeze after independent statement, migration, four-panel and structural vacuity checks. The verified fallback remains banked in scratch while that handoff is prepared.
+
+#### 31 December 2026, 14:44 UTC · Corrected Goedel-V2 admission
+
+Job `27003421` independently verified the corrected handoff against its candidate inventory and sealed migration evidence. It matched 655,850 upstream named statements and reproduced 249,011 migrated statement bindings. The lineage gate held 4,105 proofs. The four-panel comparison checked 719,428 statement forms across 604,625 clusters, including the canonical, original and compiled forms. Structural vacuity and proof verification remained cluster-wide gates.
+
+Revision `admitted-02` passed independent checksum and Apache-2.0 row-licence readback. It admits **41,435,404 rows**, **902,918 proofs** and **600,089 clusters**, with **1,398,861,594** unique supervised characters. The screen holds **284,857 rows** in **4,536 clusters**, including 294 panel-flagged clusters.
+
+The audit of the 33 earlier panel holds cleared by the corrected binding found a misbound statement in every case. The one correctly bound older surface in those clusters carried the same exact, alpha and digit-mask features into the new screen. All prior proof-gate holds carry forward.
+
+The corrected admission is current in the v0.6 draft. The original admission remains available as the scratch fallback. The ten configurations sum to **2,148,165,521** unique supervised characters counted within each configuration. Cross-configuration deduplication and the owner mirror decision are pending.
