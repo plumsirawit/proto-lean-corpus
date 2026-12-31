@@ -769,7 +769,7 @@ The 02:44 projection for V2 was about 1.43B.
 | Goedel-V2 | 1,440.3M |
 | STP | 112.4M |
 | LWM | 97.0M |
-| **Total** | **2.223B supervised (2.142B unique within each package); about 21.6B total chars** |
+| **Total** | **2.223B supervised (2.142B unique within each package); about 20.4B total chars** |
 
 Cross-package row dedup and screening are FormalMath-01/03's.
 
