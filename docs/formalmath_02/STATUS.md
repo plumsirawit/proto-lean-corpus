@@ -280,3 +280,151 @@ Pass 1 is running now inside the 192-core pre-gate cap. Nemotron rises to 12 tas
 - **3090 run cancelled.** The first "RTX 4090" pilot landed on RTX 3090 nodes, because the GPU type is stripped and the constraint is overridden. I cancelled it at 02:07, at 60 of 400 samples.
 - **4090 nodes:** the earliest start is about 20:40 today, so the report gives 4090 figures as estimates.
 - **RTX Pro 6000:** the job was resubmitted with a 2 h limit and 200 statements, K=4. The pilot now saves results after every 50 statements.
+
+## 31 December 2026, 02:55 · Boulder: feasibility report (director's 12:00 deadline)
+
+All figures are measured on the official release v4.37.0-rc2 with Mathlib `0c200c9b`, using ATOM v1.1 rows. The 45 s stall limit and `native_decide` prefilter apply throughout.
+- Supervised characters = `len(tactic) + 1` (EOS) over emitted rows.
+- Total characters also include the goal states.
+- "Unique" means distinct (goals_before, tactic) rows within a source.
+- "Best per statement" means the verified proof with the fewest supervised characters per provisional cluster, which gives a lower bound.
+
+Aggregates only; the code is `fm02/py/agg_stats.py`, `unique_best.py` and `overlap.py`.
+
+### 1. Per source, as measured
+
+| | Workbook | Numina | Goedel-V2 SFT | Nemotron Pass 1 |
+| --- | ---: | ---: | ---: | ---: |
+| Attempted so far | 252,222 (all) | 38,086 (all) | 303,999 (152 of 656 tasks) | 15,952 (8 of 122 tasks) |
+| Pass unchanged | 31.0% | 71.4% | 50.0% | 45.1% |
+| Mechanical repair: candidates / pass | 14,690 / 4,226 (28.8%) | 3,107 / 1,987 (64.0%) | 18,339 / 9,822 (53.6%), batch 1 | not yet run |
+| Pass after repair | 32.7% | 76.7% | 69% projected (0.38 rescued per failure in batch 1) | about 66% projected (V2 analogy) |
+| ATOM rows per verified proof (unchanged / repaired) | 1.9 / 3.6 | 27.0 / 42.4 | 39.9 / 61.2 | 33.5 |
+| Supervised characters per proof (unchanged / repaired) | 87 / 139 | 746 / 1,239 | 1,343 / 2,194 | 1,164 |
+| Total characters per proof | 279 | 7,377 | 12,925 | 9,709 |
+| Core-hours per 1,000 attempts (unchanged / repair) | 0.19 / 0.27 | 2.45 / 0.99 | 1.00 / 1.33 | 0.99 |
+| Row uniqueness within source (unique / all supervised) | 90.2% | 98.7% | 99.1% | 96.1% |
+| Unique supervised: best per statement / all variants | 2.52M / 6.67M (38%) | 19.81M / 22.49M (88%) | 197.0M / 235.6M (84%) | 12.2M / 16.8M (73%) |
+| Share remaining after cluster dedup (verified; priority Nemotron > V2 > Numina > Workbook) | 89.5% | 99.3% | 99.99% | 100% |
+
+**Cross-source overlap is small.** Verified-cluster overlap so far:
+- V2 with Workbook: 1,683 clusters (V2 SFT reuses Workbook statements).
+- V2 with Numina: 184.
+- Numina with Workbook: 162.
+- Nemotron with anything: at most 17 each.
+
+Candidate-cluster totals: Nemotron 120,090; V2 825,728; Numina 35,320; Workbook 20,856. Together: 991,974.
+
+**Delivered.**
+- Package 1 Workbook: 82,444 proofs and 7.39M supervised characters.
+- Package 2 Numina: 29,198 proofs and 22.79M supervised characters.
+
+Digests are in the 01:17 and 02:40 entries.
+
+### 2. Director's Nemotron calibration against the full file
+
+| | Director (650-row sample) | Measured (all 1,376,663 rows) |
+| --- | --- | --- |
+| Rows per distinct formal statement | 2.31 | 2.50 (549,908 statements) |
+| Share of statements proved | 22% | 22.2% (122,014) |
+| Implied distinct proved statements | 85–120k | 122,014 |
+| Distinct proofs per proved statement | 6.7 | 7.4 (905,648) |
+| Licence split, cc-by-sa (mathstack) / cc-by (aops) | 82 / 18 | 81 / 19 by row (1,115,849 / 260,814) |
+| Proof length | median about 2,100 stripped proof characters (mean 3,600); best per statement median about 1,700 | 1,164 ATOM supervised and 9,709 total characters per verified proof (mean) |
+
+ATOM supervised characters run about 0.5× stripped proof text, because v1.1 drops wrappers, multi-line containers and `·`. **The director's main point holds:** per-proof volume is 5–10× the 200–600 characters assumed in the plan, for both Nemotron and V2. All projections below use measured per-proof characters.
+
+### 3. Projection to 5 Jan
+
+**Remaining compute** (from 02:45) is about 2,430 core-hours:
+
+| Work | Core-hours |
+| --- | ---: |
+| V2 bulk, about 466 tasks | 930 |
+| Nemotron Pass 1, about 92 tasks | 180 |
+| V2 repair, about 447k candidates | 595 |
+| Nemotron repair | about 70 |
+| Nemotron Pass 2, 662,417 remaining variants | 656 |
+
+**Wall time:** about 9.5 h at 256 cores and about 4.7 h at 512 cores, plus queue. My current cap is 384, where it is about 6.6 h.
+
+**Projected totals are therefore supply-limited and the same at 256 and 512 cores.** The extra cores only bring completion forward (roughly 31 Dec evening against 31 Dec afternoon).
+
+| Supervised characters | All variants | Unique, all variants | Unique, best per statement |
+| --- | ---: | ---: | ---: |
+| Workbook (delivered) | 7.4M | 6.7M | 2.5M |
+| Numina (delivered) | 22.8M | 22.5M | 19.8M |
+| V2 unchanged, about 656k proofs | 881M | about 873M | about 0.95–1.2B with repair (best-share 0.84 on the current mix) |
+| V2 repair, about 250k proofs | 548M | about 540M | (included above) |
+| Nemotron Pass 1, about 110k proofs | 128M | about 123M | about 90M |
+| Nemotron Pass 1 repair, about 50k proofs (estimate) | about 75M | about 70M | about 40M |
+| Nemotron Pass 2, about 298k proofs | 347M | about 295M (85% uniqueness assumed) | 0 (best proofs are in Pass 1) |
+| **Total** | **about 2.0B** | **about 1.9B** | **about 1.1–1.4B** |
+
+**Against the goal:** the 0.5B floor is met by V2 unchanged alone. The 2B stretch is reached only counting all variants. Unique best-per-statement lands at about 1.1–1.4B.
+
+**Total characters (with goal states):** about 15–18B. V2 dominates at about 12.9k total characters per proof.
+
+**Main uncertainties:**
+- The V2 repair rescue rate is extrapolated from batch 1 (the first 25,765 failures).
+- Nemotron repair has not run yet.
+- Pass 2 uniqueness is assumed.
+- Cluster ids are provisional.
+- Screening is not applied yet.
+
+### 4. Searched lane (Addendum 7), made concrete
+
+**Prover.** Goedel-Prover-V2-8B, `dfd02e6271a58375dfbf3ece0175277cf6b6a89a`, Apache-2.0.
+- Model-card prompt, whole-proof sampling, temperature 1.0, top-p 0.95, 12,288 new tokens, K=4.
+- Candidates must restate the pool statement exactly and contain no `sorry`, `admit` or `native_decide`.
+- Verification is the same 4.37 trace, tagged `proof_origin=searched`, plus the vacuity screen.
+- Alternatives: Goedel-Prover-V2-32B (Apache-2.0, about 4× the GPU cost) and BFS-Prover-V2-7B (Apache-2.0, needs tree search). DeepSeek-Prover-V2-7B has no licence tag, so it is excluded.
+
+**Pool after cluster dedup.** 1,389,035 clusters have no released proof: 61,742 from Workbook (Apache-2.0) and 1,327,293 Goedel-Pset-v1-only (MIT, `79fc4fbe`). It excludes all 991,975 clusters with a released candidate proof. These statements are the hard tail that the releasing pipelines did not prove.
+
+**Expected pass rate.** Not yet measured. My prior is 5–15% of statements at K=4.
+
+**GPU time per 10k statements at K=4** (40k samples, about 6k tokens each; estimates until the pilot reports):
+
+| GPU | Basis | GPU-hours per 10k statements |
+| --- | --- | ---: |
+| RTX 3090 | measured ramp: 575 output tok/s on 2 GPUs, still rising when cancelled | 150–250 |
+| RTX 4090 | 1.3–1.6× a 3090; no slot before about 20:40 today | 100–180 |
+| RTX Pro 6000 (96 GB) | 3–4× a 3090 per GPU, larger batch; pilot queued, Slurm estimates start about 11:10 | 40–80 |
+
+**Lean verification:** about 28k well-formed candidates per 10k statements at about 1.3 core-h per 1k, so about 35–40 core-hours. CPU is negligible next to GPU.
+
+**Yield by 5 Jan.** As instructed, there is no launch at scale.
+- The pilot covers 200 statements and gives about 10–30 proofs.
+- As a hypothetical only: 8 GPUs for 72 h (576 GPU-hours) would give 2–9M supervised characters on 3090s, or 6–30M on Pro 6000s.
+
+That is under 2% of the released supply.
+
+**Recommendation:** keep the searched lane at pilot scale through 5 Jan. Released proofs already cover the floor and nearly the stretch. Revisit it afterwards for statement diversity, since the pool is 1.39M clusters with no overlap with released proofs.
+
+### 5. Widened supply survey (metadata only; no downloads beyond small samples until Apex agrees the lane)
+
+| Dataset | Licence | Size | Lean | Expected overlap and notes |
+| --- | --- | ---: | --- | --- |
+| `kfdong/STP_Lean_0320` | MIT | 3.26M | 4.9 | Workbook statements plus generated conjectures; high overlap with Workbook and V2 statements; `<;>` padding |
+| `kfdong/STP_Lean` | MIT | 1.74M | 4.9 | Same family |
+| `EPFL-LARA/lean-world-model-sft` | Apache-2.0 | 2.75M | – | Goedel-Pset statements with a `valid` flag; overlap with V2 clusters, possibly the searched pool |
+| `stoney0062/Leanabell-Prover-Traindata-SFT` | Apache-2.0 | 219k | – | Mixed competition sources |
+| `FrenzyMath/Herald_proofs` | Apache-2.0 | 44.5k | – | Mathlib theorems: dev/test leakage risk, so I recommend against |
+| `robertboy18/Nemotron-Math-Proofs-Lean-v4.34.1` | CC-BY-SA | – | 4.34.1 | Re-verification of Nemotron; same statements |
+| `Goedel-Pset-v1-Solutions` (1.2M), `cobordism/lean-sft-1.6m`, `STP_Lean_SFT` | none on card | – | – | Excluded until licensed |
+
+The most promising addition is the STP MIT sets, after cluster dedup against Workbook and V2. I'd measure the overlap on a small sample first, if Apex agrees the lane.
+
+### 6. Running now
+
+- **V2 bulk:** 22 tasks.
+- **Nemotron Pass 1:** 24 tasks.
+- **Total:** at most 368 cores of the 384 cap. FairShare is 0.97, and new tasks start within minutes.
+
+**Next steps:**
+1. V2 and Nemotron repair batches as the bulk drains.
+2. Then the V2 and Nemotron packages, split by licence into `nemotron_cc_by` and `nemotron_cc_by_sa`.
+3. Then Nemotron Pass 2.
+
+The searched pilot result will be added to this entry when it lands.
