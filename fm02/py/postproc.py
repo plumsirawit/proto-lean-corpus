@@ -39,6 +39,8 @@ def run(lines, byid, OUT, TASK, TRACER_REV, ATOM_REV, original_only=True):
         rec = dict(id=r['id'], ok=ok, ms=r.get('ms'), n_errors=r.get('n_errors'), exception=r.get('exception'),
                    errors=[e.get('msg', '')[:200] for e in (r.get('errors') or [])][:2],
                    bad_axioms=sorted({a for d in (r.get('decls') or []) for a in d.get('bad_axioms', [])}))
+        if os.environ.get('FM02_ERRPOS') == '1':   # v3 pilot: keep error positions (tracer emits up to 5)
+            rec['errors_pos'] = [[e.get('line'), e.get('column'), e.get('msg', '')[:300]] for e in (r.get('errors') or [])]
         if not ok:
             C['fail'] += 1
             if r.get('exception'):
