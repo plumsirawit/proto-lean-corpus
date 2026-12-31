@@ -1,7 +1,7 @@
 """Inventory-bound sidecar for migrated proofs: per proof, the digest of its own ORIGINAL named statement and of its migrated
 named statement, same convention as migrate_check.py's migrated_statement_sha256: sha256(UTF-8 of the whitespace-collapsed
-`theorem NAME ... ` text up to the depth-0 `:=`, comments stripped; normalize.statement_of). Same proof_id inventory and order as
-migrated_lineage_private.jsonl (one line per migrated item, b1 then b2).
+`theorem NAME ... ` text up to the depth-0 `:=`, comments stripped; normalize.statement_of). Same proof_id inventory as
+migrated_lineage_private.jsonl (join on proof_id); row order is items_m1_b1 then items_m1_b2, NOT the receipt order.
 
 usage: original_statement_sidecar.py OUT.jsonl ITEMS.jsonl MIGRATED_ITEMS[:...]"""
 import sys, os, re, json, hashlib
