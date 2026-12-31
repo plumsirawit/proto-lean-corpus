@@ -410,7 +410,7 @@ That is under 2% of the released supply.
 | `kfdong/STP_Lean` | MIT | 1.74M | 4.9 | Same family |
 | `EPFL-LARA/lean-world-model-sft` | Apache-2.0 | 2.75M | – | Goedel-Pset statements with a `valid` flag; overlap with V2 clusters, possibly the searched pool |
 | `stoney0062/Leanabell-Prover-Traindata-SFT` | Apache-2.0 | 219k | – | Mixed competition sources |
-| `FrenzyMath/Herald_proofs` | Apache-2.0 | 44.5k | – | Mathlib theorems: dev/test leakage risk, so I recommend against |
+| `FrenzyMath/Herald_proofs` @2d31b459 | Apache-2.0 | 44.5k | – | Mathlib theorems: dev/test leakage risk, so I recommend against |
 | `robertboy18/Nemotron-Math-Proofs-Lean-v4.34.1` | CC-BY-SA | – | 4.34.1 | Re-verification of Nemotron; same statements |
 | `Goedel-Pset-v1-Solutions` (1.2M), `cobordism/lean-sft-1.6m`, `STP_Lean_SFT` | none on card | – | – | Excluded until licensed |
 
@@ -899,12 +899,12 @@ Novel share is from the viewer sample against FM02 clusters. Upside assumes a 40
 | `davinci-prover/agentic-prover-midtrain` @758ac395 | none stated | 10.2M | 4.35 | 42/48 | Largest by far (more than 1B raw). No licence, so RED until clarified |
 | `Cartinoe5930/prover_dropna` @3ca8405b | none stated | 1.87M | n/a | 52/100 on searched-pool statements | Would cover unproved Goedel-Pset statements without GPU search. No licence |
 | `ricdomolm/numinamath-LEAN-trajs-850k` @bd43ddbc | none stated | 852k | n/a | 9/14 | No licence |
-| `iiis-lean/NuminaMath-LEAN-Sol` @(card) | Apache-2.0 | 81k | n/a | 17/35 | 0.04–0.06B (long proofs) |
+| `iiis-lean/NuminaMath-LEAN-Sol` @d2052841 | Apache-2.0 | 81k | n/a | 17/35 | 0.04–0.06B (long proofs) |
 | `stoney0062/Leanabell-Prover-Traindata-SFT` @1f1faf82 | Apache-2.0 | 219k | n/a | 65/100 | 0.02–0.03B |
-| `Left-To-Solve/lean-proofs` | Apache-2.0 | 99k | n/a | 7/7 (about 15k chars each) | Inspect first. Up to about 0.2B if real |
-| `viai957/lean-prover-data` | CC-BY-SA-4.0 | 118k | 4.9.0-rc1 | 193/200 | 0.015–0.02B. Old toolchain |
-| `FrenzyMath/Herald_proofs` | Apache-2.0 | 44.5k | 4.11 | 62/62 | about 0.02B |
-| `deepseek-ai/DeepSeek-Prover-V1` | DeepSeek licence (other) | 27.5k | n/a | 85/100 | about 0.005B |
+| `Left-To-Solve/lean-proofs` @29d577d1 | Apache-2.0 | 99k | n/a | 7/7 (about 15k chars each) | Inspect first. Up to about 0.2B if real |
+| `viai957/lean-prover-data` @0931c252 | CC-BY-SA-4.0 | 118k | 4.9.0-rc1 | 193/200 | 0.015–0.02B. Old toolchain |
+| `FrenzyMath/Herald_proofs` @2d31b459 | Apache-2.0 | 44.5k | 4.11 | 62/62 | about 0.02B |
+| `deepseek-ai/DeepSeek-Prover-V1` @1ee889f6 | DeepSeek licence (other) | 27.5k | n/a | 85/100 | about 0.005B |
 | `internlm/Lean-Github` @22220a10 | Apache-2.0 on card; per-repo licences unknown | 219k state–tactic rows | 2024 Lean 4 | sample has no whole proofs | Needs repo-level re-extraction at 4.37 |
 | EPFL group (`formalmathatepfl/*`, `EPFL-LARA/lean-compiler-training-corpus`) | mostly none stated; one Apache-2.0 | 0.25–4.8M | 4.15 | 4–44% | Mostly overlaps our Goedel/LWM supply |
 
