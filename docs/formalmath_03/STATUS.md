@@ -216,3 +216,33 @@ Boulder's measured 4.37 figures across `304k` Goedel-V2 attempts (`152/656` task
 
 - Apex screens `numina` and `formalpedia_core` into `lvr-v06/data/` and reports Formalpedia exact counts for our unified **31 Dec 12:00 CET joint feasibility report**.
 - Boulder completes Nemotron Pass 1 (~1 h), Nemotron repair, Nemotron Pass 2 (332 chunks queued), and Goedel-V2 bulk + full repair (~5–6 h).
+
+## 31 December 2026, 03:30 · Four v0.6 configs admitted (50.2M unique chars), Round-2 supply pilots complete
+
+**512-core burst health (`03:28 CET`):** FormalMath running **370 CPUs** (`fm02-nem` 192 + `fm02-v2` 176 + `fm01-v06-cert-prep` 2), zero queue contention, **`ls_math` FairShare = `0.974467`**, account GPUs `10` running / `6` pending (`16/16` max), PROJECT backup footprint only **347 MB** across all 4 admitted configs (`41M` mathlib + `93M` workbook + `147M` numina + `66M` formalpedia_core).
+
+### 1. Admitted v0.6 configs banked (scratch + PROJECT checksum-verified)
+
+| Config | Licence | Admitted rows (unique) | Admitted proofs | Admitted clusters | Supervised chars (unique) | Held / notes |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| `mathlib` | Apache-2.0 | 306,859 (305,823) | — | — | 12.52M (12.52M) | Drive + PROJECT verified (`51d7d0b4`) |
+| `workbook` (`admitted-02`) | MIT / Apache-2.0 | 162,583 (137,426) | 81,402 | 17,289 | 7.34M (6.62M) | 96 clusters held (38 panel/adv, 58 vacuity); 4,791 stdlib-exempt |
+| `numina` (`admitted-01`) | Apache-2.0 | 817,721 (799,618) | 29,054 | 25,624 | 22.74M (22.44M) | 96 clusters held (45 panel, 39 vacuity, 12 lineage); `dcc07c67`; competition-batch target (1k) exceeded 25× |
+| `formalpedia_core` (`admitted-01`) | Apache-2.0 | 268,232 (224,399) | 10,655 | 15,086 | 10.10M (8.61M) | 12 clusters held (5 digit-template, 7 structural); `5ab6458f`; 6,740 unique local helper bodies indexed; **61.79 core-h total** |
+| **Banked total (4 configs)** | Permissive | **1,555,395 (1,467,266)** | **121,111+** | **57,999+** | **52.70M (50.19M)** | All 4 verified in scratch + `/cluster/project/math/spongnakintr/lvr-v06/data/` |
+
+### 2. Round-2 permissive supply-survey pilots (Boulder, 2,000 proofs each on 4.37)
+
+| Candidate | Licence (pin) | Rows | Novel / pool clusters | 4.37 pass | Core-h / 1k | Projected novel+pool unique sup chars (core-h) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| `kfdong/STP_Lean_0320` | MIT (`8759699c`) | 3.26M (3% mathlib dropped) | 51% novel / 1% pool | 50.9% | 0.33 | **~290M** (~500–1,050 core-h) |
+| `EPFL-LARA/lean-world-model-sft` | Apache-2.0 (`33d69755`) | 2.75M | 7% novel / **39% pool** | 74.6% (92% pool) | 0.61 | **~200M** (~700 core-h excl. V2/Numina overlap; check/drop APRIL rows) |
+| `stoney0062/Leanabell-Prover-Traindata-SFT` | Apache-2.0 (`1f1faf82`) | 219k | 71% novel / 5% pool | 82.2% | 0.42 | **~16M** (~90 core-h) |
+| **Round-2 subtotal** | **MIT / Apache-2.0** | — | — | — | — | **~506M** (~1,300 core-h = ~3.5 h at 384 cores) |
+
+Combined with `goedel_v2` (~1.41B unique) and `nemotron` Pass 1+repair+Pass 2 (~488M unique), adding these three permissive Round-2 lanes (pending Apex rights/overlap sign-off) projects v0.6 to **~2.4B unique supervised chars across all variants** and **~1.6–1.9B unique best-per-statement**, reaching the 2B stretch target cleanly before 5 Jan without bulk GPU search.
+
+### Next
+
+- Apex finishes subsampled `computational_certs` (`26931124` chain) and reviews Round-2 lane sign-off (`Leanabell`, `STP_Lean_0320` novel subset, `LWM` excl. APRIL unless licensed).
+- Boulder finishes Nemotron Pass 1 (~30 min) → Nemotron repair + Pass 2 + Goedel-V2 bulk/repair; compile unified **31 Dec 12:00 CET joint feasibility report**.
