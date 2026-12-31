@@ -286,3 +286,22 @@ Combined with `goedel_v2` (~1.41B unique) and `nemotron` Pass 1+repair+Pass 2 (~
 ### Next
 - Continue 30-min check-ins; hand off `goedel_v2` and `nemotron_cc_by` / `nemotron_cc_by_sa` to Apex as soon as Boulder packages them (dropping Boulder back to ≤ 384 cores when Apex begins screening).
 - Deliver unified **31 Dec 12:00 CET joint feasibility report** once V2/Nemotron/GPU-pilot measurements land.
+
+## 31 December 2026, 05:30 · Searched-lane GPU pilot measured, `fs_sha256` fix landed, Nemotron repair nearly done
+
+**Track health (`05:29 CET`):** FormalMath running **384 CPUs** (`fm02-v2` 208 + `fm02-nemp2` 168 + `fm02-nemm1` 8; Apex idle at 0 CPUs), **0 FormalMath GPUs** (RTX Pro 6000 released), **`ls_math` FairShare = `0.974451`**, zero FM queue contention.
+
+### 1. Searched-lane GPU pilot measured (Boulder `ed1c40c`)
+- **Setup:** `Goedel-Prover-V2-8B` (`dfd02e62`, Apache-2.0) on 1× RTX Pro 6000 (96 GB, vLLM 0.36 `TRITON_ATTN`), 200 unproved pool statements (100 Workbook-origin + 100 Goedel-Pset-only), `K=4`, 4.37 verification.
+- **Measured results:**
+  - `pass@4`: **50 / 200 (25%)** overall — **49 / 100 (49%)** on Goedel-Pset-only vs **1 / 100 (1%)** on unproved Workbook (`168 / 648` candidates verified, `3.4` proofs/proved statement, `372` sup chars/proof, `0` text vacuity flags).
+  - Cost: **48.7 GPU-hours / 10k statements** (`1,514` output tok/s) + **40 Lean core-hours / 10k statements**.
+  - **Ruling confirmed:** Even 16 Pro 6000 GPUs × 72 h yields only ~43M best-per-statement (~145M all-variants) — under 10% of released supply, while filtered `LWM` already supplies released proofs for 39% of the pool. **Searched lane stays at pilot scale through 5 Jan**; post-freeze, Goedel-Pset-only search is cleanly benchmarked at ~37k best-per-statement chars/GPU-hour.
+
+### 2. Bulk progress & pre-handoff schema fix
+- **`fs_sha256` packager fix landed (`3581326`):** `statements.parquet` now writes `fs_sha256`, `n_local_defs`, `placeholder_def`, and `vacuity_flags` for `nemotron_cc_by`, `nemotron_cc_by_sa`, and Round-2 lanes (meeting Apex's intake requirement).
+- **Bulk queues (`05:29 CET`):** `fm02-nemm1` (Nemotron Pass 1 repair) on its final chunk (28/29 complete; triggers STP + filtered LWM download/prep on finish); `fm02-v2` past 60% (`400/656` done, ~2.5 h left); `fm02-nemp2` at `68/332`. Directed Boulder to reallocate freed `fm02-nemm1` slots into `fm02-v2` + `fm02-nemp2` (within the temporary ≤ 480 burst cap) to accelerate Goedel-V2 delivery to Apex.
+
+### Next
+- Monitor `fm02-nemm1` completion, STP/filtered-LWM download & prep start, and `fm02-v2` finish (~07:30–08:00 CET) + Goedel-V2 repair.
+- Forward `goedel_v2` and `nemotron_*` handoffs to Apex (stepping Boulder back to ≤ 384 cores when Apex ramps screening). Compile unified **31 Dec 12:00 CET joint feasibility report**.
