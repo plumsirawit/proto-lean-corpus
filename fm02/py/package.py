@@ -1,7 +1,7 @@
 """Assemble a FormalMath-02 candidate package from trace outputs, streaming shard by shard.
 
 usage: package.py PACKAGE_ID OUT_DIR PARENTS.jsonl SCREEN_PRIVATE.jsonl|- TRACE_DIR [TRACE_DIR ...]
-Optional licence split: FM02_LICENCE=<source_licence> FM02_LICENCE_ITEMS=<prep items.jsonl,...> keeps only proofs whose prep item has it.
+Optional licence split: FM02_LICENCE=<source_licence> FM02_LICENCE_ITEMS=<prep items.jsonl:...> (colon-separated) keeps only proofs whose prep item has it.
 Writes OUT_DIR/{rows-NNN.parquet, sources.parquet, decls.parquet, statements.parquet, proofs.parquet,
 stats.json, manifest.json, SHA256SUMS}. SHA256SUMS covers every other file (not itself).
 Screening status is 'pending' (FormalMath-01/03 screen); advisory miniF2F/PutnamBench hits are a column.
@@ -48,7 +48,7 @@ LIC, LIC_ITEMS = os.environ.get('FM02_LICENCE'), os.environ.get('FM02_LICENCE_IT
 n_licence_dropped = 0
 if LIC:
     keep = set()
-    for path in filter(None, LIC_ITEMS.split(',')):
+    for path in filter(None, LIC_ITEMS.replace(',', ':').split(':')):  # ':'-separated (sbatch --export splits on commas)
         for l in open(path):
             i = l.find('"source_licence": "'); j = l.find('"id": "')
             if i >= 0 and j >= 0 and l[i + 19:l.find('"', i + 19)].lower() == LIC.lower():
