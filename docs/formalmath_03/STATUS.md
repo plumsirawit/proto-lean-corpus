@@ -188,3 +188,31 @@ Cobra audited Boulder's tracer, driver, ATOM adapter, prep scripts, and packager
 ### Next
 
 - Screen Numina Package 2 and Formalpedia 4.37 core into `lvr-v06/data/`; monitor FairShare & queue wait under 512-core burst; compile the **31 Dec 12:00 CET joint feasibility report** (incorporating Boulder's cross-source overlap, repair yields, and HF supply survey: `EPFL-LARA/lean-world-model-sft` Apache-2.0 2.75M, `kfdong/STP_Lean_0320` MIT 3.26M, `Leanabell-Prover-Traindata-SFT` Apache-2.0 219k).
+
+## 31 December 2026, 03:00 · Numina Package 2 delivered, Formalpedia replay complete, Boulder feasibility numbers in
+
+**512-core burst health (`02:58 CET`):** FormalMath running **368 CPUs** (`fm02-nem` 192 + `fm02-v2` 176), **zero queue contention** (`PENDING` is `JobArrayTaskLimit`/`Dependency` only), **`ls_math` FairShare = `0.974469`** (unchanged), account GPUs `4` running / `15` pending (`14` Engineering `gpuhe` + `1` Boulder RTX Pro 6000 pilot).
+
+### 1. New deliveries & completed arrays
+- **Package 2 (`fm02-numina-v1`, Apache-2.0) delivered by Boulder** (`manifest.json` `5b98af7e…`, `SHA256SUMS` `61e63dca…`, Drive 9/9 verified): **29,198 verified proofs** (`4,926` human + `24,272` Kimina; `1,987` mechanically repaired at `64.0%`), **819,608 ATOM v1.1 rows**, **22.79M supervised chars (`22.57M` unique)**, **25,720 clusters** (`2,914` `native_decide` dropped; `185` uncapped-heartbeat proofs capped at 400k and replaced). Forwarded to Apex for canonical four-panel + vacuity screening into `lvr-v06/data/numina/`.
+- **Formalpedia 4.37 core replay arrays complete (Apex):** Both standalone (`26918651`, 64/64) and recovered `Definitions`-context (`26919899`) arrays + helper index (`26919912`) have exited `squeue`. Directed Apex to aggregate, run the four-panel + vacuity screen into `lvr-v06/data/formalpedia_core/`, and follow with subsampled `computational_certs`.
+
+### 2. Early measured feasibility preview (ahead of 31 Dec 12:00 CET joint report)
+Boulder's measured 4.37 figures across `304k` Goedel-V2 attempts (`152/656` tasks), `16k` Nemotron Pass 1 attempts, `38k` Numina, and `252k` Workbook show **minimal cross-source cluster overlap** (99.3%–100% retained on Numina/V2/Nemotron) and **only ~2,430 core-hours remaining (~6.6 h at 384 cores)** to complete V2 bulk + V2 repair + Nemotron Pass 1 + Nemotron repair + Nemotron Pass 2:
+
+| Source (licence) | Measured pass (after repair) | Unique sup chars projected (all variants / best-per-stmt) |
+| --- | ---: | ---: |
+| `mathlib` + `workbook` (admitted) | — | **19.1M** unique admitted |
+| `numina` (delivered, screening) | 71.4% (76.7%) | **22.5M** / 19.8M |
+| `goedel_v2` (Apache-2.0, ~656k + ~250k repair) | 50.0% (~69% proj.) | **~1.41B** / ~0.95–1.2B |
+| `nemotron` Pass 1 + repair + Pass 2 (`cc-by-sa` / `cc-by`) | 45.1% (~66% proj.) | **~488M** / ~130M |
+| `formalpedia_core` (4.37 replay done, screening) | pending Apex tally | pending Apex tally |
+| **Total (excl. Formalpedia)** | — | **~1.9B unique all-variants / ~1.1–1.4B best-per-stmt** |
+
+- **Searched-GPU lane ruling:** Keep strictly at the 200-statement RTX Pro 6000 pilot (hypothetical 8 GPUs × 72 h = only 6–30M sup chars, < 2% of released supply).
+- **Next supply-survey pilots authorized (for after V2 + Nemotron):** Measure cluster overlap + 2k-proof 4.37 pilot on **`EPFL-LARA/lean-world-model-sft`** (Apache-2.0, 2.75M) and **`stoney0062/Leanabell-Prover-Traindata-SFT`** (Apache-2.0, 219k), plus sample **`kfdong/STP_Lean_0320`** (MIT, 3.26M) for novel-cluster yield. Skip `FrenzyMath/Herald_proofs` (Mathlib dev/test leakage risk) and all unlicensed repos.
+
+### Next
+
+- Apex screens `numina` and `formalpedia_core` into `lvr-v06/data/` and reports Formalpedia exact counts for our unified **31 Dec 12:00 CET joint feasibility report**.
+- Boulder completes Nemotron Pass 1 (~1 h), Nemotron repair, Nemotron Pass 2 (332 chunks queued), and Goedel-V2 bulk + full repair (~5–6 h).
