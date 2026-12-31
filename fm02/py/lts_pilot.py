@@ -19,6 +19,8 @@ import sys, os, re, json, glob, random, collections, hashlib
 import pyarrow.parquet as pq
 
 SRC_COMMIT = '29d577d1'
+IMPORT_LINE = r'(?m)^[ \t]*import[ \t]+\S+[ \t]*\r?$'    # CRLF-safe (r0 missed `import X\r`)
+ALT = re.compile(r"Invalid alternative name `([^`]+)`: Expected `([^`]+)`")
 PROSE = re.compile(r'informal|description|prose|comment|notes?$|summary|text$|statement_md|title|abstract', re.I)
 
 
@@ -78,8 +80,8 @@ def prep(S, PD, OUT, N):
             simps = re.findall(r'(?m)^import\s+(\S+)', st)
             if any(not m.startswith('Mathlib') for m in simps):
                 C['held_stmt_imports'] += 1; continue
-            body_s = re.sub(r'(?m)^import\s+\S+[ \t]*$', '', st)
-            body_p = re.sub(r'(?m)^import\s+\S+[ \t]*$', '', proof)
+            body_s = re.sub(IMPORT_LINE, '', st)
+            body_p = re.sub(IMPORT_LINE, '', proof)
             header = ''.join(f'import {m}\n' for m in sorted(set(simps) | {m for m in imps if m != mod}))
             prelude = header + body_s.rstrip() + '\n\n'
             code = prelude + body_p.lstrip('\n')
@@ -99,33 +101,75 @@ def prep(S, PD, OUT, N):
     print(json.dumps(agg, indent=1))
 
 
+def retry(OUT):
+    """Round 1 (mechanical, proof region only): re-strip CRLF import lines (blanked, positions kept); rename an
+    induction/cases alternative where 4.37 reports `Invalid alternative name A: Expected B` at that position
+    (Mathlib 0c200c9b names Nat.strong_induction_on's case `ind`, the source's Mathlib named it `h`). All r0
+    failures are retried (stalls get FM02_STALL=300 at submit). Output OUTDIR/r1/items.jsonl, same ids."""
+    items = {json.loads(l)['id']: json.loads(l) for l in open(OUT + '/items.jsonl')}
+    os.makedirs(OUT + '/r1', exist_ok=True); C = collections.Counter(); out = []
+    for f in glob.glob(OUT + '/trace/items-*.jsonl'):
+        for l in open(f):
+            r = json.loads(l)
+            if r.get('ok'):
+                continue
+            it = dict(items[r['id']]); lines = it['code'].split('\n'); P = it['prelude_lines']; ch = []
+            for i in range(P, len(lines)):
+                if re.fullmatch(r'[ \t]*import[ \t]+\S+[ \t]*\r?', lines[i]):
+                    lines[i] = ''; ch.append('import')
+            for L, c, m in sorted(r.get('errors_pos') or [], key=lambda e: -(e[0] or 0)):
+                a = ALT.search(m or '')
+                if not a or not L or L <= P:
+                    continue
+                s0 = lines[L - 1]; mm = re.compile(r'(?<![\w.])' + re.escape(a.group(1)) + r'(?![\w.])').search(s0, max(0, (c or 0) - 2))
+                if mm and s0[:mm.start()].rstrip().endswith('|'):
+                    lines[L - 1] = s0[:mm.start()] + a.group(2) + s0[mm.end():]; ch.append('alt')
+            it['code'] = '\n'.join(lines)
+            for k in set(ch): C['fix_' + k] += 1
+            C['retry'] += 1; C['retry_stall'] += r.get('exception') == 'stall'
+            it['migration_note'] = 'lts-r1:' + ','.join(sorted(set(ch)) or ['none'])
+            out.append(it)
+    with open(OUT + '/r1/items.jsonl', 'w') as f:
+        for it in out:
+            f.write(json.dumps(it, ensure_ascii=False) + '\n')
+    print(dict(C))
+
+
 def report(OUT):
     items = {json.loads(l)['id']: json.loads(l) for l in open(OUT + '/items.jsonl')}
     C = collections.Counter(); errs = collections.Counter(); sup = 0; nrows = 0; fams = collections.Counter(); famok = collections.Counter()
-    for f in glob.glob(OUT + '/trace/items-*.jsonl'):
-        for l in open(f):
-            r = json.loads(l); it = items.get(r['id'])
-            if it is None:
-                continue
-            fam = (it['provenance'].get('catalogue') or {}).get('source') or it['provenance'].get('problem_source')
-            fams[str(fam)] += 1; C['traced'] += 1
-            if r.get('ok'):
-                C['ok'] += 1; famok[str(fam)] += 1
-            else:
-                for e in (r.get('errors') or [])[:1]:
-                    errs[re.sub(r'`[^`]*`', '`_`', e)[:90]] += 1
-                if r.get('bad_axioms'):
-                    C['fail_axioms'] += 1
-                if r.get('exception'):
-                    C['fail_exception'] += 1
+    rounds = [d for d in ('trace', 'r1/trace') if os.path.isdir(OUT + '/' + d)]
+    final = {}                                  # id -> (round dir, record); a later round overrides an earlier failure
+    for d in rounds:
+        for f in glob.glob(f'{OUT}/{d}/items-*.jsonl'):
+            for l in open(f):
+                r = json.loads(l)
+                if r['id'] in items and not (final.get(r['id']) or (None, {}))[1].get('ok'):
+                    final[r['id']] = (d, r)
+    for i, (d, r) in final.items():
+        it = items[i]
+        fam = (it['provenance'].get('catalogue') or {}).get('source') or it['provenance'].get('problem_source')
+        fams[str(fam)] += 1; C['traced'] += 1
+        if r.get('ok'):
+            C['ok'] += 1; C['ok_' + d] += 1; famok[str(fam)] += 1
+        else:
+            for e in (r.get('errors') or [])[:1]:
+                errs[re.sub(r'`[^`]*`', '`_`', e)[:90]] += 1
+            if r.get('bad_axioms'):
+                C['fail_axioms'] += 1
+            if r.get('exception'):
+                C['fail_exception'] += 1; C['fail_' + str(r['exception'])[:12]] += 1
     import pyarrow.parquet as pq2
-    for f in glob.glob(OUT + '/trace/rows-*.parquet'):
-        t = pq2.read_table(f, columns=['proof_id', 'tactic', 'start_line']).to_pylist()
-        for x in t:
-            it = items.get(x['proof_id'])
-            if it is None or x['start_line'] <= it['prelude_lines']:
-                C['rows_in_prelude'] += 1; continue
-            nrows += 1; sup += len(x['tactic']) + 1
+    for d in rounds:
+        for f in glob.glob(f'{OUT}/{d}/rows-*.parquet'):
+            t = pq2.read_table(f, columns=['proof_id', 'tactic', 'start_line']).to_pylist()
+            for x in t:
+                it = items.get(x['proof_id'])
+                if it is None or final.get(x['proof_id'], (None,))[0] != d:
+                    continue
+                if x['start_line'] <= it['prelude_lines']:
+                    C['rows_in_prelude'] += 1; continue
+                nrows += 1; sup += len(x['tactic']) + 1
     rep = dict(counts=dict(C), rows=nrows, sup_chars=sup, by_family={k: [famok[k], v] for k, v in fams.most_common()},
                top_first_errors=errs.most_common(25))
     json.dump(rep, open(OUT + '/report.json', 'w'), indent=1)
@@ -133,7 +177,9 @@ def report(OUT):
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'prep':
+    if sys.argv[1] == 'retry':
+        retry(sys.argv[2])
+    elif sys.argv[1] == 'prep':
         prep(sys.argv[2], sys.argv[3], sys.argv[4], int(sys.argv[5]))
     else:
         report(sys.argv[2])
