@@ -33,20 +33,34 @@ if SCR != '-' and os.path.exists(SCR):
         r = json.loads(l); adv[r['parent_id']] = sorted({m for m, _, _ in r['hits']})
 
 # ---- items and trace counters
-items, stats_in = [], collections.Counter()
-for d in TD:
+items_by_id, winner, stats_in = {}, {}, collections.Counter()
+for di, d in enumerate(TD):                     # a later TRACE_DIR overrides an earlier one for the same proof id
     for f in glob.glob(d + '/items-*.jsonl'):
-        items += [json.loads(l) for l in open(f)]
+        for l in open(f):
+            r = json.loads(l); items_by_id[r['id']] = r; winner[r['id']] = di
     for f in glob.glob(d + '/stats-*.json'):
         for k, v in json.load(open(f)).items():
             if isinstance(v, (int, float)):
                 stats_in[k] += v
-rowfiles = sorted(f for d in TD for f in glob.glob(d + '/rows-*.parquet'))
-declfiles = sorted(f for d in TD for f in glob.glob(d + '/decls-*.parquet'))
-srcfiles = sorted(f for d in TD for f in glob.glob(d + '/sources-*.parquet'))
+items = list(items_by_id.values())
+n_overridden = sum(1 for d in TD[:-1] for f in glob.glob(d + '/items-*.jsonl') for l in open(f)
+                   if winner[json.loads(l)['id']] != TD.index(d)) if len(TD) > 1 else 0
+rowfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/rows-*.parquet'))
+declfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/decls-*.parquet'))
+srcfiles = sorted((di, f) for di, d in enumerate(TD) for f in glob.glob(d + '/sources-*.parquet'))
+
+
+def read_won(di, f, columns=None):
+    """Rows of f whose proof_id is owned by trace dir di."""
+    t = pq.read_table(f, columns=columns if columns is None or 'proof_id' in columns else columns + ['proof_id'])
+    if len(TD) == 1:
+        return t
+    mask = pa.array([winner.get(p) == di for p in t.column('proof_id').to_pylist()])
+    return t.filter(mask)
+
 
 # ---- decls: helper copy counts (non-main decls with identical normalized signature and body)
-D = pa.concat_tables([pq.read_table(f) for f in declfiles], promote_options='default')
+D = pa.concat_tables([read_won(di, f) for di, f in declfiles], promote_options='default')
 dmain = D.column('is_main').to_pylist()
 dk = list(zip(D.column('decl_sig_sha256').to_pylist(), D.column('decl_body_sha256').to_pylist()))
 copies = collections.Counter(k for k, m in zip(dk, dmain) if not m)
@@ -60,8 +74,8 @@ for p, n, m in zip(D.column('proof_id').to_pylist(), D.column('decl_name').to_py
 # ---- pass 1: key columns only
 KEYS = ['proof_id', 'parent_id', 'family_id']
 pp, pf = {}, {}
-for f in rowfiles:
-    t = pq.read_table(f, columns=KEYS)
+for di, f in rowfiles:
+    t = read_won(di, f, KEYS)
     for p, a, fam in zip(*(t.column(c).to_pylist() for c in KEYS)):
         pp[p] = a; pf[p] = fam
 byparent = collections.defaultdict(list)
@@ -84,8 +98,8 @@ def open_writer():
     writer = pq.ParquetWriter(f'{OUT}/rows-{n_out:03d}.parquet', schema, compression='zstd'); n_out += 1; n_in_shard = 0
 
 
-for f in rowfiles:
-    T = pq.read_table(f)
+for di, f in rowfiles:
+    T = read_won(di, f)
     T = T.rename_columns([RENAME.get(c, c) for c in T.column_names])
     N = T.num_rows
     pid = T.column('proof_id').to_pylist(); par = T.column('parent_id').to_pylist()
@@ -169,12 +183,12 @@ for it in items:
     if '~m' in it['id']:
         it_by_src[s]['migrated_verified' if it['ok'] else 'migrated_failed'] += 1
 stats = dict(per_source_rows=stats_rows, per_source_proofs={k: dict(v) for k, v in it_by_src.items()},
-             trace_counters=dict(stats_in), advisory_parents_hit=len(adv), rows=n_rows,
+             trace_counters=dict(stats_in), advisory_parents_hit=len(adv), rows=n_rows, overridden_proof_records=n_overridden,
              unique_problem_clusters_all=len(set().union(*uclus.values())) if uclus else 0)
 
 # ---- small tables
 pq.write_table(D, f'{OUT}/decls.parquet', compression='zstd')
-SR = pa.concat_tables([pq.read_table(f) for f in srcfiles], promote_options='default')
+SR = pa.concat_tables([read_won(di, f) for di, f in srcfiles], promote_options='default')
 pq.write_table(SR, f'{OUT}/sources.parquet', compression='zstd')
 used = set(pp.values()); st = []
 for l in open(PAR):
@@ -192,7 +206,7 @@ pq.write_table(pa.Table.from_pylist([dict(id=i['id'], ok=i['ok'], ms=i.get('ms')
 json.dump(stats, open(f'{OUT}/stats.json', 'w'), indent=1)
 srcs = sorted(set(zip(SR.column('source').to_pylist(), SR.column('source_revision').to_pylist())))
 lic = {}
-for f in rowfiles[:50]:
+for di, f in rowfiles[:50]:
     t = pq.read_table(f, columns=['source', 'source_licence'])
     lic.update(zip(t.column('source').to_pylist(), t.column('source_licence').to_pylist()))
 man = dict(package_id=PKG, producer='LVR-FormalMath-02 Euler', branch='lvr-formalmath-02',
