@@ -20,6 +20,46 @@ def cap(code):
     return HB.sub(lambda m: 'set_option maxHeartbeats 400000' if int(m.group(1)) in (0,) or int(m.group(1)) > 400000 else m.group(0), code)
 
 
+DECL_START = re.compile(r'^(?:/--.*?-/\s*\n)?(?:@\[[^\]]*\]\s*)?(?:noncomputable\s+|private\s+|protected\s+)*(def|abbrev|structure|inductive|class|instance)\b', re.S)
+CMD_LINE = re.compile(r'^(?:/--|@\[|noncomputable\b|private\b|protected\b|def\b|abbrev\b|structure\b|inductive\b|class\b|instance\b|theorem\b|lemma\b|example\b|open\b|section\b|namespace\b|end\b|universe\b|variable\b|set_option\b|import\b|attribute\b|/-|--)')
+DANGLING_DOC = re.compile(r'/--(.*?)-/(\s*\n)(?=(?:section|namespace|universe|variable|open|set_option|end|noncomputable\s+section)\b)', re.S)
+
+
+def assemble_fix(code):
+    """Meaning-preserving normalisation of Nemotron proof blocks: (1) a docstring dangling before a non-declaration
+    command becomes a plain comment; (2) a later verbatim repeat of a definition block is dropped (first kept)."""
+    notes = []
+    new = DANGLING_DOC.sub(lambda m: '/-' + m.group(1) + '-/' + m.group(2), code)
+    if new != code:
+        notes.append('dangling_docstring_to_comment'); code = new
+    lines = code.split('\n'); starts = [i for i, l in enumerate(lines) if l and not l[0].isspace() and CMD_LINE.match(l)]
+    # a docstring opening belongs to the block it precedes
+    blocks, i = [], 0
+    bounds = starts + [len(lines)]
+    for a, b in zip(bounds, bounds[1:]):
+        blocks.append('\n'.join(lines[a:b]))
+    head = '\n'.join(lines[:starts[0]]) if starts else code
+    seen, out, dropped = set(), [], 0
+    pending_doc = None
+    for blk in blocks:
+        if blk.lstrip().startswith('/--') and blk.rstrip().endswith('-/'):
+            pending_doc = blk; continue
+        full = (pending_doc + '\n' + blk) if pending_doc else blk
+        pending_doc = None
+        if DECL_START.match(blk.lstrip()):
+            k = ws(re.sub(r'/--.*?-/', '', blk, flags=re.S))
+            if k in seen:
+                dropped += 1; continue
+            seen.add(k)
+        out.append(full)
+    if pending_doc:
+        out.append(pending_doc)
+    if dropped:
+        notes.append(f'dropped_repeated_defs={dropped}')
+        code = ('\n'.join([head] + out) if starts and starts[0] > 0 else '\n'.join(out))
+    return code, ';'.join(notes)
+
+
 def lines_in_range(path, task, nt):
     size = os.path.getsize(path); lo = size * task // nt; hi = size * (task + 1) // nt
     with open(path, 'rb') as f:
@@ -128,11 +168,13 @@ def do_reduce(OUT, nt):
         for g, L in best.items():
             for j, (code, uid) in enumerate(L):
                 P = parents[uid]
+                code, anote = assemble_fix(code)
+                C['assembly_fixed'] += bool(anote)
                 fo.write(json.dumps(dict(id=f'nemotron:{n}', source='nemotron-math-proofs-v1', source_revision=REV,
                                          source_licence=(P['licence'] or 'cc-by-sa-4.0').lower(), theorem=P['theorem'], code=code,
                                          parent_id=P['parent_id'], family_id=P['family_id'], family_method='digitmask_normalized_statement',
                                          norm_statement_sha256=P['norm_sha256'], statement_match=True, subject=P['source'],
-                                         selection_rank=j, placeholder_def=bool(P['placeholder_def'] or PDEF.search(code)), n_local_defs=P['n_local_defs']),
+                                         selection_rank=j, placeholder_def=bool(P['placeholder_def'] or PDEF.search(code)), n_local_defs=P['n_local_defs'], assembly_note=anote),
                                     ensure_ascii=False) + '\n')
                 n += 1
     C['items'] = n; C['statements_with_proof'] = len(best); C['parents'] = len(parents)
