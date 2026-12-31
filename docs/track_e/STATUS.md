@@ -15225,3 +15225,30 @@ Revision `admitted-02` passed independent checksum and Apache-2.0 row-licence re
 The audit of the 33 earlier panel holds cleared by the corrected binding found a misbound statement in every case. The one correctly bound older surface in those clusters carried the same exact, alpha and digit-mask features into the new screen. All prior proof-gate holds carry forward.
 
 The corrected admission is current in the v0.6 draft. The original admission remains available as the scratch fallback. The ten configurations sum to **2,148,165,521** unique supervised characters counted within each configuration. Cross-configuration deduplication and the owner mirror decision are pending.
+
+#### 31 December 2026, 17:39 UTC · v0.6 freeze replicas and integrity audit
+
+The sealed `freeze-01` inventory `3a17682f6900a97f8551a663a0652f7d1bbdaf4e02ecf01ee80b35e13107c77a` has 152 files and 6,388,908,505 bytes. Drive byte readback and PROJECT checksum readback both matched the entire inventory. PROJECT usage was 2.65 TB against the 3.00 TB soft quota and the 2.85 TB copy ceiling.
+
+Read-only Slurm job `27029446` checked all 64,418,384 active rows and independently reproduced 61,153,704 exact pairs and 2,147,143,359 unique supervised characters. The audit found zero `sorry`, `admit`, or `native_decide` tokens in the emitted tactics and the 2,265,688 bound source records. All 2,275,112 lineage-bearing proof variants had valid archived proof and axiom-closure evidence. Mathlib contributed inherited rows to the tactic and pair audit.
+
+| Configuration | Tactic characters p10 / p50 / p90 / p99 | Steps per proof variant p10 / p50 / p90 / p99 | Rows with `<;>` | Exact repeat rows | Simple one-row variants |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `computational_certs` | 7 / 27 / 78 / 184 | 3 / 13 / 54 / 65 | 1.045% | 0.522% | 0.000% |
+| `formalpedia_core` | 6 / 25 / 77 / 191 | 1 / 7 / 34 / 79 | 1.021% | 0.159% | 5.263% |
+| `goedel_v2` | 8 / 20 / 69 / 202 | 10 / 36 / 95 / 182 | 1.278% | 0.437% | 0.004% |
+| `lwm_filtered` | 7 / 15 / 49 / 129 | 1 / 3 / 12 / 46 | 1.257% | 2.376% | 1.691% |
+| `mathlib` | 5 / 32 / 84 / 157 | — | 1.358% | — | — |
+| `nemotron_cc_by` | 7 / 23 / 77 / 284 | 10 / 51 / 153 / 320 | 1.504% | 0.202% | 0.004% |
+| `nemotron_cc_by_sa` | 7 / 21 / 69 / 250 | 7 / 28 / 102 / 238 | 1.735% | 0.268% | 0.012% |
+| `numina` | 7 / 16 / 55 / 171 | 2 / 19 / 65 / 145 | 0.941% | 0.847% | 0.750% |
+| `stp_lean` | 8 / 19 / 59 / 171 | 3 / 9 / 21 / 35 | 2.879% | 0.218% | 0.262% |
+| `workbook` | 7 / 27 / 86 / 332 | 1 / 1 / 4 / 13 | 3.317% | 0.352% | 19.544% |
+
+An exact repeat is an additional identical ordered goals-and-tactic pair within one proof variant. A simple one-row variant has one ATOM row with a single-line invocation of `trivial`, `decide`, `tauto`, `aesop`, `rfl`, or `simp`. The initial observed goal was `True` in 77 variants, with 52 in Workbook, 23 in Numina, and two in Formalpedia core. The audit found zero initial `False` hypotheses in the lineage-bearing variants, 129,708 row surfaces with `exfalso`, and 29 explicit no-op candidates. Lean World Model had 87,571 exact repeat rows, including 2,417 with `<;>`.
+
+All emitted text passed UTF-8 validation. Goal-before lists were present across all ten configurations. The 306,859 null after-goal fields are the historic Mathlib carry-forward. Declaration-body hashes and byte spans were present throughout the nine lineage-bearing configurations. The longest rendered goal was 533,734 characters, and 31,498 rows exceeded 4,096 goal characters. The longest emitted tactic had 48,329 characters. The full ATOM payload and the separate Pilot 1 length flags are preserved in the exact freeze.
+
+The overlap audit found 11,618 exact pairs shared by Goedel-V2 and Nemotron CC BY-SA, 10,990 by Goedel-V2 and STP, and 10,791 by Goedel-V2 and Nemotron CC BY. The largest canonical overlap was 5,833 clusters between Goedel-V2 and Workbook. CC BY-SA retains its separate configuration. Explicit helper tags identify 9,343 declaration occurrences across 2,378 family-body weight keys, with 6,965 occurrences above once-per-family counting.
+
+Numina has 24,998 digit-masked statement families with zero canonical clusters assigned to several Numina families. It shares 579 admitted clusters with another configuration, which the competition-family holdout must account for. The exact overlap matrices and row-level diagnostics are private. HF publication remains pending owner review.
