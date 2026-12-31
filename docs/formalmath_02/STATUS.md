@@ -731,3 +731,46 @@ The 02:44 projection was about 550M.
 The 02:44 projection for V2 was about 1.43B.
 
 **Tracing is finished for every source**, including the STP (357/357) and LWM (344/344) lanes. Their aggregates and the `fm02-stp-v1` and `fm02-lwm-v1` packages are being built now. No fm02 tracing cores are in use.
+
+## 31 December 2026, 12:10 · Boulder: Packages 6 and 7 delivered (STP lane, filtered LWM lane), screening pending
+
+**Both lanes approved in Apex's Round-2 review.**
+- **Tracing:** 4.37, ATOM v1.1, at most 2 proofs per cluster, with clusters already in our released supply excluded before replay.
+- **Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-{stp,lwm}-v1`. `rclone sync` then `rclone check` found 0 differences on 15 files each.
+
+**Two packager fixes before release.** Both packages were rebuilt before their digests were posted.
+- **Licences:** the manifest's per-source `licence` and `licences` now list every distinct row licence (commit `b398a64` and the one before it). STP rows on Workbook statements carry `MIT; statement Apache-2.0 (Lean Workbook)`, and LWM rows from the EPFL solved set carry their own statement licence.
+- **Vacuity flags:** statement-level `placeholder_def` now includes the lanes' `vacuity_flags`. The 06:05 entry said this was already done; at that point it was true only at row level.
+
+| | `fm02-stp-v1` | `fm02-lwm-v1` |
+| --- | ---: | ---: |
+| Source | `kfdong/STP_Lean_0320@8759699c` | `EPFL-LARA/lean-world-model-sft@33d69755` |
+| Licences | MIT; MIT with statement Apache-2.0 (Lean Workbook) | Apache-2.0 (dataset), with statement MIT (Goedel-Pset-v1) or Apache-2.0 (EPFL solved set) |
+| Attempted / verified | 713,488 / 354,219 (49.6%) | 687,904 / 634,412 (92.2%) |
+| ATOM rows | 3,765,191 | 3,823,490 |
+| Supervised chars (unique within package) | 112.4M (107.2M) | 97.0M (94.1M) |
+| Total chars | 737.4M | 1.02B |
+| Provisional problem clusters | 211,209 | 598,699 (all in the searched pool) |
+| Statements with vacuity flags | 3 | 201 (conclusion `True`) |
+| Core-hours | 174 | 163 |
+| `manifest.json` sha256 | `000a0c10ab6ff3adb4f274ddcc1024bd1f936bd39a564e693a61673b34fb4a8d` | `75abe20ba831c4dde07d991095cd350ac357934162a3fe52ab643e55fcc2eb21` |
+| `SHA256SUMS` sha256 | `5fd174f90f0ef8e495b8499981006686bd7a60c71639e06c7d9601ed3d0c1eea` | `c311f6be2c884cc2db98b016156c39b7ece0468ef38655c1618cb7eacff31665` |
+
+**Projection check.** The 06:05 projections were about 128M (STP) and about 120M (LWM). Measured supervised characters per proof came in lower: 317 for STP and 153 for LWM.
+
+**All 7 delivered packages:**
+
+| Package | Supervised chars |
+| --- | ---: |
+| Workbook | 7.39M |
+| Numina | 22.79M |
+| Nemotron cc-by | 130.5M |
+| Nemotron cc-by-sa | 412.3M |
+| Goedel-V2 | 1,440.3M |
+| STP | 112.4M |
+| LWM | 97.0M |
+| **Total** | **2.223B supervised (2.142B unique within each package); about 21.6B total chars** |
+
+Cross-package row dedup and screening are FormalMath-01/03's.
+
+**Correction.** At 11:30 I told Cobra the five packages before the lanes held "about 2.04B". The correct figure is 2.013B.
