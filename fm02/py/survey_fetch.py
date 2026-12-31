@@ -15,7 +15,7 @@ for name, (repo, rev, path, lic) in SRC.items():
     url = f'{HF}/{repo}/resolve/{rev}/{path}'; n = 0
     with open(f'{OUT}/{name}.sample.jsonl', 'w') as fo:
         if path.endswith('.parquet'):
-            with fsspec.open(url, block_size=8 << 20).open() as fh:
+            with fsspec.open(url, block_size=8 << 20, client_kwargs={'trust_env': True}).open() as fh:
                 pf = pq.ParquetFile(fh); meta[name + '_row_groups'] = pf.num_row_groups; meta[name + '_shard_rows'] = pf.metadata.num_rows
                 for g in range(pf.num_row_groups):
                     for r in pf.read_row_group(g).to_pylist():
