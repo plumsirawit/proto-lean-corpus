@@ -197,8 +197,16 @@ for l in open(PAR):
         st.append(dict(parent_id=p['parent_id'], theorem=p.get('theorem'), statement=p.get('statement'),
                        norm_sha256=p.get('norm_sha256'), problem_cluster_id='pc:' + (p.get('norm_sha256') or '')[:16],
                        family_id=p.get('family_id'), subject=p.get('problem_type') or (','.join(p.get('tags') or []) or None),
-                       advisory_screen_hits=adv.get(p['parent_id'], [])))
-pq.write_table(pa.Table.from_pylist(st), f'{OUT}/statements.parquet', compression='zstd')
+                       advisory_screen_hits=adv.get(p['parent_id'], []),
+                       # whole formal statement (prompt-local defs + theorem, whitespace-normalized) hash: distinguishes
+                       # distinct local definitions that share a theorem statement (Nemotron); null where not computed
+                       fs_sha256=p.get('fs_sha256'), n_local_defs=int(p.get('n_local_defs') or 0),
+                       placeholder_def=bool(p.get('placeholder_def')), vacuity_flags=list(p.get('vacuity_flags') or [])))
+ST_SCHEMA = pa.schema([('parent_id', pa.string()), ('theorem', pa.string()), ('statement', pa.string()), ('norm_sha256', pa.string()),
+                       ('problem_cluster_id', pa.string()), ('family_id', pa.string()), ('subject', pa.string()),
+                       ('advisory_screen_hits', pa.list_(pa.string())), ('fs_sha256', pa.string()), ('n_local_defs', pa.int32()),
+                       ('placeholder_def', pa.bool_()), ('vacuity_flags', pa.list_(pa.string()))])
+pq.write_table(pa.Table.from_pylist(st, schema=ST_SCHEMA), f'{OUT}/statements.parquet', compression='zstd')
 pq.write_table(pa.Table.from_pylist([dict(id=i['id'], ok=i['ok'], ms=i.get('ms'), n_errors=i.get('n_errors'),
                                           exception=i.get('exception'), first_error=(i.get('errors') or [''])[0] if i.get('errors') else None,
                                           bad_axioms=i.get('bad_axioms') or [], atom_rows=i.get('atom_rows', 0)) for i in items]),
@@ -220,6 +228,7 @@ man = dict(package_id=PKG, producer='LVR-FormalMath-02 Euler', branch='lvr-forma
            problem_cluster_id="provisional: 'pc:' + first 16 hex of sha256(alpha-normalized statement, fm02/py/normalize.py); canonical cross-source clustering by FormalMath-03",
            original_family_size='verified proofs (files) with this family_id in this package, before any cap',
            uses_local_helper='a used constant of the step is a non-main declaration of the same proof file',
+           statements_extra="fs_sha256 = sha256 of the whole whitespace-normalized formal statement (prompt-local defs + theorem), set for Nemotron (problem identity for statements with n_local_defs > 0); placeholder_def / vacuity_flags = text-level vacuity flags (prompt def := True/False; lanes: concl_true, hyp_false, binder_default_by)",
            pp_options={'pp.unicode.fun': True}, limits={'maxHeartbeats': 400000, 'maxRecDepth': 2048, 'wall_s': 45},
            verification='no errors; all new decls axioms within {propext, Classical.choice, Quot.sound}; statement identical to source statement up to whitespace; native_decide proofs dropped by text prefilter',
            screen_status='pending (FormalMath-01/03); advisory miniF2F-lean4@5746b7d6 + PutnamBench@d409f06a hits in advisory_screen_hits',
