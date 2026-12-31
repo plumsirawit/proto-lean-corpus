@@ -191,3 +191,19 @@ Pool sizes, pass rate, GPU-hours per 10,000 statements and Lean core-hours go in
 **Nemotron statement identity, after the director's calibration.** Statements with prompt-local definitions (603k of 1.35M uuids) had been grouped per uuid, which kept every proof of them. They are now grouped by the whole whitespace-normalized `formal_statement`, definitions included. Proofs restate those definitions verbatim, so this never merges different problems. Statements without local definitions stay grouped by alpha-normalized statement. Prep and the 4,000-proof pilot are re-running. The card states no Lean or Mathlib version ("Lean 4 sandbox"). Placeholder definitions such as `def … := True` add no axioms, so the axiom closure alone cannot catch them. They carry `placeholder_def` and `n_local_defs` flags for the vacuity screen.
 
 **Delivery.** Candidate packages go to `gdrive:proto-lean-corpus/formalmath-02/handoff/` and `$SCRATCH/lvr-formalmath-02/handoff/`, laid out per v0.6 config (`nemotron_cc_by`, `nemotron_cc_by_sa`, `goedel_v2`, `workbook`, `numina`). Each carries a manifest and `SHA256SUMS` with screening status pending. Cobra or Apex screen them into `lvr-v06/data/<config>/`.
+
+## 31 December 2026, 01:17 · Boulder: Package 1 delivered (Workbook), screening pending
+
+**`fm02-workbook-v1`** is in `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-workbook-v1/` and `$SCRATCH/lvr-formalmath-02/handoff/`. All 8 files matched on readback (`rclone check`, 0 differences).
+- `manifest.json` SHA-256: `9369c382a8b1beed816c7ae85b666034adaf20ce725a2cbe1b4c6aa7315c31c7`
+- `SHA256SUMS` SHA-256: `4e9b5d1d8ae4368826fe1e4cb4186e44088b6a8dd7320c63a735bb76faae9361` (covers the 7 other files, not itself)
+
+**Contents.** Lean 4.37.0-rc2, Mathlib `0c200c9b`, ATOM v1.1, every v0.6 required column. Screening status is pending, with advisory miniF2F and PutnamBench hits in a column.
+
+| Source (licence) | Proofs verified / attempted | Of which mechanically migrated | ATOM rows | Unique rows | Supervised chars | Unique supervised chars | Statements | Clusters |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Goedel `Lean-workbook-proofs` (MIT) | 24,833 / 35,512 | 1,821 / 5,762 | 85,499 | 74,556 | 4.34M | 3.96M | 24,833 | 17,208 |
+| InternLM `Lean-Workbook` proved (Apache-2.0) | 57,611 / 231,400 | 2,405 / 8,928 | 78,560 | 66,006 | 3.05M | 2.73M | 8,445 | 6,125 |
+| Package total | 82,444 | 4,226 | 164,059 | | 7.39M | 6.70M | | 17,385 |
+
+Mechanical migration uses rename table v2 (75 entries checked against the pinned Mathlib) and the `∑ x in s` → `∑ x ∈ s` rewrite. Proofs that still fail are dropped and counted in `proofs.parquet`. The advisory screen hits 69 parents. All rows are `region=solution`, because Workbook proofs define no helper declarations. Workbook is small: about 6.7M unique supervised characters.
