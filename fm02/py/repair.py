@@ -3,7 +3,8 @@ only (a) whole-identifier renames from a fixed table of Mathlib renames whose ta
 pinned environment, and (b) the big-operator binder notation change `∑ x in s, f` -> `∑ x ∈ s, f` (also ∏).
 usage: repair.py ITEMS.jsonl TRACE_DIR OUT_ITEMS.jsonl [RENAMES.json]
 Emits one migrated item per failed proof that changed, id '<orig>~<FM02_MSUFFIX, default m1>', migrated=True, migration_note.
-TRACE_DIR may be a comma-separated list."""
+TRACE_DIR may be a comma-separated list. FM02_EXCLUDE (comma-separated items files) skips proofs whose original id
+already has a migrated item there (e.g. an earlier repair batch)."""
 import sys, os, re, json, glob, hashlib, collections
 
 ITEMS, TD, OUTP = sys.argv[1:4]
@@ -18,12 +19,18 @@ for f in [g for d in TD.split(',') for g in glob.glob(d + '/items-*.jsonl')]:
         r = json.loads(l)
         if not r['ok']:
             fails[r['id']] = r
+EXCL = set()
+for p in filter(None, os.environ.get('FM02_EXCLUDE', '').split(',')):
+    for l in open(p):
+        i = l.find('"id": "'); EXCL.add(l[i + 7:l.find('"', i + 7)].split('~')[0])
 C = collections.Counter(); n = 0
 with open(OUTP, 'w') as fo:
     for l in open(ITEMS):
         it = json.loads(l)
         if it['id'] not in fails:
             continue
+        if it['id'] in EXCL:
+            C['excluded_earlier_batch'] += 1; continue
         C['failed'] += 1
         code = it['code']; notes = []
         new = BIG.sub(lambda m: f'{m.group(1)} {m.group(2)} ∈ ', code)
