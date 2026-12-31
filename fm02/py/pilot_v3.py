@@ -9,7 +9,9 @@ Rules (no proof search, no new proof text):
         'closed'  ("Goal was closed before the tactic could be applied", "No goals to be solved", "no goals"): delete the tactic
                   and every later tactic of the same block (lines indented at least as far, until the block ends);
         'noprog'  ("... made no progress"): delete only that tactic and its continuation lines.
-      A tactic starting mid-line is handled only after `;` or `<;>` (the tail of the line is cut). A deletion that would empty
+        'loc'     ("Goal was closed before the tactic could be applied at X": an earlier `at` location already closed the goal):
+                  remove X from that tactic's `at` clause (skipped when X is the only location);
+      A `<;> tac` continuation line is deleted whole. A tactic starting mid-line is handled only after `;` or `<;>` (the tail of the line is cut). A deletion that would empty
       a `by` block or bullet is skipped. Lean then re-checks the whole file (statement, proof, axioms).
 Statement fidelity: deletions never touch the statement; renames may, and the migrated statement must equal transform(original
 statement) (self-equivalence, as in the v2 receipts). Vacuity flags (prep_lanes.vac) are compared before/after.
@@ -87,6 +89,10 @@ def delete(lines, L, col, kind):
         if p >= 0 and opener(lines[p]) and ind(lines[p]) < k and (nxt >= len(lines) or ind(lines[nxt]) < k): return None
         return lines[:L - 1] + lines[j:]
     p = pre.rstrip()
+    if p.strip() == '<;>':   # a `<;> tac` continuation line: drop the whole combinator line
+        j = L
+        while j < len(lines) and (lines[j].strip() == '' or ind(lines[j]) > ind(line)): j += 1
+        return lines[:L - 1] + lines[j:]
     if p.endswith('<;>'): cut = len(p) - 3
     elif p.endswith(';'): cut = len(p) - 1
     else: return None
@@ -95,6 +101,27 @@ def delete(lines, L, col, kind):
     j = L
     while j < len(lines) and (lines[j].strip() == '' or ind(lines[j]) > ind(line)): j += 1
     return lines[:L - 1] + [head] + lines[j:]
+
+LOC = re.compile(r"Goal was closed before the tactic could be applied at (?:`([^`]+)`|(⊢))")
+def drop_location(lines, L, col, X):
+    """Remove location X from the `at` clause of the tactic at (L, col): an earlier location already closed the goal.
+    Skipped when X is the clause's only location."""
+    if L is None or L < 1 or L > len(lines): return None
+    line = lines[L - 1]; c = col or 0
+    ats = list(re.finditer(r"(?<![\w.'])at(?![\w.'])", line))
+    before = [m for m in ats if m.start() < c]; after = [m for m in ats if m.start() >= c]
+    if before and line[c:c + len(X)] == X: m = before[-1]
+    elif after: m = after[0]
+    elif before: m = before[-1]
+    else: return None
+    s = m.end(); e = len(line)
+    for stop in ('<;>', ';', ')', '}', ']'):
+        k = line.find(stop, s)
+        if k >= 0: e = min(e, k)
+    toks = line[s:e].split()
+    if X not in toks or len(toks) < 2: return None
+    toks.remove(X)
+    return lines[:L - 1] + [line[:s] + ' ' + ' '.join(toks) + (' ' if e < len(line) else '') + line[e:].lstrip(' ')] + lines[L:]
 
 def vac(st):
     f = []; body = re.sub(r'^\s*(?:theorem|lemma)\s+\S+', '', st or ''); d, last = 0, -1
@@ -172,11 +199,15 @@ def rnd(OUT, K):
             ep = r.get('errors_pos') or []
             se = stmt_end_line(it['code'], it['theorem'])
             lines = it['code'].split('\n'); done = 0
-            for line, col, msg in sorted(ep, key=lambda e: (-(e[0] or 0), -(e[1] or 0))):
+            for line, col, msg in sorted({tuple(e) for e in ep}, key=lambda e: (-(e[0] or 0), -(e[1] or 0))):
                 if not DEL.search(msg or ''): continue
                 if se is None or line is None or line <= se: C['skip_in_statement'] += 1; continue
-                kind = 'noprog' if 'made no progress' in msg else 'closed'
-                new = delete(lines, line, col, kind)
+                lm = LOC.search(msg)
+                if lm:
+                    kind = 'loc'; new = drop_location(lines, line, col, lm.group(1) or lm.group(2))
+                else:
+                    kind = 'noprog' if 'made no progress' in msg else 'closed'
+                    new = delete(lines, line, col, kind)
                 if new is None: C['skip_unsupported_' + kind] += 1; continue
                 lines = new; done += 1; C['del_' + kind] += 1
             if not done: C['no_deletion'] += 1; continue
