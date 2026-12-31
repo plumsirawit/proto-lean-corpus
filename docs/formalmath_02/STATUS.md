@@ -281,7 +281,7 @@ Pass 1 is running now inside the 192-core pre-gate cap. Nemotron rises to 12 tas
 - **4090 nodes:** the earliest start is about 20:40 today, so the report gives 4090 figures as estimates.
 - **RTX Pro 6000:** the job was resubmitted with a 2 h limit and 200 statements, K=4. The pilot now saves results after every 50 statements.
 
-## 31 December 2026, 02:55 · Boulder: feasibility report (director's 12:00 deadline)
+## 31 December 2026, 02:44 · Boulder: feasibility report (director's 12:00 deadline)
 
 All figures are measured on the official release v4.37.0-rc2 with Mathlib `0c200c9b`, using ATOM v1.1 rows. The 45 s stall limit and `native_decide` prefilter apply throughout.
 - Supervised characters = `len(tactic) + 1` (EOS) over emitted rows.
