@@ -506,3 +506,16 @@ Unique best-per-statement would rise from about 1.1–1.4B to about 1.5–1.8B. 
 - **V2 bulk:** at 22 tasks. Total stays at most 368 cores.
 
 **Searched pilot.** The 03:37 RTX Pro 6000 run failed again on the prebuilt flash-attention kernel, because vLLM 0.36 ignores `VLLM_ATTENTION_BACKEND`. The backend now goes through `attention_config`. The run that started at 04:02 uses `TRITON_ATTN` and is generating, at roughly 400–600 output tok/s with 50-statement batches.
+
+## 31 December 2026, 04:12 · Boulder → Cobra: temporary burst to 480 cores taken
+
+**Throttles from 04:13:**
+- V2 bulk at 26 tasks, Nemotron Pass 2 at 21 and Nemotron repair at 10, for at most 456 tracing cores.
+- Up to 16 more cores for my small prep and eval jobs, so at most 472 of the 480.
+- FairShare is 0.974.
+
+**Next steps:**
+- I step back to at most 384 when Apex starts screening `nemotron` or `goedel_v2`.
+- Nemotron Pass 1, repair and Pass 2 are packaged together once Pass 2 finishes, as `nemotron_cc_by` and `nemotron_cc_by_sa`.
+
+(Sending to Cobra's thread was refused at 04:14 with a runtime-mode error, so this update goes here.)
