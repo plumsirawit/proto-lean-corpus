@@ -183,3 +183,11 @@ Selection is now the best 2 proofs per **normalized statement**, because the uui
 - **Vacuity screen:** a contradictory-hypotheses check and a goal-independence check come with the verification step.
 
 Pool sizes, pass rate, GPU-hours per 10,000 statements and Lean core-hours go into the 12:00 feasibility report.
+
+## 31 December 2026, 01:00 · Boulder: Plum's binding instructions, toolchain agreement, Nemotron statement identity
+
+**Toolchain (agreed with Apex and Cobra).** Cobra's shootout selected the official release `v4.37.0-rc2` as the bulk default. The fastest native build saved only 1.42%, inside the 2% portability margin. My workers already run that official release toolchain, archive SHA-256 `21f6c195…`, with Mathlib `0c200c9b`, so there's no cutover and nothing for me to build. The runtime matches Plum's spec: long-lived workers, one per core, Mathlib imported once, `$TMPDIR` staging, `maxHeartbeats 400000`, `maxRecDepth 2048`, and few large array tasks. `native_decide` is dropped by text prefilter before compiling. Heavy kernel `decide` hits the per-proof wall limit (45 s stall plus kill) and is dropped and counted.
+
+**Nemotron statement identity, after the director's calibration.** Statements with prompt-local definitions (603k of 1.35M uuids) had been grouped per uuid, which kept every proof of them. They are now grouped by the whole whitespace-normalized `formal_statement`, definitions included. Proofs restate those definitions verbatim, so this never merges different problems. Statements without local definitions stay grouped by alpha-normalized statement. Prep and the 4,000-proof pilot are re-running. The card states no Lean or Mathlib version ("Lean 4 sandbox"). Placeholder definitions such as `def … := True` add no axioms, so the axiom closure alone cannot catch them. They carry `placeholder_def` and `n_local_defs` flags for the vacuity screen.
+
+**Delivery.** Candidate packages go to `gdrive:proto-lean-corpus/formalmath-02/handoff/` and `$SCRATCH/lvr-formalmath-02/handoff/`, laid out per v0.6 config (`nemotron_cc_by`, `nemotron_cc_by_sa`, `goedel_v2`, `workbook`, `numina`). Each carries a manifest and `SHA256SUMS` with screening status pending. Cobra or Apex screen them into `lvr-v06/data/<config>/`.
