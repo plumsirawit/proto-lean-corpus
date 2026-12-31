@@ -305,3 +305,64 @@ Combined with `goedel_v2` (~1.41B unique) and `nemotron` Pass 1+repair+Pass 2 (~
 ### Next
 - Monitor `fm02-nemm1` completion, STP/filtered-LWM download & prep start, and `fm02-v2` finish (~07:30–08:00 CET) + Goedel-V2 repair.
 - Forward `goedel_v2` and `nemotron_*` handoffs to Apex (stepping Boulder back to ≤ 384 cores when Apex ramps screening). Compile unified **31 Dec 12:00 CET joint feasibility report**.
+
+## 31 December 2026, 06:30 · Nemotron repair done; Round-2 `STP_Lean_0320` + filtered `LWM` prepped (+1.04M clusters)
+
+**Track health (`06:30 CET`):** Boulder running **456 tracing cores** (`fm02-v2` 32×8 = 256 cores, past 70% / 459+ of 656 chunks done, finishing ~07:15–07:30 CET with full V2 repair auto-queued; `fm02-nemp2` 25×8 = 200 cores, > 1/3 done). Apex idle at 0 cores. Zero FormalMath GPUs. (Committing locally only overnight; batch push when Plum returns.)
+
+### 1. Nemotron Pass 1 + repair measured (`05:34 CET`, Boulder)
+- **Pass 1 (`243,226` proofs):** `108,484` verified (`44.6%`), `33.5` rows/proof, `1,174` sup chars/proof, **`127.4M` supervised chars** (`0.97` core-h/1k).
+- **Mechanical repair `m1` (`57,624` candidates from `134,742` failures):** `15,637` verified (`27.1%`), `72.5` rows/proof, `2,908` sup chars/proof, **`45.5M` supervised chars** (`1.62` core-h/1k).
+- **Pass 2 (`81/332` checkpoint):** `40,543` verified (`25.1%`), `2,259` sup chars/proof, `91.6M` sup chars so far — full Nemotron tracking on target at **~550M supervised chars** (before row dedup & Apex screening).
+
+### 2. Round-2 `STP_Lean_0320` & filtered `LWM` downloaded and prepped (`06:06 CET`, Boulder `fecb817`)
+All approved Round-2 filters (`mathlib`/APRIL/V2/Numina exclusions, `proof_repair=false`, exact statement fidelity, release-supply dedup, ≤ 2 proofs/cluster, text vacuity flags) applied:
+- **`STP_Lean_0320` (`8759699c`, MIT + Apache-2.0 notices on Workbook rows):** `713,488` items (`357` chunks) across **`395,183` new clusters** (3 text-vacuity flags); projects `~128M` sup chars (`~70M` best-per-statement) in `~235` core-hours.
+- **Filtered `LWM` (`33d69755`, train-only `Goedel-Pset-v1` + `EPFL solved`, `APRIL` excluded):** `687,917` items (`344` chunks) across **`649,748` new clusters** (100% from the unproved searched pool; 206 text-vacuity flags, 201 `concl_true`); projects `~120M` sup chars (`~113M` best-per-statement) in `~420` core-hours.
+- **Revised Round-2 combined projection:** **+1.04M novel clusters**, **~250M supervised chars** (~183M best-per-statement) in **~655 core-hours** (~1.5–2 h wall time at 456 cores; down from the 03:23 head-sample projection of ~0.5B because of STP's high per-cluster multiplicity and 1.5M overlap with existing supply). Tracing begins immediately after V2 + Nemotron finish (~09:00–10:00 CET), STP first.
+
+### Next
+- Track Goedel-V2 bulk completion (~07:15–07:30 CET) → full V2 repair → `goedel_v2` handoff to Apex (drop Boulder to ≤ 384 cores when Apex begins screening).
+- Track Nemotron Pass 2 completion → split packaging (`nemotron_cc_by` / `nemotron_cc_by_sa` with `fs_sha256`) → Apex screening.
+- Compile unified **31 Dec 12:00 CET joint feasibility report** for Dante & Plum.
+
+## 31 December 2026, 11:45 · Joint Feasibility Report — All 7 External Sources Traced; Packages 3–5 in Apex Screening
+
+**Headline (measured, 5 days ahead of the 5 Jan 23:59 CET freeze):**
+- **All Lean 4.37.0-rc2 bulk tracing is COMPLETE** across every planned source (`Workbook`, `Numina`, `Goedel-V2` bulk + repair, `Nemotron` Pass 1 + repair + Pass 2, `Formalpedia 4.37 core` + `computational_certs`, plus approved Round-2 `STP_Lean_0320` novel and filtered `EPFL-LARA/lean-world-model-sft`). Zero Boulder tracing cores are in use.
+- **Measured volume ALREADY verified on Lean 4.37 (ATOM v1.1, tactic + EOS, BEFORE STP + LWM):**
+  - **5 Admitted Baselines (Apex canonical screen verified):** **`50.25M` unique supervised chars** (`52.75M` total; `1,556,735` rows / `1,468,586` unique).
+  - **3 Delivered Bulk Packages now in Apex canonical screen (`goedel_v2`, `nemotron_cc_by`, `nemotron_cc_by_sa`):** **`1.912B` within-package unique supervised chars** (`1.983B` total; `55.80M` ATOM rows; `1,198,807` verified proofs; `696,547` provisional clusters).
+  - **Combined verified before Round-2 STP/LWM:** **`~1.583B` unique permissive** (`Apache-2.0` + `MIT` + `CC-BY-4.0`) + **`378.9M` unique `CC-BY-SA-4.0`** (strictly separate config) = **`~1.962B` unique within-package supervised chars** (pre-screen for Packages 3–5, pre-cross-config dedup).
+  - **Round-2 `STP_Lean_0320` (`357/357` chunks) + filtered `LWM` (`344/344` chunks):** Tracing 100% finished; manifests rebuilding to list every distinct row licence per source (preserving Apache-2.0 alongside MIT on STP Workbook rows and EPFL vs Goedel-Pset licences on LWM). Expected to add ~`250M` permissive supervised chars across ~`1.04M` novel clusters, carrying total corpus past the **2.0B stretch target** (all variants) and ~**1.3–1.6B unique best-per-statement**.
+
+### 1. Inventory Breakdown (Measured as of 11:45 CET)
+
+| Config / Package | Licence | Stage | Verified Proofs | ATOM v1.1 Rows | Supervised Chars (Within-Config Unique) | Provisional / Admitted Clusters |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| `mathlib` | Apache-2.0 | **Admitted** (scratch + PROJECT + Drive) | — | 306,859 | 12.52M (12.52M) | — |
+| `workbook` (`admitted-02`) | MIT / Apache-2.0 | **Admitted** (scratch + PROJECT) | 81,402 | 162,583 | 7.34M (6.62M) | 17,289 |
+| `numina` (`admitted-01`) | Apache-2.0 | **Admitted** (scratch + PROJECT) | 29,054 | 817,721 | 22.74M (22.44M) | 25,624 |
+| `formalpedia_core` (`admitted-01`) | Apache-2.0 | **Admitted** (scratch + PROJECT) | 10,655 | 268,232 | 10.10M (8.61M) | 15,086 |
+| `computational_certs` (`admitted-02`) | Apache-2.0 | **Admitted** (scratch + PROJECT) | 33 | 1,340 | 0.05M (0.05M) | 63 |
+| **`goedel_v2`** (`fm02-goedel-v2-v1`) | Apache-2.0 | **Delivered → Apex screening** | 908,966 (250,943 migrated) | 41,720,261 | 1,440.0M (1,408.0M) | 604,625 |
+| **`nemotron_cc_by`** (`fm02-nemotron-cc-by-v1`) | cc-by-4.0 (AoPS) | **Delivered → Apex screening** | 45,338 (3,728 migrated) | 3,181,590 | 130.5M (124.6M) | 15,987 |
+| **`nemotron_cc_by_sa`** (`fm02-nemotron-cc-by_sa-v1`) | cc-by-sa-4.0 (MSE/MO) | **Delivered → Apex screening** | 244,503 (11,909 migrated) | 10,896,288 | 412.3M (378.9M) | 75,935 |
+| `stp_lean` (`fm02-stp-v1`) | MIT (+ Apache-2.0 notice) | Traced (357/357), packaging | pending manifest | pending | ~128M (proj.) | ~395k novel |
+| `lwm_filtered` (`fm02-lwm-v1`) | MIT / Apache-2.0 (`APRIL` excl.) | Traced (344/344), packaging | pending manifest | pending | ~120M (proj.) | ~650k novel |
+
+### 2. Toolchain, Compute, Storage & Contamination Controls
+- **Toolchain (Gate (a) cleared):** Official portable release `Lean v4.37.0-rc2` (`97c12b4b`) + Mathlib `0c200c9b` node-local `$TMPDIR` bundle (`6e7e0be6`). 1-hour paired shootout on `EPYC_9654` (`26912039`, `26915152`, `26917057`) confirmed GCC 13.2 Zen 4 LTO was −11.58% slower, Clang 19 ThinLTO+PGO was +0.46% to +1.42% faster (below the 2% portability rule), and FTLC 0.5.8 failed shared/static link requirements.
+- **Subprocess optimization & compute:** Cobra's `fm02/` audit cut Goedel-V2 cost 3.15× (`10.7 → 3.4 core-s/proof`, `0.98 core-h/1k` final across 1.31M bulk proofs). `ls_math` FairShare remained flat at `~0.974` throughout the 456–480 core burst with zero sustained queue contention.
+- **Screening at scale:** Apex's refactored 4,096-row batch streaming four-panel + structural vacuity screen passed a 40M-row / 80-shard synthetic benchmark at **429 MiB peak RSS** (`26936433`) and reproduced Numina's 817,721 admitted rows + 96-cluster hold ledger bit-for-bit (`26936729`). Both Nemotron packages include non-null `fs_sha256` in `statements.parquet` to disambiguate prompt-local definitions.
+- **Storage quota:** `/cluster/project/math` is at `2.64 / 3.00 TB` (`88%`); bulk admitted configs materialize in `/cluster/scratch/spongnakintr/lvr-v06/data/` (mode 700), with `du -sh` + `lquota` checked against a strict `2.85 TB` PROJECT ceiling and exact `SHA256SUMS` prepared for Plum's Drive mirror sign-off.
+- **Searched GPU lane (Addendum 7):** Measured on 1× RTX Pro 6000 (`Goedel-Prover-V2-8B`, 200 unproved pool statements, `K=4`, `TRITON_ATTN`): `50/200` `pass@4` (**49/100 Goedel-Pset-only** vs **1/100 Workbook**), `372` sup chars/proof, **48.7 GPU-h / 10k statements**. Even 16 GPUs × 72 h adds only ~43M best-per-statement (< 10% of released supply, while filtered `LWM` already covers ~650k pool statements). **Recommendation locked:** keep searched lane at pilot scale through 5 Jan; revisit Goedel-Pset-only search post-freeze (`~37k` best-per-statement chars/GPU-h).
+
+### 3. Schedule to Freeze (5 January 2027, 23:59 CET)
+- **31 Dec (today, afternoon):** Apex screens Packages 3–5 (`goedel_v2`, `nemotron_cc_by`, `nemotron_cc_by_sa`) at ≤ 256 cores; Boulder finishes packaging/delivering `fm02-stp-v1` and `fm02-lwm-v1` → forwarded immediately to Apex.
+- **1–2 Jan:** Apex completes canonical screening of `stp_lean` and `lwm_filtered`, cross-config `problem_cluster_id` reconciliation, and cross-config unique supervised character accounting (both all-variants and best-per-statement).
+- **3–4 Jan:** Optional exact-pin library sweep (`FLT`, `Carleson`, `Archive`, `Compfiles`) only if clearly additive before 4 Jan 18:00 CET cutoff; finalize helper-dedup sampling weight metadata, Numina competition-batch holdout report, and offline verification suite (zero panel hits, strict axiom closure, schema & `SHA256SUMS`).
+- **5 Jan (by 18:00 CET):** Finalize private repo `/cluster/scratch/spongnakintr/lvr-v06/`, `README.md` card draft, `manifest.json`, and Drive mirror (`gdrive:proto-lean-corpus/formalmath-03/`). Present exact digests + final measured admitted totals to Dante and Plum well before **23:59 CET** (no HF upload without Plum's exact-digest approval).
+
+### Next
+- Forward `fm02-stp-v1` and `fm02-lwm-v1` exact digests to Apex as soon as Boulder posts them; deliver this Joint Feasibility Report to Dante at 12:00 CET; batch-push local `lvr-formalmath-03` commits once Plum returns.
