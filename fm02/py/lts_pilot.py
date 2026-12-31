@@ -21,6 +21,9 @@ import pyarrow.parquet as pq
 SRC_COMMIT = '29d577d1'
 IMPORT_LINE = r'(?m)^[ \t]*import[ \t]+\S+[ \t]*\r?$'    # CRLF-safe (r0 missed `import X\r`)
 ALT = re.compile(r"Invalid alternative name `([^`]+)`: Expected `([^`]+)`")
+ALLOWED_ALT = {('h', 'ind')}        # sealing condition 2: the only rewrite measured in the pilot (Nat.strong_induction_on)
+CAT_COMMIT = '6a910b84'
+BIND = re.compile(r"(?m)^theorem\s+OMA\.(solution|disproof)\s*:\s*(¬\s*\(?\s*)?type_of%\s*@([\w.'’]+)")
 PROSE = re.compile(r'informal|description|prose|comment|notes?$|summary|text$|statement_md|title|abstract', re.I)
 
 
@@ -74,6 +77,13 @@ def prep(S, PD, OUT, N):
             bad = [m for m in imps if m != mod and not m.startswith('Mathlib')]
             if bad or mod not in imps:
                 C['held_proof_imports'] += 1; continue
+            # sealing condition 1: exactly one bound main theorem, its polarity and its catalogue target
+            B = BIND.findall(proof)
+            if len(B) != 1:
+                C['held_binding_count'] += 1; continue
+            kind, neg, tgt = B[0]
+            if tgt != p.get('lean_declaration') or (kind == 'disproof') != bool(neg):
+                C['held_binding_target'] += 1; continue
             st, why = axiomize(p['lean_statement_file'])
             if st is None:
                 C['held_stmt_' + why] += 1; continue
@@ -90,9 +100,13 @@ def prep(S, PD, OUT, N):
             prov['source_commit'] = SRC_COMMIT
             pool.append(dict(id=f"lts:{r['id']}", code=code, source='left-to-solve', source_revision=SRC_COMMIT, source_licence='Apache-2.0',
                              parent_id='lts-problem:' + str(r['problem_id']), family_id='lts-problem:' + str(r['problem_id']), family_method='catalogue_problem_id', prelude_lines=prelude.count('\n'), target=p.get('lean_declaration'),
-                             statement_file_sha256=h(p['lean_statement_file']), proof_sha256=h(proof), provenance=prov))
+                             statement_file_sha256=h(p['lean_statement_file']), proof_sha256=h(proof), provenance=prov,
+                             main_decl='OMA.' + kind, polarity='proof' if kind == 'solution' else 'disproof',
+                             catalogue_revision=CAT_COMMIT, replayed_prelude_sha256=h(prelude),
+                             replayed_proof_sha256=h(code[len(prelude):]), rewrites=[]))
             C['pool'] += 1
     random.Random(61).shuffle(pool)
+    N = N or len(pool)                       # 0 = the whole pool (scale run)
     with open(OUT + '/items.jsonl', 'w') as f:
         for it in pool[:N]:
             f.write(json.dumps(it, ensure_ascii=False, default=str) + '\n')
@@ -114,17 +128,26 @@ def retry(OUT):
             if r.get('ok'):
                 continue
             it = dict(items[r['id']]); lines = it['code'].split('\n'); P = it['prelude_lines']; ch = []
+            rw = list(it.get('rewrites') or [])
             for i in range(P, len(lines)):
                 if re.fullmatch(r'[ \t]*import[ \t]+\S+[ \t]*\r?', lines[i]):
-                    lines[i] = ''; ch.append('import')
+                    rw.append([i + 1, 'import-line', lines[i].rstrip('\r'), '']); lines[i] = ''; ch.append('import')
             for L, c, m in sorted(r.get('errors_pos') or [], key=lambda e: -(e[0] or 0)):
                 a = ALT.search(m or '')
                 if not a or not L or L <= P:
                     continue
+                if (a.group(1), a.group(2)) not in ALLOWED_ALT:
+                    C['alt_not_allowed_' + a.group(1) + '->' + a.group(2)] += 1; continue
                 s0 = lines[L - 1]; mm = re.compile(r'(?<![\w.])' + re.escape(a.group(1)) + r'(?![\w.])').search(s0, max(0, (c or 0) - 2))
                 if mm and s0[:mm.start()].rstrip().endswith('|'):
-                    lines[L - 1] = s0[:mm.start()] + a.group(2) + s0[mm.end():]; ch.append('alt')
-            it['code'] = '\n'.join(lines)
+                    new = s0[:mm.start()] + a.group(2) + s0[mm.end():]
+                    rw.append([L, 'alt-rename', s0, new]); lines[L - 1] = new; ch.append('alt')
+                else:
+                    C['alt_position_not_found'] += 1
+            if not ch and os.environ.get('LTS_RETRY_CHANGED_ONLY') == '1':
+                C['retry_unchanged_skipped'] += 1; continue      # scale run: r0 already used the 300 s wall
+            it['code'] = '\n'.join(lines); it['rewrites'] = rw
+            it['replayed_proof_sha256'] = h('\n'.join(lines[P:]))
             for k in set(ch): C['fix_' + k] += 1
             C['retry'] += 1; C['retry_stall'] += r.get('exception') == 'stall'
             it['migration_note'] = 'lts-r1:' + ','.join(sorted(set(ch)) or ['none'])
