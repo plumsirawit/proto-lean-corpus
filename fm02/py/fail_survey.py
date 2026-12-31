@@ -23,7 +23,8 @@ def transform(code):
     n2 = re.sub(ID, sub, n)
     return n2, big, used
 
-CL = [('unknown_id', re.compile(r"[Uu]nknown (?:identifier|constant) [`']([^`']+)[`']")),
+CL = [('deletable', re.compile(r"Goal was closed before the tactic could be applied|No goals to be solved|^no goals|made no progress")),
+      ('unknown_id', re.compile(r"[Uu]nknown (?:identifier|constant) [`']([^`']+)[`']")),
       ('invalid_field', re.compile(r"[Ii]nvalid field [`']([^`']+)[`']")),
       ('unknown_namespace', re.compile(r"[Uu]nknown namespace [`']([^`']+)[`']")),
       ('unknown_tactic', re.compile(r"unknown tactic")),
@@ -47,6 +48,7 @@ CL = [('unknown_id', re.compile(r"[Uu]nknown (?:identifier|constant) [`']([^`']+
       ('ambiguous', re.compile(r"ambiguous")),
       ('deprecated', re.compile(r"deprecated"))]
 RENAME_CLASS = {'unknown_id', 'invalid_field', 'unknown_namespace'}
+DEL_CLASS = {'deletable'}
 def classify(r):
     errs = r.get('errors') or []
     if not errs:
@@ -123,6 +125,9 @@ def survey(name, items, tdir, mig, sup_per_proof, transform_failures=False):
             per_proof_names.append(u)
             if any(x in REN for x in u): C['fail_rename_class_name_already_in_table'] += 1
         elif S & RENAME_CLASS: C['fail_rename_plus_other'] += 1
+        if S <= DEL_CLASS: C['fail_deletable_only'] += 1; C['fail_deletable_only_' + cov] += 1
+        if S <= DEL_CLASS | RENAME_CLASS and S & DEL_CLASS: C['fail_deletable_or_rename'] += 1; C['fail_deletable_or_rename_' + cov] += 1
+        if 'deletable' in S and len(S) > 1: C['fail_deletable_plus_other'] += 1
         for x in set(nm):
             names[x] += 1
         if 'timeout' in S or 'stall_or_exception' in S or 'max_recursion' in S: C['fail_resource'] += 1
