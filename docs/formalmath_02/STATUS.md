@@ -319,7 +319,7 @@ Candidate-cluster totals: Nemotron 120,090; V2 825,728; Numina 35,320; Workbook 
 - Package 1 Workbook: 82,444 proofs and 7.39M supervised characters.
 - Package 2 Numina: 29,198 proofs and 22.79M supervised characters.
 
-Digests are in the 01:17 and 02:40 entries.
+Digests are in the 01:17 and 02:34 entries.
 
 ### 2. Director's Nemotron calibration against the full file
 
