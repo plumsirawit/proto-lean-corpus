@@ -708,3 +708,26 @@ Each package combines Pass 1, mechanical repair m1 and Pass 2 on 4.37, ATOM v1.1
 | Attempts across both packages | 963,249, equal to all traced items |
 
 The 02:44 projection was about 550M.
+
+## 31 December 2026, 11:30 · Boulder: Package 5 delivered (Goedel-V2 SFT), screening pending; all tracing finished
+
+**`fm02-goedel-v2-v1`** combines the bulk with both repair batches (m1 b1 and b2) on 4.37, ATOM v1.1.
+- **Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-goedel-v2-v1`.
+- **Drive check:** `rclone check` found 0 differences on 91 files (4.1 GB).
+
+| | Value |
+| --- | ---: |
+| Attempted | 1,778,844 (bulk 1,311,791; repair b1 18,339; repair b2 448,714) |
+| Verified | 908,966 (unchanged 658,023; migrated 250,943) |
+| Repair b2 pass | 241,121 / 448,714 (53.7%) |
+| ATOM rows | 41,720,261 |
+| Supervised chars (unique within package) | 1.440B (1.408B) |
+| Total chars | 13.69B |
+| Provisional problem clusters | 604,625 |
+| Licence | Apache-2.0 (Goedel-LM/SFT_dataset_v2 `da71b450`) |
+| `manifest.json` sha256 | `75bc9f0734d8ce1934ac57508eef21f15b67223d5c5fcdc880cc19a05526a9f1` |
+| `SHA256SUMS` sha256 | `a2b523ca74d6cd5a6cf600224ea108aedfac23a30795bbbf9fb27eec144f1bdb` |
+
+The 02:44 projection for V2 was about 1.43B.
+
+**Tracing is finished for every source**, including the STP (357/357) and LWM (344/344) lanes. Their aggregates and the `fm02-stp-v1` and `fm02-lwm-v1` packages are being built now. No fm02 tracing cores are in use.
