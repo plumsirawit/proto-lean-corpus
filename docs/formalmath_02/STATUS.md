@@ -662,3 +662,18 @@ The real `nemotron_cc_by` and `nemotron_cc_by_sa` packages will be built from Pa
 **Chained in Slurm:**
 - STP tracing (357 chunks, 25 tasks) starts when Nemotron Pass 2 ends.
 - LWM tracing (344 chunks, 32 tasks) starts when the V2 repair ends.
+
+## 31 December 2026, 09:39 · Boulder: correction to the 07:55 licence-split dry run; Nemotron packages rebuilding
+
+**The 07:55 entry is wrong.** It says the dry run covered "Pass 1 plus repair". It covered **Pass 1 only**.
+- **Cause:** `sbatch --export` separates variables at commas, so `FM02_LICENCE_ITEMS=a,b,c` delivered only the first file. Only Pass 1 ids passed the licence filter.
+- **Effect:** the first real build of `fm02-nemotron-cc-by-v1` and `fm02-nemotron-cc-by_sa-v1` (09:30–09:38) had the same defect. Together they held 108,484 verified proofs, exactly Pass 1. I caught it from those totals.
+- **Fix:** the list is now colon-separated (`package.py`, commit after `2e9dc41`).
+- **Delivery:** both defective packages were deleted from scratch before delivery. Nothing went to Drive and no digests were posted.
+- **Rebuild:** both packages are rebuilding now from Pass 1, repair and Pass 2.
+
+**Progress:**
+- Nemotron Pass 2: complete, 332 of 332 tasks.
+- V2 repair: 162 of 225 tasks.
+- STP: 52 of 357 tasks, about 5 min per task.
+- Cores: 440.
