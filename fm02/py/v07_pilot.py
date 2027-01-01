@@ -179,11 +179,20 @@ def head_split(text):
 
 
 def kind_of_atomic(s, txt, proof):
-    inner = [c for c in proof.steps if c is not s and c['kind'] not in WRAP and node_span(s)[0] <= c['start']['byte']
-             and c['end']['byte'] <= node_span(s)[1] and node_span(c) != node_span(s)]
-    nested_by = bool(re.search(r'(?<![\w.])by(?![\w\'])', txt)) and not txt.lstrip().startswith('by')
-    is_comp = any(not c['kind'].startswith('Lean.Parser.Term.') for c in inner) and not (nested_by and all(
-        _inside_term_by(c, s, txt) for c in inner))
+    """Syntax-derived flags. is_compound: the action contains a tactic node that is not inside a term-level `by`
+    (tactic combinators, `;`/paren sequences, `·`/case blocks, alternatives). has_nested_by: a `by` nested in a term."""
+    lo, hi = node_span(s)
+    inner = [c for c in proof.steps if c is not s and c['kind'] not in WRAP and lo <= c['start']['byte']
+             and c['end']['byte'] <= hi and node_span(c) != node_span(s)]
+    bys = [b for b in proof.steps if b['kind'] == 'Lean.Parser.Term.byTactic' and lo <= b['start']['byte']
+           and b['end']['byte'] <= hi and node_span(b) != node_span(s)]
+    nested_by = bool(bys) or (bool(re.search(r'(?<![\w.])by(?![\w\'])', txt)) and not txt.lstrip().startswith('by'))
+    tac_inner = [c for c in inner if any(ch.isalnum() for ch in c['kind']) and not c['kind'].startswith('Lean.Parser.Term.')]
+    if bys:
+        is_comp = any(not any(b['start']['byte'] <= c['start']['byte'] and c['end']['byte'] <= b['end']['byte'] for b in bys)
+                      for c in tac_inner)
+    else:
+        is_comp = bool(tac_inner) and not (nested_by and all(_inside_term_by(c, s, txt) for c in tac_inner))
     k = s['kind'].lower()
     if 'calc' in k:
         ak = 'calc'
