@@ -1,0 +1,703 @@
+{
+  "computational_certs": {
+    "branch_rows": 37,
+    "compound_rows": 241,
+    "goal_count_delta_rows": 518,
+    "independent_families": 3,
+    "length_strata": {
+      "1": {
+        "independent_families": 1,
+        "trajectories": 1
+      },
+      "2-3": {
+        "independent_families": 3,
+        "trajectories": 10
+      },
+      "4-7": {
+        "independent_families": 3,
+        "trajectories": 11
+      },
+      "8+": {
+        "independent_families": 3,
+        "trajectories": 43
+      }
+    },
+    "null_after_rows": 0,
+    "paired_state_rows": 1333,
+    "rates": {
+      "branch": 0.0277569392348087,
+      "compound": 0.18079519879969994,
+      "goal_count_delta": 0.3885971492873218,
+      "null_after": 0.0,
+      "shortened_head": 0.31357839459864967
+    },
+    "reconstructed_trajectories": 65,
+    "rows": 1333,
+    "shortened_head_rows": 418,
+    "unique_declarations": 65
+  },
+  "configurations": {
+    "computational_certs": {
+      "branch_rows": 37,
+      "compound_rows": 241,
+      "goal_count_delta_rows": 518,
+      "independent_families": 3,
+      "length_strata": {
+        "1": {
+          "independent_families": 1,
+          "trajectories": 1
+        },
+        "2-3": {
+          "independent_families": 3,
+          "trajectories": 10
+        },
+        "4-7": {
+          "independent_families": 3,
+          "trajectories": 11
+        },
+        "8+": {
+          "independent_families": 3,
+          "trajectories": 43
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 1333,
+      "rates": {
+        "branch": 0.0277569392348087,
+        "compound": 0.18079519879969994,
+        "goal_count_delta": 0.3885971492873218,
+        "null_after": 0.0,
+        "shortened_head": 0.31357839459864967
+      },
+      "reconstructed_trajectories": 65,
+      "rows": 1333,
+      "shortened_head_rows": 418,
+      "unique_declarations": 65
+    },
+    "formalpedia_core": {
+      "branch_rows": 13157,
+      "compound_rows": 39923,
+      "goal_count_delta_rows": 102933,
+      "independent_families": 1123,
+      "length_strata": {
+        "1": {
+          "independent_families": 362,
+          "trajectories": 3277
+        },
+        "2-3": {
+          "independent_families": 462,
+          "trajectories": 2676
+        },
+        "4-7": {
+          "independent_families": 593,
+          "trajectories": 4243
+        },
+        "8+": {
+          "independent_families": 999,
+          "trajectories": 9324
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 264237,
+      "rates": {
+        "branch": 0.04979242119763697,
+        "compound": 0.15108784916571108,
+        "goal_count_delta": 0.3895480193916825,
+        "null_after": 0.0,
+        "shortened_head": 0.22594110590114178
+      },
+      "reconstructed_trajectories": 19520,
+      "rows": 264237,
+      "shortened_head_rows": 59702,
+      "unique_declarations": 19496
+    },
+    "goedel_v2": {
+      "branch_rows": 1221546,
+      "compound_rows": 10968570,
+      "goal_count_delta_rows": 19995828,
+      "independent_families": 629957,
+      "length_strata": {
+        "1": {
+          "independent_families": 154,
+          "trajectories": 162
+        },
+        "2-3": {
+          "independent_families": 9562,
+          "trajectories": 12699
+        },
+        "4-7": {
+          "independent_families": 34236,
+          "trajectories": 47756
+        },
+        "8+": {
+          "independent_families": 599899,
+          "trajectories": 908965
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 44795862,
+      "rates": {
+        "branch": 0.02726917053186743,
+        "compound": 0.24485676824345964,
+        "goal_count_delta": 0.446376676488556,
+        "null_after": 0.0,
+        "shortened_head": 0.38533675275631485
+      },
+      "reconstructed_trajectories": 969582,
+      "rows": 44795862,
+      "shortened_head_rows": 17261492,
+      "unique_declarations": 969582
+    },
+    "left_to_solve": {
+      "branch_rows": 7041,
+      "compound_rows": 17274,
+      "goal_count_delta_rows": 49998,
+      "independent_families": 1030,
+      "length_strata": {
+        "1": {
+          "independent_families": 236,
+          "trajectories": 709
+        },
+        "2-3": {
+          "independent_families": 361,
+          "trajectories": 1264
+        },
+        "4-7": {
+          "independent_families": 447,
+          "trajectories": 1411
+        },
+        "8+": {
+          "independent_families": 923,
+          "trajectories": 3830
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 120573,
+      "rates": {
+        "branch": 0.05839615834390784,
+        "compound": 0.14326590530218208,
+        "goal_count_delta": 0.4146699509840512,
+        "null_after": 0.0,
+        "shortened_head": 0.21317376195333948
+      },
+      "reconstructed_trajectories": 7214,
+      "rows": 120573,
+      "shortened_head_rows": 25703,
+      "unique_declarations": 7212
+    },
+    "lwm_filtered": {
+      "branch_rows": 156346,
+      "compound_rows": 379811,
+      "goal_count_delta_rows": 1642917,
+      "independent_families": 466787,
+      "length_strata": {
+        "1": {
+          "independent_families": 48583,
+          "trajectories": 75107
+        },
+        "2-3": {
+          "independent_families": 187813,
+          "trajectories": 238687
+        },
+        "4-7": {
+          "independent_families": 146606,
+          "trajectories": 175636
+        },
+        "8+": {
+          "independent_families": 104742,
+          "trajectories": 116596
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 3591309,
+      "rates": {
+        "branch": 0.04353454408963417,
+        "compound": 0.10575837389653744,
+        "goal_count_delta": 0.45747024274435866,
+        "null_after": 0.0,
+        "shortened_head": 0.30041469558871153
+      },
+      "reconstructed_trajectories": 606026,
+      "rows": 3591309,
+      "shortened_head_rows": 1078882,
+      "unique_declarations": 606026
+    },
+    "mathlib": {
+      "branch_rows": 0,
+      "compound_rows": 0,
+      "goal_count_delta_rows": 0,
+      "independent_families": 0,
+      "length_strata": {
+        "1": {
+          "independent_families": 0,
+          "trajectories": 0
+        },
+        "2-3": {
+          "independent_families": 0,
+          "trajectories": 0
+        },
+        "4-7": {
+          "independent_families": 0,
+          "trajectories": 0
+        },
+        "8+": {
+          "independent_families": 0,
+          "trajectories": 0
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 0,
+      "rates": {
+        "branch": null,
+        "compound": null,
+        "goal_count_delta": null,
+        "null_after": null,
+        "shortened_head": null
+      },
+      "reconstructed_trajectories": 0,
+      "rows": 0,
+      "shortened_head_rows": 0,
+      "unique_declarations": 0
+    },
+    "nemotron_cc_by": {
+      "branch_rows": 84044,
+      "compound_rows": 1152628,
+      "goal_count_delta_rows": 1968184,
+      "independent_families": 17928,
+      "length_strata": {
+        "1": {
+          "independent_families": 85,
+          "trajectories": 192
+        },
+        "2-3": {
+          "independent_families": 685,
+          "trajectories": 1127
+        },
+        "4-7": {
+          "independent_families": 1268,
+          "trajectories": 2453
+        },
+        "8+": {
+          "independent_families": 17480,
+          "trajectories": 51093
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 4361452,
+      "rates": {
+        "branch": 0.019269729438728202,
+        "compound": 0.2642762089322547,
+        "goal_count_delta": 0.4512680639383398,
+        "null_after": 0.0,
+        "shortened_head": 0.4028470335108583
+      },
+      "reconstructed_trajectories": 54865,
+      "rows": 4361452,
+      "shortened_head_rows": 1756998,
+      "unique_declarations": 54865
+    },
+    "numina": {
+      "branch_rows": 55557,
+      "compound_rows": 173930,
+      "goal_count_delta_rows": 418370,
+      "independent_families": 25731,
+      "length_strata": {
+        "1": {
+          "independent_families": 2319,
+          "trajectories": 2705
+        },
+        "2-3": {
+          "independent_families": 2074,
+          "trajectories": 2309
+        },
+        "4-7": {
+          "independent_families": 2844,
+          "trajectories": 3091
+        },
+        "8+": {
+          "independent_families": 19494,
+          "trajectories": 22385
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 859662,
+      "rates": {
+        "branch": 0.06462656253271634,
+        "compound": 0.20232370396737323,
+        "goal_count_delta": 0.4866680160342088,
+        "null_after": 0.0,
+        "shortened_head": 0.2494492021282783
+      },
+      "reconstructed_trajectories": 30490,
+      "rows": 859662,
+      "shortened_head_rows": 214442,
+      "unique_declarations": 30490
+    },
+    "research_libs": {
+      "branch_rows": 12415,
+      "compound_rows": 31329,
+      "goal_count_delta_rows": 84433,
+      "independent_families": 2532,
+      "length_strata": {
+        "1": {
+          "independent_families": 1433,
+          "trajectories": 5860
+        },
+        "2-3": {
+          "independent_families": 1885,
+          "trajectories": 7914
+        },
+        "4-7": {
+          "independent_families": 1804,
+          "trajectories": 6655
+        },
+        "8+": {
+          "independent_families": 1783,
+          "trajectories": 7179
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 191862,
+      "rates": {
+        "branch": 0.06470796718474738,
+        "compound": 0.16328923914063234,
+        "goal_count_delta": 0.44007150973095244,
+        "null_after": 0.0,
+        "shortened_head": 0.1362489706142957
+      },
+      "reconstructed_trajectories": 27608,
+      "rows": 191862,
+      "shortened_head_rows": 26141,
+      "unique_declarations": 27608
+    },
+    "stp_lean": {
+      "branch_rows": 470163,
+      "compound_rows": 1051781,
+      "goal_count_delta_rows": 3224190,
+      "independent_families": 408105,
+      "length_strata": {
+        "1": {
+          "independent_families": 19360,
+          "trajectories": 25626
+        },
+        "2-3": {
+          "independent_families": 70989,
+          "trajectories": 96350
+        },
+        "4-7": {
+          "independent_families": 158605,
+          "trajectories": 221269
+        },
+        "8+": {
+          "independent_families": 237680,
+          "trajectories": 354300
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 6640099,
+      "rates": {
+        "branch": 0.07080662502170525,
+        "compound": 0.1583983913492856,
+        "goal_count_delta": 0.4855635435556006,
+        "null_after": 0.0,
+        "shortened_head": 0.25730053121195934
+      },
+      "reconstructed_trajectories": 697545,
+      "rows": 6640099,
+      "shortened_head_rows": 1708501,
+      "unique_declarations": 697545
+    },
+    "workbook": {
+      "branch_rows": 11564,
+      "compound_rows": 19198,
+      "goal_count_delta_rows": 120623,
+      "independent_families": 16358,
+      "length_strata": {
+        "1": {
+          "independent_families": 8123,
+          "trajectories": 51185
+        },
+        "2-3": {
+          "independent_families": 7340,
+          "trajectories": 18681
+        },
+        "4-7": {
+          "independent_families": 4134,
+          "trajectories": 6419
+        },
+        "8+": {
+          "independent_families": 1842,
+          "trajectories": 2345
+        }
+      },
+      "null_after_rows": 0,
+      "paired_state_rows": 157513,
+      "rates": {
+        "branch": 0.07341616247547822,
+        "compound": 0.12188200339019636,
+        "goal_count_delta": 0.7657971088100665,
+        "null_after": 0.0,
+        "shortened_head": 0.07121316970662739
+      },
+      "reconstructed_trajectories": 78630,
+      "rows": 157513,
+      "shortened_head_rows": 11217,
+      "unique_declarations": 78630
+    }
+  },
+  "ei_eligible_pooled": {
+    "branch_rows": 2031833,
+    "compound_rows": 13834444,
+    "goal_count_delta_rows": 27607476,
+    "independent_families": 1563584,
+    "length_strata": {
+      "1": {
+        "independent_families": 80639,
+        "trajectories": 164823
+      },
+      "2-3": {
+        "independent_families": 280819,
+        "trajectories": 381707
+      },
+      "4-7": {
+        "independent_families": 350304,
+        "trajectories": 468933
+      },
+      "8+": {
+        "independent_families": 983802,
+        "trajectories": 1476017
+      }
+    },
+    "null_after_rows": 0,
+    "paired_state_rows": 60982569,
+    "rates": {
+      "branch": 0.03331825853384432,
+      "compound": 0.2268589898205174,
+      "goal_count_delta": 0.4527109377763341,
+      "null_after": 0.0,
+      "shortened_head": 0.3631050374411088
+    },
+    "reconstructed_trajectories": 2491480,
+    "rows": 60982569,
+    "shortened_head_rows": 22143078,
+    "unique_declarations": 2491454
+  },
+  "excluded": {
+    "computational_certs": {
+      "dev710_rows": 0,
+      "evaluated_rows": 1333,
+      "family_propagation_rows": 0,
+      "held_rows": 0,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 0
+    },
+    "formalpedia_core": {
+      "dev710_rows": 0,
+      "evaluated_rows": 267799,
+      "family_propagation_rows": 3168,
+      "held_rows": 3562,
+      "numina_holdout_rows": 6,
+      "release_panel_union_rows": 0,
+      "robert_rows": 388
+    },
+    "goedel_v2": {
+      "dev710_rows": 0,
+      "evaluated_rows": 45420797,
+      "family_propagation_rows": 33371,
+      "held_rows": 624935,
+      "numina_holdout_rows": 590174,
+      "release_panel_union_rows": 0,
+      "robert_rows": 1390
+    },
+    "left_to_solve": {
+      "dev710_rows": 0,
+      "evaluated_rows": 124190,
+      "family_propagation_rows": 3506,
+      "held_rows": 3617,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 111
+    },
+    "lwm_filtered": {
+      "dev710_rows": 0,
+      "evaluated_rows": 3597531,
+      "family_propagation_rows": 6222,
+      "held_rows": 6222,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 0
+    },
+    "mathlib": {
+      "dev710_rows": 0,
+      "evaluated_rows": 210178,
+      "family_propagation_rows": 0,
+      "held_rows": 210178,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 210178
+    },
+    "nemotron_cc_by": {
+      "dev710_rows": 0,
+      "evaluated_rows": 4377085,
+      "family_propagation_rows": 863,
+      "held_rows": 15633,
+      "numina_holdout_rows": 14768,
+      "release_panel_union_rows": 0,
+      "robert_rows": 2
+    },
+    "numina": {
+      "dev710_rows": 0,
+      "evaluated_rows": 877345,
+      "family_propagation_rows": 149,
+      "held_rows": 17683,
+      "numina_holdout_rows": 17523,
+      "release_panel_union_rows": 0,
+      "robert_rows": 11
+    },
+    "research_libs": {
+      "dev710_rows": 85,
+      "evaluated_rows": 202959,
+      "family_propagation_rows": 4594,
+      "held_rows": 11097,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 6503
+    },
+    "stp_lean": {
+      "dev710_rows": 0,
+      "evaluated_rows": 6641627,
+      "family_propagation_rows": 118,
+      "held_rows": 1528,
+      "numina_holdout_rows": 0,
+      "release_panel_union_rows": 0,
+      "robert_rows": 1410
+    },
+    "workbook": {
+      "dev710_rows": 0,
+      "evaluated_rows": 161950,
+      "family_propagation_rows": 2983,
+      "held_rows": 4437,
+      "numina_holdout_rows": 1454,
+      "release_panel_union_rows": 0,
+      "robert_rows": 0
+    }
+  },
+  "legacy_input_splits": {
+    "test": {
+      "null_after_rate": 1.0,
+      "null_after_rows": 15315,
+      "rows": 15315
+    },
+    "train": {
+      "null_after_rate": 1.0,
+      "null_after_rows": 276740,
+      "rows": 276740
+    },
+    "validation": {
+      "null_after_rate": 1.0,
+      "null_after_rows": 14792,
+      "rows": 14792
+    }
+  },
+  "legacy_positions": {
+    "blind_panel_match": 6,
+    "passed": 207669,
+    "unresolved_signature": 27969,
+    "unresolved_source_position": 37400
+  },
+  "metadata": {
+    "branch": "After-goal count exceeds before-goal count, among rows with both states.",
+    "compound": "Literal semicolon or multiline rendered tactic or source tactic; denominator is all admitted rows.",
+    "contamination": "Bound release panel-hold union plus fresh isolated legacy name and statement screen, dev710 digests, Robert panel_256 and fresh_512 digests, and stored Numina holdout propagated across connected families.",
+    "declaration_key": "Source, source revision, file path and resolved declaration name",
+    "family_key": "Connected components of canonical clusters and configuration-scoped source family IDs. Legacy uses pinned file and declaration with a normalized canonical statement link when present.",
+    "family_strata": "A family can contain trajectories in multiple length strata. Counts within each stratum are distinct families.",
+    "focus_proxy": "Nonzero goal-count change, among rows with both states; equal-count focus changes are unmeasured.",
+    "legacy_provenance": "Original Mathlib validation/test splits excluded. Only source positions resolving to a pinned compiled declaration and a usable source signature enter the legacy comparison. Legacy lacks after-states and dependency receipts.",
+    "legacy_sample_coverage": "Mathlib was scanned as a permissive configuration. All 210,178 train rows that cleared the pinned source-position and blind panel checks matched Robert exclusion keys. The sample fills its 1,500 places from the nine configurations with remaining eligible families.",
+    "null_after": "Null Arrow after-state array; denominator is all admitted rows.",
+    "sample_replay": "All admitted rows of selected families are present with the union of the original schemas. Added replay columns give declaration/path and pinned source environment. No new Lean source blobs are attached. Legacy paths resolve against Mathlib 0c200c9b under Lean 4.37.0-rc2. Source-native lineage revisions can differ from the target replay environment.",
+    "scope": "Released permissive rows, with legacy Mathlib train only and certificates separate",
+    "shortened_head": "A have, suffices, obtain or let first token, its immediate named identifier, and that exact identifier beginning a local-declaration line in an after-goal. Denominator is rows with both states.",
+    "trajectory_key": "Configuration, canonical cluster, proof ID, declaration name and body hash. Legacy is pinned Mathlib file and compiled declaration. Counts are stored ATOM rows; no cold replay was run."
+  },
+  "panel_coverage": {
+    "development": 710,
+    "minif2f-test": 244,
+    "minif2f-valid": 244,
+    "putnambench": 672
+  },
+  "release_sha256": "495f2ac44c023b788a179140036dc921b85a6824386284313c5be9d61add781a",
+  "remaining_panel_or_holdout_matches": 0,
+  "sample": {
+    "allocation": {
+      "formalpedia_core": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      },
+      "goedel_v2": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 144
+      },
+      "left_to_solve": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      },
+      "lwm_filtered": {
+        "1": 50,
+        "2-3": 54,
+        "4+": 67
+      },
+      "mathlib": {
+        "1": 0,
+        "2-3": 0,
+        "4+": 0
+      },
+      "nemotron_cc_by": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      },
+      "numina": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      },
+      "research_libs": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      },
+      "stp_lean": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 85
+      },
+      "workbook": {
+        "1": 50,
+        "2-3": 50,
+        "4+": 50
+      }
+    },
+    "represented_configurations": 9,
+    "rows": 118877,
+    "rows_by_configuration": {
+      "formalpedia_core": 39843,
+      "goedel_v2": 16058,
+      "left_to_solve": 20930,
+      "lwm_filtered": 1179,
+      "nemotron_cc_by": 25400,
+      "numina": 2219,
+      "research_libs": 9396,
+      "stp_lean": 2147,
+      "workbook": 1705
+    },
+    "seed": "lvr-programme-i-stage0-v061-2027-01-01",
+    "selected_families": 1500
+  },
+  "schema": "lvr_formalmath_v061_programme_i_precensus_v1"
+}

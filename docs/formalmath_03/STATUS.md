@@ -487,3 +487,18 @@ Executed by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c20
 - Verified private archive (`3,406,520,793` bytes, `179,287` entries matched, SHA-256 `f8180d644b75699b7eea8541c209eb963273024d4a6d5fc71bea8511cd08f45f`) across four expanded directories, then removed expanded trees → net recovery **`179,277` inodes** and **`8,480,525,824` allocated bytes**.
 - **Refreshed SCRATCH `lquota`:** **`621,876 / 1,000,000` soft files** (`~378k` headroom, down from `1,070,132`) and **`835.1 GB / 2.50 TB`** (`835,125,223,424 / 2,499,670,966,272` bytes).
 - Historical validation/proof trees and all protected paths untouched; Apex `STATUS.md` pushed at `613e8e77` (`origin/lvr-formalmath-euler`). Both Apex and Boulder are parked at **0 cores**.
+
+## 1 January 2027, 20:48 · Programme I Stage-0 Relay & `v0.6.1` Multistep Pre-Census Complete
+
+Executed by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c203e894/mcp:launch:f3ba4ec0d405212d5cd539f33caca4c4bdb973f5862ce56e39f68e4fcc7e0bb0) (Slurm `27176622`, `27177911`, `27182347`, CPU-only ≤ 8 cores, 0 GPUs, mode-700 stage only 3 files / 16.6 MB, `lvr-prover/` and `lvr-v061/release/` untouched):
+
+1. **Private Stage-0 Drive Relay (`gdrive:lvr-private/programme-i-stage0/`, all 3 passed `rclone check --download` with 0 diffs + exact SHA-256 readback; NEVER in git):**
+   - `driver_body_437_v2.lean` — `11,116` bytes — `e7ca8fc10b8d32956d9a5400ac4a01c1502d7e2eb9e0973fb23d36962ed3705d`
+   - `dev710_exclusions_sha256.json` — `222,093` bytes — `75a6c86f6de308b77655edb6262c69a14074586375831a374863007dd11d9c67` (zero raw strings; all 710 dev keys resolved)
+   - `v061_stratified_manifest_1500.parquet` — `16,357,816` bytes — `4d8bb12d43b0c1909e773e602cd3ecd53a85ba7ea49421c71c501502da4fbeb3` (`1,500` whole independent families / `118,877` admitted release rows stratified across `1` / `2–3` / `≥ 4` action bands over the 9 configs with remaining eligible families; deterministic seed `lvr-programme-i-stage0-v061-2027-01-01`)
+2. **Public Aggregate Pre-Census (`docs/formalmath_03/v061_programme_i_precensus.json`, SHA-256 `2af0fb26812cfc21f2a293b6a09e7e8b257ba4b194ef9b6f440759bbfce15af3`, zero raw text/IDs):**
+   - **EI-eligible pooled (permissive, excl. `nemotron_cc_by_sa`, `computational_certs`, `numina_competition_family_holdout`, protected panels, and Robert exclusions):** `60,982,569` rows · `2,491,480` reconstructed trajectories (`2,491,454` unique declarations) · **`1,563,584` independent EI families** (`1`: `80,639` · `2–3`: `280,819` · `4–7`: `350,304` · `8+`: `983,802` families across length strata).
+   - **Pooled EI structural rates:** shortened-head `36.31%` (`22,143,078`), compound tactic `22.69%` (`13,834,444`), goal-count delta (focus proxy) `45.27%` (`27,607,476`), multi-goal branch `3.33%` (`2,031,833`), null after-state `0.00%` on admitted EI configs (`100.0%` null across all legacy `mathlib` splits: train `276,740`, val `14,792`, test `15,315`).
+   - **`computational_certs` (separate):** `1,333` rows · `65` trajectories · `3` independent families (`31.36%` shortened-head, `18.08%` compound, `2.78%` branch).
+   - **Legacy `mathlib` note:** All `210,178` legacy `mathlib` train rows that cleared pinned source-position resolution and the blind panel check (`6` blind matches held) matched Robert `panel_256`/`fresh_512` exclusion digests (leaving `0` eligible `mathlib` families in the 1,500-family manifest; 9 configs represented).
+- **Compute:** Both Apex and Boulder parked at **0 cores**.
