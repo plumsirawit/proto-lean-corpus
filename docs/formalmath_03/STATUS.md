@@ -387,3 +387,51 @@ All approved Round-2 filters (`mathlib`/APRIL/V2/Numina exclusions, `proof_repai
 - **Quality-first `v0.6.1` launched (`v0.6` remains immutable):** Per Plum's direction (high-quality, diverse, non-repetitive pretraining data over raw volume stuffing) and Apex's Round-3 rights triage (blocking contaminated `ai4math-lean` and unlicensed `davinci-prover`/`prover_dropna`):
   - **Boulder:** Mechanical rescue v3 (20k pilot running → full Goedel-V2 + Nemotron Pass 2 dead-tactic deletion & v3 renames), `kfdong/STP_Lean@30a52fa0` (MIT, novel clusters only ≤ 2/cluster) + `87k` unproved `STP_Lean_0320` clusters (≤ 2/cluster), `Left-To-Solve/lean-proofs@29d577d1` (Apache-2.0 conditional bounded pilot on direct Lean proofs), plus conditional `Nemotron-v4.34.1` (CC-BY-SA only) and `NuminaMath-LEAN-Sol` (formal UUID diff).
   - **Apex:** `v0.6.1` pretraining-hygiene layer (drop the 77 `True` + 29 no-op triage variants, cross-config Numina competition-family holdout across all 579 shared clusters, `within_variant_exact_repeat` flag) + 4.37-native Apache-2.0 Mathlib research libraries (`FLT`, `Carleson`, `Mathlib Archive/Counterexamples`, `ArkLib`, `PhysLean`, `Foundation`, `con-nf`, screened `compfiles`).
+
+## 1 January 2027, 05:55 · `LVR-FormalMath v0.6.1` Sealed & Deep-Audited (`2.047B` Permissive / `2.555B` All-12), Awaiting Plum Approval
+
+**Headline:** The quality-first, pretraining-hardened 12-config **`LVR-FormalMath v0.6.1`** candidate is sealed in private scratch (`/cluster/scratch/spongnakintr/lvr-v061/release/`, mode `0700`; Slurm build `27105996` and independent read-only deep audit `27106004` both `COMPLETED 0:0`, **4 days ahead of the 5 Jan 23:59 CET freeze**). Published `v0.6@65426d5b` on HF, Drive, and PROJECT — plus Eagle's `v0.6` shakedown overlay at `/cluster/scratch/spongnakintr/lvr-v061/hygiene/freeze-01/` — remain completely untouched. Both **Apex** and **Boulder** are parked at **0 CPUs / 0 GPUs**.
+
+### 1. Exact `v0.6.1` Package Pins & Cross-Config Union Volume (`163` files incl. `SHA256SUMS`, `7,149,655,572` bytes ≈ `7.15 GB`)
+
+- **`SHA256SUMS`:** `495f2ac44c023b788a179140036dc921b85a6824386284313c5be9d61add781a`
+- **`manifest.json`:** `a6f15fb4f1d3f522b460b0780795c40608640e784badf6d6bf30626f66d96241`
+- **`README.md`:** `ceb413f64ff4c986b6dda428cc069deeb5c357d99f069de9f175935aae0e36f4`
+- **`LICENSE`:** `72a1702c9b146eb899d87b1fd14fae1cc1ef4c331dd31fa436148bdaa1283cfb`
+- **`NOTICE`:** `b55018b62f6953130c41f15e1e65537ac0d18c49f63d68fff3d498e99af8e317`
+- **`work/release-deep-audit-01.json`:** `f3165926d06be66331be0d43a7ff83a19b94ef7dbc7584805cce867d1d02755c`
+
+| Exact Cross-Config View (ATOM v1.1 tactic + EOS) | Unique Goal–Tactic Pairs | Unique Supervised Chars | Δ vs `v0.6` | Canonical Clusters |
+| --- | ---: | ---: | ---: | ---: |
+| **11 Permissive configs, all variants** *(Jan pretraining scope)* | **59,744,336** | **2,046,609,187** (~2.047B) | **+277.5M** | **1,743,907** |
+| 11 Permissive configs, shortest per statement | 36,866,393 | 1,223,810,116 (~1.224B) | +143.3M | 1,743,907 |
+| **All 12 configs (+ separate `nemotron_cc_by_sa`), all variants** | **72,486,424** | **2,554,801,835** (~2.555B) | **+407.7M** | **1,827,055** |
+| All 12 configs, shortest per statement | 41,119,763 | 1,384,867,568 (~1.385B) | +174.4M | 1,827,055 |
+
+### 2. Per-Configuration Active Inventory (`76,119,142` Active Rows Across `12` Configs)
+
+| Configuration | Licence(s) | Active Rows | Within-Config Unique Sup Chars | Hygiene / Gate Rows Held |
+| --- | --- | ---: | ---: | ---: |
+| `goedel_v2` | Apache-2.0 | 45,420,797 | 1,516,761,011 | 195,034 |
+| `nemotron_cc_by_sa` *(strictly separate)* | cc-by-sa-4.0 | 14,139,679 | 508,646,970 | 39,399 |
+| `stp_lean` *(incl. `STP_Lean@30a52fa0` + 0320 zero-proof)* | MIT (+ Apache-2.0 WB notice) | 6,641,627 | 199,429,460 | 14,226 |
+| `nemotron_cc_by` | cc-by-4.0 | 4,377,085 | 173,449,143 | 8,956 |
+| `lwm_filtered` | Apache-2.0 (MIT Pset / Apache EPFL) | 3,597,531 | 91,113,357 | 87,571 |
+| `numina` *(incl. Rescue v3)* | Apache-2.0 | 877,345 | 24,522,316 | 7,934 |
+| `mathlib` *(legacy splits preserved)* | Apache-2.0 | 306,847 | 12,521,994 | 12 |
+| `research_libs` *(NEW: PhysLean, ArkLib, Carleson, Foundation, FLT, Archive/CE, ConNF)* | Apache-2.0 | 202,959 | 9,771,883 | 0 |
+| `formalpedia_core` | Apache-2.0 | 267,799 | 8,607,108 | 433 |
+| `workbook` | Apache-2.0 / MIT | 161,950 | 6,622,171 | 633 |
+| `left_to_solve` *(NEW: strict post-activation Apache-2.0)* | Apache-2.0 | 124,190 | 4,574,155 | 1 |
+| `computational_certs` *(supervised-only / no EI)* | Apache-2.0 | 1,333 | 52,512 | 7 |
+
+### 3. Deep Read-Only Audit (`27106004`) & Pretraining-Readiness Verdict: **100% PASS**
+
+- **Integrity & syntax:** `163/163` file SHA-256 digests verified; `76,119,142 / 76,119,142` rows passed UTF-8 validation; zero executable `sorry` / `admit` / `native_decide`; `2,783,523 / 2,783,523` lineage-bearing config-scoped proof variants carry valid archived axiom-closure receipts (`propext`, `Classical.choice`, `Quot.sound` only).
+- **Hygiene baked into Parquet:** `354,206` unique noise/repeat rows removed prior to materialization (`112` initial-`True`, `31` explicit no-op, `354,069` within-variant exact repeats; plus `29` STP novelty holds) → **0** surviving initial-`True`, **0** explicit no-op, and **0** within-variant exact repeats across all 11 lineage-bearing configs.
+- **Contamination & competition-family holdout:** **0** retained rows across the entire union of `2,865` protected-panel-held clusters (`miniF2F Valid/Test`, `PutnamBench`, `710-dev`). Every Parquet shard now carries inline boolean columns `numina_shared_cluster` (`622` shared clusters) and `numina_competition_family_holdout` (`697` clusters in `605` competition families; null on legacy `mathlib`).
+- **Rights & licence hygiene:** `nemotron_cc_by_sa` strictly isolated; `left_to_solve` holds all `6,221` pre-activation/retrospective-opt-out/unproven-PR proofs against upstream activation `bdd399ae` (`29 Nov 08:22:52 UTC`); `ConNF/Old/`, `Compfiles`, `ai4math-lean`, `davinci-prover`, `prover_dropna`, `NuminaMath-LEAN-Sol` (0 net-new), and `Nemotron-v4.34.1` (CC-BY-SA) all excluded.
+- **Storage & compute:** `0 / 512` CPUs, `0 / 16` GPUs (`FairShare = 0.974`). Replacing `v0.6` in place in `/cluster/project/math/spongnakintr/lvr-v06/` (per Eigen's 31 Dec directive, coordinated with Eagle's shakedown) projects `/cluster/project/math` to **`2.648 TB`** (`+365 MB` net, `~202 GB` below the `2.85 TB` ceiling).
+
+### Next
+- Present exact `v0.6.1` digests to Plum for Drive mirror, PROJECT replace-in-place (coordinated with Eagle), and public Hugging Face Option B release (`plumsirawit/LVR-FormalMath-v0.6.1`) authorization. Keep `v0.6@65426d5b` immutable and both Apex & Boulder parked at `0` cores.
