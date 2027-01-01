@@ -19,6 +19,13 @@ others=$(squeue -u $USER -h -t R,PD -o "%i %j %Z %o" | grep -v "^${SLURM_JOB_ID}
 [ -z "$others" ] || { log "ABORT gate1: jobs reference \$R:"; echo "$others"; exit 1; }
 log "gate1 ok: no other job references $R"
 log "before: $(du -sb $R | cut -f1) bytes, $(find $R | wc -l) entries"
+# re-run after a gate-3/4 false abort: reuse a verified existing archive (and its inventory/list) instead of rebuilding
+REUSE=0
+if [ -f $A ] && [ -f $A.sha256 ] && [ -f ${A%.tar.zst}.list.txt ] && sha256sum -c --status $A.sha256; then
+  n_list=$(wc -l < ${A%.tar.zst}.list.txt); n_tar=$(zstd -dc $R/$A | tar -tf - | wc -l)
+  [ "$n_tar" -eq "$n_list" ] && REUSE=1 && log "gate2 reuse: existing archive verified (sha256 ok, entries $n_tar = list $n_list)"
+fi
+if [ $REUSE = 0 ]; then
 find work src models logs handoff -type f -printf '%s\t%p\n' > work/storage-audit/inventory_before.tsv
 # list
 $PY - work/storage-audit/inventory_before.tsv work/storage-audit/custody_final.txt <<'PY'
@@ -43,16 +50,23 @@ tar -C $R -cf - --files-from=work/storage-audit/custody_final.txt | zstd -T4 -q 
 n_list=$(wc -l < work/storage-audit/custody_final.txt); n_tar=$(zstd -dc $R/$A | tar -tf - | wc -l)
 log "archive entries $n_tar, list $n_list, size $(stat -c %s $R/$A)"
 [ "$n_tar" -eq "$n_list" ] || { log "ABORT gate2: entry mismatch"; exit 1; }
-sha256sum $A > $A.sha256; cp work/storage-audit/custody_final.txt $R/${A%.tar.zst}.list.txt; cat $A.sha256
+sha256sum $A > $A.sha256; cp work/storage-audit/custody_final.txt $R/${A%.tar.zst}.list.txt
+fi
+cat $A.sha256
 # gate 3
 rclone copy $R/$A $D/ --transfers 1; rclone copy $R/$A.sha256 $D/; rclone copy $R/${A%.tar.zst}.list.txt $D/
-rclone check $R $D --include "$A" --include "$A.sha256" --include "${A%.tar.zst}.list.txt" 2>&1 | tee /dev/stderr | grep -q " 0 differences found" \
-  || { log "ABORT gate3: Drive mirror check failed"; exit 1; }
+# (fix 1 Jan 23:45: no `tee | grep -q` under pipefail -- grep's early exit SIGPIPEs tee and fails a clean check)
+ck=$TMPDIR/ck3.txt; rc=0
+rclone check $R $D --include "$A" --include "$A.sha256" --include "${A%.tar.zst}.list.txt" > $ck 2>&1 || rc=$?
+grep -v "Can't follow symlink" $ck
+[ $rc -eq 0 ] && grep -q ": 0 differences found" $ck && grep -q ": 3 matching files" $ck \
+  || { log "ABORT gate3: Drive mirror check failed (rc=$rc)"; exit 1; }
 log "gate3 ok: archive mirrored to $D"
 # gate 4
 for p in $(ls handoff); do
-  rclone check --size-only handoff/$p gdrive:proto-lean-corpus/formalmath-02/handoff/$p 2>&1 | grep -q " 0 differences found" \
-    || { log "ABORT gate4: $p differs from Drive"; exit 1; }
+  ck=$TMPDIR/ck4.txt; rc=0
+  rclone check --size-only handoff/$p gdrive:proto-lean-corpus/formalmath-02/handoff/$p > $ck 2>&1 || rc=$?
+  [ $rc -eq 0 ] && grep -q ": 0 differences found" $ck || { cat $ck; log "ABORT gate4: $p differs from Drive (rc=$rc)"; exit 1; }
 done
 log "gate4 ok: $(ls handoff | wc -l) handoff packages verified on Drive"
 # remove
