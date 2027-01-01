@@ -13,7 +13,7 @@ R=/cluster/scratch/spongnakintr/lvr-formalmath-02
 E=$TMPDIR/env; mkdir -p $E
 t0=$(date +%s); (cd $E && zstd -dc -T4 $R/env-437.tar.zst | tar xf -)
 # tracer binary: $R/bin (ws/ archived to $R/ws.tar.zst on 1 Jan 2027, storage cleanup)
-cp $R/bin/fm02trace $E/ws/tracer/.lake/build/bin/fm02trace
+cp ${TRACER_BIN:-$R/bin/fm02trace} $E/ws/tracer/.lake/build/bin/fm02trace   # TRACER_BIN: v0.7 pilot uses fm02trace-v07
 echo "stage $(( $(date +%s) - t0 )) s"
 export PATH=$E/toolchain/lean-4.37.0-rc2/bin:$PATH
 export FM02_LEAN_PATH=$(sed "s|\([^:]*\)|$E/\1|g" $R/env-437.leanpath)

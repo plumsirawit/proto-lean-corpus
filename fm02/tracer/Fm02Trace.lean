@@ -1,7 +1,8 @@
 /-
 FormalMath-02 tracer. Elaborates released Lean 4 proofs against one imported
 environment and emits every TacticInfo node (kind, span, original flag, text,
-full ordered goals before and after) plus verification facts per item.
+full ordered goals before and after, native goal ids) plus verification facts per item
+(full sorted transitive axiom set per declaration; v0.7).
 
 Usage (run under `lake env` of the Mathlib workspace so LEAN_PATH is set):
   fm02trace items  <imports-csv> <in.jsonl> <out.jsonl> [skip]
@@ -109,7 +110,9 @@ def collectSteps (src : String) (fm : FileMap) (cmdIdx : Nat) (decl : String)
           ("kind", stx.getKind.toString), ("start", posJson fm p), ("end", posJson fm e),
           ("original", orig), ("substantive", isSubstantive ti),
           ("used_constants", toJson ((usedConsts ti).map toString)), ("text", text), ("goals_before", Json.arr gb),
-          ("goals_after", Json.arr ga)]
+          ("goals_after", Json.arr ga),
+          ("goals_before_ids", toJson (ti.goalsBefore.map (·.name.toString))),
+          ("goals_after_ids", toJson (ti.goalsAfter.map (·.name.toString)))]
       | _, _ => return acc
     | _ => return acc
 
@@ -150,7 +153,8 @@ def runCommands (env : Environment) (opts : Options) (src fileName : String) : I
       let bad := ax.filter (fun a => !allowedAxioms.contains a)
       if !bad.isEmpty then allOk := false
       decls := decls.push (Json.mkObj [("name", n.toString),
-        ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString))])
+        ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString)),
+        ("axioms", toJson ((ax.map toString).qsort (· < ·)))])
     | _ => pure ()
   -- steps, one tree per command (in order); only rendered for verified proofs
   let ok := nerr == 0 && allOk && !decls.isEmpty
@@ -244,7 +248,8 @@ unsafe def fileMain (path outp id : String) : IO UInt32 := do
       let ax := axiomsOf st.env n
       let bad := ax.filter (fun a => !allowedAxioms.contains a)
       decls := decls.push (Json.mkObj [("name", n.toString),
-        ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString))])
+        ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString)),
+        ("axioms", toJson ((ax.map toString).qsort (· < ·)))])
     | _ => pure ()
   let mut steps : Array Json := #[]
   let mut cmds : Array Json := #[]
