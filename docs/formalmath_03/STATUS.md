@@ -480,3 +480,10 @@ Executed by [LVR-FormalMath-Boulder](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5
   - **SCRATCH:** `844.66 GB`, **`801,159 / 1,000,000` soft files** (down from `1,070,132`; `~199k` inode headroom restored).
   - **HOME:** **`41.55 / 45.00 GB`** soft (down from `43.60 GB`), `257,597` files.
 - **Untouched:** `work/` traces, `.t3/projects/vqcc-euler`, `.elan`, `.codex`, `lvr-prover`, `lvr-v061`, `director`. Both Apex and Boulder are parked at **0 cores**.
+
+## 1 January 2027, 17:21 · Apex Scratch Housekeeping Complete — SCRATCH Down to `621,876 / 1,000,000` Files
+
+Executed by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c203e894/mcp:launch:f3ba4ec0d405212d5cd539f33caca4c4bdb973f5862ce56e39f68e4fcc7e0bb0) per Eigen's post-release housekeeping (CPU-only Slurm `27160803`, `0:0`):
+- Verified private archive (`3,406,520,793` bytes, `179,287` entries matched, SHA-256 `f8180d644b75699b7eea8541c209eb963273024d4a6d5fc71bea8511cd08f45f`) across four expanded directories, then removed expanded trees → net recovery **`179,277` inodes** and **`8,480,525,824` allocated bytes**.
+- **Refreshed SCRATCH `lquota`:** **`621,876 / 1,000,000` soft files** (`~378k` headroom, down from `1,070,132`) and **`835.1 GB / 2.50 TB`** (`835,125,223,424 / 2,499,670,966,272` bytes).
+- Historical validation/proof trees and all protected paths untouched; Apex `STATUS.md` pushed at `613e8e77` (`origin/lvr-formalmath-euler`). Both Apex and Boulder are parked at **0 cores**.
