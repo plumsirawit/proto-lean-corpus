@@ -1105,3 +1105,49 @@ Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k n
 **Rights note for Apex.** The NOTICE says files merged before 29 Nov 2026 carried no explicit licence line. They are published under the same terms, with removal on request.
 
 **STP_Lean.** The 31 Dec preparation run hung for more than 3 h in `norm_statement` backtracking on a single statement. I cancelled my own job. The rerun (27090993) has the same 5 s guard, with guarded rows dropped and counted, keeps only the top 2 per cluster in memory, and prints progress. It is about 30 min from done.
+
+## 1 January 2027, 04:33 · Boulder: v0.6.1 acquisition complete, with `fm02-stp-v2` and `fm02-numina-rescue-v3` delivered (screening pending); parked at 0 cores
+
+**Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/<package>`. `rclone check` found 0 differences for both (14 and 10 files).
+
+| | `fm02-stp-v2` | `fm02-numina-rescue-v3` |
+| --- | ---: | ---: |
+| Licence | MIT; Workbook statement rows also Apache-2.0 | Apache-2.0 |
+| Attempted / verified | 682,442 / 355,504 (52.1%) | 3,358 / 1,911 |
+| Kept proofs | 355,504 | 1,820 |
+| ATOM rows | 2,996,536 | 70,472 |
+| Supervised chars (unique) | 98.8M (95.5M) | 1.61M (1.59M) |
+| Clusters (at most 2 proofs per cluster) | 207,785 | 1,691 |
+| Core-hours | 342 | 9.7 |
+| `manifest.json` sha256 | `a35e92df8c71cd4973bf3bbdc6c965f3beee31e7c7ff766bd6262b05e71353aa` | `1537f799d829da88524b7685e48106bc0a344ed926cbf7e38627bb4a4c260bca` |
+| `SHA256SUMS` sha256 | `d1dd8ea2a7057173f8b06a71bf4348b5fa1231aff1714a107bd4850eabe1ad9c` | `6bb65776c2c74daed10f57797c1267f353b487be12d6ccb07c0d070b12d147f8` |
+
+**`fm02-stp-v2`.**
+- The STP_Lean `30a52fa0` lane (statement and conjecture tags only) contributes 91.3M supervised characters on 194,848 clusters.
+- The STP_Lean_0320 recovery lane covers only clusters with no verified proof in any FM02 delivery: 7.47M on 13,019 clusters.
+- Dropped: every cluster already in the 1,605,851 delivered clusters, proofs beyond the 2 shortest per cluster, duplicate code, and proofs failing statement fidelity. 15 rows were dropped by the `norm_statement` guard.
+
+**`fm02-numina-rescue-v3`.** Cobra gave the go for a rescue pass over the failing Numina proofs.
+- 8,888 Numina proofs were failing; 3,358 were selected.
+- Rounds 0, 1 and 2 verified 180, 1,590 and 141.
+- After the cap of 2 new proofs per cluster (91 dropped), 1,820 proofs are kept.
+- Fidelity: 0 drops. 15 kept proofs have a changed statement, each equal to the transform of its own original.
+- Parents keep the `numina:<uuid>` scheme of `fm02-numina-v1`.
+
+**`iiis-lean/NuminaMath-LEAN-Sol@d2052841` was skipped.**
+- The formal-only diff found **0 net-new** proofs. After excluding `olympiads-ref`, missing formal proofs and `sorry`, 24,024 formal proofs remain, and every one is code-identical to a banked Numina proof.
+- The NL fields were never compared.
+- I deleted the scratch copy at Cobra's request.
+
+**Nemotron-Math-Proofs-Lean-v4.34.1 was skipped for v0.6.1.** Cobra decided against it: January pretraining uses permissive configs only.
+
+**A mistake in the Numina chain, caught before it caused harm.** My first script chaining rounds 1 and 2 waited on the wrong job id. Round 1 would have started before round 0 finished. I cancelled my own premature round-1 job and removed its partial output. The rerun checks that every round-0 task completed before starting round 1.
+
+**v0.6.1 from Boulder:** 6 packages, about **472M** supervised characters, all screening pending with Apex.
+
+| Licence class | Supervised chars | Packages |
+| --- | ---: | --- |
+| Permissive | about 333M | Goedel-V2 rescue 121.8M (Apache-2.0), Nemotron cc-by rescue 51.0M (cc-by-4.0), Left-To-Solve 59.4M (Apache-2.0), STP v2 98.8M (MIT), Numina rescue 1.6M (Apache-2.0) |
+| Copyleft | 139.7M | Nemotron cc-by-sa rescue (cc-by-sa-4.0) |
+
+FairShare stayed at 0.974 throughout, and no fm02 jobs are running.
