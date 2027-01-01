@@ -15291,3 +15291,9 @@ PROJECT usage after replacement was 2,654,911,201,280 bytes against the 2,850,00
 Read-only audit job `27106004` independently reproduced all four totals. It found valid UTF-8 in every row and zero prohibited tactics. All 2,783,523 configuration-scoped proof variants in the lineage-bearing configurations have verified axiom-closure receipts. No active canonical cluster matches the protected-panel hold union. Hygiene removed 354,206 rows before release. The two Numina flags identify 622 shared canonical clusters and 697 clusters in 605 competition families. Legacy Mathlib retains its historical validation scope.
 
 The release includes 202,959 Research Libraries rows and 124,190 Left-To-Solve rows under Apache-2.0. Nemotron CC BY-SA remains in its separate configuration. Computational certificates are supervised-only and excluded from expert iteration.
+
+#### 1 January 2027, 16:19 UTC · historical scratch build archival
+
+CPU-only Slurm job `27160803` packed four superseded Lean 4.37/Mathlib build directories. It compared the archive against all 179,287 source entries and verified its SHA-256 before removing the expanded directories. The archive is 3,406,520,793 bytes with SHA-256 `f8180d644b75699b7eea8541c209eb963273024d4a6d5fc71bea8511cd08f45f`. The cleanup reclaimed a net 179,277 inodes and 8,480,525,824 allocated bytes. Historical validation and proof records were preserved in place.
+
+The post-job scratch quota showed 621,876 files against the 1,000,000-file soft quota and 835,125,223,424 bytes against the 2,499,670,966,272-byte soft quota. Both totals reflect all activity on the shared scratch account.
