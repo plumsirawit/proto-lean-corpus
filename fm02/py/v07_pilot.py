@@ -220,8 +220,8 @@ def linearize_decl(proof, body_b, val_lo, val_hi):
         return None, None, 'term_mode_or_eqns'
     if re.search(r'(?<![\w.])(termination_by|decreasing_by|where)(?![\w\'])', val_txt):
         return None, None, 'termination_or_where'
-    top = proof.seq_at(val_lo + len(val_txt[:m.end()].encode()), val_hi)
-    if top is None:
+    top_lo = val_lo + len(val_txt[:m.end()].encode())
+    if not proof.children(top_lo, val_hi):
         return None, None, 'no_top_seq'
     actions, obs = [], []
 
@@ -237,30 +237,34 @@ def linearize_decl(proof, body_b, val_lo, val_hi):
                             ids_after=None if after_ids is None or Kids is None else after_ids + Kids,
                             bound=bound, note=note))
 
-    def walk(seq, K, Kids):
-        for s in proof.children(seq['start']['byte'], seq['end']['byte']):
+    def walk(lo, hi, K, Kids):
+        """Children of the tactic block occupying bytes [lo, hi) (region after `by` / `·`), in source order."""
+        for s in proof.children(lo, hi):
             t = txt_of(s)
             flat_ok = not GOAL_LIST_SENSITIVE.search(t)
             gb, ga = s.get('goals_before'), s.get('goals_after')
             ib, ia = s.get('goals_before_ids'), s.get('goals_after_ids')
             if s['kind'] == 'Lean.cdot' and flat_ok:
-                inner = proof.seq_at(s['start']['byte'], s['end']['byte'])
-                ok = inner is not None and ib and ia is not None and ib[1:] == ia and inner.get('goals_before_ids', [None])[:1] == ib[:1]
+                ilo = s['start']['byte'] + len(t.split(None, 1)[0].encode()) if t.strip() else s['start']['byte'] + 1
+                kids = proof.children(ilo, s['end']['byte'])
+                ok = bool(kids) and ib and ia is not None and ib[1:] == ia and (kids[0].get('goals_before_ids') or [None])[:1] == ib[:1]
                 if ok:
                     obs.append((s, 'focus'))
-                    walk(inner, (ga or []) + K if K is not None and ga is not None else None,
+                    walk(ilo, s['end']['byte'], (ga or []) + K if K is not None and ga is not None else None,
                          ia + Kids if Kids is not None else None)
                     continue
             hs = head_split(t) if flat_ok else None
             if hs is not None:
                 h, off = hs
-                inner = proof.seq_at(s['start']['byte'] + off, s['end']['byte'])
-                if inner is not None and ib and ia and ib[1:] == ia[1:]:
-                    sb, sib = inner.get('goals_before'), inner.get('goals_before_ids')
+                ilo = s['start']['byte'] + off
+                kids = proof.children(ilo, s['end']['byte'])
+                if kids and ib and ia and ib[1:] == ia[1:]:
+                    sb, sib = kids[0].get('goals_before'), kids[0].get('goals_before_ids')
                     after = None if sb is None or ga is None else sb + ga
                     emit(s, h, 'head', 'rewritten', False, False, gb, after, ib, (sib or []) + ia, K, Kids,
                          bound=(sb is not None and len(sb) == 1))
-                    walk(inner, (ga + K) if (K is not None and ga is not None) else None, (ia + Kids) if Kids is not None else None)
+                    walk(ilo, s['end']['byte'], (ga + K) if (K is not None and ga is not None) else None,
+                         (ia + Kids) if Kids is not None else None)
                     continue
             ak, is_comp, nested_by, inner_nodes = kind_of_atomic(s, t, proof)
             if s['kind'] == 'Lean.cdot':
@@ -269,7 +273,7 @@ def linearize_decl(proof, body_b, val_lo, val_hi):
             for c in inner_nodes:
                 obs.append((c, 'inside_action'))
 
-    walk(top, [], [])
+    walk(top_lo, val_hi, [], [])
     return actions, obs, None
 
 
@@ -470,7 +474,9 @@ def compare(out_dir, replay_dir, env_json):
                 cand = by_start.get(offs[k]) if k < len(offs) else None
                 observed.append(min(cand, key=lambda s: (-(s['end']['byte'] - s['start']['byte']), s['ord'])) if cand else None)
             rd = rax.get(d['decl'])
-            rclosure = rd is not None and not rd.get('bad_axioms') and r is not None and r.get('ok')
+            # per-declaration closure: an elaboration error leaves sorryAx in the transitive axioms, so a decl is closed iff
+            # it was added and its axioms are all allowed (file-level errors in other decls do not count against it)
+            rclosure = rd is not None and not rd.get('bad_axioms') and r is not None
             seg_of = {}
             for si, seg in enumerate(segs):
                 tid = f"{pid}::seg{si}"

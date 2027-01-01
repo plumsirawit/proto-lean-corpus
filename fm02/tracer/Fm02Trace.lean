@@ -167,7 +167,9 @@ def runCommands (env : Environment) (opts : Options) (src fileName : String) : I
       | .context _ (.node (.ofCommandInfo c) _) => ((findDeclId c.stx).getD "", declInfo fm c.stx)
       | _ => ("", Json.null)
     cmds := cmds.push (dj.setObjVal! "decl_name" (Json.str decl) |>.setObjVal! "cmd" (toJson ci))
-    if ok then steps ← collectSteps src fm ci decl t steps
+    -- FM02_STEPS_ALWAYS=1 (v0.7 cold replay): render steps even when the file has errors, so one failing
+    -- declaration does not hide the observed states of the others
+    if ok || (← IO.getEnv "FM02_STEPS_ALWAYS") == some "1" then steps ← collectSteps src fm ci decl t steps
     ci := ci + 1
   return Json.mkObj [("ok", ok), ("n_errors", nerr),
     ("errors", Json.arr errs), ("decls", Json.arr decls), ("cmds", Json.arr cmds), ("steps", Json.arr steps)]
