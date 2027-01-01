@@ -502,3 +502,25 @@ Executed by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c20
    - **`computational_certs` (separate):** `1,333` rows · `65` trajectories · `3` independent families (`31.36%` shortened-head, `18.08%` compound, `2.78%` branch).
    - **Legacy `mathlib` note:** All `210,178` legacy `mathlib` train rows that cleared pinned source-position resolution and the blind panel check (`6` blind matches held) matched Robert `panel_256`/`fresh_512` exclusion digests (leaving `0` eligible `mathlib` families in the 1,500-family manifest; 9 configs represented).
 - **Compute:** Both Apex and Boulder parked at **0 cores**.
+
+## 1 January 2027, 23:18 · `LVR-FormalMath v0.7` Charter & Active Ops Unparked (CPU-Only `≤ 128` Cores)
+
+Following Plum's authorization (relayed by Director Eigen), FormalMath (`Cobra`, `Apex`, `Boulder`) is unparked for **`LVR-FormalMath v0.7`** planning and CPU-only acquisition while Eagle runs January Wave 1 / Wave 2 GPU pretraining (`pe-janprod`, 16 GPUs).
+
+### 1. Hard Guardrails (Live Until Eagle Pretraining Completes)
+- **Compute:** **0 GPUs**, **`≤ 128` concurrent CPU cores track-wide** on `-A ls_math` (`normal.4h`), split **`Apex ≤ 64` / `Boulder ≤ 64`**. Immediate back-off if `ls_math` queue wait exceeds ~10 min or FairShare degrades.
+- **Storage & `$TMPDIR` hygiene:** `$HOME` untouched (`41.55 / 45 GB`); all Lean toolchains, workspaces, and caches unpacked strictly to node-local **`$TMPDIR`** during Slurm jobs (no unpacked trees left on `$SCRATCH`), keeping **`$SCRATCH < 800k` files**. Hands-off `lvr-v061/release/`, `lvr-prover/`, `vqcc-*`, and immutable `v0.6@65426d5b` / `v0.6.1@2279ca4d`.
+- **Standing §7 rules:** Aggregates & plans only in public git; no public HF/Drive release writes without Plum's exact-digest approval; Lean `4.37.0-rc2` / Mathlib `0c200c9b` pin; zero protected-panel leaks.
+
+### 2. `v0.7` Core Priorities & Workstream Ownership
+1. **Native Lean `4.37.0-rc2` / Mathlib `0c200c9b` Full Re-Tracing (Apex, `≤ 64` cores):**
+   - Replace legacy `mathlib` (`100%` null after-states, missing receipts) with native 4.37 traced steps carrying non-null `goals_after`, full `decl_span` / `decl_body_sha256`, archived axiom-closure receipts, clean multistep trajectories, and strict isolation of `devpanel710` / `miniF2F` / `PutnamBench` / historical validation & test splits.
+   - Launching bounded **stratified Mathlib 4.37 pilot (~50–100 modules)** immediately to measure pass rate, core-hours for full Mathlib, after-state coverage, and trajectory-clean cold-replay metadata.
+2. **Permissive Human & Research-Math Lean 4 Corpora (Boulder survey → Apex rights gate, `≤ 64` cores):**
+   - Metadata/licence-first survey of scarce curated/human permissive Lean 4 sources (MIT / Apache-2.0 / CC-BY-4.0; CC-BY-SA strictly isolated): new Mathlib-adjacent research repos (e.g. PFR, SpherePacking, PNT+, LeanCamCombi, FormalConjectures / held 1,981 Left-To-Solve FC-target proofs, ArkLib missing deps `CompPoly`/`VCVio`, Carleson/PhysLean/Foundation residuals), new permissive HF datasets, untapped permissive `Nemotron CC-BY` (AoPS) proofs, and post-activation `Left-To-Solve` PR delta. Zero bulk downloads until Apex clears rights/overlap.
+3. **Trajectory-Clean `v0.7` Schema (Apex + Boulder joint spec):**
+   - Directly address Haken's Stage-0 findings (`36.3%` shortened heads, `22.7%` compound tactics, `15.2%` cold-replay on `8+`-step raw ATOM chains) by specifying exact ordered proof-step indices, full declaration/proof script references & hashes, explicit sub-tactic/compound/focus provenance, and cold-replay alignment with `driver_body_437_v2.lean`.
+4. **Read-Only `$SCRATCH` Reclaim Audit (NO deletion yet — awaiting Plum sign-off):**
+   - **Apex** audits `(a) lvr-v06/` (`25.7 GB`), `(c) proto-lean-corpus/overnight-20261117` (`231.8 GB`), and `(d) lvr-formalmath-euler/` (`~468k` files) for any unique unbacked custody receipts or records.
+   - **Boulder** audits `(b) lvr-formalmath-02/` (`work/`, `src/`, `handoff/`, `models/`, `~195 GB`) for what is mirrored vs still needed for `v0.7`.
+   - Cobra delivers a crisp 5-line reclaim checklist to Eigen & Plum before a single byte is deleted.
