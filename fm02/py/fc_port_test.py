@@ -79,6 +79,8 @@ for m in support + sample:
             targets.add(d)
             stack += deps[d]
 
+PATCH = os.environ.get("FC_PATCH") == "1"   # patch mode: blocked modules compile with failed imports removed
+patched = {}
 SOFT = os.environ.get("FC_SOFT") == "1"   # soft mode: a failed dependency that still wrote its .olean does not block
 
 
@@ -124,10 +126,22 @@ with ThreadPoolExecutor(W) as ex:
     while pending or running:
         for m in sorted(pending):
             ds = deps[m]
-            if any(status.get(d) in ("fail", "blocked") and not (SOFT and os.path.exists(olean_of(d))) for d in ds):
-                status[m], info[m], dur[m] = "blocked", "dep:" + next(d for d in ds if status.get(d) in ("fail", "blocked")), 0.0
+            bad = [d for d in ds if status.get(d) in ("fail", "blocked", "fail_patched")]
+            if bad and PATCH and all(d in status for d in ds) and len(running) < W:
+                # patch mode: drop the imports of failed/blocked modules and compile anyway
+                src = open(path_of(m), encoding="utf-8").read()
+                badset = set(bad)
+                def keep(line):
+                    mm = IMP.match(line)
+                    return not (mm and "/".join(split_mod(mm.group(1))) in badset)
+                open(path_of(m), "w", encoding="utf-8").write("\n".join(l for l in src.split("\n") if keep(l)))
+                patched[m] = len(bad)
+                running[ex.submit(compile_one, m)] = m
                 pending.discard(m)
-            elif all(status.get(d) == "ok" or (SOFT and d in status and os.path.exists(olean_of(d))) for d in ds) and len(running) < W:
+            elif bad and not PATCH and not (SOFT and all(os.path.exists(olean_of(d)) for d in bad)):
+                status[m], info[m], dur[m] = "blocked", "dep:" + bad[0], 0.0
+                pending.discard(m)
+            elif all(status.get(d) in ("ok", "ok_patched") or (SOFT and d in status and os.path.exists(olean_of(d))) for d in ds) and len(running) < W:
                 running[ex.submit(compile_one, m)] = m
                 pending.discard(m)
         done = [f for f in running if f.done()]
@@ -136,6 +150,8 @@ with ThreadPoolExecutor(W) as ex:
             continue
         for f in done:
             m, s, e, d = f.result()
+            if m in patched:
+                s = s + "_patched"
             status[m], info[m], dur[m] = s, e, d
             del running[f]
             print(f"{time.time()-t_start:7.0f}s {s:7s} {m} {e[:160]}", flush=True)
@@ -147,11 +163,11 @@ with open(os.path.join(out, "results.tsv"), "w") as fh:
 
 def agg(ms):
     c = {"n": len(ms)}
-    for s in ("ok", "fail", "blocked"):
+    for s in ("ok", "fail", "blocked", "ok_patched", "fail_patched"):
         c[s] = sum(status[m] == s for m in ms)
     c["fail_classes"] = {}
     for m in ms:
-        if status[m] == "fail":
+        if status[m] in ("fail", "fail_patched"):
             k = err_class(info[m])
             c["fail_classes"][k] = c["fail_classes"].get(k, 0) + 1
     return c
@@ -159,7 +175,7 @@ def agg(ms):
 
 sup_all = sorted(t for t in targets if not t.startswith("FormalConjectures/"))
 summary = {"fc_rev": subprocess.run(["git", "-C", fc, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip() or "n/a",
-           "lean": "4.37.0-rc2", "mathlib": "0c200c9b", "n_problem_files_total": len(problems), "sample_seed": 437, "soft_mode": SOFT,
+           "lean": "4.37.0-rc2", "mathlib": "0c200c9b", "n_problem_files_total": len(problems), "sample_seed": 437, "soft_mode": SOFT, "patch_mode": PATCH,
            "failed_with_olean": sum(1 for m in targets if status[m] == "fail" and os.path.exists(olean_of(m))),
            "support": agg(sup_all), "problems_sample": agg(sample), "wall_s": round(time.time() - t_start)}
 json.dump(summary, open(os.path.join(out, "summary.json"), "w"), indent=1)

@@ -559,7 +559,7 @@ def compare(out_dir, replay_dir, env_json):
             if b == '8+' and (s == 'all' or a == s):
                 c.update(v)
         tot = sum(c.values())
-        M[f'cold_replay_8plus_{s}'] = dict(total=tot, passed=c['passed'], rate=round(c['passed'] / tot, 4) if tot else None, **c)
+        M[f'cold_replay_8plus_{s}'] = dict(total=tot, rate=round(c['passed'] / tot, 4) if tot else None, by_status=dict(c))
     json.dump(M, open(f'{out_dir}/metrics.json', 'w'), indent=1)
     print(json.dumps(M, indent=1))
 
