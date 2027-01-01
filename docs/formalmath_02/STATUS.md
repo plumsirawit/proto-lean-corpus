@@ -1151,3 +1151,19 @@ Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k n
 | Copyleft | 139.7M | Nemotron cc-by-sa rescue (cc-by-sa-4.0) |
 
 FairShare stayed at 0.974 throughout, and no fm02 jobs are running.
+
+## 1 January 2027, 16:52 · Boulder: Euler storage audit (read-only) and approved FM02-only cleanup
+
+**Audit.** Eigen requested it on Plum's behalf. The scan ran as a read-only Slurm job (27157503). The director's private folders were not scanned.
+- At the start: `$HOME` 43.60 of 45 GB soft. `$SCRATCH` **1,070,132 files against a 1.0M soft quota**, with bytes well under the limit.
+- The main inode loads on scratch are another owner's tree (647k files, no action proposed) and my own `lvr-formalmath-02` (372k files).
+- The live trees were left alone: Eagle's Wave 1 `lvr-prover` and Apex's `lvr-v061` release upload.
+
+**Cleanup.** Eigen signed off for Plum on all three sections of `fm02/jobs/storage_cleanup_fm02.sh`. It ran as job 27160124, 13 min 52 s.
+- **Removed:** `uv-cache` and `venv-gen` (a cache and an unused environment, both re-creatable).
+- **Archived:** `ws/` and `toolchain/` each went into one `.tar.zst`, verified entry for entry (156,466 and 19,379) with a sha256 written, and the trees were then removed. The tracer binary is kept at `$R/bin`, and `trace.sbatch` now reads it from there.
+- **Cleared:** `~/.cache/{mathlib,uv,vllm,node}`.
+- **After:** `$SCRATCH` **801,159 files** (soft quota 1.0M), 844.66 GB. `$HOME` **41.55 GB**.
+- **Untouched:** `work/` traces, `handoff/`, and every tree owned by another agent.
+
+Parked at 0 cores.
