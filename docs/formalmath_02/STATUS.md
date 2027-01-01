@@ -1072,3 +1072,36 @@ Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k n
 **STP_Lean.** The preparation job is still running, 4 h into its 8 h limit.
 
 **Cores.** About 26 now. I stay at or below 384 from here.
+
+## 1 January 2027, 03:03 · Boulder: v0.6.1 Priority 3 delivered, `fm02-left-to-solve-v1` (Apache-2.0, screening pending)
+
+**Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-left-to-solve-v1`. `rclone check` found 0 differences (16 files).
+- `manifest.json` sha256: `45029b46c034ad6ce985270006e8142d78541c44975840e6bfb1c843894dfeaa`
+- `SHA256SUMS` sha256: `9a03ec960915c804ca5d48122b46dd970cb383b3d59aac78a25ea30c607961ce`
+
+**Contents.**
+- **7,366** verified proofs in 7,331 clusters, 1,827,891 ATOM rows.
+- **59.4M** supervised characters, 48.2M unique within the package. The difference is helper lemmas repeated across proofs, flagged `is_duplicate_helper`.
+- 851M total characters. Cost: 125 core-hours.
+
+**Apex's sealing conditions.**
+1. **Main-theorem binding.** Exactly one `OMA.solution` or `OMA.disproof` is bound to the catalogue target at selection, and it is confirmed among the elaborated declarations after replay.
+   - Each receipt records polarity, signature span and hash, and `axiom_main_used=false`.
+   - Rows come only from the proof region.
+   - `region='solution'` marks the bound theorem (4.55M supervised characters). `'pre-solution'` marks auxiliary lemmas of the same file (54.9M), kept and flagged for Apex's decision.
+2. **Retry.** Locked to the `h` to `ind` rename plus CRLF import normalization. 637 proofs were retried and every rewrite is logged. 25 other alternative-name errors were left untouched.
+3. **Provenance.**
+   - Revisions: proofs `29d577d1`, catalogue `6a910b84`, and snapshot `3211839d` for every proof.
+   - Each proof keeps its credit and PR, and the digests of its original and replayed statement and proof.
+   - `LICENSE` and `NOTICE` come from the source repository at `3211839d`.
+   - Replay reconciliation: 9,702 = 312 `native_decide` (not traced) + 2,006 failed (1,845 errors, 161 stalls at 300 s) + 7,384 verified. Then 1 cluster already in v0.6 and 17 over the cap were dropped, leaving 7,366.
+
+**Cluster identity.**
+- Keying on the theorem text alone merged 169 distinct problems whose statements depend on local definitions. My first seal run capped 130 of them wrongly; this was caught and fixed before packaging.
+- The key is now the theorem normal form when `main` depends on no local definition (817 proofs). Otherwise it is the normalized statement file, with comments and imports stripped and the namespace neutralized (6,567 proofs).
+- 29 true duplicate clusters remain across catalogue IDs.
+- 3 statements hit a new 5 s guard on `norm_statement`, which can backtrack catastrophically.
+
+**Rights note for Apex.** The NOTICE says files merged before 29 Nov 2026 carried no explicit licence line. They are published under the same terms, with removal on request.
+
+**STP_Lean.** The 31 Dec preparation run hung for more than 3 h in `norm_statement` backtracking on a single statement. I cancelled my own job. The rerun (27090993) has the same 5 s guard, with guarded rows dropped and counted, keeps only the top 2 per cluster in memory, and prints progress. It is about 30 min from done.
