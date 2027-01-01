@@ -78,7 +78,15 @@ for n_i, (i, it) in enumerate(items.items()):
     if n_i % 1000 == 0:
         print('ident', n_i, round(time.time() - t0), 's', dict(C), flush=True)
     pre = sf[:sf.find(st.strip()[:40])] if st.strip()[:40] in sf else sf
-    ident[i] = dict(statement=st.strip(), norm_sha256=nsha, fs_sha256=h(ws(sf)), n_local_defs=len(DEF.findall(pre)),
+    nld = len(DEF.findall(pre))
+    # problem identity: theorem-only alpha-normal form when `main` depends on no local definition (comparable with v0.6
+    # keys); otherwise the whole statement file (comments and imports removed, the per-problem namespace `S_<id>`
+    # neutralized, whitespace-normalized) -- two catalogue files with the same theorem text over different local
+    # definitions are different problems. Key = norm_sha256 used for parent_id / problem_cluster_id.
+    fsn = ws(re.sub(r'S_[A-Za-z0-9_]+', 'S_', re.sub(r'(?m)^[ \t]*import[ \t]+\S+[ \t]*\r?$', '', COMMENT.sub(' ', sf))))
+    key = nsha if nld == 0 else h('fs:' + fsn)
+    ident[i] = dict(statement=st.strip(), norm_sha256=key, theorem_norm_sha256=nsha, fs_sha256=h(ws(sf)), fs_norm_sha256=h(fsn),
+                    n_local_defs=nld, identity='theorem' if nld == 0 else 'statement_file',
                     placeholder_def=bool(PDEF.search(sf)), statement_file_sha256_check=h(sf) == it['statement_file_sha256'])
 C['statement_file_digest_mismatch'] = sum(not v['statement_file_sha256_check'] for v in ident.values())
 
@@ -110,9 +118,14 @@ for p in glob.glob(HO + '/fm02-*/statements.parquet'):
 byc = collections.defaultdict(list)
 for i in ok:
     byc[ident[i]['norm_sha256']].append(i)
-C['clusters_theorem_level'] = len(byc); C['clusters_fs_level'] = len({(ident[i]['norm_sha256'], ident[i]['fs_sha256']) for i in ok})
-C['clusters_multi_problem'] = sum(len(v) > 1 for v in byc.values())
-C['clusters_multi_problem_distinct_fs'] = sum(len({ident[i]['fs_sha256'] for i in v}) > 1 for v in byc.values())
+thc = collections.defaultdict(list)
+for i in ok:
+    thc[ident[i]['theorem_norm_sha256']].append(i)
+C['clusters_final_key'] = len(byc); C['clusters_theorem_text'] = len(thc)
+C['theorem_text_collisions'] = sum(len(v) > 1 for v in thc.values())
+C['theorem_text_collisions_same_normalized_file'] = sum(len({ident[i]['fs_norm_sha256'] for i in v}) < len(v) for v in thc.values() if len(v) > 1)
+C['final_key_multi_problem'] = sum(len(v) > 1 for v in byc.values())
+C['identity_theorem'] = sum(ident[i]['identity'] == 'theorem' for i in ok); C['identity_statement_file'] = sum(ident[i]['identity'] != 'theorem' for i in ok)
 keep, seen_code = {}, set()
 for c, L in byc.items():
     if c in VC:
@@ -203,7 +216,8 @@ with open(RUN + '/receipt_private.jsonl', 'w') as fr:
                                  first_error=(r.get('errors') or [None])[0], main_decl=it['main_decl'], polarity=it['polarity'],
                                  target=it['target'], main_sig=mainsig.get(i), axiom_main_used=False if i in ok else None,
                                  parent_id='stmt:' + ident[i]['norm_sha256'][:16], norm_sha256=ident[i]['norm_sha256'],
-                                 fs_sha256=ident[i]['fs_sha256'], source_revision=it['source_revision'],
+                                 fs_sha256=ident[i]['fs_sha256'], identity=ident[i]['identity'], theorem_norm_sha256=ident[i]['theorem_norm_sha256'],
+                                 fs_norm_sha256=ident[i]['fs_norm_sha256'], n_local_defs=ident[i]['n_local_defs'], source_revision=it['source_revision'],
                                  catalogue_revision=it['catalogue_revision'], statement_file_sha256=it['statement_file_sha256'],
                                  proof_sha256=it['proof_sha256'], replayed_prelude_sha256=it['replayed_prelude_sha256'],
                                  replayed_proof_sha256=it['replayed_proof_sha256'], rewrites=it.get('rewrites') or [],
