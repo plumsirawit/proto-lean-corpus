@@ -15,12 +15,30 @@ LEAN = os.environ["LEAN"]
 BUILD = os.path.join(out, "build")
 os.makedirs(BUILD, exist_ok=True)
 LP = BUILD + ":" + os.environ["FM02_LEAN_PATH"]
-IMP = re.compile(r"^\s*(?:public\s+)?(?:meta\s+)?import\s+(?:all\s+)?([\w.']+)", re.M)
+IMP = re.compile(r"^\s*(?:public\s+)?(?:meta\s+)?import\s+(?:all\s+)?([\w.'«»]+)", re.M)
 ROOTS = ("FormalConjecturesForMathlib", "FormalConjecturesUtil", "FormalConjectures")
 
 
+def split_mod(name):
+    """Lean module name -> path components (dots inside «…» belong to the component)."""
+    parts, cur, q = [], "", False
+    for ch in name:
+        if ch == "«":
+            q = True
+        elif ch == "»":
+            q = False
+        elif ch == "." and not q:
+            parts.append(cur); cur = ""
+        else:
+            cur += ch
+    parts.append(cur)
+    return parts
+
+
 def path_of(mod):
-    return os.path.join(fc, *mod.split(".")) + ".lean"
+    """mod is a '/'-joined relative path key (from the walk) or a Lean import name."""
+    comps = mod.split("/") if "/" in mod else split_mod(mod)
+    return os.path.join(fc, *comps) + ".lean"
 
 
 def mods_under(d):
@@ -28,8 +46,7 @@ def mods_under(d):
     for dp, _, fs in os.walk(os.path.join(fc, d)):
         for f in fs:
             if f.endswith(".lean"):
-                rel = os.path.relpath(os.path.join(dp, f), fc)[:-5]
-                res.append(rel.replace(os.sep, "."))
+                res.append(os.path.relpath(os.path.join(dp, f), fc)[:-5])   # '/'-joined key
     return sorted(res)
 
 
@@ -39,7 +56,7 @@ deps = {}
 def fc_deps(mod):
     if mod not in deps:
         src = open(path_of(mod), encoding="utf-8", errors="replace").read()
-        ds = [m for m in IMP.findall(src[:20000]) if m.split(".")[0] in ROOTS and os.path.exists(path_of(m))]
+        ds = ["/".join(split_mod(m)) for m in IMP.findall(src[:20000]) if split_mod(m)[0] in ROOTS and os.path.exists(path_of(m))]
         deps[mod] = ds
         for d in ds:
             fc_deps(d)
@@ -47,7 +64,7 @@ def fc_deps(mod):
 
 
 support = mods_under("FormalConjecturesForMathlib") + mods_under("FormalConjecturesUtil")
-support += [m for m in ("FormalConjecturesForMathlib", "FormalConjecturesUtil") if os.path.exists(path_of(m))]
+support += [m for m in ("FormalConjecturesForMathlib", "FormalConjecturesUtil") if os.path.exists(path_of(m))]   # root files
 problems = mods_under("FormalConjectures")
 random.Random(437).shuffle(problems)
 sample = sorted(problems[:N])
@@ -77,9 +94,9 @@ def err_class(txt):
 
 
 def compile_one(m):
-    o = os.path.join(BUILD, *m.split(".")) + ".olean"
+    o = os.path.join(BUILD, *m.split("/")) + ".olean"
     os.makedirs(os.path.dirname(o), exist_ok=True)
-    opts = OPTS + (["-Dwarn.sorry=false"] if m.startswith("FormalConjectures.") else [])
+    opts = OPTS + (["-Dwarn.sorry=false"] if m.startswith("FormalConjectures/") else [])
     t0 = time.time()
     try:
         p = subprocess.run([LEAN, *opts, "-o", o, "-i", o[:-6] + ".ilean", path_of(m)], capture_output=True, text=True,
@@ -133,7 +150,7 @@ def agg(ms):
     return c
 
 
-sup_all = sorted(t for t in targets if not t.startswith("FormalConjectures."))
+sup_all = sorted(t for t in targets if not t.startswith("FormalConjectures/"))
 summary = {"fc_rev": subprocess.run(["git", "-C", fc, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip() or "n/a",
            "lean": "4.37.0-rc2", "mathlib": "0c200c9b", "n_problem_files_total": len(problems), "sample_seed": 437,
            "support": agg(sup_all), "problems_sample": agg(sample), "wall_s": round(time.time() - t_start)}
