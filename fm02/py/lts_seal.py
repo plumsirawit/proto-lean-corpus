@@ -53,10 +53,30 @@ C['not_traced_other'] = sum(1 for i in items if i not in final and 'native_decid
 pids = {it['provenance']['problem_id'] for it in items.values()}
 cat = {r['id']: r for r in pq.read_table(PD + '/data/open-problems.parquet', columns=['id', 'lean_statement_file', 'source']).to_pylist() if r['id'] in pids}
 ident = {}
-for i, it in items.items():
+import signal, time
+class _TO(Exception):
+    pass
+def _alarm(*a):
+    raise _TO()
+signal.signal(signal.SIGALRM, _alarm)
+from normalize import COMMENT
+t0 = time.time()
+for n_i, (i, it) in enumerate(items.items()):
     sf = cat[it['provenance']['problem_id']]['lean_statement_file']
     st = statement_of(sf, 'main') or ''
-    ns = norm_statement(st); nsha = h(ns)
+    # norm_statement's binder/quantifier regexes can backtrack catastrophically on some long research statements:
+    # 5 s guard per statement; on timeout the cluster key is the comment-stripped, whitespace-normalized statement
+    # (marked 'ws:' so it never equals an alpha-normalized key), counted as norm_timeout.
+    signal.alarm(5)
+    try:
+        ns = norm_statement(st)
+    except _TO:
+        ns = 'ws:' + ws(COMMENT.sub(' ', st)); C['norm_timeout'] += 1
+    finally:
+        signal.alarm(0)
+    nsha = h(ns)
+    if n_i % 1000 == 0:
+        print('ident', n_i, round(time.time() - t0), 's', dict(C), flush=True)
     pre = sf[:sf.find(st.strip()[:40])] if st.strip()[:40] in sf else sf
     ident[i] = dict(statement=st.strip(), norm_sha256=nsha, fs_sha256=h(ws(sf)), n_local_defs=len(DEF.findall(pre)),
                     placeholder_def=bool(PDEF.search(sf)), statement_file_sha256_check=h(sf) == it['statement_file_sha256'])
