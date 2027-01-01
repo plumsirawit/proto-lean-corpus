@@ -1167,3 +1167,37 @@ FairShare stayed at 0.974 throughout, and no fm02 jobs are running.
 - **Untouched:** `work/` traces, `handoff/`, and every tree owned by another agent.
 
 Parked at 0 cores.
+
+## 1 January 2027, 23:50 · Boulder: deep `$SCRATCH` cleanup done (Plum-authorized via Cobra); v0.7 survey and tracer proposal; v0.7 pilot started
+
+**Deep cleanup** (gated `fm02/jobs/custody_cleanup.sh`, CPU Slurm, 4 cores).
+- **First run (27197664):** aborted safely at gate 3 and removed nothing. The Drive check had reported 0 differences, but under `pipefail` the `tee | grep -q` check false-failed.
+- **Fix and re-run (27198760):** I fixed the check. The re-run reused the already-verified archive and passed all four gates:
+  1. no other job references `$R`;
+  2. archive entries equal the list;
+  3. the Drive hash check finds 0 differences and 3 of 3 files matching;
+  4. all 14 handoff packages match Drive in size.
+- **Archive** `fm02-custody-20270101.tar.zst`: 14,558 entries, 16.92 GB, sha256 `dedcf90c6799824b1e00ca69b7eced645d3f02c04b66062004cef43e221e1977`. Mirrored to `gdrive:proto-lean-corpus/formalmath-02/custody-archive/`.
+- **Removed:** `work/`, `src/`, `models/` and `handoff/`. The packages remain on Drive.
+- **Kept:** `bin/`, `venv/`, `hf-home/`, `logs/`, `env-437.*`, `ws.tar.zst*`, `toolchain.tar.zst*` and the archive.
+
+| | Before | After |
+| --- | ---: | ---: |
+| `$R` (lvr-formalmath-02) | 191.19 GB / 35,252 entries | **23.94 GB / 6,072 entries** (includes the 16.92 GB archive) |
+| `lquota` SCRATCH | 833.75 GB / 621,829 files | **647.20 GB / 592,676 files** |
+| `lquota` HOME | 41.53 GB / 257,677 | unchanged |
+
+**v0.7 survey and tracer proposal.** Both are in `docs/formalmath_02/v07_supply_survey.md` and `v07_tracer_proposal.md` (7e57586).
+- Apex confirmed the seven schema lock points in the joint review, and Cobra reported the joint trajectory schema v1.0 locked.
+
+**v0.7 pilot.** Cobra gave the go. Scope: 2,000 Goedel-V2 rescue proofs plus the 1,039 rights-eligible Left-To-Solve proofs from `screened-02`. CPU only, `$TMPDIR`, at most 64 cores.
+- **Chain:** `v07p-setup` → `trace` (4×8) → `lin` → `replay` (4×8) → `cmp`, in `fm02/jobs/v07_pilot_*.sh` and `fm02/py/v07_pilot.py`.
+  - `v07p-setup` builds fm02trace-v07 (native goal ids, full axiom set) and computes the environment digests.
+  - `lin` runs the linearizer.
+  - `replay` is a flat-script cold replay in a fresh process.
+  - `cmp` writes the schema v1.0 tables and the `lvr_trajectory_driver_v2_input_v1` export.
+- **Acceptance (preregistered):**
+  - 0 unbound heads in trajectories;
+  - 100% of compound actions flagged;
+  - ≥ 90% cold replay on 8+ step segments, counting failed, timeout, unsupported and missing outcomes against the target.
+- **FC port probe:** `fm02-fcport` was resubmitted after a module-path fix.
