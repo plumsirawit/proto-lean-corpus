@@ -20,6 +20,7 @@ serialized ordered states (serializer fm02-goals-v1) are compared at the initial
 terminal outcome and closure.
 """
 import sys, os, re, json, hashlib, collections, random, glob, subprocess
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 SER = 'fm02-goals-v1'   # ppGoal per goal (pp.unicode.fun true, Lean defaults otherwise); leading `case <tag>` line removed; rstrip
 DRIVER_IFACE = 'lvr_trajectory_driver_v2_input_v1'
