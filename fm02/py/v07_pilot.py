@@ -606,3 +606,22 @@ if __name__ == '__main__':
         compare(*sys.argv[2:5])
     elif cmd == 'export':
         export_driver(*sys.argv[2:4])
+
+
+def kinds(out_dir):
+    """Diagnostic: node kinds found inside atomic actions (what makes an action compound)."""
+    C = collections.Counter(); A = collections.Counter()
+    for line in read_jsonl_zst(f'{out_dir}/expected.jsonl.zst'):
+        ex = json.loads(line)
+        for d in ex['decls']:
+            for o in d.get('observations') or []:
+                if o['role'] == 'inside_action':
+                    C[o['kind']] += 1
+            for a in d.get('actions') or []:
+                A[(a['action_kind'], a['is_compound'], a['has_nested_by'])] += 1
+    print(json.dumps(dict(C.most_common(40)), indent=0))
+    print(json.dumps({str(k): v for k, v in A.most_common()}, indent=0))
+
+
+if __name__ == '__main__' and sys.argv[1] == 'kinds':
+    kinds(sys.argv[2])
