@@ -15266,3 +15266,28 @@ The dataset card declares per-configuration licences. The separate `nemotron_cc_
 | `LICENSE` | `62e85eb6e3b9ca6ea213753c7abfad14bb868151a5f42950b209f78cefe9f013` |
 | `NOTICE` | `0b630d3f447ad030097a46bb3cd49ec35d499b109e31f8d3727913e132462ab3` |
 | `manifest.json` | `6b4b1dd107566fb6b261bffb9c2256e7c5aa42e31b24aae5a3a1d5f35a3df6e3` |
+
+#### 1 January 2027, 15:04 UTC · v0.6.1 public release
+
+The public release contains 76,119,142 rows across 12 configurations and 163 release files totaling 7,149,655,572 bytes. All 163 files passed SHA-256 readback on PROJECT and Hugging Face and byte-for-byte readback on Drive. The private Hugging Face staging revision passed full verification before publication. Anonymous readback verified its public revision and root inventory. Hugging Face adds one repository-managed `.gitattributes` file. [Public v0.6.1 revision](https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.6.1/tree/2279ca4d92dd169a67b9b4ae284e970e2c49516a)
+
+PROJECT usage after replacement was 2,654,911,201,280 bytes against the 2,850,000,000,000-byte ceiling. The prior v0.6 release remains available at its pinned Hugging Face revision and Drive mirror.
+
+| Root file | SHA-256 |
+| --- | --- |
+| `SHA256SUMS` | `495f2ac44c023b788a179140036dc921b85a6824386284313c5be9d61add781a` |
+| `manifest.json` | `a6f15fb4f1d3f522b460b0780795c40608640e784badf6d6bf30626f66d96241` |
+| `README.md` | `ceb413f64ff4c986b6dda428cc069deeb5c357d99f069de9f175935aae0e36f4` |
+| `LICENSE` | `72a1702c9b146eb899d87b1fd14fae1cc1ef4c331dd31fa436148bdaa1283cfb` |
+| `NOTICE` | `b55018b62f6953130c41f15e1e65537ac0d18c49f63d68fff3d498e99af8e317` |
+
+| View | Unique goal–tactic pairs | Unique supervised characters | Canonical clusters |
+| --- | ---: | ---: | ---: |
+| 11 permissive configurations, all variants | 59,744,336 | 2,046,609,187 | 1,743,907 |
+| 11 permissive configurations, shortest proof per statement | 36,866,393 | 1,223,810,116 | 1,743,907 |
+| All 12 configurations, all variants | 72,486,424 | 2,554,801,835 | 1,827,055 |
+| All 12 configurations, shortest proof per statement | 41,119,763 | 1,384,867,568 | 1,827,055 |
+
+Read-only audit job `27106004` independently reproduced all four totals. It found valid UTF-8 in every row and zero prohibited tactics. All 2,783,523 configuration-scoped proof variants in the lineage-bearing configurations have verified axiom-closure receipts. No active canonical cluster matches the protected-panel hold union. Hygiene removed 354,206 rows before release. The two Numina flags identify 622 shared canonical clusters and 697 clusters in 605 competition families. Legacy Mathlib retains its historical validation scope.
+
+The release includes 202,959 Research Libraries rows and 124,190 Left-To-Solve rows under Apache-2.0. Nemotron CC BY-SA remains in its separate configuration. Computational certificates are supervised-only and excluded from expert iteration.
