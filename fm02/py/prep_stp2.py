@@ -11,7 +11,10 @@ STP lane item sets). Cluster rules: drop every cluster with a verified proof in 
 0320 proofs whose cluster is in the released supply's prepared items but has no verified proof. At most the 2 shortest proofs
 per cluster across (a) and (b) together. Licence MIT; statement-tag rows also carry the Lean Workbook Apache-2.0 notice.
 Writes OUTDIR/items.jsonl, parents.jsonl, prep_stats.json."""
-import sys, os, re, json, glob, collections
+import sys, os, re, json, glob, collections, signal, time
+class _TO(Exception): pass
+def _alarm(*a): raise _TO()
+signal.signal(signal.SIGALRM, _alarm)
 import pyarrow.parquet as pq
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from normalize import statement_of, norm_statement, digitmask, h
@@ -53,6 +56,7 @@ C = collections.Counter(); best = collections.defaultdict(list); parents = {}
 for lane, (repo, rev, d) in SRC.items():
     for f in sorted(glob.glob(d + '/data/train-*.parquet')):
         for b in pq.ParquetFile(f).iter_batches(batch_size=20000, columns=['prompt', 'target', 'iteration', 'tag']):
+            print(lane, os.path.basename(f), C[lane + "_rows"], "rows", int(time.time()), flush=True)
             for r in b.to_pylist():
                 C[lane + '_rows'] += 1
                 p = r['prompt'] or ''; i = p.find('```lean4\n'); tag = (r.get('tag') or '').lower()
@@ -67,11 +71,23 @@ for lane, (repo, rev, d) in SRC.items():
                 if ws(st) != ws(rs): C[lane + '_skip_statement_fidelity'] += 1; continue
                 k = h(ws(code))
                 if k in seen: C[lane + '_dup_code'] += 1; continue
-                seen.add(k); ns = norm_statement(st); key = h(ns)
+                seen.add(k)
+                # norm_statement can backtrack catastrophically on rare statements (the 31 Dec run hung for > 3 h on one):
+                # 5 s guard; such a row has no establishable cluster identity and is dropped (counted)
+                signal.alarm(5)
+                try:
+                    ns = norm_statement(st)
+                except _TO:
+                    C[lane + '_skip_norm_timeout'] += 1; continue
+                finally:
+                    signal.alarm(0)
+                key = h(ns)
                 if key in VC: C[lane + '_skip_cluster_verified_in_v06'] += 1; continue
                 if lane == 'stp_0320' and key not in RECOVER: C[lane + '_skip_not_recovery_cluster'] += 1; continue
                 if lane == 'stp_lean' and key in REL: C[lane + '_on_released_unverified_cluster'] += 1
-                best[key].append((len(code), k, code, m.group(1), lane, dict(iteration=r.get('iteration'), tag=r.get('tag'))))
+                B = best[key]; B.append((len(code), k, code, m.group(1), lane, dict(iteration=r.get('iteration'), tag=r.get('tag'))))
+                if len(B) > 2:      # keep only the 2 shortest per cluster in memory (same result as sort-then-cut)
+                    B.sort(key=lambda x: x[:2]); B.pop(); C['dropped_over_2'] += 1
                 if key not in parents:
                     parents[key] = dict(parent_id='stmt:' + key[:16], theorem=m.group(1), statement=st, norm=ns, norm_sha256=key,
                                         family_id='dm:' + h(digitmask(ns))[:16], vacuity_flags=vac(st), in_pool=key in POOL, lineage='statement')
