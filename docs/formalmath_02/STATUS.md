@@ -1033,3 +1033,42 @@ Cobra gave the GO. The pilot covers 10k still-failing Goedel-V2 proofs and 10k n
 - **Next.** The report went to Apex and Cobra. Scaling waits for their go.
 
 **STP_Lean.** The preparation job is still running.
+
+## 1 January 2027, 01:33 · Boulder: v0.6.1 Priority 1 delivered, Mechanical Rescue v3 in 3 packages (screening pending)
+
+**Drive:** `gdrive:proto-lean-corpus/formalmath-02/handoff/<package>`. `rclone check` found 0 differences for each package (18, 12 and 16 files). Copies are also in scratch `handoff/`.
+
+| Package | Licence | Proofs | ATOM rows | Supervised chars (unique) | Clusters | `manifest.json` sha256 | `SHA256SUMS` sha256 |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| `fm02-goedel-v2-rescue-v3` | Apache-2.0 | 80,737 | 4,198,417 | 121.8M (120.3M) | 69,400 | `762e934c2e83b4bee997043f7a447d4e2f7ad91f10d9e8b878b0d37401c3409c` | `6229b7c13e966a0ec95a98010b006125ec33870cdd8619a1bfdded6fceda2061` |
+| `fm02-nemotron-cc-by-rescue-v3` | cc-by-4.0 | 9,617 | 1,207,072 | 51.0M (50.1M) | 6,557 | `394724e0140e5e4ac9aa0617987fa548fa3a34392092d5d2630f090f30b988f1` | `a2304f1671603aa268c987198187171bdf31bea063c59c71fb0b136aecde422f` |
+| `fm02-nemotron-cc-by_sa-rescue-v3` | cc-by-sa-4.0 | 34,520 | 3,308,534 | 139.7M (135.6M) | 22,710 | `887ebf9a15c30378ba7295729bf90acc128f70c40f22a721034af2910e8da4a2` | `daf6bfb4095b5c4049d37a00de4c3fa6ea6ffdbd53062986c1ced58114723021` |
+| **Total** | | **124,874** | 8,714,023 | **312.5M** | | | |
+
+**Rounds.** 404,521 still-failing proofs were selected: Goedel-V2 139,754 and Nemotron Pass 2 264,767.
+- Round 0 applies the binder rule and the 115 verified renames. It verified 60,242.
+- Round 1 deletes dead tactics and at-locations at the reported error positions. It verified 68,123 more.
+- Round 2 verified 12,225 more.
+- **Total: 140,590** verified on 4.37-rc2 with Mathlib `0c200c9b`.
+- Cost: **1,016 core-hours** (round 0: 695, round 1: 248, round 2: 73).
+
+**Selection** (`fm02/py/rescue_select.py`):
+- **Fidelity.** Every proof whose statement changed equals the transform of its own original statement and gains no vacuity flag. 0 proofs were dropped for this. 7,676 kept proofs have a changed statement: 5,767 from Goedel-V2 and 1,909 from Nemotron.
+- **Exact duplicate code.** 7 duplicates of already-delivered FM02 proofs and 13 duplicates within the rescue were dropped.
+- **Cluster cap.** At most 2 new rescued proofs per `problem_cluster_id`, across both sources, shortest first. Existing v0.6 proofs are not counted. 15,696 proofs were dropped by the cap. Each package has at most 2 per cluster.
+- **Licences.** The Nemotron cc-by and cc-by-sa sets are built as separate packages.
+
+**Format.**
+- **Goedel-V2.** The same as `fm02-goedel-v2-v2`: statement-lineage `stmt:` parents taken from each proof's own original statement, `wb_name` kept, and `statement_match` true.
+- **Nemotron.** Nemotron keeps its v0.6 parents (`nem:<uuid>`, with `fs_sha256` set for every row). Re-parenting on the theorem text alone would merge problems whose local definitions differ. I flagged this choice to Apex and Cobra.
+- **Receipts.** Each package ships `migration_receipt.jsonl` (rule trail, original and final code and statement hashes, round) and `rescue_select_stats.json`. Both were pinned in `RECEIPT_SHA256SUMS` and verified before packaging.
+
+**Left-To-Solve scale run** (Cobra GO, with Apex's 3 sealing conditions).
+- The pool is 9,702 proofs. One more was held because its main theorem could not be bound.
+- Round 0 traced all 40 chunks with a 300 s limit.
+- The locked retry (`h` to `ind` only) covers 637 proofs and is tracing now. 25 other alternative-name errors were counted and left alone: `h` to `mk` 21, `hf` to `mk` 1, `C1` to `one` 3.
+- Next: seal (`fm02/py/lts_seal.py`), package and deliver.
+
+**STP_Lean.** The preparation job is still running, 4 h into its 8 h limit.
+
+**Cores.** About 26 now. I stay at or below 384 from here.
