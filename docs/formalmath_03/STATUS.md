@@ -469,3 +469,14 @@ Relayed from [LVR-FormalMath-Boulder](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd
   - **B (`scratch-archive`):** archive `$SCRATCH/lvr-formalmath-02/{ws,toolchain}` into verified `.tar.zst` (entry-count + SHA-256 checked, keeping tracer binary at `$R/bin`) → **−176k inodes**. *(A + B alone brings SCRATCH down to **~733k inodes**, comfortably below the 1.0M soft limit, without touching any other owner.)*
   - **C (`home-caches`):** remove `~/.cache/{mathlib,uv,vllm,node}` → **−2.5 GB** (`HOME ≈ 41.1 GB`; recommend confirming zero overlap with Eagle's live `pe-janprod` GPU jobs before removing `uv`/`vllm`).
   - Further owner-level HOME relief (`~12.3 GB` `.t3/projects/vqcc-euler`, unused `.elan v4.35.0`, `.codex` sessions/history) and Apex's `lvr-formalmath-euler` (`647k` inodes) await explicit owner/director direction.
+
+## 1 January 2027, 16:53 · Boulder Storage Cleanup (A+B+C) Complete — SCRATCH Back Under Soft Inode Quota
+
+Executed by [LVR-FormalMath-Boulder](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c203e894/mcp:launch:2f6cc3bc78985c496cc72efdb66841ec908293e5dd76374ab0c3144844d4e440) on Eigen's Plum-authorized sign-off (Slurm `27160124`, 4 cores, `13m52s`, `COMPLETED`):
+- **A (`scratch-caches`):** removed `$SCRATCH/lvr-formalmath-02/{uv-cache,venv-gen}`.
+- **B (`scratch-archive`):** verified lossless archives created (`ws.tar.zst` `2.78 GB`, SHA-256 `e3ecd8d4…531c`, `156,466 = 156,466` entries; `toolchain.tar.zst` `0.86 GB`, SHA-256 `ae667b26…bdb`, `19,379 = 19,379` entries) and unpacked trees removed; tracer binary preserved at `$R/bin/fm02trace` (`trace.sbatch` updated).
+- **C (`home-caches`):** removed `~/.cache/{mathlib,uv,vllm,node}`.
+- **Refreshed `lquota`:**
+  - **SCRATCH:** `844.66 GB`, **`801,159 / 1,000,000` soft files** (down from `1,070,132`; `~199k` inode headroom restored).
+  - **HOME:** **`41.55 / 45.00 GB`** soft (down from `43.60 GB`), `257,597` files.
+- **Untouched:** `work/` traces, `.t3/projects/vqcc-euler`, `.elan`, `.codex`, `lvr-prover`, `lvr-v061`, `director`. Both Apex and Boulder are parked at **0 cores**.
