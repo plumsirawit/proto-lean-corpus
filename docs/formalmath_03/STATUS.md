@@ -435,3 +435,23 @@ All approved Round-2 filters (`mathlib`/APRIL/V2/Numina exclusions, `proof_repai
 
 ### Next
 - Present exact `v0.6.1` digests to Plum for Drive mirror, PROJECT replace-in-place (coordinated with Eagle), and public Hugging Face Option B release (`plumsirawit/LVR-FormalMath-v0.6.1`) authorization. Keep `v0.6@65426d5b` immutable and both Apex & Boulder parked at `0` cores.
+
+## 1 January 2027, 16:08 · `LVR-FormalMath v0.6.1` LIVE on Hugging Face (`2279ca4d`), Drive & Euler PROJECT Verified
+
+**FormalMath v0.6.1 Freeze-Ready Delivery COMPLETE (4 days ahead of 5 Jan 23:59 CET).** Following Plum's exact-digest authorization (relayed by Director Eigen with Eagle clearance), Apex executed and independently verified all three replicas of exact `SHA256SUMS` `495f2ac44c023b788a179140036dc921b85a6824386284313c5be9d61add781a` (`163` release files, `7,149,655,572` bytes; `12` configs, `76,119,142` rows, **`2,046,609,187` permissive / `2,554,801,835` all-12 cross-config unique supervised chars**):
+
+1. **Public Hugging Face (Option B, live & anonymously verified — Slurm `27156166`):**
+   - **URL & Revision:** `https://huggingface.co/datasets/plumsirawit/LVR-FormalMath-v0.6.1/tree/2279ca4d92dd169a67b9b4ae284e970e2c49516a`
+   - Full private byte readback across all `163` files → flipped public → anonymous revision and root `SHA256SUMS` confirmed from both Slurm job and login node. Platform-generated `.gitattributes` (blob `bed0738c7eeb449bca98b5d2f33c89a1ee56349a`) noted separately.
+   - Prior release `plumsirawit/LVR-FormalMath-v0.6@65426d5b` remains immutable and untouched.
+2. **Euler PROJECT (ready for Eagle January pretraining — Slurm `27155843`):**
+   - **Immutable path:** `/cluster/project/math/spongnakintr/lvr-v061/` (full 163-file byte-hash readback passed; `du -sh 6.7G` / `7,179,104,256` allocated bytes).
+   - Superseded `/cluster/project/math/spongnakintr/lvr-v06/` retired cleanly after readback (`69` additional records matched scratch; `2` privately archived with matching hashes; immutable `v0.6` preserved on HF and Drive).
+   - **Final `lquota`:** `2,654,911,201,280` bytes (`2.655 TB`) / `3,583,179` files (well below the `2.85 TB` release ceiling; hard quota `3,300,733,943,808` bytes).
+3. **Google Drive mirror (Slurm `27156161`):**
+   - **Path:** `gdrive:proto-lean-corpus/formalmath-03/v061-release/` — `rclone check --download` confirmed `0` differences across all `163` matching files and matching remote size + independently downloaded `SHA256SUMS`. (`v06-freeze-01` untouched.)
+
+**Preserved & Parked:**
+- Scratch release (`/cluster/scratch/spongnakintr/lvr-v061/release/`), Eagle's `v0.6` shakedown overlay (`/cluster/scratch/spongnakintr/lvr-v061/hygiene/freeze-01/`), and immutable `v0.6` on HF/Drive remain intact.
+- Apex aggregate log pushed at `921082a4` (`origin/lvr-formalmath-euler`).
+- Track compute: **0 / 512 CPUs, 0 / 16 GPUs** (Apex and Boulder parked cleanly; track standing by for Eigen/Plum post-freeze priorities).
