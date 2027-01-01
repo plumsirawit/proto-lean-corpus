@@ -195,10 +195,16 @@ def full(OUT, RENP):
     REN = json.load(open(RENP)); os.makedirs(OUT + '/r0', exist_ok=True)
     G = W + '/goedel-v2'; N = W + '/nemotron'; C = collections.Counter()
     srcs = {'goedel_v2': (G + '/items.jsonl', G + '/trace-v3', [(G + '/items_m1_b1.jsonl', G + '/trace-v3-m1-b1'), (G + '/items_m1_b2.jsonl', G + '/trace-v3-m1-b2')]),
-            'nemotron_p2': (N + '/items_p2.jsonl', N + '/trace-p2', [])}
+            'nemotron_p2': (N + '/items_p2.jsonl', N + '/trace-p2', []),
+            # Numina (Cobra GO 1 Jan): heartbeat-capped items (numina-cap) = the v0.6 base; latest result = trace-cap over
+            # trace-v11 for the 185 capped-changed proofs; v2-migrated m1 proofs as for Goedel-V2
+            'numina': (W + '/numina-cap/items.jsonl', [W + '/numina/trace-v11', W + '/numina/trace-cap'],
+                       [(W + '/numina/items_m1.jsonl', W + '/numina/trace-m1')])}
+    want = os.environ.get('V3SRCS', 'goedel_v2:nemotron_p2').split(':')     # ':'-separated (sbatch --export splits commas)
+    srcs = {k: v for k, v in srcs.items() if k in want}
     with open(OUT + '/r0/items.jsonl', 'w') as fo, open(OUT + '/sample.jsonl', 'w') as fs:
         for src, (items, tdir, mig) in srcs.items():
-            T0 = trace([tdir]); MT = {}; MI = {}
+            T0 = trace(tdir if isinstance(tdir, list) else [tdir]); MT = {}; MI = {}
             for mi, md in mig:
                 MT.update(trace([md]))
                 for l in open(mi):

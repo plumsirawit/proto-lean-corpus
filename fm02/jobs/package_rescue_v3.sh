@@ -1,7 +1,7 @@
 # usage: ARGS="<package_id> <licence> <parents.jsonl> <rebind 0|1>"  (one package per licence; receipts pinned first)
 set -euo pipefail
 PKG=$1; LIC=$2; PAR=$3; RB=$4
-P=$R/work/rescue-v3; FD=$P/final; O=$R/handoff/$PKG; test ! -e $O
+P=$R/work/${V3DIR:-rescue-v3}; FD=$P/final; O=$R/handoff/$PKG; test ! -e $O
 (cd $FD && grep -E " (keep|migration_receipt)_${LIC}\.jsonl$" RECEIPT_SHA256SUMS | sha256sum -c -)
 FM02_REBIND_STMT=$RB FM02_LICENCE=$LIC FM02_LICENCE_ITEMS=$FD/keep_${LIC}.jsonl \
 FM02_EXTRA_FILES=$FD/migration_receipt_${LIC}.jsonl=migration_receipt.jsonl:$FD/select_stats.json=rescue_select_stats.json \
