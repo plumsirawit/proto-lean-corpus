@@ -634,3 +634,57 @@ def kinds(out_dir):
 
 if __name__ == '__main__' and sys.argv[1] == 'kinds':
     kinds(sys.argv[2])
+
+
+def diag(out_dir, replay_dir, n_ex=4):
+    """Diagnostic (private, stdout to scratch log): replay failure classes and a few expected-vs-observed examples."""
+    import pyarrow.parquet as pq
+    R = pq.read_table(f'{out_dir}/replay.parquet').to_pylist()
+    print('by class', collections.Counter((r['status'], r['failure_class'], r['first_mismatch_step']) for r in R).most_common(15))
+    st = collections.Counter()
+    for f in glob.glob(f'{replay_dir}/stats-*.json'):
+        d = json.load(open(f)); st.update({k: v for k, v in d.items() if isinstance(v, int) and (k in ('items', 'pass', 'fail') or k.startswith('fail_'))})
+    print('replay trace', dict(st))
+    bad = [r for r in R if r['status'] == 'failed' and r['tested_steps'] <= 3][:200]
+    want = {r['proof_id'].split('::')[0] for r in bad[:n_ex]}
+    obsd = {}
+    for path in sorted(glob.glob(f'{replay_dir}/raw-*.jsonl.zst')):
+        for line in read_jsonl_zst(path):
+            r = json.loads(line)
+            if r['id'][:-5] in want:
+                obsd[r['id'][:-5]] = r
+    flats = {}
+    for l in open(f'{out_dir}/flat_items.jsonl'):
+        it = json.loads(l)
+        if it['id'][:-5] in want:
+            flats[it['id'][:-5]] = it['code']
+    for line in read_jsonl_zst(f'{out_dir}/expected.jsonl.zst'):
+        ex = json.loads(line)
+        if ex['id'] not in want:
+            continue
+        r = obsd.get(ex['id'], {})
+        print('=' * 30, ex['id'], 'replay ok', r.get('ok'), 'errors', [e.get('msg', '')[:200] for e in (r.get('errors') or [])][:3])
+        fb = flats[ex['id']].encode()
+        for d in ex['decls']:
+            if d.get('exclusion'):
+                continue
+            offs = d['flat_action_offsets_tracer']; acts = d['actions']
+            print('-- decl', d['decl'], 'n_actions', len(acts), 'offs', offs[:5])
+            obs = [s for s in r.get('steps') or [] if s.get('original') and s['kind'] not in WRAP]
+            print('   observed starts (first 12):', sorted({s['start']['byte'] for s in obs})[:12])
+            for k, a in enumerate(acts[:3]):
+                print(f'   action {k} kind={a["action_kind"]} text={a["text"][:100]!r}')
+                print('     exp before:', [g[:160] for g in (ser_state(a['full_before']) or [])][:2])
+                cand = [s for s in obs if s['start']['byte'] == offs[k]]
+                if cand:
+                    o = max(cand, key=lambda s: s['end']['byte'] - s['start']['byte'])
+                    print('     obs before:', [g[:160] for g in (ser_state(o['goals_before']) or [])][:2], o['kind'])
+                    print('     exp after :', [g[:160] for g in (ser_state(a['full_after']) or [])][:2])
+                    print('     obs after :', [g[:160] for g in (ser_state(o['goals_after']) or [])][:2])
+                else:
+                    print('     no observed node at offset; flat bytes there:', fb[offs[k]:offs[k] + 60])
+            break
+
+
+if __name__ == '__main__' and sys.argv[1] == 'diag':
+    diag(sys.argv[2], sys.argv[3])
