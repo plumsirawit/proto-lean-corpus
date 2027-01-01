@@ -79,6 +79,13 @@ for m in support + sample:
             targets.add(d)
             stack += deps[d]
 
+SOFT = os.environ.get("FC_SOFT") == "1"   # soft mode: a failed dependency that still wrote its .olean does not block
+
+
+def olean_of(m):
+    return os.path.join(BUILD, *m.split("/")) + ".olean"
+
+
 OPTS = ["-DautoImplicit=false", "-DrelaxedAutoImplicit=false", "-Dpp.unicode.fun=true"]
 status, info, dur = {}, {}, {}
 
@@ -117,10 +124,10 @@ with ThreadPoolExecutor(W) as ex:
     while pending or running:
         for m in sorted(pending):
             ds = deps[m]
-            if any(status.get(d) in ("fail", "blocked") for d in ds):
+            if any(status.get(d) in ("fail", "blocked") and not (SOFT and os.path.exists(olean_of(d))) for d in ds):
                 status[m], info[m], dur[m] = "blocked", "dep:" + next(d for d in ds if status.get(d) in ("fail", "blocked")), 0.0
                 pending.discard(m)
-            elif all(status.get(d) == "ok" for d in ds) and len(running) < W:
+            elif all(status.get(d) == "ok" or (SOFT and d in status and os.path.exists(olean_of(d))) for d in ds) and len(running) < W:
                 running[ex.submit(compile_one, m)] = m
                 pending.discard(m)
         done = [f for f in running if f.done()]
@@ -152,7 +159,8 @@ def agg(ms):
 
 sup_all = sorted(t for t in targets if not t.startswith("FormalConjectures/"))
 summary = {"fc_rev": subprocess.run(["git", "-C", fc, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip() or "n/a",
-           "lean": "4.37.0-rc2", "mathlib": "0c200c9b", "n_problem_files_total": len(problems), "sample_seed": 437,
+           "lean": "4.37.0-rc2", "mathlib": "0c200c9b", "n_problem_files_total": len(problems), "sample_seed": 437, "soft_mode": SOFT,
+           "failed_with_olean": sum(1 for m in targets if status[m] == "fail" and os.path.exists(olean_of(m))),
            "support": agg(sup_all), "problems_sample": agg(sample), "wall_s": round(time.time() - t_start)}
 json.dump(summary, open(os.path.join(out, "summary.json"), "w"), indent=1)
 print(json.dumps(summary, indent=1))

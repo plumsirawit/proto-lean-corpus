@@ -15,4 +15,4 @@ export LEAN=$E/toolchain/lean-4.37.0-rc2/bin/lean
 export FM02_LEAN_PATH=$(sed "s|\([^:]*\)|$E/\1|g" $R/env-437.leanpath)
 O=$TMPDIR/fcout; mkdir -p $O
 $PY $F/py/fc_port_test.py $FC $O ${SLURM_CPUS_PER_TASK:-8} $N
-D=$R/work/fc-port; mkdir -p $D; cp $O/results.tsv $O/summary.json $D/
+D=$R/work/fc-port${FC_SOFT:+-soft}; mkdir -p $D; cp $O/results.tsv $O/summary.json $D/
