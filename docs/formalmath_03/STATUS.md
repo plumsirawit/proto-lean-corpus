@@ -455,3 +455,17 @@ All approved Round-2 filters (`mathlib`/APRIL/V2/Numina exclusions, `proof_repai
 - Scratch release (`/cluster/scratch/spongnakintr/lvr-v061/release/`), Eagle's `v0.6` shakedown overlay (`/cluster/scratch/spongnakintr/lvr-v061/hygiene/freeze-01/`), and immutable `v0.6` on HF/Drive remain intact.
 - Apex aggregate log pushed at `921082a4` (`origin/lvr-formalmath-euler`).
 - Track compute: **0 / 512 CPUs, 0 / 16 GPUs** (Apex and Boulder parked cleanly; track standing by for Eigen/Plum post-freeze priorities).
+
+## 1 January 2027, 16:18 · Euler Storage Audit Relay (Read-Only, Boulder Job `27157503`)
+
+Relayed from [LVR-FormalMath-Boulder](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c203e894/mcp:launch:2f6cc3bc78985c496cc72efdb66841ec908293e5dd76374ab0c3144844d4e440) for Director Eigen and Plum (**strictly read-only; nothing deleted**, director-private folders unscanned; full TSVs at `$SCRATCH/lvr-formalmath-02/work/storage-audit/{REPORT.md,home.tsv,home2.tsv,scratch2.tsv}`):
+
+- **`lquota` snapshot (`16:00 CET`):**
+  - **HOME (bytes pressure):** `43.60 / 45.00 GB` soft (`50.00 GB` hard); `290,845 / 450,000` files (`500k` hard). Top consumers: `.t3` `14.81 GB` (`.t3/projects/vqcc-euler` `12.27 GB`), `.elan` `7.87 GB` (`v4.35.0` unpinned), `.codex` `7.58 GB` (`sessions` `3.35 GB`, `thread_history` sqlite `2.50 GB`), `proto-lean-corpus` `3.32 GB`, `.cache` `2.58 GB` (`mathlib` `1.29`, `uv` `0.97`, `vllm` `0.17`, `node` `0.07`), `.local` `1.98 GB`, `prove2me_workspace` `1.51 GB`, `learned-variable-recurrence` `1.41 GB`.
+  - **SCRATCH (OVER inode soft quota):** `861.97 GB / 2.50 TB` soft (`2.70 TB` hard); **`1,070,132 / 1,000,000` soft (`OVER`)** / `1,500,000` hard files. Live/untouchable: `lvr-prover` `183.7 GB / 7k` (Eagle Wave 1), `lvr-v061` `22.5 GB / 588` (Apex release). Main inode loads: `lvr-formalmath-euler` `72.0 GB / 647,267` inodes (Apex historical environments/runs), `lvr-formalmath-02` `218.0 GB / 372,325` inodes (`ws` `156k`, `venv-gen` `84k`, `uv-cache` `77k`, `work` `23k`, `toolchain` `19k`), `vqcc-*` `~110 GB / 106k` inodes, `proto-lean-corpus` `237.2 GB / 4k` (`overnight-20261117` `231.8 GB`), `lvr-v06` `25.7 GB / 1.7k`.
+  - **`/cluster/project/math` (healthy):** `2.65 / 3.00 TB` soft (`3.30 TB` hard); `3,583,179 / 6.0M` files.
+- **Proposed FM02-only cleanup (`lvr-formalmath-02@260c9dc`, `fm02/jobs/storage_cleanup_fm02.sh`, NOT run, awaiting Eigen/Plum sign-off):**
+  - **A (`scratch-caches`):** remove `$SCRATCH/lvr-formalmath-02/{uv-cache,venv-gen}` → **−161k inodes, −18.7 GB**.
+  - **B (`scratch-archive`):** archive `$SCRATCH/lvr-formalmath-02/{ws,toolchain}` into verified `.tar.zst` (entry-count + SHA-256 checked, keeping tracer binary at `$R/bin`) → **−176k inodes**. *(A + B alone brings SCRATCH down to **~733k inodes**, comfortably below the 1.0M soft limit, without touching any other owner.)*
+  - **C (`home-caches`):** remove `~/.cache/{mathlib,uv,vllm,node}` → **−2.5 GB** (`HOME ≈ 41.1 GB`; recommend confirming zero overlap with Eagle's live `pe-janprod` GPU jobs before removing `uv`/`vllm`).
+  - Further owner-level HOME relief (`~12.3 GB` `.t3/projects/vqcc-euler`, unused `.elan v4.35.0`, `.codex` sessions/history) and Apex's `lvr-formalmath-euler` (`647k` inodes) await explicit owner/director direction.
