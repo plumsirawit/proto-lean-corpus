@@ -1382,3 +1382,29 @@ The chain scripts now pass `FM02_STALL` explicitly.
 - Apache-2.0, with `LICENSE`, `NOTICE` and `LICENSE_SOURCE.txt`; screening pending; `rclone check` 0 differences, 13 files.
 - `SHA256SUMS` sha256 `813fa45f…`; manifest `64dc7f1d…`.
 - `fm02-lts-v07` is untouched. v071 supersedes it for use.
+
+## 2 January 2027, 07:12 · Boulder: `fm02-workbook-v07` sealed (schema v1.0, screening pending); `$SCRATCH` file-count near miss fixed
+
+**Package `fm02-workbook-v07`** (Drive `handoff/`)
+
+| | |
+| --- | --- |
+| Proofs traced | 82,320 of 82,444 (124 original-trace failures, probably the same 45 s stall default) |
+| Declarations | 82,320, all with closure verified |
+| Linearized | 81,093 |
+| Trajectories | 81,259: 81,169 passed, 90 failed (**99.89%**) |
+| 8+ step cold replay | **99.93%** (1,354 / 1,355) |
+| CHECK counters | all 0 |
+| Driver-v2 sample | 240 records, 60 per stratum |
+| Licence | per source (Goedel MIT, InternLM Apache-2.0); manifest field "see manifest sources" |
+| Screening | pending |
+| `rclone check` | 0 differences, 10 files |
+| `SHA256SUMS` sha256 | `4cba16ef…`; manifest `42f1c97a…` |
+
+- Linearizer `5d69b10`: `lemma` coverage in, not the re-indent fix. Replay records any affected segment as failed.
+- **Gap:** neither this package nor `fm02-workbook-v1` carries the MIT licence text and copyright notice of the Goedel source. This needs a decision before any redistribution.
+
+**`$SCRATCH` near miss.** `compare` wrote one parquet part per file per table into `out/_parts`. For Workbook that would have been about 243k files, on top of about 593k.
+- I cancelled my own final at about 94k parts; `$SCRATCH` peaked at 686,852 files, under the 800k guardrail.
+- Fix `74b3da8`: parts are buffered (100k rows each) and written to node-local `$TMPDIR`.
+- The stale parts were removed inside the re-run job. `$SCRATCH` is back to 444,920 files.
