@@ -30,10 +30,10 @@ final)
   $PY $F/py/v07.py sample $W/lin $W/out $W/env.json ${PER_STRATUM:-60}
   cp $W/lin/lin_stats.json $W/out/
   EX="$W/out/lin_stats.json=lin_stats.json $W/env.json=env.json"; for f in $W/legal/*; do [ -e "$f" ] && EX="$EX $f"; done
-  PK=$W/pkg/fm02-$NAME-v07; rm -rf $PK
+  PK=$W/pkg/fm02-$NAME-${PKG_VER:-v07}; rm -rf $PK
   $PY $F/py/v07.py package $W/out $PK $NAME "${LICENCE:-see manifest sources}" $EX
-  rclone copy $PK/ $D/fm02-$NAME-v07/; ck=$TMPDIR/ck.txt; rc=0
-  rclone check $PK/ $D/fm02-$NAME-v07/ > $ck 2>&1 || rc=$?; cat $ck
+  rclone copy $PK/ $D/fm02-$NAME-${PKG_VER:-v07}/; ck=$TMPDIR/ck.txt; rc=0
+  rclone check $PK/ $D/fm02-$NAME-${PKG_VER:-v07}/ > $ck 2>&1 || rc=$?; cat $ck
   [ $rc -eq 0 ] && grep -q ": 0 differences found" $ck || { echo "DRIVE CHECK FAILED"; exit 1; }
   (cd $PK && cat SHA256SUMS && sha256sum manifest.json SHA256SUMS) ;;
 esac
