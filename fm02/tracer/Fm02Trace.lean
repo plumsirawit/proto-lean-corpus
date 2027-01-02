@@ -116,6 +116,21 @@ def collectSteps (src : String) (fm : FileMap) (cmdIdx : Nat) (decl : String)
       | _, _ => return acc
     | _ => return acc
 
+/-- Key under which a declaration is reported: user name for `private` declarations (v0.7), none for other
+internal names (auxiliaries). -/
+def declKey (n : Name) : Option Name :=
+  if isPrivateName n then
+    match privateToUserName? n with
+    | some u => if u.isInternal then none else some u
+    | none => none
+  else if n.isInternal then none else some n
+
+/-- Source line of a declaration in the elaborated file (for disambiguating short names across namespaces). -/
+def declLine (env : Environment) (n : Name) : Json :=
+  match declRangeExt.find? env n with
+  | some r => toJson r.range.pos.line
+  | none => Json.null
+
 abbrev EnvM := StateM Environment
 instance : MonadEnv EnvM where
   getEnv := get
@@ -146,13 +161,14 @@ def runCommands (env : Environment) (opts : Options) (src fileName : String) : I
   let mut decls : Array Json := #[]
   let mut allOk := true
   for (n, ci) in st.env.constants.map₂.toList do
-    if n.isInternal then continue
+    let some un := declKey n | continue
     match ci with
     | .thmInfo _ | .defnInfo _ | .opaqueInfo _ =>
       let ax := axiomsOf st.env n
       let bad := ax.filter (fun a => !allowedAxioms.contains a)
       if !bad.isEmpty then allOk := false
-      decls := decls.push (Json.mkObj [("name", n.toString),
+      decls := decls.push (Json.mkObj [("name", un.toString), ("private", toJson (isPrivateName n)),
+        ("line", declLine st.env n),
         ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString)),
         ("axioms", toJson ((ax.map toString).qsort (· < ·)))])
     | _ => pure ()
@@ -244,12 +260,13 @@ unsafe def fileMain (path outp id : String) : IO UInt32 := do
         errs := errs.push (Json.mkObj [("line", m.pos.line), ("msg", takeS (← m.data.toString) 400)])
   let mut decls : Array Json := #[]
   for (n, ci) in st.env.constants.map₂.toList do
-    if n.isInternal then continue
+    let some un := declKey n | continue
     match ci with
     | .thmInfo _ | .defnInfo _ | .opaqueInfo _ =>
       let ax := axiomsOf st.env n
       let bad := ax.filter (fun a => !allowedAxioms.contains a)
-      decls := decls.push (Json.mkObj [("name", n.toString),
+      decls := decls.push (Json.mkObj [("name", un.toString), ("private", toJson (isPrivateName n)),
+        ("line", declLine st.env n),
         ("thm", ci matches .thmInfo _), ("bad_axioms", toJson (bad.map toString)),
         ("axioms", toJson ((ax.map toString).qsort (· < ·)))])
     | _ => pure ()

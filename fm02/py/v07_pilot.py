@@ -33,12 +33,24 @@ HEADS = ('have', 'obtain', 'replace')
 ALLOWED_AX = {'propext', 'Classical.choice', 'Quot.sound'}
 
 
-def by_decl(table, short):
-    """Declarations are keyed by full name (with namespaces); commands give the declId name. Exact, else unique suffix."""
+def by_decl(table, short, lines=None):
+    """table: full name -> decl record. Commands give the declId (short) name: exact match, else a unique suffix
+    match, else (ambiguous) the candidate whose recorded source line lies inside the command's line range."""
     if short in table:
         return table[short]
     c = [v for k, v in table.items() if k.endswith('.' + short)]
-    return c[0] if len(c) == 1 else None
+    if len(c) == 1:
+        return c[0]
+    if lines and c:
+        c = [v for v in c if v.get('line') is not None and lines[0] <= v['line'] <= lines[1]]
+        if len(c) == 1:
+            return c[0]
+    return None
+
+
+def cmd_lines(cm):
+    sp = (cm or {}).get('decl_span')
+    return (sp[0]['line'], sp[1]['line']) if sp else None
 
 
 def sha(b):
@@ -341,7 +353,7 @@ def linearize(items_path, trace_dir, out_dir):
             code = it['code']; body = strip_imports_body(code); body_b = body.encode(); code_b = code.encode()
             shift = len(code_b) - len(body_b)
             proof = Proof(r['steps'])
-            axioms = {d['name']: d.get('axioms') for d in r.get('decls') or []}
+            dtab = {d['name']: d for d in r.get('decls') or []}
             # per declaration (commands in order)
             edits, decl_recs = [], []
             for cm in r.get('cmds') or []:
@@ -354,7 +366,7 @@ def linearize(items_path, trace_dir, out_dir):
                 acts, obs, why = linearize_decl(proof, body_b, vlo, vhi)
                 rec = dict(decl=cm['decl_name'], cmd=cm['cmd'], decl_kind=cm['decl_kind'], decl_span=cm['decl_span'],
                            sig_span=cm.get('sig_span'), val_span=cm['val_span'], is_main=(cm['decl_name'] == it.get('theorem')),
-                           axioms=by_decl(axioms, cm['decl_name']), exclusion=why)
+                           axioms=(by_decl(dtab, cm['decl_name'], cmd_lines(cm)) or {}).get('axioms'), exclusion=why)
                 C['decls'] += 1
                 if why:
                     C['decl_excluded_' + why] += 1; decl_recs.append(rec); continue
@@ -481,7 +493,9 @@ def compare(out_dir, replay_dir, env_json):
             for k, a in enumerate(acts):
                 cand = by_start.get(offs[k]) if k < len(offs) else None
                 observed.append(min(cand, key=lambda s: (-(s['end']['byte'] - s['start']['byte']), s['ord'])) if cand else None)
-            rd = by_decl(rax, d['decl'])
+            rcm = ((r or {}).get('cmds') or [None] * (d['cmd'] + 1))
+            rcm = rcm[d['cmd']] if d['cmd'] < len(rcm) else None
+            rd = by_decl(rax, d['decl'], cmd_lines(rcm))
             # per-declaration closure: an elaboration error leaves sorryAx in the transitive axioms, so a decl is closed iff
             # it was added and its axioms are all allowed (file-level errors in other decls do not count against it)
             rclosure = rd is not None and not rd.get('bad_axioms') and r is not None
