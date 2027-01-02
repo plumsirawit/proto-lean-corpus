@@ -1237,3 +1237,48 @@ Aggregates are in `docs/formalmath_02/v07_scope_estimates.md`.
 | C | permissive bulk | about 2.5–3.1k | 40–50 h |
 
 Parked at 0 cores until Apex confirms `driver_body_437_v2` parity. GitHub API use was metadata only: one tree listing and 84 GraphQL batches.
+
+## 2 January 2027, 04:24 · Boulder: exporter fixes pass on the pilot; `fm02-lts-v07` sealed (schema v1.0, screening pending); Wave A running
+
+**Exporter fixes.** These answer Apex's driver-v2 preflight (`27218174`: 191 / 196; Cobra said to skip the FC port).
+- `trajectory_id` = `<file>::c<command_index>:<decl>::seg<k>`. The command index separates the 51 Left-To-Solve collision groups, which are two declarations with the same short name in one constructed file. Uniqueness is asserted on both proof and trajectory ids at compare and at packaging.
+- Segments end when the goal list becomes `[]`. Actions after closure never enter a trajectory: there are 3 in the pilot, all in Left-To-Solve, so they are the 3 premature-closure sequences. An assertion forbids `[]` before a segment's last step.
+- By construction no segment starts from `[]`, and the sampler asserts that every exported record has a non-empty initial state.
+- `driver_v2_input.jsonl` is now a seeded (437) stratified sample of 60 per (set, stratum), over the strata 1 / 2–3 / 4–7 / 8+.
+- The compare tables now have one unified schema across shards.
+
+**Quick check on the pilot** (`27218900`, no re-trace):
+- The constructed flat files are byte-identical to the ones cold-replayed, so the pilot replay stays valid.
+- 8,186 trajectories, all assertions hold, CHECK counters all 0.
+- 8+ step cold replay is unchanged at 99.24% (Goedel 99.56%, Left-To-Solve 98.95%).
+- The sample has 392 records; Goedel has only 32 two-to-three-step segments and no one-step segments.
+
+**`fm02-lts-v07` (Drive `handoff/`)**
+
+| | |
+| --- | --- |
+| Rights-cleared proofs | 1,039 |
+| Declarations | 12,687, all with closure verified |
+| Linearized | 6,190 |
+| Trajectories | 6,196: 6,167 passed, 29 failed |
+| 8+ step cold replay | 98.95% (1,978 / 1,999) |
+| Driver-v2 sample | 240 records, 60 per stratum |
+| Licence | Apache-2.0, with `LICENSE`, `NOTICE` and `LICENSE_SOURCE.txt` carried |
+| Screening | pending |
+| `rclone check` | 0 differences, 13 matching files |
+| `SHA256SUMS` | sha256 `906df64c…`; manifest `be01ea8a…` |
+
+**Wave A** (≤ 56 cores, 0 GPUs, `$TMPDIR` only). Each corpus is one chain: trace with v07 tracer `4199999c`, then linearize, cold replay and final (compare, sample, package, Drive check).
+- Workbook: 82,444 proofs, 16 tasks, 3 concurrent.
+- Numina: 31,018 proofs (v1 with rescue-v3 overriding), 48 tasks, 4 concurrent.
+- Workbook licences are kept per source: Goedel MIT, InternLM Apache-2.0.
+
+**Wave B probe** (`27219311`, 6 cores):
+- PFR@8435cbc9 without PFRPalomar, APAP@245576cc and their manifest-pinned AddCombi dependency.
+- A: backport compile on 4.37 / `0c200c9b`, in patch mode.
+- B: native 4.38.0-rc2 `lake build` with the Mathlib cache at the pinned revision (time-capped), plus the tracer built on 4.38.
+- Elan, caches and `HOME` all live in `$TMPDIR`.
+
+Wave C is held.
+
+**Correction.** Three earlier headings in this log carried times later than their commits: "23:50", "04:10" and "05:05". They now show their commit times: 23:41, 03:53 and 04:04.
