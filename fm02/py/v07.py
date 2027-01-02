@@ -76,6 +76,8 @@ def prep(out, specs):
             L = lic
             if lic.startswith('bysource='):          # bysource=srcA:MIT;srcB:Apache-2.0 (from the v0.6.1 manifest)
                 L = dict(x.split(':', 1) for x in lic.split('=', 1)[1].split(';'))[r['source']]
+            elif lic.startswith('text='):            # verbatim licence string; '^' stands for '|' (spec separator)
+                L = lic[5:].replace('^', '|')
             elif lic.startswith('wbnames='):         # wbnames=<no Workbook statement>^<Workbook statement> (STP, v0.6.1 rule)
                 L = lic.split('=', 1)[1].split('^')[1 if wb.get(p) else 0]
             items[r['proof_id']] = dict(id=r['proof_id'], code=r['code'], source_file_sha256=r['sha256'], source=r['source'],

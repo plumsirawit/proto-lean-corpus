@@ -20,7 +20,7 @@ prep)
     for q in fm02-nemotron-cc-by_sa-v1 fm02-nemotron-cc-by_sa-rescue-v3; do mkdir -p $P/$q; rclone copy $D/$q/ $P/$q/ --include sources.parquet; done
     S="nemotron|$A/sources.parquet,$B/sources.parquet|$A/decls.parquet,$B/decls.parquet|$A/statements.parquet,$B/statements.parquet|cc-by-4.0|all+disjoint=$P/fm02-nemotron-cc-by_sa-v1/sources.parquet,$P/fm02-nemotron-cc-by_sa-rescue-v3/sources.parquet" ;;
   stp) fetch fm02-stp-v2; A=$P/fm02-stp-v2
-    S="stp|$A/sources.parquet|$A/decls.parquet|$A/statements.parquet|wbnames=MIT^MIT; statement Apache-2.0 (Lean Workbook)|all" ;;
+    S="stp|$A/sources.parquet|$A/decls.parquet|$A/statements.parquet|text=MIT ^ MIT; statement Apache-2.0 (Lean Workbook)|all"   # v0.6.1 source-level string: wb_names is empty in fm02-stp-v2 ;;
   esac
   $PY $F/py/v07.py prep $W/items.jsonl "$S"
   mkdir -p $W/legal; cp $P/*/LICENSE $P/*/NOTICE $P/*/LICENSE_SOURCE.txt $W/legal/ 2>/dev/null || true
