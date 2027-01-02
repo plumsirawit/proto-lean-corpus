@@ -1444,3 +1444,22 @@ The chain scripts now pass `FM02_STALL` explicitly.
 - ls_math FairShare for this user is 0.974.
 - No ls_math jobs are pending. The only other ls_math load is 4 × 8-core `pe-janprod` jobs.
 - Optional cleanups, on request: retry the 124 Workbook and 23 Numina original-trace stalls at a longer limit (under 2 core-h); add the Goedel MIT notice to the Workbook packages.
+
+## 2 January 2027, 08:05 · Boulder: Wave C-1 (Nemotron cc-by) and C-2 (STP v2) started (Cobra's go)
+
+**Scope.** Permissive sources only. `nemotron_cc_by_sa` is not touched. LWM (634k) and Goedel-V2 (984k) are held. Limits: 64 cores or fewer, 0 GPUs, `$TMPDIR` only.
+
+**Nemotron cc-by**
+- `fm02-nemotron-cc-by-v1` + `cc-by-rescue-v3`: 45,338 + 9,617 = **54,955 proofs**, with disjoint ids.
+- Prep **asserts** that no proof id appears in `fm02-nemotron-cc-by_sa-v1` or `cc-by_sa-rescue-v3` (279,023 ids checked, 0 hits).
+- Licence cc-by-4.0.
+- Chain: 80 trace tasks, 7 concurrent (56 cores), then linearize, replay, stall retry, merge, final.
+
+**STP v2**
+- `fm02-stp-v2`: **355,504 proofs** (`stp-lean-lane` 335,341; `stp-0320-lane` 20,163).
+- There is no per-row Workbook attribution in v0.6.1: `wb_names` is empty for all 207,785 statements, and the licence is source-level only. So every row carries the v0.6.1 string verbatim: `MIT | MIT; statement Apache-2.0 (Lean Workbook)`.
+- Chain: 160 tasks, 6 concurrent (48 cores). The trace starts after the Nemotron replay, so the total stays at 64 cores or fewer.
+
+**Pipeline.** Linearizer `90101c3`+ (`lemma` / `in` coverage, re-indent fix); `$TMPDIR`-buffered compare parts; `FM02_STALL=300` with an 1800 s retry; 240-record stratified driver sample.
+
+**Throttle rule.** Back off if ls_math queue wait goes above 10 min or FairShare degrades. FairShare is 0.974 at start.
