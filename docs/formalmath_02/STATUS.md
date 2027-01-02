@@ -1307,3 +1307,46 @@ So the backport breakage is **3 root modules**. The errors are unknown constants
 - Our tracer does **not** build on 4.38.0-rc2: `Fm02Trace.lean:140` (`collectAxioms` now needs `MonadLog EnvM`). That is a small API port, but it would give us a second tracer, serializer environment and inventory.
 
 **Recommendation.** Backport to 4.37. Patch the 3 root modules and keep the single environment, inventory and serializer that the driver-v2 parity was measured on. This needs a go before any Wave B tracing. Per-module results are kept privately in `$R/work/wave-b/`.
+
+## 2 January 2027, 05:35 · Boulder: `fm02-waveb-pfr-apap-v07` sealed (4.37 backport, screening pending); linearizer coverage fixes
+
+**Backport** (Cobra's go, 04:40). PFR@8435cbc9 (without PFRPalomar), APAP@245576cc and AddCombi@2c5566ec now compile on 4.37.0-rc2 / Mathlib `0c200c9b`: **154 / 154 modules** (AddCombi 33, APAP 50, PFR 71). It took four compile rounds.
+- **8 files** were migrated. The edits are proof-body only:
+  - renames to names present at the old pin: `val_nonneg`→`.2`, `nnRat_of_ringHomClass`→`RingHomClass.toLinearMapClassNNRat`, `continuous_integral`→`continuous_integral_boundedContinuousFunction`, `card_sub_one_le_card_erase`→`pred_card_le_card_erase`;
+  - local `have`s for three lemmas that only exist in the newer Mathlib (`dens_product`, `nnratCast_dens_inter`, `nnratCast_dens_sdiff`);
+  - an explicit bijection to close one leftover `card` goal in `PFR.HomPFR`.
+- The item builder asserts that no `sorry`, `admit` or `native_decide` was added and that no declaration signature line changed.
+- Each migrated file has a receipt per schema lock §7: upstream URL, revision and file sha256; patch sha256; migrated file sha256; `migrated=true`. The 146 other files are byte-identical to upstream (`migrated=false`).
+- 151 files use the Lean module system. `is_module` and `module_name` are carried in the proofs table and in every driver-v2 record, for Apex's `meta import` adapter.
+
+**Tracing.** Library modules import each other and use `module` / `public import` headers, so Wave B is traced with the tracer's `file` mode, with each file's own header. The backported build is on `LEAN_PATH`, and the tracer binary (`4199999c`) is unchanged.
+
+**Package `fm02-waveb-pfr-apap-v07`** (Drive `handoff/`)
+
+| | |
+| --- | --- |
+| Files | 140 |
+| Declarations | 2,089: 2,077 with closure verified, 12 unavailable |
+| Linearized | 1,470 |
+| Trajectories | 1,472: 1,454 passed, 18 failed |
+| 8+ step cold replay | **97.58%** (AddCombi 23/23, APAP 33/34, PFR 267/274) |
+| CHECK counters | all 0 |
+| Driver-v2 sample | 617 records, 60 per (repo × stratum) or every segment where fewer exist; 100 of them come from migrated files |
+| Also carried | 3 patches, migration receipts and the three upstream `LICENSE` files (the repos ship no `NOTICE`) |
+| Licence | Apache-2.0 |
+| `rclone check` | 0 differences, 17 files |
+| `SHA256SUMS` sha256 | `a79b6c9f…`; manifest `f11df4e5…` |
+
+The first upload left out the APAP patch. I re-packaged before handoff; the folder was overwritten and checked again.
+
+**Linearizer fixes found on library code** (these apply to all corpora from now on):
+1. Mathlib `lemma` and `<cmd> in <decl>` declarations were silently skipped, because only `theorem`, `def`, `instance` and `abbrev` were accepted. Left-To-Solve has 5,118 `lemma` commands, about 29% of its declarations, so the sealed **`fm02-lts-v07` is correct but leaves those out**.
+2. Multi-line actions that start mid-line (`:= by calc …`, `· exact …`) had their continuation lines clipped to column 0 or placed on the tactic column. They are now kept to the right of the action.
+3. In `file` mode, the rebuilt file's header gains `Mathlib.Tactic.Have` and `Mathlib.Tactic.Replace`, because flattened value-less `have` / `replace` heads need them. This is declared in `source_ref.recipe.header_added`.
+
+Versions in use:
+- **Numina** and **Left-To-Solve v0.7.1** use the fixed linearizer (`90101c3`).
+- **Workbook** had already been linearized with `5d69b10`, which has fix 1 but not fix 2. Its replay records any affected segments as failed, and `source_ref` binds the linearizer sha.
+- **`fm02-lts-v071`** is running as a new folder: re-linearize, re-replay on 6 cores, then final. `fm02-lts-v07` stays untouched.
+
+**Cost.** Wave B so far is about 5 core-h: probe 1.2, backport loop 1.5, runs 2.3. My total stayed at 64 cores or fewer throughout. Wave C is held.
