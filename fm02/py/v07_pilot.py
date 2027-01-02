@@ -298,10 +298,17 @@ def linearize_decl(proof, body_b, val_lo, val_hi):
 
 
 def segments(actions):
-    """Split into segments at unbound transitions or unavailable states; returns list of lists of action indices."""
+    """Split into segments at unbound transitions or unavailable states; returns list of lists of action indices.
+    A segment ends at the action that closes the proof (ordered state []); actions after closure (trailing
+    `try`/`all_goals` on no goals) are marked after_closure and never enter a trajectory (Apex preflight, 2 Jan)."""
     segs, cur = [], []
     for i, a in enumerate(actions):
         sb, sa = ser_state(a['full_before']), ser_state(a['full_after'])
+        if sb == []:
+            if cur:
+                segs.append(cur); cur = []
+            a['after_closure'] = True
+            continue
         brk = (sb is None or sa is None or not a['bound'] or a['ids_before'] is None or a['ids_after'] is None)
         if cur:
             p = actions[cur[-1]]
@@ -315,6 +322,8 @@ def segments(actions):
             a['unbound'] = True
             continue
         cur.append(i)
+        if sa == []:
+            segs.append(cur); cur = []
     if cur:
         segs.append(cur)
     return segs
@@ -377,6 +386,7 @@ def linearize(items_path, trace_dir, out_dir):
                 C['heads'] += sum(a['action_kind'] == 'head' for a in acts)
                 C['heads_unbound'] += sum(a['action_kind'] == 'head' and a.get('unbound', False) for a in acts)
                 C['compound_actions'] += sum(a['is_compound'] for a in acts)
+                C['actions_after_closure'] += sum(1 for a in acts if a.get('after_closure'))
                 # flat replacement text: `:= by` + one action per line at indent 2 (all actions, incl. unbound ones,
                 # so the replayed prefix is the executed sequence)
                 lines_out, offs = [], []
@@ -388,6 +398,7 @@ def linearize(items_path, trace_dir, out_dir):
                 rec.update(actions=[dict(text=a['text'], action_kind=a['action_kind'], projection_status=a['projection_status'],
                                          is_compound=a['is_compound'], has_nested_by=a['has_nested_by'],
                                          is_shortened_head=a['is_shortened_head'], unbound=a.get('unbound', False),
+                                         after_closure=a.get('after_closure', False),
                                          src_span=[a['node']['start']['byte'] + shift, a['node']['end']['byte'] + shift],
                                          command_index=cm['cmd'], event_index=a['node']['ord'],
                                          full_before=a['full_before'], full_after=a['full_after'],
@@ -396,7 +407,10 @@ def linearize(items_path, trace_dir, out_dir):
                                     for a in acts],
                            segments=segs,
                            observations=[dict(kind=o['kind'], role=role, event_index=o['ord'], command_index=cm['cmd'],
-                                              src_span=[o['start']['byte'] + shift, o['end']['byte'] + shift]) for o, role in obs])
+                                              src_span=[o['start']['byte'] + shift, o['end']['byte'] + shift],
+                                              text=body_b[o['start']['byte']:o['end']['byte']].decode('utf-8', 'replace'),
+                                              goals_before=o.get('goals_before'), goals_after=o.get('goals_after'))
+                                         for o, role in obs])
                 edits.append((vlo + shift, vhi + shift, opener, lines_out, rec))
                 decl_recs.append(rec)
             if not edits:
@@ -426,6 +440,8 @@ def linearize(items_path, trace_dir, out_dir):
             source_ref = dict(upstream=dict(source=it['source'], source_revision=it['source_revision'],
                                             source_file_sha256=sha(code_b)), recipe=recipe, constructed_file_sha256=sha(bytes(flat)))
             ex = dict(id=it['id'], pilot_set=it['pilot_set'], source=it['source'], source_revision=it['source_revision'],
+                      source_licence=it.get('source_licence'), parent_id=it.get('parent_id'), family_id=it.get('family_id'),
+                      norm_statement_sha256=it.get('norm_statement_sha256'),
                       source_file_sha256=sha(code_b), source_ref=source_ref, source_ref_sha256=sha(json.dumps(source_ref, sort_keys=True,
                       separators=(',', ':'))), flat_sha256=sha(bytes(flat)), theorem=it.get('theorem'), decls=decl_recs, ms=r.get('ms'))
             zp.stdin.write((json.dumps(ex, ensure_ascii=False) + '\n').encode())
