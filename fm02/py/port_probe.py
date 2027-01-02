@@ -16,7 +16,7 @@ BUILD = os.path.join(out, "build"); os.makedirs(BUILD, exist_ok=True)
 LP = BUILD + ":" + os.environ["FM02_LEAN_PATH"]
 IMP = re.compile(r"^\s*(?:public\s+)?(?:meta\s+)?import\s+(?:all\s+)?([\w.'«»]+)", re.M)
 
-path, repo_of = {}, {}                       # module name -> file, repo name
+path, repo_of, rdir = {}, {}, {}            # module name -> file, repo name, repo dir (lean must run with cwd = repo root)
 for spec in sys.argv[4:]:
     name, rest = spec.split("=", 1); d, roots = rest.split(":", 1)
     for root in roots.split(","):
@@ -27,7 +27,7 @@ for spec in sys.argv[4:]:
             if os.path.exists(p):
                 m = os.path.relpath(p, d)[:-5].replace(os.sep, ".")
                 if not EXCL.search(m):
-                    path[m] = p; repo_of[m] = name
+                    path[m] = p; repo_of[m] = name; rdir[m] = d
 deps = {}
 for m, p in path.items():
     src = open(p, encoding="utf-8", errors="replace").read()[:20000]
@@ -53,7 +53,7 @@ def compile_one(m, src):
     t0 = time.time()
     try:
         p = subprocess.run([LEAN, *OPTS, "-o", o, "-i", o[:-6] + ".ilean", f], capture_output=True, text=True, timeout=1800,
-                           env={**os.environ, "LEAN_PATH": LP})
+                           env={**os.environ, "LEAN_PATH": LP}, cwd=rdir[m])
         errs = [l for l in (p.stdout + p.stderr).splitlines() if ": error" in l]
         ok = p.returncode == 0 and not errs
         tail = (p.stderr or p.stdout).strip().splitlines()
@@ -78,8 +78,7 @@ with ThreadPoolExecutor(W) as ex:
             if bad:
                 txt = open(path[m], encoding="utf-8").read()
                 keep = [l for l in txt.split("\n") if not ((mm := IMP.match(l)) and mm.group(1).replace("«", "").replace("»", "") in bad)]
-                src = os.path.join(out, "patched", *m.split(".")) + ".lean"; os.makedirs(os.path.dirname(src), exist_ok=True)
-                open(src, "w", encoding="utf-8").write("\n".join(keep)); patched.add(m)
+                open(path[m], "w", encoding="utf-8").write("\n".join(keep)); patched.add(m)   # in place: sources are a $TMPDIR copy
             running[ex.submit(compile_one, m, src)] = m; pending.discard(m)
         done = [f for f in running if f.done()]
         if not done:

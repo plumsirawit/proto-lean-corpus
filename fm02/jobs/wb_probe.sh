@@ -31,9 +31,9 @@ export PATH=$ELAN_HOME/bin:$PATH
 for p in apap pfr; do
   cd $S/$p; t0=$(date +%s)
   timeout 20m lake exe cache get > $O/native-$p-cache.log 2>&1 && echo "$p cache ok $(( $(date +%s)-t0 ))s" || echo "$p cache rc=$? $(( $(date +%s)-t0 ))s"
-  t0=$(date +%s); rc=0; timeout ${NATIVE_MIN:-40}m lake build -j ${SLURM_CPUS_PER_TASK:-6} > $O/native-$p-build.log 2>&1 || rc=$?
+  t0=$(date +%s); rc=0; timeout ${NATIVE_MIN:-40}m lake build > $O/native-$p-build.log 2>&1 || rc=$?
   echo "$p native build rc=$rc wall $(( $(date +%s)-t0 ))s built=$(grep -c '✔' $O/native-$p-build.log || true) errors=$(grep -c 'error:' $O/native-$p-build.log || true) $(grep -o 'Build completed successfully[^.]*' $O/native-$p-build.log | tail -1)"
   rm -rf $S/$p/.lake/packages   # keep TMPDIR small for the next project
 done
 TB=$TMPDIR/tb; mkdir -p $TB; cp $F/tracer/{Fm02Trace.lean,lakefile.toml} $TB/; echo leanprover/lean4:v4.38.0-rc2 > $TB/lean-toolchain
-(cd $TB && timeout 20m lake build > $O/native-tracer-build.log 2>&1 && echo "tracer on 4.38.0-rc2: builds" || { echo "tracer on 4.38.0-rc2: rc=$?"; grep -m5 'error' $O/native-tracer-build.log; })
+(cd $TB && timeout 20m lake build > $O/native-tracer-build.log 2>&1 && echo "tracer on 4.38.0-rc2: builds" || { echo "tracer on 4.38.0-rc2: rc=$?"; grep -m8 -A3 "error" $O/native-tracer-build.log; })
