@@ -18,7 +18,7 @@ items = [json.loads(l) for l in open(items_path)]
 
 
 def run(it):
-    mod = it.get('module_name') or it['id'].split(':')[-1]
+    mod = it.get('module_name') or it['id'].split(':')[-1].removesuffix('#flat')
     rel = mod.replace('.', '/') + '.lean'
     tag = 'flat' if it['id'].endswith('#flat') else 'orig'
     f = os.path.join(root, tag, rel); os.makedirs(os.path.dirname(f), exist_ok=True)
