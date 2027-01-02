@@ -1495,3 +1495,25 @@ The chain scripts now pass `FM02_STALL` explicitly.
 - `disjoint=`: as before.
 
 **Cores.** Back off if queue wait after eligibility goes above 10 min or FairShare degrades. I stay at 64 cores or fewer while Apex screens. A burst up to 96 is allowed only while Apex is at 0 CPUs, and only on LWM or Goedel-V2. FairShare is 0.974. `$SCRATCH` has 445k files and 476 GB.
+
+## 2 January 2027, 17:10 · Boulder: `fm02-nemotron-v07` sealed (Wave C-1)
+
+**Package** (`handoff/fm02-nemotron-v07`)
+- Schema v1.0, screening pending, cc-by-4.0. `nemotron_cc_by_sa` was never touched; prep asserted id-disjointness.
+- Counts: 54,955 files, 77,237 declarations (all closure-verified), 54,807 linearized, **54,818 trajectories**.
+- Cold replay: **54,710 pass / 108 fail (99.80%)**. 8+ steps: 49,452 of 49,546 (**99.81%**).
+- 3,071,982 steps in trajectories, 6,676,165 step rows. Stall retry: 2 stalled files, both recovered.
+- CHECK counters all zero. Driver v2 sample: 240 records (60 per stratum).
+- `rclone check`: 0 differences, 10 files.
+- `SHA256SUMS` sha256 `25995e6b…`, manifest `56c04d28…`.
+- Cost: 363 core-h in total. Cobra's estimate was 110–140; the 11:15 update was 300–330. The overrun comes from depth: about 56 actions per declaration.
+
+**Final OOM fix** (`5ceac5e`)
+- The first final was OOM-killed at 64 GB. The stall-retry merge had written all replay records into one `raw-0`, so compare held the whole corpus as parsed JSON.
+- Fix: the merge is now sharded, one file per original raw file plus `raw-retry`. Compare groups the raw files under a byte budget, holds records as byte lines and parses only the ones it uses.
+- Regression on Numina, committed vs new code in `$TMPDIR`: metrics, `proofs` and `steps` are identical. `replay` is identical except `adapter_sha256`, the sha of `v07.py`.
+- The resealed final peaked at 17.8 GB.
+
+**Cores.** Raised to 96 or fewer while Apex was at 0 CPUs (Cobra's go), then back to 64 or fewer (56) before this handoff. FairShare 0.974. `$SCRATCH` 442k files.
+
+**Next.** STP v2 trace: 107 of 160 tasks. Then linearize, replay, retry, final. LWM and Goedel-V2 are chained behind it.
