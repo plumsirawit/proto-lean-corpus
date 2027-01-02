@@ -25,7 +25,7 @@ $PY $F/py/v07.py sample $W/lin $W/out $W/env.json ${PER_STRATUM:-60}
 cp $W/lin/lin_stats.json $W/out/
 EX="$W/out/lin_stats.json=lin_stats.json $W/env.json=env.json $WB/receipts.jsonl=migration_receipts.jsonl"
 for f in $WB/legal/*; do EX="$EX $f"; done
-for r in AddCombi pfr; do for p in $WB/patches/$r/*.patch; do EX="$EX $p=patches/$r-$(basename $p)"; done; done
+for r in AddCombi apap pfr; do for p in $WB/patches/$r/*.patch; do EX="$EX $p=patches/$r-$(basename $p)"; done; done
 PK=$W/pkg/fm02-waveb-pfr-apap-v07; rm -rf $PK; mkdir -p $PK/patches
 $PY $F/py/v07.py package $W/out $PK waveb-pfr-apap Apache-2.0 $EX
 D=gdrive:proto-lean-corpus/formalmath-02/handoff/fm02-waveb-pfr-apap-v07
