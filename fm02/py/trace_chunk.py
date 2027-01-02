@@ -122,7 +122,12 @@ with open(f'{OUT}/raw-{TASK}.jsonl.zst', 'wb') as fz:
             shutil.copyfileobj(fi, zp.stdin)
     zp.stdin.close(); zp.wait()
 
-# --- atomize
+# --- atomize (skipped with FM02_RAW_ONLY=1: v0.7 cold replay needs only the raw tracer output)
+if os.environ.get('FM02_RAW_ONLY') == '1':
+    json.dump({'wall_s': int(wall), 'restarts': sum(s['restarts'] for s in state.values()), 'raw_only': True,
+               'skip_statement_mismatch': n_stmt_mismatch, 'skip_native_decide': n_native},
+              open(f'{OUT}/stats-{TASK}.json', 'w'), indent=1)
+    sys.exit(0)
 import postproc
 lines = (l for w in state for l in open(state[w]['out']))
 C = postproc.run(lines, byid, OUT, TASK, TRACER_REV, os.environ.get('FM02_ATOM_REV', TRACER_REV))
