@@ -33,6 +33,14 @@ HEADS = ('have', 'obtain', 'replace')
 ALLOWED_AX = {'propext', 'Classical.choice', 'Quot.sound'}
 
 
+def by_decl(table, short):
+    """Declarations are keyed by full name (with namespaces); commands give the declId name. Exact, else unique suffix."""
+    if short in table:
+        return table[short]
+    c = [v for k, v in table.items() if k.endswith('.' + short)]
+    return c[0] if len(c) == 1 else None
+
+
 def sha(b):
     return hashlib.sha256(b if isinstance(b, bytes) else b.encode()).hexdigest()
 
@@ -143,7 +151,7 @@ class Proof:
     def children(self, lo, hi):
         """Maximal non-wrapper tactic nodes inside [lo, hi), source order; equal spans: first in elaboration order."""
         cand = [s for s in self.steps if s['kind'] not in WRAP and lo <= s['start']['byte'] and s['end']['byte'] <= hi
-                and not s['kind'].startswith('Lean.Parser.Term.')]
+                and not s['kind'].startswith('Lean.Parser.Term.') and any(ch.isalnum() for ch in s['kind'])]   # no bare `;`
         best = {}
         for s in sorted(cand, key=lambda s: s['ord']):
             best.setdefault(node_span(s), s)
@@ -346,7 +354,7 @@ def linearize(items_path, trace_dir, out_dir):
                 acts, obs, why = linearize_decl(proof, body_b, vlo, vhi)
                 rec = dict(decl=cm['decl_name'], cmd=cm['cmd'], decl_kind=cm['decl_kind'], decl_span=cm['decl_span'],
                            sig_span=cm.get('sig_span'), val_span=cm['val_span'], is_main=(cm['decl_name'] == it.get('theorem')),
-                           axioms=axioms.get(cm['decl_name']), exclusion=why)
+                           axioms=by_decl(axioms, cm['decl_name']), exclusion=why)
                 C['decls'] += 1
                 if why:
                     C['decl_excluded_' + why] += 1; decl_recs.append(rec); continue
@@ -473,7 +481,7 @@ def compare(out_dir, replay_dir, env_json):
             for k, a in enumerate(acts):
                 cand = by_start.get(offs[k]) if k < len(offs) else None
                 observed.append(min(cand, key=lambda s: (-(s['end']['byte'] - s['start']['byte']), s['ord'])) if cand else None)
-            rd = rax.get(d['decl'])
+            rd = by_decl(rax, d['decl'])
             # per-declaration closure: an elaboration error leaves sorryAx in the transitive axioms, so a decl is closed iff
             # it was added and its axioms are all allowed (file-level errors in other decls do not count against it)
             rclosure = rd is not None and not rd.get('bad_axioms') and r is not None
