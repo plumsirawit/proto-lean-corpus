@@ -1218,3 +1218,22 @@ Parked at 0 cores.
   - The 21 failures split into: 9 lemmas Mathlib now has (delete), 1 removed Mathlib module, 2 linter test modules, and about 9 genuine breakages.
 - **Problem files:** with broken imports dropped, 182 of the 300 sampled files (seed 437) compile and 118 fail, mostly on unknown constants (57).
 - **Estimate:** about 60% of FC problem files port unchanged once about 20 support modules are repaired.
+
+## 2 January 2027, 05:05 · Boulder: FC-target rights count and v0.7 re-trace estimates (Cobra's two prep analyses)
+
+Aggregates are in `docs/formalmath_02/v07_scope_estimates.md`.
+
+**FC-target rights.**
+- Only **157 of the 1,981** held FC-target proofs pass Apex's strict Apache gate: 57 after the policy PR and 100 with an in-file header. 1,817 were present when the policy was adopted.
+- My reconstruction matches Apex's `screened-02` to within 0.6% on the kept set (1,138 against 1,145 eligible).
+- Net upside of the FC port: about 45–70 proofs. Recommendation: do not fund it unless Plum accepts the opt-out terms.
+
+**Re-trace estimates.**
+
+| Wave | Scope | Core-h | Wall at 64 cores |
+| --- | --- | ---: | ---: |
+| A | Numina, Workbook; Left-To-Solve already done | about 180–230 | about 3–4 h |
+| B | PFR/APAP: a v4.38 backport (+687 Mathlib commits, plus AddCombi) | probe about 2–4 | — |
+| C | permissive bulk | about 2.5–3.1k | 40–50 h |
+
+Parked at 0 cores until Apex confirms `driver_body_437_v2` parity. GitHub API use was metadata only: one tree listing and 84 GraphQL batches.
