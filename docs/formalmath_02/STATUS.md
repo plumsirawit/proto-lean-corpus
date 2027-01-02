@@ -1350,3 +1350,35 @@ Versions in use:
 - **`fm02-lts-v071`** is running as a new folder: re-linearize, re-replay on 6 cores, then final. `fm02-lts-v07` stays untouched.
 
 **Cost.** Wave B so far is about 5 core-h: probe 1.2, backport loop 1.5, runs 2.3. My total stayed at 64 cores or fewer throughout. Wave C is held.
+
+## 2 January 2027, 06:54 · Boulder: `fm02-lts-v071` sealed (replaces v07 for use); replay stall limit fixed
+
+**Stall limit.** The Wave A chains did not pass `FM02_STALL`, so `trace_chunk` used its 45 s default; the pilot ran with 300. Once `lemma` declarations were included, the Left-To-Solve rebuilt files are larger, and 66 of 1,022 of them stalled. The first seal of `fm02-lts-v071` (06:13) had 3,061 trajectories showing `timeout`. It was never reported or handed off.
+
+**Fix.** A retry chain (`v07_retry.py`, `v07_submit_retry.sh`):
+- list the files that stalled in replay;
+- re-replay them with `FM02_STALL=1800`;
+- merge, with each retry record replacing its stalled record;
+- run the final stage again.
+
+The chain scripts now pass `FM02_STALL` explicitly.
+- Left-To-Solve: 66 / 66 recovered, 0 still stalled.
+- Workbook: 18 / 81,093 stalled, 18 / 18 recovered.
+- Numina: retry follows its replay.
+- I cancelled my own pending Workbook and Numina finals before they sealed; each now runs after its retry.
+
+**`fm02-lts-v071`** (Drive `handoff/`, re-sealed in the same folder)
+
+| | v07 | v071 |
+| --- | ---: | ---: |
+| Rights-cleared proofs | 1,039 | 1,039 |
+| Declarations (closure verified) | 12,687 | **17,857** (all verified; `lemma` now included) |
+| Linearized | 6,190 | **10,863** |
+| Trajectories | 6,196 | **10,875** |
+| Passed / failed | 6,167 / 29 | **10,839 / 36** |
+| 8+ step cold replay | 98.95% (1,978 / 1,999) | **99.47% (3,542 / 3,561)** |
+| CHECK counters | all 0 | all 0 |
+
+- Apache-2.0, with `LICENSE`, `NOTICE` and `LICENSE_SOURCE.txt`; screening pending; `rclone check` 0 differences, 13 files.
+- `SHA256SUMS` sha256 `813fa45f…`; manifest `64dc7f1d…`.
+- `fm02-lts-v07` is untouched. v071 supersedes it for use.
