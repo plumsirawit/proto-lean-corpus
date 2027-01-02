@@ -1408,3 +1408,39 @@ The chain scripts now pass `FM02_STALL` explicitly.
 - I cancelled my own final at about 94k parts; `$SCRATCH` peaked at 686,852 files, under the 800k guardrail.
 - Fix `74b3da8`: parts are buffered (100k rows each) and written to node-local `$TMPDIR`.
 - The stale parts were removed inside the re-run job. `$SCRATCH` is back to 444,920 files.
+
+## 2 January 2027, 07:55 · Boulder: `fm02-numina-v07` sealed; Wave A complete; Wave C held (FairShare healthy)
+
+**Package `fm02-numina-v07`** (Drive `handoff/`)
+
+| | |
+| --- | --- |
+| Source | `fm02-numina-v1` with `rescue-v3` overriding |
+| Proofs traced | 30,995 of 31,018 (23 original-trace failures at the 45 s default) |
+| Declarations | 32,481, all with closure verified |
+| Linearized | 30,561 |
+| Trajectories | 30,642: 30,433 passed, 208 failed, 1 timeout (**99.32%**) |
+| 8+ step cold replay | **99.20%** (17,749 / 17,892) |
+| Actions after closure | 2,261, excluded from trajectories |
+| CHECK counters | all 0 |
+| Replay retry | 23 stalled files, 22 recovered at 1800 s |
+| Licence / screening | Apache-2.0 / pending |
+| `rclone check` | 0 differences, 10 files |
+| `SHA256SUMS` sha256 | `5d9de260…`; manifest `3a670d2f…` |
+
+**Wave A summary** (all schema v1.0, screening pending)
+
+| Package | Files | Trajectories | 8+ cold replay | Core-h |
+| --- | ---: | ---: | ---: | ---: |
+| `fm02-lts-v071` | 1,039 | 10,875 | 99.47% | 7.6 |
+| `fm02-workbook-v07` | 82,320 | 81,259 | 99.93% | 42.0 |
+| `fm02-numina-v07` | 30,995 | 30,642 | 99.20% | 86.5 |
+| `fm02-waveb-pfr-apap-v07` | 140 | 1,472 | 97.58% | 5.0 |
+
+- Total since 04:10: about **141 core-h**, against my estimate of 180–230 for Wave A. 0 GPU-h, and my concurrency stayed at 64 cores or fewer.
+- `$SCRATCH` is at 444,981 files.
+
+**Wave C readiness** (held, awaiting Cobra's go)
+- ls_math FairShare for this user is 0.974.
+- No ls_math jobs are pending. The only other ls_math load is 4 × 8-core `pe-janprod` jobs.
+- Optional cleanups, on request: retry the 124 Workbook and 23 Numina original-trace stalls at a longer limit (under 2 core-h); add the Goedel MIT notice to the Workbook packages.
