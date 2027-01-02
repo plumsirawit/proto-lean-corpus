@@ -85,14 +85,20 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
     drv_sha = os.environ.get('FM02_TRACER_SHA256', ''); adapter_sha = sha(open(__file__, 'rb').read())
     run_id = os.environ.get('FM02_RUN_ID', 'run-0'); tracer_rev = os.environ.get('FM02_TRACER_REV', '')
     C = collections.Counter(); strata = collections.defaultdict(collections.Counter)
-    parts = collections.defaultdict(list)          # per-shard part files; unified schema at the end (a shard may infer null types)
-    pdir = f'{out_dir}/_parts'; os.makedirs(pdir, exist_ok=True)
+    # part files: unified schema at the end (a part may infer null types). Rows are buffered and flushed every FLUSH
+    # rows, and parts live in node-local $TMPDIR (2 Jan: one part per file per table put ~94k files on $SCRATCH).
+    parts = collections.defaultdict(list); buf = collections.defaultdict(list); FLUSH = 100000
+    pdir = os.path.join(os.environ.get('TMPDIR') or out_dir, 'v07parts'); os.makedirs(pdir, exist_ok=True)
+
+    def flush(name):
+        if buf[name]:
+            p = f'{pdir}/{name}-{len(parts[name]):05d}.parquet'
+            pq.write_table(pa.Table.from_pylist(buf[name]), p, compression='zstd'); parts[name].append(p); buf[name] = []
 
     def writer(name, rows):
-        if not rows:
-            return
-        p = f'{pdir}/{name}-{len(parts[name]):05d}.parquet'
-        pq.write_table(pa.Table.from_pylist(rows), p, compression='zstd'); parts[name].append(p)
+        buf[name].extend(rows)
+        if len(buf[name]) >= FLUSH:
+            flush(name)
 
     seen_tid, seen_pid = set(), set()
 
@@ -238,6 +244,8 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
         ex = json.loads(line)
         if ex['id'] not in done:
             process(ex, None); done.add(ex['id'])
+    for name in list(buf):
+        flush(name)
     for name, ps in parts.items():
         sch = pa.unify_schemas([pq.read_schema(p) for p in ps], promote_options='permissive')
         with pq.ParquetWriter(f'{out_dir}/{name}.parquet', sch, compression='zstd') as w:
