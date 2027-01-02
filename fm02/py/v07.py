@@ -85,15 +85,14 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
     drv_sha = os.environ.get('FM02_TRACER_SHA256', ''); adapter_sha = sha(open(__file__, 'rb').read())
     run_id = os.environ.get('FM02_RUN_ID', 'run-0'); tracer_rev = os.environ.get('FM02_TRACER_REV', '')
     C = collections.Counter(); strata = collections.defaultdict(collections.Counter)
-    W = {}
+    parts = collections.defaultdict(list)          # per-shard part files; unified schema at the end (a shard may infer null types)
+    pdir = f'{out_dir}/_parts'; os.makedirs(pdir, exist_ok=True)
 
     def writer(name, rows):
         if not rows:
             return
-        t = pa.Table.from_pylist(rows)
-        if name not in W:
-            W[name] = [pq.ParquetWriter(f'{out_dir}/{name}.parquet', t.schema, compression='zstd'), t.schema]
-        W[name][0].write_table(t.cast(W[name][1]) if t.schema != W[name][1] else t)
+        p = f'{pdir}/{name}-{len(parts[name]):05d}.parquet'
+        pq.write_table(pa.Table.from_pylist(rows), p, compression='zstd'); parts[name].append(p)
 
     seen_tid, seen_pid = set(), set()
 
@@ -237,8 +236,13 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
         ex = json.loads(line)
         if ex['id'] not in done:
             process(ex, None); done.add(ex['id'])
-    for w, _ in W.values():
-        w.close()
+    for name, ps in parts.items():
+        sch = pa.unify_schemas([pq.read_schema(p) for p in ps], promote_options='permissive')
+        with pq.ParquetWriter(f'{out_dir}/{name}.parquet', sch, compression='zstd') as w:
+            for p in ps:
+                t = pq.read_table(p)
+                w.write_table(t.select(sch.names).cast(sch) if t.schema != sch else t)
+    shutil.rmtree(pdir)
     M = dict(schema=SCHEMA, counters=dict(C), n_trajectories=len(seen_tid), n_proofs=len(seen_pid),
              strata={f'{a}|{b}': dict(v) for (a, b), v in sorted(strata.items())})
     for s in sorted({a for a, _ in strata} | {'all'}):

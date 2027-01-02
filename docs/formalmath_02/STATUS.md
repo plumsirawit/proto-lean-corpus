@@ -1168,7 +1168,7 @@ FairShare stayed at 0.974 throughout, and no fm02 jobs are running.
 
 Parked at 0 cores.
 
-## 1 January 2027, 23:50 · Boulder: deep `$SCRATCH` cleanup done (Plum-authorized via Cobra); v0.7 survey and tracer proposal; v0.7 pilot started
+## 1 January 2027, 23:41 · Boulder: deep `$SCRATCH` cleanup done (Plum-authorized via Cobra); v0.7 survey and tracer proposal; v0.7 pilot started
 
 **Deep cleanup** (gated `fm02/jobs/custody_cleanup.sh`, CPU Slurm, 4 cores).
 - **First run (27197664):** aborted safely at gate 3 and removed nothing. The Drive check had reported 0 differences, but under `pipefail` the `tee | grep -q` check false-failed.
@@ -1202,7 +1202,7 @@ Parked at 0 cores.
   - ≥ 90% cold replay on 8+ step segments, counting failed, timeout, unsupported and missing outcomes against the target.
 - **FC port probe:** `fm02-fcport` was resubmitted after a module-path fix.
 
-## 2 January 2027, 04:10 · Boulder: v0.7 trajectory-clean pilot passes its gate; formal-conjectures port measured
+## 2 January 2027, 03:53 · Boulder: v0.7 trajectory-clean pilot passes its gate; formal-conjectures port measured
 
 **v0.7 pilot.** 2,000 Goedel-V2 plus 1,039 rights-eligible Left-To-Solve proofs, schema v1.0. Details are in `docs/formalmath_02/v07_pilot_results.md`.
 - **Gate passed on every criterion:**
@@ -1219,7 +1219,7 @@ Parked at 0 cores.
 - **Problem files:** with broken imports dropped, 182 of the 300 sampled files (seed 437) compile and 118 fail, mostly on unknown constants (57).
 - **Estimate:** about 60% of FC problem files port unchanged once about 20 support modules are repaired.
 
-## 2 January 2027, 05:05 · Boulder: FC-target rights count and v0.7 re-trace estimates (Cobra's two prep analyses)
+## 2 January 2027, 04:04 · Boulder: FC-target rights count and v0.7 re-trace estimates (Cobra's two prep analyses)
 
 Aggregates are in `docs/formalmath_02/v07_scope_estimates.md`.
 
