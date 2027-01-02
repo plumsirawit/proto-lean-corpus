@@ -35,13 +35,26 @@ if cmd == 'ids':
 elif cmd == 'merge':
     rd, rt, out = sys.argv[2:5]
     os.makedirs(out, exist_ok=True)
+    for p_ in glob.glob(f'{out}/raw-*.jsonl.zst'):     # never mix with an earlier (single-file) merge
+        os.remove(p_)
     retry = {r['id']: r for _, r in recs(rt)}
     C = collections.Counter(retry_records=len(retry), retry_still_stalled=sum('stall' in str(r.get('exception') or '') for r in retry.values()))
-    zp = subprocess.Popen(['zstd', '-q', '-6', '-c'], stdin=subprocess.PIPE, stdout=open(f'{out}/raw-0.jsonl.zst', 'wb'))
-    for _, r in recs(rd):
+    # sharded: one output per original raw file (minus replaced ids) + raw-retry; compare's memory then stays per-shard
+    # (2 Jan: a single merged raw-0 made the Nemotron final OOM at 64 GB). Replaced ids never appear twice.
+    def zw(path):
+        return subprocess.Popen(['zstd', '-q', '-6', '-c'], stdin=subprocess.PIPE, stdout=open(path, 'wb'))
+    cur, zp = None, None
+    for p, r in recs(rd):
+        if p != cur:
+            if zp:
+                zp.stdin.close(); zp.wait()
+            cur = p; zp = zw(f'{out}/{os.path.basename(p)}'); C['shards'] += 1
         if r['id'] in retry:
             C['replaced'] += 1; continue
         zp.stdin.write((json.dumps(r, ensure_ascii=False) + '\n').encode()); C['kept'] += 1
+    if zp:
+        zp.stdin.close(); zp.wait()
+    zp = zw(f'{out}/raw-retry.jsonl.zst')
     for r in retry.values():
         zp.stdin.write((json.dumps(r, ensure_ascii=False) + '\n').encode())
     zp.stdin.close(); zp.wait()

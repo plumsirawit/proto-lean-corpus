@@ -315,19 +315,42 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
                 C['observations'] += 1
         writer('proofs', proofs_t); writer('steps', steps_t); writer('replay', replay_t)
 
-    done = set()
+    # replay raw files are processed in groups under a compressed-byte budget; records are held as text lines (about 10x
+    # the compressed size) and parsed only when used. Within a group the earliest file wins, as across groups.
+    def ex_id(line):                                   # lines are bytes; linearize writes id as the first key
+        if line.startswith(b'{"id": "'):
+            i = line.find(b'"', 8)
+            if i > 0 and b'\\' not in line[8:i]:
+                return line[8:i].decode('utf-8')
+        return json.loads(line)['id']
+    budget = int(float(os.environ.get('FM02_CMP_GROUP_BYTES', '4e8')))
+    groups, cur, sz = [], [], 0
     for path in sorted(glob.glob(f'{replay_dir}/raw-*.jsonl.zst')):
+        s_ = os.path.getsize(path)
+        if cur and sz + s_ > budget:
+            groups.append(cur); cur, sz = [], 0
+        cur.append(path); sz += s_
+    if cur:
+        groups.append(cur)
+    C['compare_groups'] = len(groups)
+    done = set()
+    for grp in groups:
         obsd = {}
-        for line in read_jsonl_zst(path):
-            try:
-                r = json.loads(line)
-            except ValueError:
-                continue
-            obsd[r['id'][:-5] if r['id'].endswith('#flat') else r['id']] = r
+        for path in grp:
+            local = {}
+            for line in read_jsonl_zst(path):
+                try:
+                    rid = json.loads(line)['id']
+                except ValueError:
+                    continue
+                local[rid[:-5] if rid.endswith('#flat') else rid] = line
+            for k, v in local.items():
+                obsd.setdefault(k, v)
+            del local
         for line in read_jsonl_zst(f'{lin_dir}/expected.jsonl.zst'):
-            ex = json.loads(line)
-            if ex['id'] in obsd and ex['id'] not in done:
-                process(ex, obsd[ex['id']]); done.add(ex['id'])
+            eid = ex_id(line)
+            if eid in obsd and eid not in done:
+                process(json.loads(line), json.loads(obsd[eid])); done.add(eid)
         del obsd
     for line in read_jsonl_zst(f'{lin_dir}/expected.jsonl.zst'):   # files with no replay record (no linearized decl, or missing)
         ex = json.loads(line)
