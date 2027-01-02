@@ -333,11 +333,18 @@ def segments(actions):
 
 
 def reindent(text, col, ind):
+    """Move a multi-line action from column `col` to column `ind`, keeping continuation lines strictly right of `ind`.
+    2 Jan: when the action starts mid-line (`:= by calc ...`, `· exact ...`), continuation lines can sit at or left of
+    `col`; they are then placed relative to their own minimum indentation at `ind + 2` (previously clipped, which made
+    them parse as new tactics). Unchanged when every continuation line is right of `col`."""
     lines = text.split('\n')
     out = [lines[0]]
+    cont = [len(l) - len(l.lstrip(' ')) for l in lines[1:] if l.strip()]
+    low = bool(cont) and min(cont) <= col
     for l in lines[1:]:
         n = len(l) - len(l.lstrip(' '))
-        out.append(' ' * max(0, n - col + ind) + l.lstrip(' ') if l.strip() else '')
+        k = n - min(cont) + ind + 2 if low else n - col + ind
+        out.append(' ' * max(0, k) + l.lstrip(' ') if l.strip() else '')
     return '\n'.join(out)
 
 
@@ -431,7 +438,8 @@ def linearize(items_path, trace_dir, out_dir):
                     he = mm.end()
                 assert he <= min(e[0] for e in edits)
                 is_mod = re.match(rb'(?:\s|/-.*?-/|--[^\n]*\n)*module\b', code_b, re.S) is not None
-                hdr_add = ('public import Mathlib.Tactic.Have\n' if is_mod else 'import Mathlib.Tactic.Have\n')
+                pre = 'public import ' if is_mod else 'import '
+                hdr_add = pre + 'Mathlib.Tactic.Have\n' + pre + 'Mathlib.Tactic.Replace\n'   # value-less `have`/`replace` heads
                 flat += code_b[:he] + hdr_add.encode(); pos = he
             for lo, hi, opener, lines_out, rec in sorted(edits, key=lambda e: e[0]):
                 flat += code_b[pos:lo]
@@ -454,7 +462,7 @@ def linearize(items_path, trace_dir, out_dir):
                     rec['flat_action_offsets_tracer'] = [o - fshift for o in rec['flat_action_offsets']]
             recipe = dict(recipe='fm02-v07-flatten-v1', linearizer_sha256=sha(open(__file__, 'rb').read()))
             if hdr_add:
-                recipe['header_added'] = hdr_add.strip()
+                recipe['header_added'] = hdr_add.strip().split('\n')
             source_ref = dict(upstream=dict(source=it['source'], source_revision=it['source_revision'],
                                             source_file_sha256=sha(code_b)), recipe=recipe, constructed_file_sha256=sha(bytes(flat)))
             if it.get('migration'):                      # Wave B backport receipt: upstream bytes, patch, migrated bytes
