@@ -106,6 +106,8 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
         rax = {d['name']: d for d in (r or {}).get('decls') or []}
         base = dict(source=ex['source'], source_revision=ex['source_revision'], source_licence=ex.get('source_licence'),
                     parent_id=ex.get('parent_id'), family_id=ex.get('family_id'), pilot_set=ex['pilot_set'])
+        if ex.get('migrated') is not None:                 # Wave B: lock section 7 migration flag and module-system header flag
+            base.update(migrated=ex['migrated'], is_module=ex.get('is_module'), module_name=ex.get('module_name'))
         for d in ex['decls']:
             pid = pid_of(ex['id'], d)
             assert pid not in seen_pid, f'duplicate proof_id {pid}'
@@ -304,6 +306,8 @@ def sample(lin_dir, out_dir, env_json, per_stratum):
                                actions=[dict(step_index=j, action_utf8=fb[offs[ai]:ends[ai]].decode('utf-8'),
                                              expected_goals_after=ser_state(acts[ai]['full_after'])) for j, ai in enumerate(seg)],
                                state_serializer_version=SER, expected_terminal='closed' if closed else 'open_segment')
+                    if ex.get('is_module') is not None:        # Wave B: module-system header (Apex's adapter) + migration flag
+                        rec.update(is_module=ex['is_module'], module_name=ex.get('module_name'), migrated=ex.get('migrated'))
                     for a in rec['actions']:
                         a['action_sha256'] = sha(a['action_utf8'])
                     f.write(json.dumps(rec, ensure_ascii=False) + '\n'); n += 1

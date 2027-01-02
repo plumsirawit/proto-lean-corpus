@@ -78,7 +78,10 @@ def pp_failed(gs):
 
 
 def strip_imports_body(code):
-    """Exactly fm02trace.stripImports: import lines blanked (content removed, newline kept)."""
+    """Exactly fm02trace.stripImports: import lines blanked (content removed, newline kept).
+    FM02_TRACE_MODE=file (Wave B library modules, `fm02trace file`): the tracer keeps the header, so positions are whole-file."""
+    if os.environ.get('FM02_TRACE_MODE') == 'file':
+        return code
     return '\n'.join('' if l.lstrip().startswith('import ') else l for l in code.split('\n'))
 
 
@@ -439,11 +442,14 @@ def linearize(items_path, trace_dir, out_dir):
             recipe = dict(recipe='fm02-v07-flatten-v1', linearizer_sha256=sha(open(__file__, 'rb').read()))
             source_ref = dict(upstream=dict(source=it['source'], source_revision=it['source_revision'],
                                             source_file_sha256=sha(code_b)), recipe=recipe, constructed_file_sha256=sha(bytes(flat)))
+            if it.get('migration'):                      # Wave B backport receipt: upstream bytes, patch, migrated bytes
+                source_ref['migration'] = it['migration']
             ex = dict(id=it['id'], pilot_set=it['pilot_set'], source=it['source'], source_revision=it['source_revision'],
                       source_licence=it.get('source_licence'), parent_id=it.get('parent_id'), family_id=it.get('family_id'),
                       norm_statement_sha256=it.get('norm_statement_sha256'),
                       source_file_sha256=sha(code_b), source_ref=source_ref, source_ref_sha256=sha(json.dumps(source_ref, sort_keys=True,
-                      separators=(',', ':'))), flat_sha256=sha(bytes(flat)), theorem=it.get('theorem'), decls=decl_recs, ms=r.get('ms'))
+                      separators=(',', ':'))), flat_sha256=sha(bytes(flat)), theorem=it.get('theorem'), decls=decl_recs, ms=r.get('ms'),
+                      migrated=it.get('migrated'), is_module=it.get('is_module'), module_name=it.get('module_name'))
             zp.stdin.write((json.dumps(ex, ensure_ascii=False) + '\n').encode())
             if edits:
                 flat_f.write(json.dumps(dict(id=it['id'] + '#flat', code=flat_s, source=it['source'], source_revision=it['source_revision'],

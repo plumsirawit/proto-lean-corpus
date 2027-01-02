@@ -18,6 +18,8 @@ $PY $F/py/port_probe.py $TMPDIR/bp ${SLURM_CPUS_PER_TASK:-6} 'Palomar' AddCombi=
 cp $TMPDIR/bp/results.tsv $TMPDIR/bp/summary.json $O/errors/
 awk -F'\t' '{print $1, $3}' $O/errors/results.tsv | sort | uniq -c
 if [ "${STAGE:-errors}" = items ]; then
-  $PY $F/py/wb_items.py $S $O/patches $O/items.jsonl $O/receipts.jsonl
+  $PY $F/py/wb_items.py $S $O/patches $O/errors/results.tsv $O/items.jsonl $O/receipts.jsonl
+  tar -C $TMPDIR/bp/build -cf - . | zstd -q -T4 > $O/build.tar.zst; sha256sum $O/build.tar.zst | tee $O/build.tar.zst.sha256
+  for r in AddCombi apap pfr; do echo "$r lakefile options:"; grep -h -A8 -i "leanOptions\|moreServerArgs\|weak\." $S/$r/lakefile.* 2>/dev/null | head -12; done
   mkdir -p $O/legal; for r in AddCombi apap pfr; do for f in LICENSE NOTICE; do [ -e $S/$r/$f ] && cp $S/$r/$f $O/legal/$f-$r; done; done; ls $O/legal
 fi
