@@ -1282,3 +1282,28 @@ Parked at 0 cores until Apex confirms `driver_body_437_v2` parity. GitHub API us
 Wave C is held.
 
 **Correction.** Three earlier headings in this log carried times later than their commits: "23:50", "04:10" and "05:05". They now show their commit times: 23:41, 03:53 and 04:04.
+
+## 2 January 2027, 04:37 · Boulder: Wave B probe result (PFR / APAP / AddCombi)
+
+**Sources.** The pinned sources are PFR@8435cbc9 (71 modules, with PFRPalomar excluded), APAP@245576cc (50) and AddCombi@2c5566ec (33). AddCombi comes from `leanprover-community/add-combi` and is pinned by both manifests. All three are Apache-2.0. PFR uses the Lean module system (`module`, `public import`).
+
+**Cost.** About 1.2 core-h over two 6-core runs, `27219311` and `27219653`. The first run was a harness bug: it compiled outside the project root and passed `lake build -j`.
+
+**A. Backport onto our 4.37.0-rc2 / Mathlib `0c200c9b`** (patch mode, 91 s wall)
+
+| Repo | Modules | Compile unchanged | Root failures | Cascades |
+| --- | ---: | ---: | ---: | ---: |
+| AddCombi | 33 | 27 | 2 (`Concentration.MarcinkiewiczZygmund`, `Mathlib.Combinatorics.Additive.Energy`) | 3 |
+| APAP | 50 | 42 | **0** | 7, all from AddCombi |
+| PFR | 71 | 48 | 1 (`PFR.Mathlib.MeasureTheory.Measure.ProbabilityMeasure`) | 21 |
+
+"Cascades" are modules that still fail after the failed imports are removed from them.
+
+So the backport breakage is **3 root modules**. The errors are unknown constants and a little syntax, meaning Mathlib names or API from the 687 newer commits. Once those 3 are patched, most of the 31 cascades should clear. This is a small, bounded port.
+
+**B. Native 4.38.0-rc2, with the pinned Mathlib `1a7f927b` cache**
+- APAP, including AddCombi, **builds cleanly**: 6,675 jobs in 19 s after about 100 s of cache download.
+- PFR has 6 modules that fail in our build: `TorsionEndgame`, `RhoFunctional`, `Main`, `WeakPFR`, `ApproxHomPFR` and `HomPFR`. Upstream CI is green at this revision. Lake started `TorsionEndgame` before `PFR.Main` had finished, which points to a module-system build-order issue on our side rather than broken upstream code. This is not resolved.
+- Our tracer does **not** build on 4.38.0-rc2: `Fm02Trace.lean:140` (`collectAxioms` now needs `MonadLog EnvM`). That is a small API port, but it would give us a second tracer, serializer environment and inventory.
+
+**Recommendation.** Backport to 4.37. Patch the 3 root modules and keep the single environment, inventory and serializer that the driver-v2 parity was measured on. This needs a go before any Wave B tracing. Per-module results are kept privately in `$R/work/wave-b/`.
