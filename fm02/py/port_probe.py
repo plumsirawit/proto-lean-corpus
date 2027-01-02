@@ -56,6 +56,8 @@ def compile_one(m, src):
                            env={**os.environ, "LEAN_PATH": LP}, cwd=rdir[m])
         errs = [l for l in (p.stdout + p.stderr).splitlines() if ": error" in l]
         ok = p.returncode == 0 and not errs
+        if not ok and os.environ.get("PROBE_ERRDIR"):          # full diagnostics for failing modules (private, scratch)
+            open(os.path.join(os.environ["PROBE_ERRDIR"], m + ".txt"), "w").write(p.stdout + p.stderr)
         tail = (p.stderr or p.stdout).strip().splitlines()
         return m, ("ok" if ok else "fail"), "" if ok else (errs[0] if errs else (tail[-1] if tail else f"rc={p.returncode}"))[:300], time.time() - t0, len(errs)
     except subprocess.TimeoutExpired:
