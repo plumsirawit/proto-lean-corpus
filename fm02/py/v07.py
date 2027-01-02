@@ -44,26 +44,54 @@ def prep(out, specs):
                 if r['is_main']:
                     main[r['proof_id']] = r['decl_name']
                 parent.setdefault(r['proof_id'], r['parent_id'])
-        fam, norm, wb = {}, {}, {}
+        fam, norm, wb, wbl = {}, {}, {}, {}
         for f in stmts.split(','):
             if not f:
                 continue
             cols = ['parent_id', 'family_id', 'norm_sha256'] + (['wb_names'] if 'wb_names' in pq.read_schema(f).names else [])
             for r in pq.read_table(f, columns=cols).to_pylist():
                 fam[r['parent_id']] = r['family_id']; norm[r['parent_id']] = r['norm_sha256']; wb[r['parent_id']] = bool(r.get('wb_names'))
+                if r.get('wb_names'):
+                    wbl[r['parent_id']] = list(r['wb_names'])
         rows = {}
         for f in srcs.split(','):                      # later package overrides earlier for the same proof id
             for r in pq.read_table(f, columns=['proof_id', 'code', 'sha256', 'source', 'source_revision']).to_pylist():
                 rows[r['proof_id']] = r
         t = [r for r in rows.values() if 'native_decide' not in r['code']]
-        for ff in filt.split('+')[1:]:                  # hard guard, e.g. disjoint=<cc-by_sa sources.parquet,...>
-            assert ff.startswith('disjoint='), ff
-            bad = set()
-            for f in ff.split('=', 1)[1].split(','):
-                bad |= set(pq.read_table(f, columns=['proof_id']).column(0).to_pylist())
-            hit = sum(r['proof_id'] in bad for r in t)
-            assert hit == 0, f'{hit} proof ids also in {ff}'
-            C[name + '_disjoint_checked_against'] = len(bad)
+        meta, allow, rec, plic, lmap = {}, None, {}, None, None
+        for ff in filt.split('+')[1:]:
+            k, v = ff.split('=', 1)
+            if k == 'disjoint':                           # hard guard, e.g. disjoint=<cc-by_sa sources.parquet,...>
+                bad = set()
+                for f in v.split(','):
+                    bad |= set(pq.read_table(f, columns=['proof_id']).column(0).to_pylist())
+                hit = sum(r['proof_id'] in bad for r in t)
+                assert hit == 0, f'{hit} proof ids also in {ff}'
+                C[name + '_disjoint_checked_against'] = len(bad)
+            elif k == 'rowsmeta':                         # per-proof licence / migrated / wb_name from the v0.6.1 rows shards
+                import pyarrow as pa
+                for f in sorted(glob.glob(v)):
+                    have = pq.read_schema(f).names
+                    cols = ['proof_id'] + [c for c in ('licence', 'migrated', 'wb_name') if c in have]
+                    g = pq.read_table(f, columns=cols).group_by('proof_id').aggregate([(c, 'distinct') for c in cols[1:]])
+                    for r in g.to_pylist():
+                        m = meta.setdefault(r['proof_id'], collections.defaultdict(set))
+                        for c in cols[1:]:
+                            m[c].update(x for x in r[c + '_distinct'])
+                C[name + '_rowsmeta_proofs'] = len(meta)
+            elif k == 'allow':                            # hard guard: every resolved licence must be in this set
+                allow = set(v.split('^'))                    # '^'-separated (licence strings contain ';')
+            elif k == 'receipts':                         # migration receipts (v0.6.1 jsonl), keyed by proof_id
+                for f in v.split(','):
+                    with open(f, 'rb') as fh:
+                        for line in fh:
+                            j = json.loads(line)
+                            rec[j['proof_id']] = dict(receipt_file=os.path.basename(os.path.dirname(f)) + '/' + os.path.basename(f),
+                                                      receipt_line_sha256=sha(line.rstrip(b'\n')), original_id=j.get('original_id'),
+                                                      statement_changed=j.get('statement_changed'))
+                C[name + '_receipts_read'] = len(rec)
+            else:
+                raise AssertionError(ff)
         filt = filt.split('+')[0]
         C[name + '_native_decide_dropped'] = len(rows) - len(t)
         if filt.startswith('eligible='):
@@ -80,10 +108,52 @@ def prep(out, specs):
                 L = lic[5:].replace('^', '|')
             elif lic.startswith('wbnames='):         # wbnames=<no Workbook statement>^<Workbook statement> (STP, v0.6.1 rule)
                 L = lic.split('=', 1)[1].split('^')[1 if wb.get(p) else 0]
+            elif lic.startswith('map='):              # per-proof licence from the original lane items (custody archive), code hash bound
+                if lmap is None:
+                    lmap, lsha = {}, collections.defaultdict(set)
+                    for l in open(lic.split('=', 1)[1]):
+                        j = json.loads(l); lmap[j['id']] = j; lsha[j['code_sha256']].add(j['source_licence'])
+                cs = sha(r['code'].encode()); m = lmap.get(r['proof_id'])
+                if m is not None and m['code_sha256'] == cs:
+                    L = m['source_licence']; C[name + '_licence_by_id'] += 1
+                else:                                 # re-numbered package (e.g. stp2:<n>): match the lane item by exact code bytes
+                    ls = lsha.get(cs, set()); assert len(ls) == 1, ('lane code match', r['proof_id'], ls)
+                    L = next(iter(ls)); C[name + '_licence_by_code_sha256'] += 1
+                if meta and r['proof_id'] in meta and meta[r['proof_id']].get('licence'):   # cross-check the v0.6.1 rows licence
+                    assert meta[r['proof_id']]['licence'] == {L}, (r['proof_id'], L, meta[r['proof_id']]['licence'])
+                    C[name + '_licence_rows_agree'] += 1
+            elif lic == 'rows':                       # per-proof licence from the rows shards (exactly one per proof)
+                if r['proof_id'] in meta:
+                    ls = meta[r['proof_id']]['licence']
+                else:                                 # proof without step rows: the statement licence of its parent's other proofs
+                    if plic is None:
+                        plic = collections.defaultdict(set)
+                        for q, m in meta.items():
+                            if parent.get(q) is not None:
+                                plic[parent[q]] |= m['licence']
+                    ls = plic.get(p, set()); C[name + '_licence_from_parent'] += 1
+                assert len(ls) == 1, (r['proof_id'], p, ls); L = next(iter(ls))
+            if allow is not None:
+                assert L in allow, (r['proof_id'], L)
+            C[f'{name}_licence={L}'] += 1
+            extra = {}
+            if meta:
+                mr = meta.get(r['proof_id'], {}); C[name + '_no_rows'] += not mr
+                mg = mr.get('migrated')
+                if mg:
+                    assert len(mg) == 1, (r['proof_id'], mg); extra['migrated'] = bool(next(iter(mg)))
+                    C[f'{name}_migrated={extra["migrated"]}'] += 1
+                wn = sorted(x for x in mr.get('wb_name', ()) if x)
+                if wn:
+                    extra['wb_name'] = wn[0] if len(wn) == 1 else wn; C[name + '_with_wb_name'] += 1
+            if wbl.get(p):
+                extra['wb_names'] = wbl[p]
+            if r['proof_id'] in rec:
+                extra['migration'] = rec[r['proof_id']]; C[name + '_with_receipt'] += 1
             items[r['proof_id']] = dict(id=r['proof_id'], code=r['code'], source_file_sha256=r['sha256'], source=r['source'],
                                         source_revision=r['source_revision'], source_licence=L, theorem=main.get(r['proof_id']),
                                         parent_id=p, family_id=fam.get(p), norm_statement_sha256=norm.get(p),
-                                        family_method='v061_package', pilot_set=name)
+                                        family_method='v061_package', pilot_set=name, **extra)
         C[name] = len(t)
     with open(out, 'w') as f:
         for it in items.values():
@@ -126,8 +196,13 @@ def compare(lin_dir, replay_dir, env_json, out_dir):
         rax = {d['name']: d for d in (r or {}).get('decls') or []}
         base = dict(source=ex['source'], source_revision=ex['source_revision'], source_licence=ex.get('source_licence'),
                     parent_id=ex.get('parent_id'), family_id=ex.get('family_id'), pilot_set=ex['pilot_set'])
-        if ex.get('migrated') is not None:                 # Wave B: lock section 7 migration flag and module-system header flag
-            base.update(migrated=ex['migrated'], is_module=ex.get('is_module'), module_name=ex.get('module_name'))
+        if ex.get('migrated') is not None:                 # Wave B / Goedel-V2: lock section 7 migration flag
+            base['migrated'] = ex['migrated']
+        if ex.get('is_module') is not None:                # Wave B: module-system header flag
+            base.update(is_module=ex['is_module'], module_name=ex.get('module_name'))
+        for k in ('wb_name', 'wb_names'):                  # Goedel-V2: former wb:<name> parent (statement lineage is parent_id stmt:)
+            if ex.get(k) is not None:
+                base[k] = ex[k] if isinstance(ex[k], list) else [ex[k]]
         for d in ex['decls']:
             pid = pid_of(ex['id'], d)
             assert pid not in seen_pid, f'duplicate proof_id {pid}'
@@ -330,6 +405,8 @@ def sample(lin_dir, out_dir, env_json, per_stratum):
                                state_serializer_version=SER, expected_terminal='closed' if closed else 'open_segment')
                     if ex.get('is_module') is not None:        # Wave B: module-system header (Apex's adapter) + migration flag
                         rec.update(is_module=ex['is_module'], module_name=ex.get('module_name'), migrated=ex.get('migrated'))
+                    elif ex.get('migrated') is not None:
+                        rec['migrated'] = ex['migrated']
                     for a in rec['actions']:
                         a['action_sha256'] = sha(a['action_utf8'])
                     f.write(json.dumps(rec, ensure_ascii=False) + '\n'); n += 1

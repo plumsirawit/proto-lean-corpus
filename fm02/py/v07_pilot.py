@@ -472,7 +472,8 @@ def linearize(items_path, trace_dir, out_dir):
                       norm_statement_sha256=it.get('norm_statement_sha256'),
                       source_file_sha256=sha(code_b), source_ref=source_ref, source_ref_sha256=sha(json.dumps(source_ref, sort_keys=True,
                       separators=(',', ':'))), flat_sha256=sha(bytes(flat)), theorem=it.get('theorem'), decls=decl_recs, ms=r.get('ms'),
-                      migrated=it.get('migrated'), is_module=it.get('is_module'), module_name=it.get('module_name'))
+                      migrated=it.get('migrated'), is_module=it.get('is_module'), module_name=it.get('module_name'),
+                      wb_name=it.get('wb_name'), wb_names=it.get('wb_names'))
             zp.stdin.write((json.dumps(ex, ensure_ascii=False) + '\n').encode())
             if edits:
                 flat_f.write(json.dumps(dict(id=it['id'] + '#flat', code=flat_s, source=it['source'], source_revision=it['source_revision'],
