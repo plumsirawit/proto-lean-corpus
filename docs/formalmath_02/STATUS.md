@@ -1201,3 +1201,20 @@ Parked at 0 cores.
   - 100% of compound actions flagged;
   - ≥ 90% cold replay on 8+ step segments, counting failed, timeout, unsupported and missing outcomes against the target.
 - **FC port probe:** `fm02-fcport` was resubmitted after a module-path fix.
+
+## 2 January 2027, 04:10 · Boulder: v0.7 trajectory-clean pilot passes its gate; formal-conjectures port measured
+
+**v0.7 pilot.** 2,000 Goedel-V2 plus 1,039 rights-eligible Left-To-Solve proofs, schema v1.0. Details are in `docs/formalmath_02/v07_pilot_results.md`.
+- **Gate passed on every criterion:**
+  - 0 unbound heads in trajectories (23,129 heads);
+  - 100% of compound actions flagged;
+  - cold replay on 8+ step segments **99.24%** (3,794 / 3,823): Goedel 99.56%, Left-To-Solve 98.95%.
+- **All segments:** 8,148 / 8,186 passed, with 33 state mismatches, 1 step failure and 4 timeouts.
+- **Driver v2 interchange:** exported for Apex, 8,186 records, private on `$SCRATCH`.
+- **Cost and iterations:** 70.8 core-hours, at most 32 cores at a time. Six pipeline fixes were needed along the way (listed in the results doc); the first complete runs scored 8.7%, then 63%, then 86.9% because of those bugs.
+
+**formal-conjectures port probe** (FC@`9097e2f9`, v4.33.1, on our 4.37 / `0c200c9b` pin).
+- **Support library:** 257 of 286 ForMathlib/Util modules compile as-is.
+  - The 21 failures split into: 9 lemmas Mathlib now has (delete), 1 removed Mathlib module, 2 linter test modules, and about 9 genuine breakages.
+- **Problem files:** with broken imports dropped, 182 of the 300 sampled files (seed 437) compile and 118 fail, mostly on unknown constants (57).
+- **Estimate:** about 60% of FC problem files port unchanged once about 20 support modules are repaired.
