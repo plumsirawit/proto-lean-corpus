@@ -5,6 +5,7 @@ set -euo pipefail
 module load eth_proxy
 WB=$R/work/wave-b; W=$R/work/v07/waveb; mkdir -p $W; NW=${SLURM_CPUS_PER_TASK:-6}
 sha256sum -c $WB/build.tar.zst.sha256
+if [ "${FINAL_ONLY:-0}" != 1 ]; then
 E=$TMPDIR/env; mkdir -p $E $TMPDIR/wbbuild; (cd $E && zstd -dc -T4 $R/env-437.tar.zst | tar xf -)
 zstd -dc $WB/build.tar.zst | tar -C $TMPDIR/wbbuild -xf -
 cp $R/bin/fm02trace-v07 $TMPDIR/fm02trace; export FM02_TRACER=$TMPDIR/fm02trace
@@ -14,6 +15,7 @@ cp $WB/items.jsonl $W/items.jsonl; cp $R/work/v07-pilot/env.json $W/env.json
 if [ "${SKIP_TRACE:-0}" != 1 ]; then rm -rf $W/trace; $PY $F/py/wb_trace.py $W/items.jsonl $W/trace $NW 0; fi
 rm -rf $W/lin; $PY $F/py/v07_pilot.py linearize $W/items.jsonl $W/trace $W/lin
 rm -rf $W/replay; $PY $F/py/wb_trace.py $W/lin/flat_items.jsonl $W/replay $NW 0
+fi   # FINAL_ONLY=1: compare / sample / package on the existing lin + replay (1 core)
 export FM02_TRACER_SHA256=$(cut -d' ' -f1 $R/bin/fm02trace-v07.sha256) FM02_RUN_ID=waveb-$(date +%Y%m%dT%H%M) \
        FM02_TRACER_REV=$(git -C ~/lvr-formalmath-02 rev-parse --short HEAD)
 rm -rf $W/out; mkdir -p $W/out
