@@ -3,7 +3,7 @@
 #SBATCH -J fm02-trace
 #SBATCH -n 1
 #SBATCH --cpus-per-task=8
-#SBATCH --mem-per-cpu=5G
+#SBATCH --mem-per-cpu=5G   # v0.7 replay with FM02_STEPS_ALWAYS needs up to 12G (pass --mem-per-cpu)
 #SBATCH --time=04:00:00
 #SBATCH --tmp=30G
 #SBATCH -o /cluster/scratch/spongnakintr/lvr-formalmath-02/logs/%x-%A_%a.out

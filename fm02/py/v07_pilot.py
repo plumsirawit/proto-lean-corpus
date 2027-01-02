@@ -702,3 +702,38 @@ def diag(out_dir, replay_dir, n_ex=4):
 
 if __name__ == '__main__' and sys.argv[1] == 'diag':
     diag(sys.argv[2], sys.argv[3])
+
+
+def diag_closure(out_dir, replay_dir, n_ex=12):
+    import pyarrow.parquet as pq
+    R = [r for r in pq.read_table(f'{out_dir}/replay.parquet').to_pylist() if r['failure_class'] == 'closure']
+    print('closure fails by set', collections.Counter(r['pilot_set'] for r in R))
+    want = collections.OrderedDict()
+    for r in R:
+        fid, decl = r['proof_id'].split('::')[0], r['proof_id'].split('::')[1]
+        want.setdefault(fid, set()).add(decl)
+    sample = dict(list(want.items())[:n_ex])
+    C = collections.Counter()
+    for path in sorted(glob.glob(f'{replay_dir}/raw-*.jsonl.zst')):
+        for line in read_jsonl_zst(path):
+            r = json.loads(line)
+            fid = r['id'][:-5]
+            if fid not in want:
+                continue
+            names = {d['name']: d for d in r.get('decls') or []}
+            for decl in want[fid]:
+                rd = by_decl(names, decl)
+                if rd is None:
+                    c = [k for k in names if k == decl or k.endswith('.' + decl)]
+                    C['lookup_' + ('none' if not c else 'ambiguous')] += 1
+                    if fid in sample:
+                        print('LOOKUP', fid, decl, c[:4], 'n_decls', len(names), 'errors', r.get('n_errors'))
+                else:
+                    C['bad_axioms:' + ','.join(rd.get('bad_axioms') or [])[:60]] += 1
+                    if fid in sample:
+                        print('AXIOMS', fid, decl, rd.get('bad_axioms'), 'errors', [e.get('msg', '')[:150] for e in r.get('errors') or []][:2])
+    print(json.dumps(C.most_common(20), indent=0))
+
+
+if __name__ == '__main__' and sys.argv[1] == 'diag_closure':
+    diag_closure(sys.argv[2], sys.argv[3])
