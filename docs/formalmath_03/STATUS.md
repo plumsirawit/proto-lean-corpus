@@ -637,3 +637,14 @@ Following Plum's approval (relayed by Director Eigen at `14:14 CET`), **100% of 
 - **`≤ 128` concurrent CPU cores track-wide** (`Apex + Boulder`; Boulder may burst up to `≤ 96` only while Apex is parked at `0` CPUs, stepping back to `≤ 64` for every Apex intake), **`0` GPUs**, `$TMPDIR`-only staging/buffering, `$SCRATCH < 800k` files, `$HOME` untouched, FairShare & 10-min queue-wait throttle active.
 - **`nemotron_cc_by_sa` strictly excluded/untouched**; no public HF or public Drive release uploads until Plum approves the final sealed `v0.7` package digest.
 - **Wave C-1 (`fm02-nemotron-v07`, `cc-by-4.0`):** `54,955/54,955` traced (`0` failures), `54,807` declarations linearized into **`3.07M` bound actions** (`~56` actions/decl); full cold replay + `STP v2` (`355,504` proofs) advancing cleanly with `LWM` (`634k`) and `Goedel-V2` (`~984k`) cleared to follow sequentially.
+
+## 2 January 2027, 18:20 · Wave C-1 (`Nemotron cc-by`) Complete & Verified (`+2.72M` Actions, `60/60` Long Cold Replay → `3.75M` Total Banked!)
+
+- **`nemotron-cc-by-wave-native-01` Complete (Apex, `27294622`, `0:0`, `30m33s`, inventory `48ec3c6a…` at `/cluster/scratch/spongnakintr/lvr-v07/nemotron-cc-by-wave-native-01`):**
+  - **Retained (`cc-by-4.0`, `0 / 279,023` `cc-by-sa` overlap verified):** **`60,246` declarations** (`50,032` `v1` + `10,214` `rescue-v3`) in `49,491` files, **`49,532` trajectories (`44,778` long = `90.4%`)**, and **`2,720,228` bound actions**.
+  - **Independent `driver_body_437_v2` cold replay:** **`238 / 240` (`99.17%`), including `60 / 60` (`100.0%`) at `8+` actions** (using producer's pinned `import Mathlib` item context with sealed prefix/action hashes retained; `2` initial-elaboration failures verified absent).
+  - **Hygiene & holds:** Position-aware UTF-8 mapping corrected `981` multi-import spans (`4` ambiguous held); `2` miniF2F clusters (`5` rows), `155` Robert, `0` `dev710`, `267` Mathlib name / `121` type / `32` unresolved type matches held; `264` competition-family holdout flags preserved.
+- **Combined 13-Package Permissive `v0.7` Schema v1.0 Total (private scratch, no uploads):**
+  - **`303,694` proofs/declarations · `278,015` trajectories · `3,752,613` bound actions** (`0` null `goals_after`, `0` surviving four-panel flags).
+  - **Independent `driver_body_437_v2` cold replay:** **`2,264 / 2,290` (`98.86%`) overall** and **`536 / 545` (`98.35%`) on `8+`-step long segments**.
+- **Compute handoff:** Apex confirmed parked at **`0` CPUs** (`0` queued); Boulder cleared to raise `ArrayTaskThrottle` back up to **`≤ 96` CPUs** (`0` GPUs, `$TMPDIR`-only, FairShare/10-min throttle active) for `STP v2` → `LWM` → `Goedel-V2`, stepping back to `≤ 64` CPUs right before handing off `fm02-stp-v07`.
