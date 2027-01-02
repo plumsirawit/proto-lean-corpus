@@ -1463,3 +1463,35 @@ The chain scripts now pass `FM02_STALL` explicitly.
 **Pipeline.** Linearizer `90101c3`+ (`lemma` / `in` coverage, re-indent fix); `$TMPDIR`-buffered compare parts; `FM02_STALL=300` with an 1800 s retry; 240-record stratified driver sample.
 
 **Throttle rule.** Back off if ls_math queue wait goes above 10 min or FairShare degrades. FairShare is 0.974 at start.
+
+## 2 January 2027, 14:50 · Boulder: Plum approved C-3 (LWM) and C-4 (Goedel-V2); per-proof licences for STP and LWM
+
+**Nemotron cc-by.** The trace is done: 54,955 of 54,955 files, 0 trace failures, 163.6 core-h. Linearize found 54,807 declarations and 3.07M actions. The cold replay is at 61+ of 80 tasks (about 18 min each, 7 concurrent) and should be done around 15:20. Stall retry, merge and final follow.
+
+**STP v2: licence corrected before the trace started.**
+- The 08:05 entry said STP rows would carry the source-level string. That was wrong to rely on: the STP v2 builder (`prep_stp2.py`) assigned each proof its own licence, and the rows shards carry it.
+- The STP trace was held (`scontrol hold`, my own job) before it started. Its items were rebuilt with the exact per-proof licence and then released.
+- Licence source: the original `stp2` lane items, taken from the 1 January custody archive on Drive and streamed into `$TMPDIR`. The lookup key is the id, and the code sha256 must also match.
+- Result: 355,504 proofs, all matched by id and code. 354,594 are `MIT` and 910 are `MIT; statement Apache-2.0 (Lean Workbook)`.
+- Cross-check: all 355,501 proofs that have rows agree with the v0.6.1 rows licence. 3 proofs have no rows.
+
+**LWM (C-3)**
+- `fm02-lwm-v1`: 634,412 proofs. The statement licence is per proof, from the same lane-map method with a rows cross-check (634,403 agree; 9 proofs have no rows).
+- `Apache-2.0 (dataset); statement MIT (Goedel-Pset-v1)`: 375,819.
+- `Apache-2.0 (dataset); statement Apache-2.0 (EPFL solved set)`: 258,593.
+- Chain: 280 trace tasks, 6 concurrent. The trace starts after the STP replay.
+
+**Goedel-V2 (C-4)**
+- `fm02-goedel-v2-v2` + `rescue-v3`: 908,966 + 80,737 = 989,703 proofs, with disjoint ids. All are Apache-2.0 (allow-list guard). Prep asserts disjointness from the Nemotron cc-by-sa ids (279,023 checked, 0 hits).
+- Parents are `stmt:` lineage. 334,544 proofs carry their former `wb_name`.
+- 331,680 proofs have `migrated=true`, and each has a migration-receipt reference (the receipt file and the sha256 of its line in the v0.6.1 package).
+- Chain: 440 trace tasks, 6 concurrent. The trace starts after the LWM replay, and the final gets 128 GB.
+
+**Guards added to prep** (commit `8061370`):
+- `map=`: per-proof licence from the lane items, bound to the code hash.
+- `rowsmeta=`: per-proof licence, `migrated` flag and `wb_name` from the v0.6.1 rows shards, used as a cross-check.
+- `allow=`: every licence must be in a fixed set.
+- `receipts=`: migration receipts.
+- `disjoint=`: as before.
+
+**Cores.** Back off if queue wait after eligibility goes above 10 min or FairShare degrades. I stay at 64 cores or fewer while Apex screens. A burst up to 96 is allowed only while Apex is at 0 CPUs, and only on LWM or Goedel-V2. FairShare is 0.974. `$SCRATCH` has 445k files and 476 GB.
