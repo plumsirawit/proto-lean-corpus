@@ -371,8 +371,10 @@ def linearize(items_path, trace_dir, out_dir):
             for cm in r.get('cmds') or []:
                 if not cm or not cm.get('decl_name') or not cm.get('val_span'):
                     continue
+                # 2 Jan: Mathlib `lemma` and `<cmd> in <decl>` wrappers added (same value syntax; lemma was ~29% of LTS decls)
                 if cm.get('decl_kind') not in ('Lean.Parser.Command.theorem', 'Lean.Parser.Command.definition',
-                                               'Lean.Parser.Command.instance', 'Lean.Parser.Command.abbrev'):
+                                               'Lean.Parser.Command.instance', 'Lean.Parser.Command.abbrev',
+                                               'lemma', 'Lean.Parser.Command.in'):
                     continue
                 vlo, vhi = cm['val_span'][0]['byte'], cm['val_span'][1]['byte']
                 acts, obs, why = linearize_decl(proof, body_b, vlo, vhi)
@@ -420,6 +422,17 @@ def linearize(items_path, trace_dir, out_dir):
                 C['files_no_linearized_decl'] += 1
             # build flat constructed file from the ORIGINAL code bytes (imports kept)
             flat = bytearray(); pos = 0
+            hdr_add = None
+            if edits and os.environ.get('FM02_TRACE_MODE') == 'file':
+                # library modules: a flattened `have h : T` head needs Mathlib.Tactic.Have, which the module may not import.
+                # Insert it after the last header import line (before any command); offsets shift by construction.
+                he = 0
+                for mm in re.finditer(rb'^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+[^\n]*\n', code_b, re.M):
+                    he = mm.end()
+                assert he <= min(e[0] for e in edits)
+                is_mod = re.match(rb'(?:\s|/-.*?-/|--[^\n]*\n)*module\b', code_b, re.S) is not None
+                hdr_add = ('public import Mathlib.Tactic.Have\n' if is_mod else 'import Mathlib.Tactic.Have\n')
+                flat += code_b[:he] + hdr_add.encode(); pos = he
             for lo, hi, opener, lines_out, rec in sorted(edits, key=lambda e: e[0]):
                 flat += code_b[pos:lo]
                 flat += opener.encode()
@@ -440,6 +453,8 @@ def linearize(items_path, trace_dir, out_dir):
                 if 'flat_action_offsets' in rec:
                     rec['flat_action_offsets_tracer'] = [o - fshift for o in rec['flat_action_offsets']]
             recipe = dict(recipe='fm02-v07-flatten-v1', linearizer_sha256=sha(open(__file__, 'rb').read()))
+            if hdr_add:
+                recipe['header_added'] = hdr_add.strip()
             source_ref = dict(upstream=dict(source=it['source'], source_revision=it['source_revision'],
                                             source_file_sha256=sha(code_b)), recipe=recipe, constructed_file_sha256=sha(bytes(flat)))
             if it.get('migration'):                      # Wave B backport receipt: upstream bytes, patch, migrated bytes
