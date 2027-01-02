@@ -589,3 +589,22 @@ Executed and checksum-verified by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-
 - **Next active ops (strictly `≤ 128` CPU cores = `Apex ≤ 64` + `Boulder ≤ 64`, `0` GPUs, `$TMPDIR`-only):**
   - **Boulder:** Patch the `trajectory_id` collision + premature-closure edge cases, switch `driver_v2_input.jsonl` to stratified sample only at scale, and run **Wave A** (`Left-To-Solve` `1,039` re-pack + `Workbook` `~81.4k` + `Numina` `~30.8k`, `~180–230` core-h total, `~4 GB` scratch) plus tiny `2–4` core-h Wave B probe (`PFR`/`APAP`/`AddCombi`).
   - **Apex:** Complete quick diagnostic retest on the 5 LTS timeout/open-terminal cases from `27218174`, then upgrade the remaining `v0.6.1` human/curated libraries (`Formalpedia core`, `FLT`, `Mathlib Archive/Counterexamples`, `Carleson`, `Foundation`) into locked Schema v1.0 so 100% of `v0.7` human/research math carries cold-replayable trajectories.
+
+## 2 January 2027, 04:50 · `FLT`/`Archive`, `Carleson`, `Foundation` & Wave A `Left-To-Solve` Complete (`110k` Proofs, `98.3%` Long Cold Replay!)
+
+All eight completed private `v0.7` Schema v1.0 cohorts banked under `/cluster/scratch/spongnakintr/lvr-v07/` (zero four-panel flags across every cohort, `100%` non-null `goals_after`, all inventory SHA-256 verified by [LVR-FormalMath-Apex](t3-thread://v2/e0c4a7e1-8dae-4cc8-9eb8-5cd5c203e894/mcp:launch:f3ba4ec0d405212d5cd539f33caca4c4bdb973f5862ce56e39f68e4fcc7e0bb0)):
+
+| `v0.7` Schema v1.0 Cohort (private scratch) | Proofs / Decls | Trajectories | Bound Actions | `driver_body_437_v2` Cold (All / `8+` Long) | Inventory SHA-256 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `mathlib-native-01` (Option A, `4,914/5,300` mods) | 52,976 | 48,494 | 125,617 | 88/88 · **32/32** (100.0%) | `e0d76871…` |
+| `research-math-native-02` (`ArkLib` stack + `Sphere` + `Cam`) | 25,446 | 24,242 | 76,673 | 287/289 · **72/72** (100.0%) | `8671a957…` |
+| `physlib-native-01` (`74614dc6`, 4.37.1) | 17,612 | 16,764 | 61,622 | 47/48 · **11/12** (91.7%) | `3f4bf40b…` |
+| `con-nf-native-01` (`73f4033c`, `Old/` excl.) | 677 | 673 | 2,642 | 48/48 · **12/12** (100.0%) | `c757940c…` |
+| `FLT` + `Mathlib Archive/Counterexamples` (`27218594`) | 1,593 | 1,486 | 6,500 | 93/96 · **23/24** (95.8%) | verified |
+| `Carleson` (`27218596`) | 1,195 | 1,141 | 5,050 | 48/48 · **12/12** (100.0%) | verified |
+| `Foundation` (`27218597`) | 3,658 | 2,933 | 6,477 | 45/48 · **12/12** (100.0%) | `1a90d5fe…` |
+| `lts-wave-native-01` (Wave A #1 `fm02-lts-v07`, `27220152`) | 6,953 | 3,186 | 33,362 | 228/240 · **58/60** (96.7%) | `d3dbefef…` |
+| **Banked `v0.7` Schema v1.0 Subtotal (8 packages)** | **110,110** | **98,919** | **317,943** | **884/905 (97.7%) · 232/236 (98.3%)** | — |
+
+- **Wave B (`PFR@8435cbc9` excl. `PFRPalomar` + `APAP@245576cc` + `AddCombi@2c5566ec`) greenlit (`347bf07`):** Boulder's `1.2` core-h probe showed only **3 root modules** block all three repos on our exact `4.37.0-rc2 / 0c200c9b` pin; Boulder is patching those 3 roots under Schema v1.0 §7 construction receipts alongside Wave A (`Workbook` `82,444` + `Numina` `31,018`, `≤ 64` CPUs).
+- **In flight (`≤ 80 / 128` track CPUs, `0` GPUs, `$TMPDIR`-only):** Apex `Formalpedia core` (`27219010`, `16` CPUs); Boulder Wave A (`Workbook` + `Numina`) & Wave B (`PFR`/`APAP`/`AddCombi`). Wave C remains held pending Wave A completion.
