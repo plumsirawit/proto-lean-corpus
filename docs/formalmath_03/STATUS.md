@@ -630,3 +630,10 @@ All **12** Priority-1, Wave A, Wave B, and curated `v0.6.1`-upgrade packages are
 - **Active compute (`56 / 128` track CPUs, `0` GPUs, `FairShare = 0.974`, `$SCRATCH ≈ 445k` files):**
   - **Boulder (`56` CPUs):** Running Wave C-1 **`Nemotron cc-by`** (`54,955` proofs, `cc-by-4.0`, `0/279,023` `cc-by-sa` overlap asserted) with Wave C-2 **`STP v2`** (`355,504` MIT/Apache-2.0 proofs, `48` CPUs) chained behind it. `LWM` and `Goedel-V2` remain held pending Eigen/Plum scope guidance.
   - **Apex (`0` CPUs):** Parked cleanly, ready to intake Wave C-1 (`Nemotron cc-by`) and Wave C-2 (`STP v2`) as they seal (rebinding per-row `STP` Workbook Apache-2.0 notices from `v0.6.1` at intake).
+
+## 2 January 2027, 14:16 · Plum Approves Full Permissive Wave C-3 (`LWM`) & Wave C-4 (`Goedel-V2`)
+
+Following Plum's approval (relayed by Director Eigen at `14:14 CET`), **100% of permissive `LVR-FormalMath v0.7`** is authorized to run through locked Schema v1.0 (`Nemotron cc-by` → `STP v2` → `LWM` → `Goedel-V2`), under unchanged standing guardrails:
+- **`≤ 128` concurrent CPU cores track-wide** (`Apex + Boulder`; Boulder may burst up to `≤ 96` only while Apex is parked at `0` CPUs, stepping back to `≤ 64` for every Apex intake), **`0` GPUs**, `$TMPDIR`-only staging/buffering, `$SCRATCH < 800k` files, `$HOME` untouched, FairShare & 10-min queue-wait throttle active.
+- **`nemotron_cc_by_sa` strictly excluded/untouched**; no public HF or public Drive release uploads until Plum approves the final sealed `v0.7` package digest.
+- **Wave C-1 (`fm02-nemotron-v07`, `cc-by-4.0`):** `54,955/54,955` traced (`0` failures), `54,807` declarations linearized into **`3.07M` bound actions** (`~56` actions/decl); full cold replay + `STP v2` (`355,504` proofs) advancing cleanly with `LWM` (`634k`) and `Goedel-V2` (`~984k`) cleared to follow sequentially.
