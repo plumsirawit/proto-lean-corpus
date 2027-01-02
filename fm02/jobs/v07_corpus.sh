@@ -16,6 +16,11 @@ prep)
     S="numina|$A/sources.parquet,$B/sources.parquet|$A/decls.parquet,$B/decls.parquet|$A/statements.parquet,$B/statements.parquet|Apache-2.0|all" ;;
   workbook) fetch fm02-workbook-v1; A=$P/fm02-workbook-v1
     S="workbook|$A/sources.parquet|$A/decls.parquet|$A/statements.parquet|bysource=goedel-lean-workbook-proofs:MIT;internlm-lean-workbook:Apache-2.0|all" ;;
+  nemotron) fetch fm02-nemotron-cc-by-v1; fetch fm02-nemotron-cc-by-rescue-v3; A=$P/fm02-nemotron-cc-by-v1; B=$P/fm02-nemotron-cc-by-rescue-v3
+    for q in fm02-nemotron-cc-by_sa-v1 fm02-nemotron-cc-by_sa-rescue-v3; do mkdir -p $P/$q; rclone copy $D/$q/ $P/$q/ --include sources.parquet; done
+    S="nemotron|$A/sources.parquet,$B/sources.parquet|$A/decls.parquet,$B/decls.parquet|$A/statements.parquet,$B/statements.parquet|cc-by-4.0|all+disjoint=$P/fm02-nemotron-cc-by_sa-v1/sources.parquet,$P/fm02-nemotron-cc-by_sa-rescue-v3/sources.parquet" ;;
+  stp) fetch fm02-stp-v2; A=$P/fm02-stp-v2
+    S="stp|$A/sources.parquet|$A/decls.parquet|$A/statements.parquet|wbnames=MIT^MIT; statement Apache-2.0 (Lean Workbook)|all" ;;
   esac
   $PY $F/py/v07.py prep $W/items.jsonl "$S"
   mkdir -p $W/legal; cp $P/*/LICENSE $P/*/NOTICE $P/*/LICENSE_SOURCE.txt $W/legal/ 2>/dev/null || true

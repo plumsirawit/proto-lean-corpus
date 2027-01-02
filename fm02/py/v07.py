@@ -9,7 +9,7 @@ usage:
   v07.py prep OUT_ITEMS.jsonl SPEC [SPEC ...]
         SPEC = name|sources[,sources...]|decls[,decls...]|statements[,...]|licence|filter
         licence: SPDX id, or bysource=<source>:<SPDX>;<source>:<SPDX>
-        filter: all | eligible=<parquet with proof_id> | sample=<N>
+        filter: all | eligible=<parquet with proof_id> | sample=<N>, optionally +disjoint=<parquet,...> (asserted)
   v07.py compare LIN_DIR REPLAY_DIR ENV.json OUT_DIR        -> proofs/steps/replay parquet, metrics.json
   v07.py sample  LIN_DIR OUT_DIR ENV.json PER_STRATUM          -> driver_v2_input.jsonl (stratified)
   v07.py package OUT_DIR PKG_DIR NAME LICENCE [extra=path ...] -> manifest.json + SHA256SUMS
@@ -44,17 +44,27 @@ def prep(out, specs):
                 if r['is_main']:
                     main[r['proof_id']] = r['decl_name']
                 parent.setdefault(r['proof_id'], r['parent_id'])
-        fam, norm = {}, {}
+        fam, norm, wb = {}, {}, {}
         for f in stmts.split(','):
             if not f:
                 continue
-            for r in pq.read_table(f, columns=['parent_id', 'family_id', 'norm_sha256']).to_pylist():
-                fam[r['parent_id']] = r['family_id']; norm[r['parent_id']] = r['norm_sha256']
+            cols = ['parent_id', 'family_id', 'norm_sha256'] + (['wb_names'] if 'wb_names' in pq.read_schema(f).names else [])
+            for r in pq.read_table(f, columns=cols).to_pylist():
+                fam[r['parent_id']] = r['family_id']; norm[r['parent_id']] = r['norm_sha256']; wb[r['parent_id']] = bool(r.get('wb_names'))
         rows = {}
         for f in srcs.split(','):                      # later package overrides earlier for the same proof id
             for r in pq.read_table(f, columns=['proof_id', 'code', 'sha256', 'source', 'source_revision']).to_pylist():
                 rows[r['proof_id']] = r
         t = [r for r in rows.values() if 'native_decide' not in r['code']]
+        for ff in filt.split('+')[1:]:                  # hard guard, e.g. disjoint=<cc-by_sa sources.parquet,...>
+            assert ff.startswith('disjoint='), ff
+            bad = set()
+            for f in ff.split('=', 1)[1].split(','):
+                bad |= set(pq.read_table(f, columns=['proof_id']).column(0).to_pylist())
+            hit = sum(r['proof_id'] in bad for r in t)
+            assert hit == 0, f'{hit} proof ids also in {ff}'
+            C[name + '_disjoint_checked_against'] = len(bad)
+        filt = filt.split('+')[0]
         C[name + '_native_decide_dropped'] = len(rows) - len(t)
         if filt.startswith('eligible='):
             E = pq.read_table(filt.split('=', 1)[1]); col = 'proof_id' if 'proof_id' in E.column_names else 'id'
@@ -66,6 +76,8 @@ def prep(out, specs):
             L = lic
             if lic.startswith('bysource='):          # bysource=srcA:MIT;srcB:Apache-2.0 (from the v0.6.1 manifest)
                 L = dict(x.split(':', 1) for x in lic.split('=', 1)[1].split(';'))[r['source']]
+            elif lic.startswith('wbnames='):         # wbnames=<no Workbook statement>^<Workbook statement> (STP, v0.6.1 rule)
+                L = lic.split('=', 1)[1].split('^')[1 if wb.get(p) else 0]
             items[r['proof_id']] = dict(id=r['proof_id'], code=r['code'], source_file_sha256=r['sha256'], source=r['source'],
                                         source_revision=r['source_revision'], source_licence=L, theorem=main.get(r['proof_id']),
                                         parent_id=p, family_id=fam.get(p), norm_statement_sha256=norm.get(p),
